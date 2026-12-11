@@ -8,6 +8,7 @@ import {
 } from '@modrinth/ui'
 import { computed, type Ref, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import { useCopyText } from '~/composables/shared-instance-moderation'
 import { SHARED_INSTANCE_CONFIG_FILE_TYPES } from '~/helpers/shared-instance-moderation'
 
@@ -47,9 +48,17 @@ function normalizeType(type: string) {
 export function useInspectorContent(
 	version: Ref<SharedInstances.Instances.v1.InstanceVersion | undefined>,
 	content: Ref<ContentItem[] | undefined>,
+	forceChinese = false,
 ) {
 	const copyText = useCopyText()
 	const formatBytes = useFormatBytes()
+	const t = useAdminChinese()
+	const uiText = (
+		id: string,
+		chinese: string,
+		english: string,
+		values?: Record<string, unknown>,
+	) => (forceChinese ? t(id, chinese, values) : english)
 
 	const searchQuery = ref('')
 	const sortMode = ref<SortMode>('uploaded')
@@ -88,7 +97,10 @@ export function useInspectorContent(
 				project: { id: item.id, slug: item.file_name, title: item.file_name, icon_url: undefined },
 				version: {
 					id: item.id,
-					version_number: item.size != null ? formatBytes(item.size) : 'Unknown size',
+					version_number:
+						item.size != null
+							? formatBytes(item.size)
+							: uiText('shared-instances.unknown-size', '大小未知', 'Unknown size'),
 					file_name: sha512 ? `sha512 ${sha512.slice(0, 4)}…${sha512.slice(-4)}` : '',
 				},
 				external: true,
@@ -99,7 +111,7 @@ export function useInspectorContent(
 								{
 									id: 'download',
 									type: 'link' as const,
-									label: 'Download',
+									label: uiText('shared-instances.download', '下载', 'Download'),
 									icon: DownloadIcon,
 									href: downloadUrl,
 									target: '_blank',
@@ -111,9 +123,17 @@ export function useInspectorContent(
 						? [
 								{
 									id: 'copy-sha512',
-									label: 'Copy SHA-512',
+									label: uiText('shared-instances.copy-sha512', '复制 SHA-512', 'Copy SHA-512'),
 									icon: CopyIcon,
-									action: () => copyText(sha512, 'SHA-512 hash copied'),
+									action: () =>
+										copyText(
+											sha512,
+											uiText(
+												'shared-instances.sha512-copied',
+												'SHA-512 哈希值已复制',
+												'SHA-512 hash copied',
+											),
+										),
 								},
 							]
 						: []),
@@ -122,7 +142,11 @@ export function useInspectorContent(
 								{
 									id: 'slicer',
 									type: 'link' as const,
-									label: 'View in Slicer',
+									label: uiText(
+										'shared-instances.view-slicer',
+										'在 Slicer 中查看',
+										'View in Slicer',
+									),
 									icon: SearchIcon,
 									href: `https://slicer.run/?url=${encodeURIComponent(downloadUrl)}`,
 									target: '_blank',
@@ -170,7 +194,7 @@ export function useInspectorContent(
 				source: item.source
 					? {
 							...item.source,
-							label: 'Provided by',
+							label: uiText('shared-instances.provided-by', '提供方', 'Provided by'),
 							link: `/project/${item.source.project.slug ?? item.source.project.id}`,
 						}
 					: undefined,
@@ -179,9 +203,17 @@ export function useInspectorContent(
 					? [
 							{
 								id: 'copy-version-id',
-								label: 'Copy version ID',
+								label: uiText('shared-instances.copy-version-id', '复制版本 ID', 'Copy version ID'),
 								icon: CopyIcon,
-								action: () => copyText(versionId, 'Version ID copied'),
+								action: () =>
+									copyText(
+										versionId,
+										uiText(
+											'shared-instances.version-id-copied',
+											'版本 ID 已复制',
+											'Version ID copied',
+										),
+									),
 							},
 						]
 					: [],

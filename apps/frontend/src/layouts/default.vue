@@ -375,7 +375,7 @@
 					:options="[
 						{
 							id: 'review-projects',
-							label: formatMessage(messages.reviewProjects),
+							label: formatMessage(messages.moderationProjectReview),
 							icon: ScaleIcon,
 							type: 'link',
 							to: '/moderation',
@@ -383,7 +383,7 @@
 						},
 						{
 							id: 'review-reports',
-							label: formatMessage(messages.reports),
+							label: formatMessage(messages.moderationReports),
 							icon: ReportIcon,
 							type: 'link',
 							to: '/moderation/reports',
@@ -391,7 +391,7 @@
 						},
 						{
 							id: 'external-projects',
-							label: formatMessage(messages.externalProjects),
+							label: formatMessage(messages.moderationExternalProjects),
 							icon: GlobeIcon,
 							type: 'link',
 							to: '/moderation/external-projects',
@@ -399,7 +399,7 @@
 						},
 						{
 							id: 'global-traces',
-							label: 'Global traces',
+							label: formatMessage(messages.globalTraces),
 							icon: HashIcon,
 							type: 'link',
 							to: '/moderation/global-traces',
@@ -407,7 +407,7 @@
 						},
 						{
 							id: 'delphi-rules',
-							label: 'Delphi rules',
+							label: formatMessage(messages.delphiRules),
 							icon: SettingsIcon,
 							type: 'link',
 							to: '/moderation/technical-review/rules',
@@ -981,7 +981,7 @@ const showTinMismatchBanner = computed(() => {
 	return !!auth.value.user && status === 'tin-mismatch'
 })
 
-const PRIDE_COLLECTION_ID = 'M4c3ITvd'
+const PRIDE_COLLECTION_ID = 'qaP9MbF1'
 const PRIDE_ARTICLE_SLUGS = ['pride-campaign-2025', 'pride-campaign-2026', 'proud-of-you-2026']
 
 const prideProjectIdSet = new Set(prideProjectIds)
@@ -1037,7 +1037,7 @@ const navMenuMessages = defineMessages({
 	},
 	getModrinthApp: {
 		id: 'layout.nav.get-modrinth-app',
-		defaultMessage: 'Get Modrinth App',
+		defaultMessage: 'Get Moningm App',
 	},
 	modrinthApp: {
 		id: 'layout.nav.modrinth-app',
@@ -1046,6 +1046,26 @@ const navMenuMessages = defineMessages({
 })
 
 const messages = defineMessages({
+	moderationProjectReview: {
+		id: 'layout.action.moderation-project-review.zh',
+		defaultMessage: '项目审核',
+	},
+	moderationReports: {
+		id: 'layout.action.moderation-reports.zh',
+		defaultMessage: '举报审核',
+	},
+	moderationExternalProjects: {
+		id: 'layout.action.moderation-external-projects.zh',
+		defaultMessage: '外部项目',
+	},
+	globalTraces: {
+		id: 'layout.action.global-traces.zh',
+		defaultMessage: '全局追踪',
+	},
+	delphiRules: {
+		id: 'layout.action.delphi-rules.zh',
+		defaultMessage: 'Delphi 规则',
+	},
 	toggleMenu: {
 		id: 'layout.menu-toggle.action',
 		defaultMessage: 'Toggle menu',
@@ -1077,18 +1097,6 @@ const messages = defineMessages({
 	verifyEmailBeforePublishing: {
 		id: 'layout.publish.email-verification-required.description',
 		defaultMessage: 'You must verify your email before publishing on Modrinth.',
-	},
-	reviewProjects: {
-		id: 'layout.action.review-projects',
-		defaultMessage: 'Project review',
-	},
-	reports: {
-		id: 'layout.action.reports',
-		defaultMessage: 'Review reports',
-	},
-	externalProjects: {
-		id: 'layout.action.external-projects',
-		defaultMessage: 'External projects',
 	},
 	userLookup: {
 		id: 'layout.action.user-lookup',
@@ -1195,21 +1203,21 @@ useHead({
 	],
 })
 useSeoMeta({
-	title: 'Modrinth',
+	title: 'Moningm',
 	description: () =>
 		formatMessage({
 			id: 'layout.meta.description',
 			defaultMessage:
 				'Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. ' +
-				'Discover and publish projects on Modrinth with a modern, easy to use interface and API.',
+				'Discover and publish projects on Moningm with a modern, easy to use interface and API.',
 		}),
-	publisher: 'Modrinth',
-	themeColor: '#1bd96a',
+	publisher: 'Moningm',
+	themeColor: '#4f9cff',
 	colorScheme: 'dark light',
 
 	// OpenGraph
-	ogTitle: 'Modrinth',
-	ogSiteName: 'Modrinth',
+	ogTitle: 'Moningm',
+	ogSiteName: 'Moningm',
 	ogDescription: () =>
 		formatMessage({
 			id: 'layout.meta.og-description',
@@ -1335,19 +1343,12 @@ const userMenuOptions = computed(() => {
 		},
 		{
 			id: 'plus',
-			label: formatMessage(messages.upgradeToModrinthPlus),
+			label: '赞助 Moningm',
 			icon: ArrowBigUpDashIcon,
 			type: 'link',
-			to: '/plus',
+			to: '/settings',
 			tone: 'purple',
 			shown: !flags.value.hidePlusPromoInUserMenu && !hasActiveMidas(user),
-		},
-		{
-			id: 'servers',
-			label: formatMessage(messages.myServers),
-			icon: ServerStackIcon,
-			type: 'link',
-			to: '/hosting/manage',
 		},
 		{
 			id: 'flags',

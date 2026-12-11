@@ -2596,7 +2596,7 @@ pub async fn stripe_webhook(
                             } else if metadata.product_item.metadata.is_pyro() {
                                 "Modrinth Hosting"
                             } else {
-                                "a Modrinth product"
+                                "a Moningm product"
                             }
                             .to_owned(),
                         },

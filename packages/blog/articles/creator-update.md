@@ -11,7 +11,7 @@ December may be over, but that doesn’t mean we’re done giving gifts here at 
 
 The headlining features include:
 
-- **Analytics** - Allowing Modrinth creators to see statistics from their projects.
+- **Analytics** - Allowing Moningm creators to see statistics from their projects.
 - **Organizations** - Better tools to manage shared ownership over multiple projects.
 - **Collections** - A system for putting together shared sets of projects, similar to Spotify playlists.
 - **New payouts system** - Updates to the existing Creator Monetization Program to better serve creators around the world.
@@ -32,19 +32,19 @@ You can view the analytics for an individual project by going to the settings an
 
 ## Organizations
 
-Isn’t managing permissions across a bunch of different projects pretty tedious? We sure thought so. Just like on GitHub, you can now create organizations on Modrinth to manage permissions across multiple projects.
+Isn’t managing permissions across a bunch of different projects pretty tedious? We sure thought so. Just like on GitHub, you can now create organizations on Moningm to manage permissions across multiple projects.
 
-![A screenshot of the organizations section of the Modrinth dashboard.](./organizations.jpg)
+![A screenshot of the organizations section of the Moningm dashboard.](./organizations.jpg)
 
 You can create organizations from the [organizations dashboard](/dashboard/organizations). Each organization has a name, a brief summary, and an icon. Just like project members, organization members have a role, a monetization weight, and project permissions, plus permissions for the organization as a whole. Roles, monetization weights, and project permissions can be overridden on a per-project basis.
 
 ![A screenshot of a user page, with two organizations shown at the very bottom.](./user-orgs.jpg)
 
-Unlike GitHub, usernames and organization names on Modrinth do not conflict with one another. If you want to have an organization named after yourself, feel free to do so!
+Unlike GitHub, usernames and organization names on Moningm do not conflict with one another. If you want to have an organization named after yourself, feel free to do so!
 
 ## Collections
 
-Just like how Spotify has playlists or how Goodreads has shelves, Modrinth now has collections! Collections are lists of Modrinth projects put together for a common purpose. You can then share these collections with others to view.
+Just like how Spotify has playlists or how Goodreads has shelves, Moningm now has collections! Collections are lists of Moningm projects put together for a common purpose. You can then share these collections with others to view.
 
 ![A screenshot of the Project Odyssey suite of mods as a collection.](./collections.jpg)
 
@@ -54,15 +54,15 @@ Your [followed projects](/collection/following) now make up an automatically gen
 
 Not quite! Modpacks are much more complex than collections. Collections are simply lists of projects. Here’s a quick comparison:
 
-| Modpacks                                                                                                                          | Collections                                                                                                                                   |
-| --------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Created through a launcher, such as the [Modrinth App](/app).                                                                     | Created on the [Modrinth website](/dashboard/collections).                                                                                    |
-| Contains options files, configuration files, and optionally files from outside of Modrinth, wrapped together in a `.mrpack` file. | Contains a list of Modrinth projects (mods, plugins, data packs, resource packs, shaders, and modpacks).                                      |
-| Has individual releases with version history.                                                                                     | Instantly updates whenever a project is added or removed.                                                                                     |
-| Must be reviewed by Modrinth’s staff and approved per [Modrinth’s rules](/legal/rules) before it can be published.                | Does **not** need to be reviewed by Modrinth’s staff. Can go public at any time.                                                              |
-| After approval, can be **listed** in search, **archived**, **unlisted**, or **private**.                                          | Can be **public** (shows up on your Modrinth profile), **unlisted** (only accessible by direct URL), or **private** (only you can access it). |
+| Modpacks                                                                                                                          | Collections                                                                                                                                  |
+| --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Created through a launcher, such as the [Modrinth App](/app).                                                                     | Created on the [Modrinth website](/dashboard/collections).                                                                                   |
+| Contains options files, configuration files, and optionally files from outside of Modrinth, wrapped together in a `.mrpack` file. | Contains a list of Moningm projects (mods, plugins, data packs, resource packs, shaders, and modpacks).                                      |
+| Has individual releases with version history.                                                                                     | Instantly updates whenever a project is added or removed.                                                                                    |
+| Must be reviewed by Modrinth’s staff and approved per [Modrinth’s rules](/legal/rules) before it can be published.                | Does **not** need to be reviewed by Modrinth’s staff. Can go public at any time.                                                             |
+| After approval, can be **listed** in search, **archived**, **unlisted**, or **private**.                                          | Can be **public** (shows up on your Moningm profile), **unlisted** (only accessible by direct URL), or **private** (only you can access it). |
 
-All in all, collections are handy for easily grouping together and sharing Modrinth projects. If you’re bored on the subway heading home, you can look for new mods on your phone and quickly add them to a Modrinth collection. However, for many use cases, spending the time to create a modpack might make more sense. Collections and modpacks are both here to stay—one is not going to replace the other.
+All in all, collections are handy for easily grouping together and sharing Moningm projects. If you’re bored on the subway heading home, you can look for new mods on your phone and quickly add them to a Moningm collection. However, for many use cases, spending the time to create a modpack might make more sense. Collections and modpacks are both here to stay—one is not going to replace the other.
 
 ## New payouts system
 
@@ -86,7 +86,7 @@ Using the image button, you can also now upload images directly, instead of havi
 
 Wouldn’t it be nice if other websites or apps could add a “Sign in with Modrinth” feature? We asked ourselves this and thought, yes, it would be nice to add. So we added it.
 
-The [OAuth2 protocol](https://en.wikipedia.org/wiki/OAuth) allows other services to gain a limited amount of access to your Modrinth account without compromising your login information. Maybe you want to create your own analytics dashboard? Or maybe you want to make your own way to add content to collections? How about connecting organization permissions to roles in a Discord server? The possibilities are endless.
+The [OAuth2 protocol](https://en.wikipedia.org/wiki/OAuth) allows other services to gain a limited amount of access to your Moningm account without compromising your login information. Maybe you want to create your own analytics dashboard? Or maybe you want to make your own way to add content to collections? How about connecting organization permissions to roles in a Discord server? The possibilities are endless.
 
 ![A screenshot of an OAuth app requesting permission to your user profile.](./oauth.jpg)
 

@@ -38,7 +38,7 @@ export interface ClientConfig {
 	userAgent?: UserAgentProvider
 
 	/**
-	 * Base URL for Labrinth API (main Modrinth API)
+	 * Base URL for Labrinth API (main Moningm API)
 	 * @default 'https://api.modrinth.com'
 	 */
 	labrinthBaseUrl?: BaseUrlConfig

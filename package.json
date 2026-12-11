@@ -4,6 +4,7 @@
 	"private": true,
 	"scripts": {
 		"web:dev": "pnpm i18n:coverage && turbo run dev --filter=@modrinth/frontend",
+		"web:plus": "pnpm i18n:coverage && pnpm --filter @modrinth/frontend run dev",
 		"web:build": "turbo run build --filter=@modrinth/frontend",
 		"app:dev": "turbo run dev --filter=@modrinth/app",
 		"app:build": "turbo run build --filter=@modrinth/app",

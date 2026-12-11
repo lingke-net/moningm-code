@@ -4,6 +4,6 @@ import CollectionWidget from './CollectionWidget.vue'
 
 <template>
 	<ClientOnly>
-		<CollectionWidget collection-id="M4c3ITvd" />
+		<CollectionWidget collection-id="qaP9MbF1" />
 	</ClientOnly>
 </template>

@@ -914,7 +914,7 @@ async fn fetch_advanced_with_client_and_progress(
     }
 }
 
-/// Whether `url` points at the Modrinth CDN, compared by scheme and exact
+/// Whether `url` points at the Moningm CDN, compared by scheme and exact
 /// domain so that look-alike hosts such as `cdn.modrinth.com.example.com`
 /// never receive the user's credentials.
 fn is_modrinth_cdn_url(url: &str) -> bool {

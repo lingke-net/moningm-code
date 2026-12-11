@@ -1,4 +1,4 @@
-//! Defines the Minecraft settings Modrinth knows how to read and write.
+//! Defines the Minecraft settings Moningm knows how to read and write.
 //!
 //! File keys and version conversions live here. The frontend supplies the labels
 //! and translations shown to the user.

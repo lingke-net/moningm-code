@@ -39,7 +39,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 
 		<Text class="text-muted text-base">
 			Best,<br />
-			The Modrinth Team
+			The Moningm Team
 		</Text>
 	</StyledEmail>
 </template>

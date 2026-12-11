@@ -13,8 +13,11 @@ import {
 } from '@modrinth/ui'
 import { ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const { addNotification } = injectNotificationManager()
 const client = injectModrinthClient()
+const t = useAdminChinese()
 
 type ServerNoticeType = Archon.Notices.v0.ListedNotice
 
@@ -46,15 +49,15 @@ async function assign(server: boolean = true) {
 			.assign(notice.value.id, server ? { server: input } : { node: input })
 			.catch((err) => {
 				addNotification({
-					title: 'Error assigning notice',
+					title: t('servers.notices.assign-error', '分配通知失败'),
 					text: err,
 					type: 'error',
 				})
 			})
 	} else {
 		addNotification({
-			title: 'Error assigning notice',
-			text: 'No server or node specified',
+			title: t('servers.notices.assign-error', '分配通知失败'),
+			text: t('servers.notices.assignment-target-required', '请指定服务器或节点。'),
 			type: 'error',
 		})
 	}
@@ -69,8 +72,8 @@ async function unassignDetect() {
 
 	if (!server && !node) {
 		addNotification({
-			title: 'Error unassigning notice',
-			text: 'ID is not an assigned server or node',
+			title: t('servers.notices.unassign-error', '取消分配通知失败'),
+			text: t('servers.notices.assignment-target-not-found', '该编号不属于已分配的服务器或节点。'),
 			type: 'error',
 		})
 		return
@@ -85,7 +88,7 @@ async function unassign(id: string, server: boolean = true) {
 			.unassign(notice.value.id, server ? { server: id } : { node: id })
 			.catch((err) => {
 				addNotification({
-					title: 'Error unassigning notice',
+					title: t('servers.notices.unassign-error', '取消分配通知失败'),
 					text: err,
 					type: 'error',
 				})
@@ -110,7 +113,11 @@ defineExpose({ show, hide })
 	<NewModal ref="modal" :on-hide="() => emit('close')">
 		<template #title>
 			<span class="text-lg font-extrabold text-contrast">
-				Editing assignments of notice #{{ notice?.id }}
+				{{
+					t('servers.notices.edit-assignments-title', '编辑通知 #{id} 的分配对象', {
+						id: notice?.id ?? '',
+					})
+				}}
 			</span>
 		</template>
 		<div class="flex flex-col gap-4">
@@ -124,7 +131,9 @@ defineExpose({ show, hide })
 			/>
 			<div class="flex flex-col gap-2">
 				<label for="server-assign-field" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Assigned servers </span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('servers.notices.assigned-servers-title', '已分配的服务器')
+					}}</span>
 				</label>
 				<Accordion
 					v-if="assignedServers.length > 0"
@@ -132,7 +141,13 @@ defineExpose({ show, hide })
 					open-by-default
 					button-class="text-primary m-0 p-0 border-none bg-transparent active:scale-95"
 				>
-					<template #title> {{ assignedServers.length }} servers </template>
+					<template #title>
+						{{
+							t('servers.notices.servers-count', '{count} 台服务器', {
+								count: assignedServers.length,
+							})
+						}}
+					</template>
 					<div class="mt-2 flex flex-wrap gap-2">
 						<TagItem
 							v-for="server in assignedServers"
@@ -144,11 +159,15 @@ defineExpose({ show, hide })
 						</TagItem>
 					</div>
 				</Accordion>
-				<span v-else class="mb-2"> No servers assigned yet </span>
+				<span v-else class="mb-2">{{
+					t('servers.notices.no-servers-assigned', '尚未分配服务器')
+				}}</span>
 
 				<div class="flex flex-col gap-2">
 					<label for="server-assign-field" class="flex flex-col gap-1">
-						<span class="text-lg font-semibold text-contrast"> Assigned nodes </span>
+						<span class="text-lg font-semibold text-contrast">{{
+							t('servers.notices.assigned-nodes-title', '已分配的节点')
+						}}</span>
 					</label>
 					<Accordion
 						v-if="assignedNodes.length > 0"
@@ -156,7 +175,11 @@ defineExpose({ show, hide })
 						open-by-default
 						button-class="text-primary m-0 p-0 border-none bg-transparent active:scale-95"
 					>
-						<template #title> {{ assignedNodes.length }} nodes </template>
+						<template #title>
+							{{
+								t('servers.notices.nodes-count', '{count} 个节点', { count: assignedNodes.length })
+							}}
+						</template>
 						<div class="mt-2 flex flex-wrap gap-2">
 							<TagItem
 								v-for="node in assignedNodes"
@@ -172,7 +195,9 @@ defineExpose({ show, hide })
 							</TagItem>
 						</div>
 					</Accordion>
-					<span v-else class="mb-2"> No nodes assigned yet </span>
+					<span v-else class="mb-2">{{
+						t('servers.notices.no-nodes-assigned', '尚未分配节点')
+					}}</span>
 				</div>
 				<div class="flex w-[45rem] items-center gap-2">
 					<Input
@@ -188,7 +213,7 @@ defineExpose({ show, hide })
 						@click="() => assign(true)"
 					>
 						<PlusIcon />
-						Add server
+						{{ t('servers.notices.add-server', '添加服务器') }}
 					</Button>
 					<Button
 						type="quiet"
@@ -197,7 +222,7 @@ defineExpose({ show, hide })
 						@click="() => assign(false)"
 					>
 						<PlusIcon />
-						Add node
+						{{ t('servers.notices.add-node', '添加节点') }}
 					</Button>
 					<Button
 						type="quiet"
@@ -206,7 +231,7 @@ defineExpose({ show, hide })
 						@click="() => unassignDetect()"
 					>
 						<XIcon />
-						Remove
+						{{ t('servers.notices.remove-assignment', '移除') }}
 					</Button>
 				</div>
 			</div>

@@ -2,17 +2,21 @@ import { injectModrinthClient, injectNotificationManager } from '@modrinth/ui'
 import { useQueryClient } from '@tanstack/vue-query'
 import { ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import { sharedInstanceQueryKeys } from '~/composables/queries/shared-instance'
 import { getRequestErrorMessage } from '~/helpers/shared-instance-moderation'
 
 type InstanceRef = { id: string; name: string }
 type UserRef = { id: string; username: string }
 
-export function useSharedInstanceModeration() {
+export function useSharedInstanceModeration(forceChinese = false) {
 	const client = injectModrinthClient()
 	const queryClient = useQueryClient()
 	const { addNotification } = injectNotificationManager()
+	const t = useAdminChinese()
 	const pending = ref(false)
+	const text = (id: string, chinese: string, english: string, values?: Record<string, unknown>) =>
+		forceChinese ? t(id, chinese, values) : english
 
 	async function run(
 		errorTitle: string,
@@ -31,7 +35,14 @@ export function useSharedInstanceModeration() {
 			addNotification({
 				type: 'error',
 				title: errorTitle,
-				text: getRequestErrorMessage(error, 'The shared instances service could not be reached.'),
+				text: getRequestErrorMessage(
+					error,
+					text(
+						'shared-instances.service-error',
+						'无法连接共享实例服务。',
+						'The shared instances service could not be reached.',
+					),
+				),
 			})
 			return false
 		} finally {
@@ -69,7 +80,17 @@ export function useSharedInstanceModeration() {
 
 	function quarantine(instance: InstanceRef, reason: string | null, editing: boolean) {
 		return run(
-			editing ? 'Failed to update quarantine' : 'Failed to quarantine instance',
+			editing
+				? text(
+						'shared-instances.quarantine-update-error',
+						'更新隔离说明失败',
+						'Failed to update quarantine',
+					)
+				: text(
+						'shared-instances.quarantine-error',
+						'隔离实例失败',
+						'Failed to quarantine instance',
+					),
 			() =>
 				client.sharedinstances.moderation_v1.quarantineInstance(instance.id, {
 					...(reason ? { reason } : {}),
@@ -77,16 +98,44 @@ export function useSharedInstanceModeration() {
 				}),
 			editing
 				? {
-						title: 'Quarantine updated',
+						title: text(
+							'shared-instances.quarantine-updated',
+							'隔离说明已更新',
+							'Quarantine updated',
+						),
 						text: reason
-							? `The owner of ${instance.name} was sent the new message.`
-							: `The message for ${instance.name} was removed.`,
+							? text(
+									'shared-instances.quarantine-message-updated',
+									'已向 {name} 的所有者发送新的说明。',
+									`The owner of ${instance.name} was sent the new message.`,
+									{ name: instance.name },
+								)
+							: text(
+									'shared-instances.quarantine-message-removed',
+									'已移除 {name} 的隔离说明。',
+									`The message for ${instance.name} was removed.`,
+									{ name: instance.name },
+								),
 					}
 				: {
-						title: 'Instance quarantined',
+						title: text(
+							'shared-instances.instance-quarantined',
+							'实例已隔离',
+							'Instance quarantined',
+						),
 						text: reason
-							? `${instance.name} was quarantined and its owner was notified.`
-							: `${instance.name} was quarantined without notifying its owner.`,
+							? text(
+									'shared-instances.instance-quarantined-notified',
+									'{name} 已隔离，并已通知其所有者。',
+									`${instance.name} was quarantined and its owner was notified.`,
+									{ name: instance.name },
+								)
+							: text(
+									'shared-instances.instance-quarantined-silent',
+									'{name} 已隔离，未通知其所有者。',
+									`${instance.name} was quarantined without notifying its owner.`,
+									{ name: instance.name },
+								),
 					},
 			() => invalidateInstance(instance.id),
 		)
@@ -94,20 +143,41 @@ export function useSharedInstanceModeration() {
 
 	function liftQuarantine(instance: InstanceRef) {
 		return run(
-			'Failed to lift quarantine',
+			text('shared-instances.lift-quarantine-error', '解除隔离失败', 'Failed to lift quarantine'),
 			() => client.sharedinstances.moderation_v1.unquarantineInstance(instance.id),
-			{ title: 'Quarantine lifted', text: `${instance.name} is no longer quarantined.` },
+			{
+				title: text('shared-instances.quarantine-lifted', '已解除隔离', 'Quarantine lifted'),
+				text: text(
+					'shared-instances.quarantine-lifted-description',
+					'{name} 已不再处于隔离状态。',
+					`${instance.name} is no longer quarantined.`,
+					{ name: instance.name },
+				),
+			},
 			() => invalidateInstance(instance.id),
 		)
 	}
 
 	function banUser(user: UserRef) {
 		return run(
-			'Failed to ban user from shared instances',
+			text(
+				'shared-instances.ban-error',
+				'封禁用户的共享实例权限失败',
+				'Failed to ban user from shared instances',
+			),
 			() => client.sharedinstances.moderation_v1.blacklistUsers({ user_ids: [user.id] }),
 			{
-				title: 'User banned from shared instances',
-				text: `${user.username} was banned and all of their shared instances were quarantined.`,
+				title: text(
+					'shared-instances.user-banned',
+					'用户的共享实例权限已封禁',
+					'User banned from shared instances',
+				),
+				text: text(
+					'shared-instances.user-banned-description',
+					'{username} 已被封禁，其所有共享实例均已隔离。',
+					`${user.username} was banned and all of their shared instances were quarantined.`,
+					{ username: user.username },
+				),
 			},
 			() => invalidateUser(user.id),
 		)
@@ -115,11 +185,24 @@ export function useSharedInstanceModeration() {
 
 	function unbanUser(user: UserRef) {
 		return run(
-			'Failed to unban user from shared instances',
+			text(
+				'shared-instances.unban-error',
+				'解除用户的共享实例封禁失败',
+				'Failed to unban user from shared instances',
+			),
 			() => client.sharedinstances.moderation_v1.unblacklistUsers({ user_ids: [user.id] }),
 			{
-				title: 'User unbanned from shared instances',
-				text: `${user.username} can use shared instances again.`,
+				title: text(
+					'shared-instances.user-unbanned',
+					'已解除用户的共享实例封禁',
+					'User unbanned from shared instances',
+				),
+				text: text(
+					'shared-instances.user-unbanned-description',
+					'{username} 现在可以再次使用共享实例。',
+					`${user.username} can use shared instances again.`,
+					{ username: user.username },
+				),
 			},
 			() => invalidateUser(user.id),
 		)
@@ -127,10 +210,18 @@ export function useSharedInstanceModeration() {
 
 	function deleteFile(instance: InstanceRef, version: number, fileName: string, fileType: string) {
 		return run(
-			'Failed to delete file',
+			text('shared-instances.delete-file-error', '删除文件失败', 'Failed to delete file'),
 			() =>
 				client.sharedinstances.moderation_v1.deleteFile(instance.id, version, fileName, fileType),
-			{ title: 'File deleted', text: `${fileName} was removed from version ${version}.` },
+			{
+				title: text('shared-instances.file-deleted', '文件已删除', 'File deleted'),
+				text: text(
+					'shared-instances.file-deleted-description',
+					'已从版本 {version} 中移除文件 {name}。',
+					`${fileName} was removed from version ${version}.`,
+					{ name: fileName, version },
+				),
+			},
 			() => invalidateVersion(instance.id, version),
 		)
 	}
@@ -145,7 +236,7 @@ export function useSharedInstanceModeration() {
 		}
 
 		return run(
-			'Failed to delete files',
+			text('shared-instances.delete-files-error', '删除文件失败', 'Failed to delete files'),
 			async () => {
 				try {
 					for (const { fileName, fileType } of files) {
@@ -162,8 +253,13 @@ export function useSharedInstanceModeration() {
 				}
 			},
 			{
-				title: 'Files deleted',
-				text: `${files.length} files were removed from version ${version}.`,
+				title: text('shared-instances.files-deleted', '文件已删除', 'Files deleted'),
+				text: text(
+					'shared-instances.files-deleted-description',
+					'已从版本 {version} 中移除 {count} 个文件。',
+					`${files.length} files were removed from version ${version}.`,
+					{ count: files.length, version },
+				),
 			},
 			() => invalidateVersion(instance.id, version),
 		)

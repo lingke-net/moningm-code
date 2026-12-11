@@ -252,9 +252,9 @@ pub async fn import_mmc(
                 description.project_id = instance_cfg.managed_pack_id;
                 description.version_id = instance_cfg.managed_pack_version_id;
 
-                // Modrinth Managed Pack
+                // Moningm Managed Pack
                 // Kept separate as we may in the future want to add special handling for modrinth managed packs
-                import_mmc_unmanaged(instance_id, minecraft_folder, "Imported Modrinth Modpack".to_string(), description, mmc_pack, reporter, details).await?;
+                import_mmc_unmanaged(instance_id, minecraft_folder, "Imported Moningm Modpack".to_string(), description, mmc_pack, reporter, details).await?;
             }
             Some(MMCManagedPackType::Flame | MMCManagedPackType::ATLauncher) => {
                 // For flame/atlauncher managed packs

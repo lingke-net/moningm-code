@@ -26,7 +26,7 @@ pub enum InstanceLink {
         instance_ids: Vec<Uuid>,
         active_instance_id: Option<Uuid>,
     },
-    /// A custom modpack source without a Modrinth project/version link.
+    /// A custom modpack source without a Moningm project/version link.
     ImportedModpack {
         project_id: Option<String>,
         version_id: Option<String>,

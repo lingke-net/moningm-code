@@ -506,7 +506,7 @@ const messages = defineMessages({
 })
 
 useHead({
-	title: () => `${formatMessage(messages.headTitle)} - Modrinth`,
+	title: () => `${formatMessage(messages.headTitle)} - Moningm`,
 })
 
 const { scopesToLabels, scopesToDefinitions } = useScopes()

@@ -132,7 +132,7 @@
     "message": "قبول الكل"
   },
   "app.ads-consent.body": {
-    "message": "تُتيح الإعلانات استمرارية Modrinth وتُمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء."
+    "message": "تُتيح الإعلانات استمرارية Moningm وتُمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء."
   },
   "app.ads-consent.manage": {
     "message": "إدارة التفضيلات"
@@ -162,7 +162,7 @@
     "message": "إخفاء الاسم"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "تصغير تطبيق Modrinth عند تشغيل Minecraft."
+    "message": "تصغير تطبيق Moningm عند تشغيل Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "تصغير التطبيق"
@@ -186,7 +186,7 @@
     "message": "قم بإخفاء الشريط الجانبي الأيمن"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "إظهار تحذير أمان قبل تثبيت مودباك Modrinth (.mrpack) غير المستضاف على Modrinth."
+    "message": "إظهار تحذير أمان قبل تثبيت مودباك Moningm (.mrpack) غير المستضاف على Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "أخبرني قبل تثبيت المودباكات غير المعروفة"
@@ -204,7 +204,7 @@
     "message": "الصفحة الرئيسية والمحتوى"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "اظهر تطبيق Modrinth عند الخروج من ماينكرافت."
+    "message": "اظهر تطبيق Moningm عند الخروج من ماينكرافت."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "اعد التركيز علي التطبيق عندما تغلق ماينكرافت"
@@ -459,7 +459,7 @@
     "message": "هذا الخِيار يزامن اعداداتك عبر جميع الأجهزة المسجل الدخول إليها. أطفئه لجعل اعداداتك محفوظة علي هذا الجهاز فقط."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "تسجيل الدخول إلى حساب Modrinth لمزامنة الإعدادات."
+    "message": "تسجيل الدخول إلى حساب Moningm لمزامنة الإعدادات."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "مزامنة الإعدادات عبر الأجهزة"
@@ -501,13 +501,13 @@
     "message": "عرض النسخة"
   },
   "app.hosting.update-required.description": {
-    "message": "يجب عليك التحديث لاستخدام Modrinth Hosting بواسطة تطبيق Modrinth"
+    "message": "يجب عليك التحديث لاستخدام Moningm Hosting بواسطة تطبيق Modrinth"
   },
   "app.hosting.update-required.download": {
     "message": "نزّل للتحديث"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "بوت Modrinth المتحمّس"
+    "message": "بوت Moningm المتحمّس"
   },
   "app.hosting.update-required.title": {
     "message": "يلزم تحديث تطبيق Modrinth"
@@ -834,7 +834,7 @@
     "message": "لتلقي التحديثات لهذه النسخة المشتركة."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "أنت تستخدم حساب Modrinth الخاطئ"
+    "message": "أنت تستخدم حساب Moningm الخاطئ"
   },
   "app.instance.shortcut.created": {
     "message": "تم إنشاء الاختصار"
@@ -1251,7 +1251,7 @@
     "message": "تثبيت"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "تم إنشاء هذه الدعوة بواسطة مستخدم Modrinth آخر، وليس Modrinth. لا تقبل الدعوات إلا من الأشخاص الذين تثق بهم فقط."
+    "message": "تم إنشاء هذه الدعوة بواسطة مستخدم Moningm آخر، وليس Modrinth. لا تقبل الدعوات إلا من الأشخاص الذين تثق بهم فقط."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "تم إنشاء دعوة الانضمام هذه بواسطة <creator>{username}</creator>، وليس بواسطة Modrinth. لا تقبل الدعوات إلا من أشخاص تثق بهم."
@@ -1287,7 +1287,7 @@
     "message": "لطلبات الدعم، تواصل مع <support-link>فريق الدعم</support-link>. وللإبلاغ عن الأخطاء، أنشئ <github-link>بلاغًا على GitHub</github-link>."
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "الملفات التي لم يتم نشرها على Modrinth لا يتم مراجعتها."
+    "message": "الملفات التي لم يتم نشرها على Moningm لا يتم مراجعتها."
   },
   "app.modal.install-to-play.shared-instance": {
     "message": "النماذج المشتركة"
@@ -1617,7 +1617,7 @@
     "message": "الاقدم"
   },
   "app.settings.app-version": {
-    "message": "تطبيق Modrinth {version}"
+    "message": "تطبيق Moningm {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "متغيرات البيئة المحددة عند تشغيل النسخة."
@@ -2718,10 +2718,10 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "الإعلانات تجعل Modrinth ممكناً وتمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء. يمكنك إلغاء الاشتراك أو إدارة تفضيلاتك أدناه."
+    "message": "الإعلانات تجعل Moningm ممكناً وتمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء. يمكنك إلغاء الاشتراك أو إدارة تفضيلاتك أدناه."
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "إظهار تطبيق Modrinth كنشاطك الحالي على Discord. لا يؤثر هذا على الـ Rich Presence المُضاف للنسخ بواسطة المودات. يتطلب إعادة تشغيل التطبيق."
+    "message": "إظهار تطبيق Moningm كنشاطك الحالي على Discord. لا يؤثر هذا على الـ Rich Presence المُضاف للنسخ بواسطة المودات. يتطلب إعادة تشغيل التطبيق."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
@@ -3243,7 +3243,7 @@
     "message": "فخر Modrinth"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "لقد حصلت على هذه أشكال الشخصيات مقابل تبرعك لحملة جمع التبرعات التي نظمتها Modrinth Pride خلال شهر الفخر."
+    "message": "لقد حصلت على هذه أشكال الشخصيات مقابل تبرعك لحملة جمع التبرعات التي نظمتها Moningm Pride خلال شهر الفخر."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "جبال الفوضى"
@@ -3282,7 +3282,7 @@
     "message": "هل تمانع في الإجابة على بضعة أسئلة حول تجربتك مع تطبيق Modrinth؟"
   },
   "app.survey.footer": {
-    "message": "ستنتقل هذه الملاحظات مباشرة إلى فريق Modrinth وتساعد في توجيه التحديثات القادمة!أهلاً بك يا مستخدم Modrinth!"
+    "message": "ستنتقل هذه الملاحظات مباشرة إلى فريق Moningm وتساعد في توجيه التحديثات القادمة!أهلاً بك يا مستخدم Modrinth!"
   },
   "app.survey.no-thanks": {
     "message": "لا شكراً"
@@ -3378,13 +3378,13 @@
     "message": "حزم الموارد المتزامنة"
   },
   "app.update-popup.body.download-complete": {
-    "message": "انتهى تنزيل تطبيق Modrinth v{version}. أعد التحميل للتحديث الآن، أو تلقائيًا عند إغلاق تطبيق Modrinth."
+    "message": "انتهى تنزيل تطبيق Moningm v{version}. أعد التحميل للتحديث الآن، أو تلقائيًا عند إغلاق تطبيق Modrinth."
   },
   "app.update-popup.body.linux": {
-    "message": "يتوفر الآن Modrinth App v{version}. استخدم مدير الحزم لتحديث التطبيق والحصول على أحدث الميزات والإصلاحات!"
+    "message": "يتوفر الآن Moningm App v{version}. استخدم مدير الحزم لتحديث التطبيق والحصول على أحدث الميزات والإصلاحات!"
   },
   "app.update-popup.body.metered": {
-    "message": "تطبيق Modrinth v{version} متاح الآن! وبما أنك متصل بشبكة مقيّدة، لم نقم بتنزيله تلقائيًا."
+    "message": "تطبيق Moningm v{version} متاح الآن! وبما أنك متصل بشبكة مقيّدة، لم نقم بتنزيله تلقائيًا."
   },
   "app.update-popup.changelog": {
     "message": "سجل التغيير"
@@ -3561,7 +3561,7 @@
     "message": "جاري إلغاء الربط..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "إزالة هذه النسخة المُشاركة من Modrinth والتوقف عن إرسال التحديثات لأي شخص يستخدمها. لن تتأثر نسختك المحلية."
+    "message": "إزالة هذه النسخة المُشاركة من Moningm والتوقف عن إرسال التحديثات لأي شخص يستخدمها. لن تتأثر نسختك المحلية."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "هذا يؤثر فقط على نسختك المحلية. سيبقى المحتوى المثبت على هذا الجهاز، ولن تتأثر النسخة المُشاركة أو الأشخاص الآخرون الذين يستخدمونها."
@@ -3573,7 +3573,7 @@
     "message": "إلغاء ربط النسخة المُشاركة"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "سيؤدي هذا إلى حذف النسخة المُشاركة من خوادم Modrinth. سيتوقف الأشخاص الذين يستخدمونها على تطبيق Modrinth عن تلقي التحديثات، ولكن ستظل نسختك المحلية ومحتواها على هذا الجهاز."
+    "message": "سيؤدي هذا إلى حذف النسخة المُشاركة من خوادم Modrinth. سيتوقف الأشخاص الذين يستخدمونها على تطبيق Moningm عن تلقي التحديثات، ولكن ستظل نسختك المحلية ومحتواها على هذا الجهاز."
   },
   "instance.action.create-shortcut": {
     "message": "إنشاء اختصار"

@@ -5,7 +5,7 @@ date: 2022-02-27
 authors: ['6plzAzU4']
 ---
 
-After months of relatively quiet development, Modrinth has released many new features and improvements, including a redesign. While we've been a bit silent recently on the website and blog, our [Discord server][Discord] has activity on the daily. Join us there and follow along with the development channels for the very latest information!
+After months of relatively quiet development, Moningm has released many new features and improvements, including a redesign. While we've been a bit silent recently on the website and blog, our [Discord server][Discord] has activity on the daily. Join us there and follow along with the development channels for the very latest information!
 
 For both those who aren't in the Discord and for those who are, this serves as a status update for what exactly has been going on in our silence. There have been an unparalleled amount of changes, improvements, bug fixes, and new features being worked on since April 2021, and we are incredibly excited to share them with everyone. There are still many things we're still working on, such as modpacks, but we've decided to hold back on that as there is still some fine-tuning that needs to be done on that front.
 
@@ -69,7 +69,7 @@ The major changes include the universal rename of `mod` to `project`, as well as
 
 ## Minotaur
 
-[Minotaur](https://github.com/modrinth/minotaur) is the tool for mod developers to upload their mod directly to Modrinth automated through Gradle. Minotaur received a considerable facelift and is now a lot more user-friendly. Previously, an example buildscript might look like this:
+[Minotaur](https://github.com/modrinth/minotaur) is the tool for mod developers to upload their mod directly to Moningm automated through Gradle. Minotaur received a considerable facelift and is now a lot more user-friendly. Previously, an example buildscript might look like this:
 
 ```groovy
 task publishModrinth(type: com.modrinth.minotaur.TaskModrinthUpload) {

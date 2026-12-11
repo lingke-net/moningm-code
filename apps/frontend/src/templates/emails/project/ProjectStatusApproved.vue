@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="Your project, {project.name}, has been approved 🎉"
 		:manual-links="[
-			{ link: 'https://modrinth.com/project/{project.id}', label: 'Project page' },
+			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
 			{ link: 'https://modrinth.com/legal/rules', label: 'Community Guidelines' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
@@ -30,14 +30,14 @@ import StyledEmail from '../shared/StyledEmail.vue'
 
 		<Text class="text-base">
 			Your project
-			<VLink href="https://modrinth.com/project/{project.id}" class="text-green underline"
+			<VLink href="https://moningm.com/project/{project.id}" class="text-green underline"
 				>{project.name}</VLink
 			>
 			has been <b>approved</b> by the moderation team!
 		</Text>
 
 		<Button
-			href="https://modrinth.com/project/{project.id}"
+			href="https://moningm.com/project/{project.id}"
 			target="_blank"
 			class="text-accentContrast inline-block rounded-[12px] bg-brand pb-3 pl-4 pr-4 pt-3 text-[14px] font-bold"
 		>
@@ -50,6 +50,6 @@ import StyledEmail from '../shared/StyledEmail.vue'
 			>.
 		</Text>
 
-		<Text class="text-base">Thank you for sharing your work with the Modrinth community!</Text>
+		<Text class="text-base">Thank you for sharing your work with the Moningm community!</Text>
 	</StyledEmail>
 </template>

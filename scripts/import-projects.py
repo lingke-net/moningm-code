@@ -199,7 +199,7 @@ COMMIT;
 def mode_search(query, limit=5):
     encoded_query = urllib.parse.quote(query)
     search_url = f"{API_BASE}/search?query={encoded_query}&limit={limit}&facets=[]"
-    print(f"Searching Modrinth for: {query} (limit: {limit})")
+    print(f"Searching Moningm for: {query} (limit: {limit})")
 
     search_data = api_get(search_url)
     hits = search_data.get("hits", [])

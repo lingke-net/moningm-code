@@ -1,5 +1,5 @@
 /**
- * Builds merged app + Modrinth Hosting release notes for GitHub releases and Tauri updates.json.
+ * Builds merged app + Moningm Hosting release notes for GitHub releases and Tauri updates.json.
  * Hosting bullets are folded into each ## section as `- **Modrinth Hosting:** …`.
  *
  * Hosting-only sections (present in hosting changelog but not app) are appended after app sections,

@@ -5,6 +5,7 @@ import { Button, ButtonLink, CopyCode, injectModrinthClient, NewModal } from '@m
 import { useQueries } from '@tanstack/vue-query'
 import { computed, ref, useTemplateRef } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { versionQueryOptions } from '~/composables/queries/version'
 
 export type UnsafeFile = {
@@ -19,6 +20,7 @@ const props = defineProps<{
 	unsafeFiles: UnsafeFile[]
 }>()
 
+const t = useModerationChinese()
 const client = injectModrinthClient()
 const modalRef = useTemplateRef<InstanceType<typeof NewModal>>('modalRef')
 const opened = ref(false)
@@ -74,7 +76,7 @@ defineExpose({ show, hide })
 <template>
 	<NewModal
 		ref="modalRef"
-		header="Malicious file(s) summary"
+		:header="t('malicious-files-summary', '恶意文件摘要')"
 		:on-hide="onHide"
 		:close-on-click-outside="false"
 		:close-on-esc="false"
@@ -83,12 +85,12 @@ defineExpose({ show, hide })
 		<div class="markdown-body inset-0">
 			<div v-if="unsafeFiles.length > 0" class="mb-4 flex flex-col gap-2">
 				<div class="flex items-center gap-2">
-					<span class="text-tertiary text-sm font-medium">Project:</span>
+					<span class="text-tertiary text-sm font-medium">{{ t('project', '项目：') }}</span>
 					<CopyCode :text="unsafeFiles[0].projectName" />
 					<CopyCode :text="unsafeFiles[0].projectId" />
 				</div>
 				<div class="flex items-center gap-2">
-					<span class="text-tertiary text-sm font-medium">User:</span>
+					<span class="text-tertiary text-sm font-medium">{{ t('user', '用户：') }}</span>
 					<CopyCode :text="unsafeFiles[0].username" />
 					<CopyCode :text="unsafeFiles[0].userId" />
 				</div>
@@ -97,11 +99,11 @@ defineExpose({ show, hide })
 			<table v-if="unsafeFiles.length > 0" class="w-full text-sm">
 				<thead>
 					<tr class="text-tertiary text-left text-xs font-medium">
-						<th class="pb-2">Hash</th>
-						<th class="pb-2">Version ID</th>
-						<th class="pb-2">File Name</th>
-						<th class="pb-2">CDN Link</th>
-						<th class="pb-2">Download</th>
+						<th class="pb-2">{{ t('hash', '哈希值') }}</th>
+						<th class="pb-2">{{ t('version-id', '版本 ID') }}</th>
+						<th class="pb-2">{{ t('file-name', '文件名') }}</th>
+						<th class="pb-2">{{ t('cdn-link', 'CDN 链接') }}</th>
+						<th class="pb-2">{{ t('download', '下载') }}</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -118,9 +120,9 @@ defineExpose({ show, hide })
 								@click="copy(getFileHash(item.file.version_id, item.file.file_id)!)"
 							>
 								<ClipboardCopyIcon class="size-4" />
-								Copy
+								{{ t('copy', '复制') }}
 							</Button>
-							<span v-else class="text-tertiary italic">N/A</span>
+							<span v-else class="text-tertiary italic">{{ t('not-available', '暂无') }}</span>
 						</td>
 						<td class="py-1 pr-2">
 							<CopyCode :text="item.file.version_id" />
@@ -131,7 +133,7 @@ defineExpose({ show, hide })
 						<td class="py-1 pr-2">
 							<Button class="!h-6" size="xs" @click="copy(item.file.download_url)">
 								<ClipboardCopyIcon class="size-4" />
-								Copy
+								{{ t('copy', '复制') }}
 							</Button>
 						</td>
 						<td class="py-1">
@@ -149,12 +151,14 @@ defineExpose({ show, hide })
 				</tbody>
 			</table>
 
-			<p v-else class="text-sm italic text-secondary">No files currently marked as malicious.</p>
+			<p v-else class="text-sm italic text-secondary">
+				{{ t('no-malicious-files', '目前没有被标记为恶意的文件。') }}
+			</p>
 
 			<div class="flex justify-end">
 				<Button @click="hide">
 					<XIcon class="size-4" />
-					Close
+					{{ t('close', '关闭') }}
 				</Button>
 			</div>
 		</div>

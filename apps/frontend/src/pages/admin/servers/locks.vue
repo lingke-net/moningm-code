@@ -1,20 +1,30 @@
 <template>
 	<ConfirmModal
 		ref="unlockModal"
-		title="Unlock server?"
-		:description="`The owner and members of ${unlockingServerId} will regain write access.`"
+		:title="t('servers.locks.unlock-confirm-title', '解锁服务器？')"
+		:description="
+			t('servers.locks.unlock-confirm-description', '服务器 {id} 的所有者和成员将恢复写入权限。', {
+				id: unlockingServerId ?? '',
+			})
+		"
 		:proceed-icon="LockOpenIcon"
-		proceed-label="Unlock server"
+		:proceed-label="t('servers.locks.unlock', '解锁服务器')"
 		@proceed="confirmUnlock"
 	/>
 	<div>
-		<h2 class="m-0 mb-4 text-2xl font-semibold">Server locks</h2>
-		<div v-if="isLoading" class="py-8 text-center text-secondary">Loading locks...</div>
-		<Admonition v-else-if="error" type="critical" header="Failed to load server locks">
+		<h2 class="m-0 mb-4 text-2xl font-semibold">{{ t('servers.locks.title', '服务器锁定') }}</h2>
+		<div v-if="isLoading" class="py-8 text-center text-secondary">
+			{{ t('servers.locks.loading', '正在加载锁定信息…') }}
+		</div>
+		<Admonition
+			v-else-if="error"
+			type="critical"
+			:header="t('servers.locks.load-error', '加载服务器锁定信息失败')"
+		>
 			{{ error.message }}
 		</Admonition>
 		<div v-else-if="!locks || locks.length === 0" class="py-8 text-center text-secondary">
-			No servers are locked.
+			{{ t('servers.locks.empty', '目前没有被锁定的服务器。') }}
 		</div>
 		<div v-else class="flex flex-col gap-3">
 			<div
@@ -31,7 +41,7 @@
 								:to="`/hosting/manage/${lock.server_id}`"
 								class="flex items-center gap-1 text-sm text-link hover:underline"
 							>
-								Open panel
+								{{ t('servers.locks.open-panel', '打开管理面板') }}
 								<ExternalIcon />
 							</nuxt-link>
 						</div>
@@ -42,15 +52,19 @@
 							@click="showUnlockModal(lock.server_id)"
 						>
 							<LockOpenIcon />
-							Unlock
+							{{ t('servers.locks.unlock', '解锁服务器') }}
 						</Button>
 					</div>
 					<div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-secondary">
 						<span v-tooltip="formatDateTime(lock.created)">
-							Locked {{ formatRelativeTime(lock.created) }}
+							{{
+								t('servers.locks.locked-time', '锁定时间：{time}', {
+									time: formatRelativeTime(lock.created),
+								})
+							}}
 						</span>
 						<template v-if="lock.locked_by">
-							<span>by</span>
+							<span>{{ t('servers.locks.by', '操作人：') }}</span>
 							<nuxt-link
 								:to="`/user/${userMap.get(lock.locked_by)?.username ?? lock.locked_by}`"
 								class="flex items-center gap-1 font-semibold text-contrast hover:underline"
@@ -66,7 +80,7 @@
 						</template>
 					</div>
 					<div class="text-sm">
-						<span class="text-secondary">Reason:</span>
+						<span class="text-secondary">{{ t('servers.locks.reason', '原因：') }}</span>
 						<span class="ml-1 whitespace-pre-wrap text-contrast">{{ lock.reason }}</span>
 					</div>
 				</div>
@@ -90,9 +104,12 @@ import {
 } from '@modrinth/ui'
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const { addNotification } = injectNotificationManager()
 const client = injectModrinthClient()
 const queryClient = useQueryClient()
+const t = useAdminChinese()
 const formatRelativeTime = useRelativeTime()
 const formatDateTime = useFormatDateTime({
 	timeStyle: 'short',
@@ -135,8 +152,8 @@ async function confirmUnlock() {
 	try {
 		await client.archon.servers_internal.unlock(serverId)
 		addNotification({
-			title: 'Server unlocked',
-			text: `${serverId} has been unlocked.`,
+			title: t('servers.locks.unlocked', '服务器已解锁'),
+			text: t('servers.locks.unlocked-description', '服务器 {id} 已解锁。', { id: serverId }),
 			type: 'success',
 		})
 		unlockingServerId.value = null
@@ -146,7 +163,7 @@ async function confirmUnlock() {
 		])
 	} catch (err) {
 		addNotification({
-			title: 'Error unlocking server',
+			title: t('servers.locks.unlock-error', '解锁服务器失败'),
 			text: err instanceof Error ? err.message : String(err),
 			type: 'error',
 		})

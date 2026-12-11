@@ -25,7 +25,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 			>
 			has invited you to help manage
 			<b>{server.name}</b>
-			on Modrinth Hosting.
+			on Moningm Hosting.
 		</Text>
 
 		<Section class="bg-bg-super mb-4 mt-4 rounded-lg border border-divider pb-4 pl-4 pr-4 pt-4">
@@ -49,7 +49,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		</VLink>
 
 		<Text class="text-base">
-			To accept or reject this invitation, open your Modrinth notifications and review the invite.
+			To accept or reject this invitation, open your Moningm notifications and review the invite.
 			If you were not expecting this invitation, contact the server owner or reach out to Modrinth
 			Support
 			<VLink href="https://support.modrinth.com" class="text-green underline">

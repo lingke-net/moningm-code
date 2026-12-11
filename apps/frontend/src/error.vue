@@ -13,13 +13,13 @@
 				<img
 					v-if="is401"
 					:src="AnnoyedRinthbot"
-					alt="Annoyed Modrinth bot"
+					alt="Annoyed Moningm bot"
 					class="error-box__sad-bot"
 				/>
 				<img
 					v-else-if="!is404"
 					:src="SadRinthbot"
-					alt="Sad Modrinth bot"
+					alt="Sad Moningm bot"
 					class="error-box__sad-bot"
 				/>
 				<div v-if="!is404" class="error-box__top-glow" />
@@ -247,12 +247,12 @@ const messages = {
 		list_items: [
 			defineMessage({
 				id: 'error.generic.default.list_item.1',
-				defaultMessage: 'Check if Modrinth is down on our <status-link>Status page</status-link>.',
+				defaultMessage: 'Check if Moningm is down on our <status-link>Status page</status-link>.',
 			}),
 			defineMessage({
 				id: 'error.generic.default.list_item.support',
 				defaultMessage:
-					'If this keeps happening, you may want to let the Modrinth Team know through our <support-link>support portal</support-link>.',
+					'If this keeps happening, you may want to let the Moningm Team know through our <support-link>support portal</support-link>.',
 			}),
 		],
 	},

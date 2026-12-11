@@ -63,7 +63,7 @@ interface Props {
 	showVersion?: boolean
 	showEnvironmentWarnings?: boolean
 	filterMode?: 'content' | 'status'
-	/** Treats files without a Modrinth project as modpack overrides. */
+	/** Treats files without a Moningm project as modpack overrides. */
 	overrideFiles?: boolean
 }
 
@@ -314,7 +314,7 @@ const tableItems = computed<ContentCardTableItem[]>(() =>
 					link:
 						item.owner.type === 'user'
 							? `/user/${encodeURIComponent(item.owner.id)}`
-							: `https://modrinth.com/organization/${item.owner.id}`,
+							: `https://moningm.com/organization/${item.owner.id}`,
 				}
 			: undefined,
 		source: item.source

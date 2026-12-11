@@ -23,7 +23,7 @@
 				</IntlFormatted>
 			</h1>
 			<h2>
-				{{ formatMessage(messages.discoverHeading) }}
+				在开源的平台上，探索、畅玩并分享 Minecraft 的无限可能。Moningm 只为提供更加稳定的本地化方案。
 			</h2>
 			<div class="mx-auto mb-20 flex w-fit flex-wrap justify-center gap-5">
 				<ButtonLink type="colored" color="brand" size="xl" to="/discover/mods">
@@ -85,84 +85,7 @@
 						{{ formatMessage(messages.playersDescription) }}
 					</p>
 				</div>
-				<div class="feature-blob">
-					<div class="blob-text">
-						<h3>{{ formatMessage(messages.findWhatYouWantHeading) }}</h3>
-						<p>
-							{{ formatMessage(messages.findWhatYouWantDescription) }}
-						</p>
-					</div>
-					<div class="blob-demonstration gradient-border bigger">
-						<div class="demo-search">
-							<div class="search-controls">
-								<label class="hidden" for="search">{{
-									formatMessage(commonMessages.searchLabel)
-								}}</label>
-								<Input
-									id="search"
-									v-model="searchQuery"
-									:icon="SearchIcon"
-									type="search"
-									name="search"
-									:placeholder="formatMessage(commonMessages.searchPlaceholder)"
-									autocomplete="off"
-									wrapper-class="w-full"
-									@input="updateSearchProjects"
-								/>
-								<div class="sort-by">
-									<DropdownSelect
-										v-slot="{ selected }"
-										v-model="sortType"
-										class="!h-9 !w-max flex-grow"
-										name="Sort by"
-										:options="sortOptions"
-										:display-name="(value) => value?.charAt(0).toUpperCase() + value?.slice(1)"
-										@change="updateSearchProjects()"
-									>
-										<div>
-											<span class="font-semibold text-primary"
-												>{{ formatMessage(commonMessages.sortByLabel) }}
-											</span>
-											<span class="font-semibold text-secondary">{{ selected }}</span>
-										</div>
-									</DropdownSelect>
-								</div>
-							</div>
-							<div class="results display-mode--list">
-								<ProjectCard
-									v-for="result in searchProjects"
-									:key="result.project_id"
-									:link="`/${result.project_type}/${result.slug ? result.slug : result.project_id}`"
-									:title="result.title"
-									:author="{
-										name: result.organization == null ? result.author : result.organization,
-										link:
-											result.organization_id == null
-												? `/user/${result.author}`
-												: `/organization/${result.organization_id}`,
-									}"
-									:summary="result.description"
-									:date-updated="result.date_modified"
-									:date-published="result.date_created"
-									:displayed-date="sortType === 'newest' ? 'published' : 'updated'"
-									:downloads="result.downloads"
-									:followers="result.follows"
-									:icon-url="result.icon_url"
-									:environment="{
-										clientSide: result.client_side,
-										serverSide: result.server_side,
-									}"
-									:tags="result.display_categories.slice(0, 3)"
-									:color="result.color"
-									layout="list"
-								/>
-								<p v-if="searchProjects.length === 0" class="offline text-center">
-									{{ formatMessage(messages.noResults) }}
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
+
 				<div class="feature-blob reverse">
 					<div class="blob-text">
 						<h3>{{ formatMessage(messages.followProjectsHeading) }}</h3>
@@ -220,13 +143,7 @@
 					<div class="blob-text">
 						<h3>{{ formatMessage(messages.playWithLauncherHeading) }}</h3>
 						<p>
-							<IntlFormatted :message-id="messages.playWithLauncherDescription">
-								<template #link="{ children }">
-									<nuxt-link class="underline hover:brightness-[--hover-brightness]" to="/app">
-										<component :is="() => children" />
-									</nuxt-link>
-								</template>
-							</IntlFormatted>
+							Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们合作的启动器，以及 PCL2、Koring Launcher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。
 						</p>
 					</div>
 					<div class="blob-demonstration gradient-border">
@@ -612,7 +529,7 @@ const messages = defineMessages({
 	playWithLauncherDescription: {
 		id: 'landing.feature.launcher.description',
 		defaultMessage:
-			"Modrinth's open-source API lets launchers add deep integration with Modrinth. You can use Modrinth through <link>our own app</link> and some of the most popular launchers like ATLauncher, MultiMC, and Prism Launcher.",
+			"Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们的应用程序，以及 ATLauncher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。",
 	},
 	notificationsHeading: {
 		id: 'landing.notifications.heading',
@@ -633,7 +550,7 @@ const messages = defineMessages({
 	launcherGraphicAlt: {
 		id: 'landing.launcher.graphic-alt',
 		defaultMessage:
-			'A simplified representation of a Minecraft window, with the Mojang Studios logo in Modrinth green.',
+			'A simplified representation of a Minecraft window, with the Mojang Studios logo in Moningm green.',
 	},
 	prismLauncherLabel: {
 		id: 'landing.launcher.prism-launcher-label',
@@ -731,7 +648,7 @@ const creatorFeatureMessages = defineMessages({
 	constantlyEvolvingDescription: {
 		id: 'landing.creator.feature.constantly-evolving.description',
 		defaultMessage:
-			'Get the best modding experience possible with constant updates from the Modrinth team',
+			'Get the best modding experience possible with constant updates from the Moningm team',
 	},
 })
 </script>

@@ -476,7 +476,7 @@ const messages = defineMessages({
 	},
 	signInRequiredDescription: {
 		id: 'settings.profile.sign-in-required.description',
-		defaultMessage: 'Sign in with a Modrinth account to customize your public profile.',
+		defaultMessage: 'Sign in with a Moningm account to customize your public profile.',
 	},
 	saveError: {
 		id: 'settings.profile.save-error',

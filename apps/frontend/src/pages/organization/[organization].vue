@@ -407,7 +407,7 @@ watch(
 		if (org) {
 			const title = `${org.name} - Organization`
 			const description = `${org.description} - View the organization ${org.name} on Modrinth`
-			const canonicalUrl = org ? `https://modrinth.com/organization/${org.id}` : undefined
+			const canonicalUrl = org ? `https://moningm.com/organization/${org.id}` : undefined
 
 			useSeoMeta({
 				title,

@@ -439,7 +439,7 @@ export const symbolOptions = [
 	{ id: 'gizmo', name: names.gizmo, asset: gizmo, category: 'modded' },
 	{ id: 'terminal', name: names.terminal, asset: terminal, category: 'modded' },
 
-	// Miscellaneous: Modrinth Wrench, Mr Pack
+	// Miscellaneous: Moningm Wrench, Mr Pack
 	{ id: 'wrenth_rinth', name: names.wrenchRinth, asset: wrenchRinth, category: 'modded' },
 	{ id: 'mr_pack', name: names.mrPack, asset: mrPack, category: 'modded' },
 

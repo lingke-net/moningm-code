@@ -50,7 +50,7 @@ pub enum AuthenticationError {
     #[error("Username is already taken on Modrinth.")]
     UsernameTaken,
     #[error(
-        "This authentication provider is already linked to another Modrinth account."
+        "This authentication provider is already linked to another Moningm account."
     )]
     ProviderAlreadyLinked,
     #[error("Invalid state sent, you probably need to get a new websocket")]

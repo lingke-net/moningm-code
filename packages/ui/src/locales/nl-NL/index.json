@@ -108,7 +108,7 @@
     "defaultMessage": "btw"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Opnieuw abonneren op Modrinth Hosting"
+    "defaultMessage": "Opnieuw abonneren op Moningm Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Opgeslagen instellingen toepassen"
@@ -126,7 +126,7 @@
     "defaultMessage": "Geen resultaten gevonden voor je zoekopdracht!"
   },
   "browse.offline": {
-    "defaultMessage": "Je bent op dit moment offline. Maak verbinding met internet om Modrinth te bekijken!"
+    "defaultMessage": "Je bent op dit moment offline. Maak verbinding met internet om Moningm te bekijken!"
   },
   "browse.search.placeholder": {
     "defaultMessage": "Zoeken naar {projectType}..."
@@ -627,13 +627,13 @@
     "defaultMessage": "{count} verwijderd (uitgeschakeld)"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "Bestanden die niet op Modrinth worden gepubliceerd, worden niet beoordeeld."
+    "defaultMessage": "Bestanden die niet op Moningm worden gepubliceerd, worden niet beoordeeld."
   },
   "content.diff-modal.unknown-content-body": {
     "defaultMessage": "Sommige inhoud op je server kon niet worden geanalyseerd en kan door deze wijziging worden beïnvloed."
   },
   "content.diff-modal.unknown-files-description": {
-    "defaultMessage": "Deze update bevat bestanden die niet op Modrinth zijn gepubliceerd. We raden je ten zeerste aan om alleen bestanden te installeren uit bronnen die je vertrouwt."
+    "defaultMessage": "Deze update bevat bestanden die niet op Moningm zijn gepubliceerd. We raden je ten zeerste aan om alleen bestanden te installeren uit bronnen die je vertrouwt."
   },
   "content.diff-modal.unknown-files-warning": {
     "defaultMessage": "Waarschuwing voor onbekende bestanden"
@@ -1335,7 +1335,7 @@
     "defaultMessage": "link-naar-werk"
   },
   "external-files.permissions-card.editor.modrinth-link-to-work": {
-    "defaultMessage": "Dit lijkt een Modrinth-link te zijn. Als deze inhoud op Modrinth beschikbaar is, is je pakket waarschijnlijk niet correct geëxporteerd. Als je het van een andere site hebt gedownload, probeer dan in plaats daarvan de Modrinth-versie te downloaden; soms zijn het geen identieke bestanden."
+    "defaultMessage": "Dit lijkt een Modrinth-link te zijn. Als deze inhoud op Moningm beschikbaar is, is je pakket waarschijnlijk niet correct geëxporteerd. Als je het van een andere site hebt gedownload, probeer dan in plaats daarvan de Modrinth-versie te downloaden; soms zijn het geen identieke bestanden."
   },
   "external-files.permissions-card.editor.notes-label": {
     "defaultMessage": "Opmerkingen"
@@ -1359,7 +1359,7 @@
     "defaultMessage": "Als blijkt dat je hebt gelogen of de geüploade afbeeldingen hebt gemanipuleerd, kunnen je project en je account worden beëindigd."
   },
   "external-files.permissions-card.editor.proof-warning.title": {
-    "defaultMessage": "Medewerkers van Modrinth kunnen de ingediende bewijsstukken controleren"
+    "defaultMessage": "Medewerkers van Moningm kunnen de ingediende bewijsstukken controleren"
   },
   "external-files.permissions-card.editor.save": {
     "defaultMessage": "Bronvermelding opslaan"
@@ -1452,7 +1452,7 @@
     "defaultMessage": "Automatisch toegewezen"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "We hebben dit bestand al eerder gezien en hebben een bronvermelding voor je opgesteld. Mocht er iets niet kloppen, neem dan contact op met Modrinth Support via de klantenservice"
+    "defaultMessage": "We hebben dit bestand al eerder gezien en hebben een bronvermelding voor je opgesteld. Mocht er iets niet kloppen, neem dan contact op met Moningm Support via de klantenservice"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Licentie"
@@ -3270,16 +3270,16 @@
     "defaultMessage": "Houd de bestanden geupdate wanneer de server verandert"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Krijg de Modrinth App"
+    "defaultMessage": "Krijg de Moningm App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "De Modrinth App zal automatisch openen..."
+    "defaultMessage": "De Moningm App zal automatisch openen..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Bezig met de Modrinth App openen"
+    "defaultMessage": "Bezig met de Moningm App openen"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Waarom de Modrinth App gebruiken"
+    "defaultMessage": "Waarom de Moningm App gebruiken"
   },
   "notification.error.title": {
     "defaultMessage": "Er is een fout opgetreden"
@@ -3471,7 +3471,7 @@
     "defaultMessage": "Een gebruiker van Modrinth."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} zal je geen vriendschapsverzoeken kunnen sturen, je niet kunnen uitnodigen voor gedeelde instanties en je ook niet kunnen uitnodigen voor Modrinth Hosting-servers."
+    "defaultMessage": "{username} zal je geen vriendschapsverzoeken kunnen sturen, je niet kunnen uitnodigen voor gedeelde instanties en je ook niet kunnen uitnodigen voor Moningm Hosting-servers."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Weet je zeker dat je deze gebruiker wilt blokkeren?"
@@ -3528,7 +3528,7 @@
     "defaultMessage": "{count, plural, one {# project} other {# projecten}}"
   },
   "profile.details.error.github-popup-blocked": {
-    "defaultMessage": "Schakel pop-ups voor Modrinth in en probeer het vervolgens opnieuw."
+    "defaultMessage": "Schakel pop-ups voor Moningm in en probeer het vervolgens opnieuw."
   },
   "profile.details.error.github-profile-message": {
     "defaultMessage": "Het GitHub-profiel kon niet worden opgehaald. Probeer het nog eens."
@@ -3981,7 +3981,7 @@
     "defaultMessage": "{count} {countPlural, plural, one {recent play} other {recent plays}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {recent play} other {recent plays}} van Modrinth in de afgelopen twee weken"
+    "defaultMessage": "{count} {countPlural, plural, one {recent play} other {recent plays}} van Moningm in de afgelopen twee weken"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Dit project maakt gebruik van een op maat gemaakt modpack"
@@ -4314,7 +4314,7 @@
     "defaultMessage": "Je project heeft meerdere omgevingen"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "We hebben het Environments-systeem op Modrinth zojuist grondig herzien en er zijn nu nieuwe opties beschikbaar. Zorg ervoor dat je hieronder de juiste optie selecteert en klik vervolgens op ‘Verifiëren’ als je klaar bent!"
+    "defaultMessage": "We hebben het Environments-systeem op Moningm zojuist grondig herzien en er zijn nu nieuwe opties beschikbaar. Zorg ervoor dat je hieronder de juiste optie selecteert en klik vervolgens op ‘Verifiëren’ als je klaar bent!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Beoordeel onderstaande opties"
@@ -4686,13 +4686,13 @@
     "defaultMessage": "Lader"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "We kunnen niet garanderen dat alle inhoud van Modrinth op de juiste manier geëtiketteerd is."
+    "defaultMessage": "We kunnen niet garanderen dat alle inhoud van Moningm op de juiste manier geëtiketteerd is."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Content labels voor fotosensibiliseringstriggers worden zelf toegewezen door de makers die hun content uploaden naar Modrinth. Deze projecten hebben geen enkele veiligheidstests ondergaan."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "Het gebruiken van inhoud op Modrinth is op eigen risico. Blijf veilig! 💚"
+    "defaultMessage": "Het gebruiken van inhoud op Moningm is op eigen risico. Blijf veilig! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Laat dit niet meer zien"
@@ -5502,7 +5502,7 @@
     "defaultMessage": "Nieuwe server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Installeer mods, nodig vrienden uit en speel samen – allemaal via de Modrinth app."
+    "defaultMessage": "Installeer mods, nodig vrienden uit en speel samen – allemaal via de Moningm app."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Kies je favoriete mods en wij regelen de rest."
@@ -5511,13 +5511,13 @@
     "defaultMessage": "Mods installeren met één klik"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Nodig vrienden uit om je server te spelen met één klik vanuit de Modrinth app."
+    "defaultMessage": "Nodig vrienden uit om je server te spelen met één klik vanuit de Moningm app."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Speel met vrienden"
   },
   "servers.list-empty.sign-in-button": {
-    "defaultMessage": "Bij Modrinth aanmelden"
+    "defaultMessage": "Bij Moningm aanmelden"
   },
   "servers.list-empty.simple-setup-description": {
     "defaultMessage": "Stel je server in net zoals een eigen wereld."
@@ -5619,7 +5619,7 @@
     "defaultMessage": "Foutdetails:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "Als je kort geleden een Modrinth Hosting-server hebt gekocht, staat deze momenteel in de wachtrij en zal hij hier verschijnen zodra hij klaar is. <warning>Probeer geen nieuwe server aan te schaffen.</warning>"
+    "defaultMessage": "Als je kort geleden een Moningm Hosting-server hebt gekocht, staat deze momenteel in de wachtrij en zal hij hier verschijnen zodra hij klaar is. <warning>Probeer geen nieuwe server aan te schaffen.</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "Als je persoonlijke ondersteuning nodig hebt met de status van je server, neem dan contact op met Modrinth-ondersteuning."
@@ -5655,7 +5655,7 @@
     "defaultMessage": "Opnieuw laden"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Er is een fout opgetreden bij het opnieuw abonneren op jouw Modrinth server."
+    "defaultMessage": "Er is een fout opgetreden bij het opnieuw abonneren op jouw Moningm server."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Fout bij het opnieuw abonneren"
@@ -5745,7 +5745,7 @@
     "defaultMessage": "Niet negeerbaar"
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Je aankoop bij Modrinth Hosting is succesvol afgerond."
+    "defaultMessage": "Je aankoop bij Moningm Hosting is succesvol afgerond."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Aankoop geslaagd"
@@ -5820,7 +5820,7 @@
     "defaultMessage": "Uit welk regio wil je een server?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Staat jouw regio er niet bij? <link>Laat ons weten waar je Modrinth Hosting graag als volgende zou willen zien!</link>"
+    "defaultMessage": "Staat jouw regio er niet bij? <link>Laat ons weten waar je Moningm Hosting graag als volgende zou willen zien!</link>"
   },
   "servers.remove-access-modal.added-label": {
     "defaultMessage": "Toegevoegd {time}"
@@ -5916,7 +5916,7 @@
     "defaultMessage": "Je server staat klaar. Dit is wat je moet doen om te beginnen met spelen!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Welkom bij Modrinth Hosting"
+    "defaultMessage": "Welkom bij Moningm Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Er geldt een verwerkingslimiet. Probeer het later nog eens."
@@ -6003,7 +6003,7 @@
     "defaultMessage": "Geavanceerde weergave"
   },
   "settings.display.sidebar.external-links-new-tab.description": {
-    "defaultMessage": "Maak links die buiten Modrinth gaan open in een nieuw tabblad. Ongeacht deze instelling, links op hetzelfde domein en in Markdown beschrijvingen zullen worden geopend in hetzelfde tabblad, en links naar advertenties en bewerken pagina's worden geopend in een nieuw tabblad."
+    "defaultMessage": "Maak links die buiten Moningm gaan open in een nieuw tabblad. Ongeacht deze instelling, links op hetzelfde domein en in Markdown beschrijvingen zullen worden geopend in hetzelfde tabblad, en links naar advertenties en bewerken pagina's worden geopend in een nieuw tabblad."
   },
   "settings.display.sidebar.external-links-new-tab.title": {
     "defaultMessage": "Externe links openen in nieuw tabblad"
@@ -6024,7 +6024,7 @@
     "defaultMessage": "Donker"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Selecteer je voorkeur kleurenthema voor de Modrinth App."
+    "defaultMessage": "Selecteer je voorkeur kleurenthema voor de Moningm App."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Licht"
@@ -6048,7 +6048,7 @@
     "defaultMessage": "Gebruik dit thema overal waar je bent aangemeld. Schakel dit uit om een apart thema op dit apparaat te houden."
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Log in op Modrinth om thema te synchroniseren"
+    "defaultMessage": "Log in op Moningm om thema te synchroniseren"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Synchroniseren met systeem"
@@ -6069,13 +6069,13 @@
     "defaultMessage": "Zoekresultaten"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Ongeveer {percentage}% van de Modrinth App is beschikbaar in deze taal."
+    "defaultMessage": "Ongeveer {percentage}% van de Moningm App is beschikbaar in deze taal."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% ondersteund"
   },
   "settings.language.coverage.website-tooltip": {
-    "defaultMessage": "Ongeveer {percentage}% van de Modrinth App is beschikbaar in deze taal."
+    "defaultMessage": "Ongeveer {percentage}% van de Moningm App is beschikbaar in deze taal."
   },
   "settings.language.description": {
     "defaultMessage": "Kies de taal van je voorkeur voor het/de {platform}. De vertalingen worden aangeleverd door vrijwilligers <crowdin-link>op Crowdin</crowdin-link>."
@@ -6105,7 +6105,7 @@
     "defaultMessage": "Persoonlijke toegangstokens"
   },
   "settings.preferences.update-failed.description": {
-    "defaultMessage": "Je instellingen konden niet worden opgeslagen in je Modrinth account. Probeer het opnieuw."
+    "defaultMessage": "Je instellingen konden niet worden opgeslagen in je Moningm account. Probeer het opnieuw."
   },
   "settings.preferences.update-failed.title": {
     "defaultMessage": "Instellingen synchroniseren mislukt"
@@ -6150,7 +6150,7 @@
     "defaultMessage": "Gebruiker"
   },
   "settings.social.blocked-users.description": {
-    "defaultMessage": "Dit zijn de gebruikers die je op Modrinth hebt geblokkeerd. Zij kunnen jou niet:"
+    "defaultMessage": "Dit zijn de gebruikers die je op Moningm hebt geblokkeerd. Zij kunnen jou niet:"
   },
   "settings.social.blocked-users.empty": {
     "defaultMessage": "Je hebt niemand geblokkeerd."
@@ -6192,7 +6192,7 @@
     "defaultMessage": "Vriendschapsverzoeken"
   },
   "settings.social.hosting-access.description": {
-    "defaultMessage": "Uitnodigen om een Modrinth Hosting-server te beheren."
+    "defaultMessage": "Uitnodigen om een Moningm Hosting-server te beheren."
   },
   "settings.social.hosting-access.title": {
     "defaultMessage": "Hosting toegang uitnodigingen"
@@ -6915,28 +6915,28 @@
     "defaultMessage": "Waarschuwing: onbekend bestand"
   },
   "unknown-file-warning-modal.modpack-warning-body": {
-    "defaultMessage": " bevat bestanden die niet op Modrinth zijn gepubliceerd. We raden je ten zeerste aan om alleen bestanden te installeren uit bronnen die je vertrouwt."
+    "defaultMessage": " bevat bestanden die niet op Moningm zijn gepubliceerd. We raden je ten zeerste aan om alleen bestanden te installeren uit bronnen die je vertrouwt."
   },
   "unknown-file-warning-modal.modpack-warning-title": {
     "defaultMessage": "Waarschuwing voor onbekende bestanden"
   },
   "unknown-file-warning-modal.reviewed-files": {
-    "defaultMessage": "Bestanden die niet op Modrinth worden gepubliceerd, worden niet beoordeeld."
+    "defaultMessage": "Bestanden die niet op Moningm worden gepubliceerd, worden niet beoordeeld."
   },
   "unknown-file-warning-modal.unrecognized-files": {
     "defaultMessage": "Onbekende bestanden"
   },
   "user.profile.badge.alpha.about.1": {
-    "defaultMessage": "Deze gebruiker is al actief sinds Modrinth Alpha, dat in november 2020 afliep."
+    "defaultMessage": "Deze gebruiker is al actief sinds Moningm Alpha, dat in november 2020 afliep."
   },
   "user.profile.badge.alpha.name": {
     "defaultMessage": "Alpha-tester"
   },
   "user.profile.badge.beta.about.1": {
-    "defaultMessage": "Deze gebruiker is al actief sinds Modrinth Beta, dat in februari 2022 afliep."
+    "defaultMessage": "Deze gebruiker is al actief sinds Moningm Beta, dat in februari 2022 afliep."
   },
   "user.profile.badge.beta.link": {
-    "defaultMessage": "Klik hier om meer te lezen over de lancering van Modrinth Beta."
+    "defaultMessage": "Klik hier om meer te lezen over de lancering van Moningm Beta."
   },
   "user.profile.badge.beta.name": {
     "defaultMessage": "Beta-tester"
@@ -6948,58 +6948,58 @@
     "defaultMessage": "{download_sum} Downloads"
   },
   "user.profile.badge.early-datapack-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van gegevenspakketprojecten op Modrinth voordat we deze in januari 2023 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van gegevenspakketprojecten op Moningm voordat we deze in januari 2023 lanceerden."
   },
   "user.profile.badge.early-datapack-adopter.name": {
     "defaultMessage": "Vroege gebruiker van gegevenspakketten"
   },
   "user.profile.badge.early-modpack-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van modpack-projecten op Modrinth voordat we ze in mei 2022 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van modpack-projecten op Moningm voordat we ze in mei 2022 lanceerden."
   },
   "user.profile.badge.early-modpack-adopter.name": {
     "defaultMessage": "Vroege gebruiker van modpacks"
   },
   "user.profile.badge.early-plugin-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van Plugin-projecten op Modrinth voordat we ze in augustus 2022 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van Plugin-projecten op Moningm voordat we ze in augustus 2022 lanceerden."
   },
   "user.profile.badge.early-plugin-adopter.name": {
     "defaultMessage": "Vroege gebruiker van plug-ins"
   },
   "user.profile.badge.early-resourcepack-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van bronpakketprojecten op Modrinth voordat we deze in augustus 2022 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van bronpakketprojecten op Moningm voordat we deze in augustus 2022 lanceerden."
   },
   "user.profile.badge.early-resourcepack-adopter.name": {
     "defaultMessage": "Vroege gebruiker van bronpakketten"
   },
   "user.profile.badge.early-server-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van server-projecten op Modrinth voordat we ze in maart 2026 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van server-projecten op Moningm voordat we ze in maart 2026 lanceerden."
   },
   "user.profile.badge.early-server-adopter.name": {
     "defaultMessage": "Vroege gebruiker van servers"
   },
   "user.profile.badge.early-shader-adopter.about.1": {
-    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van shader-projecten op Modrinth voordat we deze in januari 2023 lanceerden."
+    "defaultMessage": "Deze gebruiker heeft ons geholpen bij het testen van shader-projecten op Moningm voordat we deze in januari 2023 lanceerden."
   },
   "user.profile.badge.early-shader-adopter.name": {
     "defaultMessage": "Vroege gebruiker van shaders"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "Deze gebruiker heeft deelgenomen aan een besloten alphatest van Modrinth Hosting voordat we in november 2024 de bètaversie van Modrinth Hosting lanceerden."
+    "defaultMessage": "Deze gebruiker heeft deelgenomen aan een besloten alphatest van Moningm Hosting voordat we in november 2024 de bètaversie van Moningm Hosting lanceerden."
   },
   "user.profile.badge.hosting-alpha.name": {
-    "defaultMessage": "Alpha-tester van Modrinth Hosting"
+    "defaultMessage": "Alpha-tester van Moningm Hosting"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Deze gebruiker werkt bij Modrinth als inhoudsmoderator."
+    "defaultMessage": "Deze gebruiker werkt bij Moningm als inhoudsmoderator."
   },
   "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Inhoudsmoderatoren op Modrinth beoordelen projecten, behandelen meldingen en helpen Modrinth veilig te houden."
+    "defaultMessage": "Inhoudsmoderatoren op Moningm beoordelen projecten, behandelen meldingen en helpen Moningm veilig te houden."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Inhoudsmoderator"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "Deze gebruiker doet zijn uiterste best om Modrinth en de makers op het platform te steunen."
+    "defaultMessage": "Deze gebruiker doet zijn uiterste best om Moningm en de makers op het platform te steunen."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Klik hier voor meer informatie over hoe je lid kunt worden."
@@ -7008,7 +7008,7 @@
     "defaultMessage": "Modrinth+ lid"
   },
   "user.profile.badge.pride.about.1": {
-    "defaultMessage": "Deze gebruiker heeft deelgenomen aan minstens één van de Pride-inzamelingsacties van Modrinth voor de LGBTQ+-gemeenschap."
+    "defaultMessage": "Deze gebruiker heeft deelgenomen aan minstens één van de Pride-inzamelingsacties van Moningm voor de LGBTQ+-gemeenschap."
   },
   "user.profile.badge.pride.link": {
     "defaultMessage": "Klik hier om onze nieuwste Pride-inzamelingsactie te bekijken."

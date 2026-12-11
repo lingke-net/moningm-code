@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="You've been invited to a project"
 		:manual-links="[
-			{ link: 'https://modrinth.com/project/{project.id}', label: 'Project page' },
+			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
 			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
@@ -35,7 +35,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 			>
 			has invited you to join the project
 			<b>
-				<VLink href="https://modrinth.com/project/{project.id}" class="text-green underline">
+				<VLink href="https://moningm.com/project/{project.id}" class="text-green underline">
 					{project.name}
 				</VLink>
 			</b>

@@ -1,6 +1,6 @@
 ## Forbidden Overrides
 
-It looks like the custom modpack for your server is distributing content from outside of the Modrinth ecosystem, known as "Overrides."
+It looks like the custom modpack for your server is distributing content from outside of the Moningm ecosystem, known as "Overrides."
 
 Some of these overrides are forbidden from distribution on Modrinth.
 

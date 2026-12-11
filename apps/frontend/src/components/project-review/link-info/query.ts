@@ -18,7 +18,7 @@ export function identifyLink(value: string): LinkMatch {
 	return fallback(url)
 }
 
-/** External enrichment requests run in the browser and never receive Modrinth credentials. */
+/** External enrichment requests run in the browser and never receive Moningm credentials. */
 export function linkInfoQueryOptions(
 	url: string,
 	match: LinkMatch,

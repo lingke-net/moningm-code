@@ -6,7 +6,7 @@ use serde::Deserialize;
 const LOCALHOST_LOGIN_URL: &str = "http://localhost:3000/auth/sign-in";
 const LOCALHOST_SIGNUP_URL: &str = "http://localhost:3000/auth/sign-up";
 
-/// Analytics source of Modrinth account events.
+/// Analytics source of Moningm account events.
 
 #[derive(Clone, Copy, Debug, Deserialize)]
 #[serde(rename_all = "kebab-case")]
@@ -54,7 +54,7 @@ pub async fn authenticate_finish_flow(
         crate::onboarding_checklist::mark_logged_into_modrinth().await
     {
         tracing::warn!(
-            "Failed to mark Modrinth login in onboarding checklist: {error}"
+            "Failed to mark Moningm login in onboarding checklist: {error}"
         );
     }
 
@@ -98,7 +98,7 @@ pub async fn set_active(user_id: &str) -> crate::Result<()> {
     let Some(mut creds) =
         users.into_iter().find(|creds| creds.user_id == user_id)
     else {
-        bail!("tried to activate nonexistent Modrinth user with ID {user_id}");
+        bail!("tried to activate nonexistent Moningm user with ID {user_id}");
     };
 
     creds.active = true;
@@ -108,7 +108,7 @@ pub async fn set_active(user_id: &str) -> crate::Result<()> {
     Ok(())
 }
 
-/// Removes a stored Modrinth account.
+/// Removes a stored Moningm account.
 ///
 /// Set `initial_session_validation_failed` when the account is removed
 /// because its stored session was invalid when the app started, so the

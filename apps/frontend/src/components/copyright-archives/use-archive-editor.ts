@@ -3,6 +3,8 @@ import { injectModrinthClient, injectNotificationManager } from '@modrinth/ui'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/vue-query'
 import { computed, ref, watch } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 import {
 	type ArchiveDraft,
 	type ArchiveInput,
@@ -18,6 +20,7 @@ function clone<T>(value: T): T {
 
 export function useArchiveEditor() {
 	const { addNotification } = injectNotificationManager()
+	const t = useAdminChinese()
 	const saved = ref<ArchiveDraft[]>([])
 	const archives = ref<ArchiveDraft[]>([])
 	const archiveJson = ref<Record<string, string>>({})
@@ -63,7 +66,7 @@ export function useArchiveEditor() {
 		(error) => {
 			if (error)
 				addNotification({
-					title: 'Could not load copyright archives',
+					title: t('copyright-archives.load-error', '加载版权档案失败'),
 					text: error.message,
 					type: 'error',
 				})
@@ -119,7 +122,7 @@ export function useArchiveEditor() {
 				if (JSON.stringify(value) === JSON.stringify(originals.get(archive.id))) continue
 				const errors = validateArchive(value)
 				if (!errors.length && (value as ArchiveInput).id !== archive.id)
-					errors.push('The archive ID must remain unchanged.')
+					errors.push('归档 ID 不得修改。')
 				if (errors.length) validationErrors.value[archive.id] = errors.join(' ')
 				else {
 					const record = fromDraft(
@@ -129,12 +132,12 @@ export function useArchiveEditor() {
 						records.push(record)
 				}
 			} catch {
-				validationErrors.value[archive.id] = 'Enter valid JSON for a single archive object.'
+				validationErrors.value[archive.id] = '请输入有效的单个归档 JSON 对象。'
 			}
 		}
 		if (Object.keys(validationErrors.value).length) {
 			addNotification({
-				title: 'Could not save copyright archives',
+				title: t('copyright-archives.save-error', '保存版权档案失败'),
 				text: Object.entries(validationErrors.value)
 					.map(([id, message]) => `Archive ${id}: ${message}`)
 					.join('\n'),
@@ -158,11 +161,11 @@ export function useArchiveEditor() {
 				}
 			})
 			reset()
-			addNotification({ title: 'Copyright archives saved', type: 'success' })
+			addNotification({ title: t('copyright-archives.saved', '版权档案已保存'), type: 'success' })
 			return true
 		} catch (error) {
 			addNotification({
-				title: 'Could not save copyright archives',
+				title: t('copyright-archives.save-error', '保存版权档案失败'),
 				text: error instanceof Error ? error.message : String(error),
 				type: 'error',
 			})
@@ -175,7 +178,7 @@ export function useArchiveEditor() {
 		const errors = entries.flatMap(validateArchive)
 		if (errors.length) {
 			addNotification({
-				title: 'Invalid copyright archives',
+				title: t('copyright-archives.invalid', '版权档案无效'),
 				text: errors.join(' '),
 				type: 'error',
 			})
@@ -188,8 +191,10 @@ export function useArchiveEditor() {
 				(ids.has(entry.id) || !saved.value.some((archive) => archive.id === entry.id))
 			) {
 				addNotification({
-					title: 'Invalid copyright archives',
-					text: `Unknown or duplicate archive ID "${entry.id}".`,
+					title: t('copyright-archives.invalid', '版权档案无效'),
+					text: t('copyright-archives.unknown-or-duplicate-id', '归档 ID“{id}”不存在或重复。', {
+						id: entry.id,
+					}),
 					type: 'error',
 				})
 				return false
@@ -224,17 +229,25 @@ export function useArchiveEditor() {
 					apply(additions.map((entry, index) => ({ ...entry, id: newIds[index] })))
 				}
 			})
-			addNotification({ title: 'Copyright archives saved', type: 'success' })
+			addNotification({ title: t('copyright-archives.saved', '版权档案已保存'), type: 'success' })
 			return true
 		} catch (error) {
 			const outcome =
 				replacements.length && !replacementsSaved
-					? `No archives were saved. Failed to replace ${replacements.length} existing archive(s). ${additions.length} new archive(s) were not attempted.`
-					: `${replacements.length} existing archive(s) replaced. Failed to create ${additions.length} new archive(s).`
+					? t(
+							'copyright-archives.replace-failed',
+							'未保存任何归档。替换 {count} 个现有归档失败；未尝试创建 {newCount} 个新归档。',
+							{ count: replacements.length, newCount: additions.length },
+						)
+					: t(
+							'copyright-archives.create-failed',
+							'已替换 {count} 个现有归档，但创建 {newCount} 个新归档失败。',
+							{ count: replacements.length, newCount: additions.length },
+						)
 			addNotification({
 				title: replacementsSaved
-					? 'Copyright archives partially saved'
-					: 'Could not save copyright archives',
+					? t('copyright-archives.partially-saved', '部分版权档案已保存')
+					: t('copyright-archives.save-error', '保存版权档案失败'),
 				text: `${outcome}\n${error instanceof Error ? error.message : String(error)}`,
 				type: 'error',
 			})

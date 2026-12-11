@@ -229,7 +229,7 @@ const settingPaymentMethodId = ref<string | null>(null)
 const messages = defineMessages({
 	title: {
 		id: 'billing.resubscribe-modal.title',
-		defaultMessage: 'Resubscribe to Modrinth Hosting',
+		defaultMessage: 'Resubscribe to Moningm Hosting',
 	},
 	description: {
 		id: 'billing.resubscribe-modal.description',

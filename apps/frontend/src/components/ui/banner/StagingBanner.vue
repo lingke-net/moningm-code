@@ -14,7 +14,7 @@ const messages = defineMessages({
 	description: {
 		id: 'layout.banner.staging.description',
 		defaultMessage:
-			'The staging environment is completely separate from the production Modrinth database. This is used for testing and debugging purposes, and may be running in-development versions of the Modrinth backend or frontend newer than the production instance.',
+			'The staging environment is completely separate from the production Moningm database. This is used for testing and debugging purposes, and may be running in-development versions of the Moningm backend or frontend newer than the production instance.',
 	},
 })
 

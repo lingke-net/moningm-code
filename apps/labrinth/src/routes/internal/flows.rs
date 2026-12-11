@@ -1415,7 +1415,7 @@ pub async fn auth_callback(
             .context("failed to begin transaction")?;
 
         // PayPal isn't actually an SSO method; we allow users to link their PayPal
-        // account to their Modrinth account via this OAuth flow. However, we MUST
+        // account to their Moningm account via this OAuth flow. However, we MUST
         // NOT actually create an account with their username.
         //
         // Instead, we check who they're already logged in as, and just update
@@ -1568,7 +1568,7 @@ pub async fn auth_callback(
                     .json(serde_json::json!({ "url": redirect_url })))
             }
         } else {
-            // user doesn't already exist; the user wants to create a new Modrinth account
+            // user doesn't already exist; the user wants to create a new Moningm account
             // linked to their OAuth account.
             // for this, we redirect them to a frontend page which lets them set a username.
             // then frontend will call `/create/oauth` with the same state parameter and

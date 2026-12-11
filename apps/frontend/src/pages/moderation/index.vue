@@ -15,14 +15,14 @@
 					trigger-type="base"
 					trigger-size="lg"
 					:options="filterTypes"
-					:placeholder="formatMessage(commonMessages.filterByLabel)"
+					:placeholder="t('filter-by', '筛选条件')"
 					@select="goToPage(1)"
 				>
 					<template #selected>
 						<span class="flex flex-row gap-2 align-middle font-semibold">
 							<ListFilterIcon class="size-5 flex-shrink-0 text-secondary" />
 							<ModerationFilterCount
-								:label="currentFilterType"
+								:label="filterTypeLabel(currentFilterType)"
 								:count="totalProjects"
 								:loading="pending"
 							/>
@@ -36,7 +36,7 @@
 					trigger-type="base"
 					trigger-size="lg"
 					:options="sortTypes"
-					:placeholder="formatMessage(commonMessages.sortByLabel)"
+					:placeholder="t('sort-by', '排序方式')"
 					@select="goToPage(1)"
 				>
 					<template #selected>
@@ -48,7 +48,7 @@
 								class="size-5 flex-shrink-0 text-secondary"
 							/>
 							<SortDescIcon v-else class="size-5 flex-shrink-0 text-secondary" />
-							<span class="truncate text-contrast">{{ currentSortType }}</span>
+							<span class="truncate text-contrast">{{ sortTypeLabel(currentSortType) }}</span>
 						</span>
 					</template>
 				</Combobox>
@@ -59,12 +59,14 @@
 					trigger-type="base"
 					trigger-size="lg"
 					:options="itemsPerPageOptions"
-					placeholder="Items per page"
+					:placeholder="t('items-per-page', '每页条数')"
 					@select="goToPage(1)"
 				>
 					<template #selected>
 						<span class="flex flex-row gap-2 align-middle font-semibold">
-							<span class="truncate text-contrast">{{ itemsPerPage }} items</span>
+							<span class="truncate text-contrast">{{
+								t('items-count', '{count} 条', { count: itemsPerPage })
+							}}</span>
 						</span>
 					</template>
 				</Combobox>
@@ -75,7 +77,7 @@
 					@click="openModerateByIdsModal"
 				>
 					<ListFilterIcon class="flex-shrink-0" />
-					Moderate by IDs
+					{{ t('moderate-by-ids', '按 ID 审核') }}
 				</Button>
 
 				<Button
@@ -87,22 +89,28 @@
 					@click="moderateAllInFilter()"
 				>
 					<ScaleIcon />
-					<span class="hidden sm:inline">{{ formatMessage(messages.moderate) }}</span>
-					<span class="sm:hidden">Moderate</span>
+					<span class="hidden sm:inline">{{ t('moderate', '开始审核') }}</span>
+					<span class="sm:hidden">{{ t('moderate', '开始审核') }}</span>
 				</Button>
 			</template>
 			<template #meta>
 				<div v-if="totalProjects > 0">
-					Showing {{ formatNumber(pageStart) }}–{{ formatNumber(pageEnd) }} of
-					{{ formatNumber(totalProjects) }}
 					{{
-						currentFilterType === DEFAULT_FILTER_TYPE ? 'projects' : currentFilterType.toLowerCase()
+						t('showing-project-range', '正在显示 {start}–{end} 条，共 {total} 条{type}', {
+							start: formatNumber(pageStart),
+							end: formatNumber(pageEnd),
+							total: formatNumber(totalProjects),
+							type:
+								currentFilterType === DEFAULT_FILTER_TYPE
+									? '项目'
+									: filterTypeLabel(currentFilterType),
+						})
 					}}
 				</div>
 				<div class="flex items-center gap-2 text-sm font-semibold text-secondary">
 					<Toggle id="moderation-exclude-technical-review" v-model="excludeTechnicalReview" small />
 					<label class="cursor-pointer" for="moderation-exclude-technical-review">
-						{{ formatMessage(messages.excludeTechnicalReview) }}
+						{{ t('exclude-technical-review', '排除技术审核项目') }}
 					</label>
 				</div>
 			</template>
@@ -127,7 +135,7 @@
 		<EmptyState
 			v-else-if="loadError"
 			type="no-tasks"
-			heading="Failed to load projects"
+			:heading="t('load-failed', '项目加载失败')"
 			:description="loadErrorMessage"
 		/>
 		<EmptyState
@@ -159,8 +167,6 @@ import { Button } from '@modrinth/ui'
 import {
 	Combobox,
 	type ComboboxOption,
-	commonMessages,
-	defineMessages,
 	EmptyState,
 	injectLoadingState,
 	injectModrinthClient,
@@ -168,7 +174,6 @@ import {
 	Pagination,
 	Toggle,
 	useFormatNumber,
-	useVIntl,
 } from '@modrinth/ui'
 import { useQuery } from '@tanstack/vue-query'
 import ConfettiExplosion from 'vue-confetti-explosion'
@@ -180,13 +185,14 @@ import ModerationQueueCard from '~/components/ui/moderation/ModerationQueueCard.
 import ModerationQueueSkeleton from '~/components/ui/moderation/ModerationQueueSkeleton.vue'
 import ModerationQueueToolbar from '~/components/ui/moderation/ModerationQueueToolbar.vue'
 import QueueSummaryModal from '~/components/ui/moderation/QueueSummaryModal.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { toModerationProjects } from '~/helpers/moderation.ts'
 import { useModerationQueue } from '~/services/moderation/queue.ts'
 import { findNextEligibleQueueProject } from '~/services/moderation/queue-eligibility.ts'
 
-useHead({ title: 'Projects queue - Modrinth' })
+const t = useModerationChinese()
 
-const { formatMessage } = useVIntl()
+useHead({ title: t('projects-queue-title', '项目审核队列 - Moningm') })
 const notificationManager = injectNotificationManager()
 const { addNotification } = notificationManager
 const formatNumber = useFormatNumber()
@@ -220,17 +226,6 @@ if (import.meta.client && history && history.state && history.state.queueSummary
 	}, 1000)
 }
 
-const messages = defineMessages({
-	moderate: {
-		id: 'moderation.moderate',
-		defaultMessage: 'Moderate',
-	},
-	excludeTechnicalReview: {
-		id: 'moderation.exclude-technical-review',
-		defaultMessage: 'Exclude TR',
-	},
-})
-
 const query = ref(route.query.q?.toString() || '')
 const excludeTechnicalReview = ref(false)
 
@@ -263,15 +258,15 @@ watch(
 )
 
 const filterTypes: ComboboxOption<string>[] = [
-	{ value: 'All projects', label: 'All projects' },
-	{ value: 'Modpacks', label: 'Modpacks' },
-	{ value: 'Mods', label: 'Mods' },
-	{ value: 'Resource Packs', label: 'Resource Packs' },
-	{ value: 'Data Packs', label: 'Data Packs' },
-	{ value: 'Plugins', label: 'Plugins' },
-	{ value: 'Shaders', label: 'Shaders' },
-	{ value: 'Servers', label: 'Servers' },
-	{ value: 'Fucked up', label: 'Fucked up' },
+	{ value: 'All projects', label: t('filter-all-projects', '全部项目') },
+	{ value: 'Modpacks', label: t('filter-modpacks', '整合包') },
+	{ value: 'Mods', label: t('filter-mods', '模组') },
+	{ value: 'Resource Packs', label: t('filter-resource-packs', '资源包') },
+	{ value: 'Data Packs', label: t('filter-data-packs', '数据包') },
+	{ value: 'Plugins', label: t('filter-plugins', '插件') },
+	{ value: 'Shaders', label: t('filter-shaders', '光影') },
+	{ value: 'Servers', label: t('filter-servers', '服务器') },
+	{ value: 'Fucked up', label: t('filter-other-projects', '其他类型') },
 ]
 const filterTypeValues = filterTypes.map((option) => option.value)
 const DEFAULT_FILTER_TYPE = filterTypeValues[0]
@@ -279,13 +274,13 @@ const DEFAULT_FILTER_TYPE = filterTypeValues[0]
 const MODPACK_FILTER_TYPE = 'Modpacks'
 
 const baseSortTypes: ComboboxOption<string>[] = [
-	{ value: 'Oldest', label: 'Oldest' },
-	{ value: 'Newest', label: 'Newest' },
-	{ value: 'First submitted', label: 'First submitted' },
+	{ value: 'Oldest', label: t('sort-oldest', '最早提交') },
+	{ value: 'Newest', label: t('sort-newest', '最新提交') },
+	{ value: 'First submitted', label: t('sort-first-submitted', '首次提交时间') },
 ]
 const modpackSortTypes: ComboboxOption<string>[] = [
-	{ value: 'Most external deps', label: 'Most external deps' },
-	{ value: 'Least external deps', label: 'Least external deps' },
+	{ value: 'Most external deps', label: t('sort-most-external-dependencies', '外部依赖最多') },
+	{ value: 'Least external deps', label: t('sort-least-external-dependencies', '外部依赖最少') },
 ]
 const DEFAULT_SORT_TYPE = baseSortTypes[0].value
 const modpackSortTypeValues = modpackSortTypes.map((option) => option.value)
@@ -296,6 +291,16 @@ const sortTypes = computed(() => {
 	}
 	return baseSortTypes
 })
+
+function filterTypeLabel(value: string) {
+	return filterTypes.find((option) => option.value === value)?.label ?? value
+}
+
+function sortTypeLabel(value: string) {
+	return (
+		[...baseSortTypes, ...modpackSortTypes].find((option) => option.value === value)?.label ?? value
+	)
+}
 
 const itemsPerPageOptions: ComboboxOption<number>[] = [
 	{ value: 20, label: '20' },
@@ -475,7 +480,7 @@ const moderationProjectsResponse = computed(() => standardProjectsResponse.value
 const pending = computed(() => standardProjectsPending.value || standardProjectsPlaceholder.value)
 const loadError = computed(() => standardProjectsError.value)
 const loadErrorMessage = computed(
-	() => loadError.value?.message ?? 'An unknown error occurred while loading the moderation queue.',
+	() => loadError.value?.message ?? t('load-queue-unknown-error', '加载审核队列时发生未知错误。'),
 )
 const totalProjects = computed(() => moderationProjectsResponse.value?.total ?? 0)
 const totalPages = computed(() => Math.ceil(totalProjects.value / itemsPerPage.value))
@@ -510,22 +515,24 @@ watch(excludeTechnicalReview, () => {
 
 const emptyStateHeading = computed(() => {
 	if (query.value) {
-		return 'Not finding anything...'
+		return t('empty-search-heading', '没有找到匹配结果……')
 	}
 	if (currentFilterType.value !== DEFAULT_FILTER_TYPE) {
-		return 'All done here!'
+		return t('empty-filter-heading', '这里已经处理完了！')
 	}
-	return 'The queue is empty!'
+	return t('empty-queue-heading', '队列为空！')
 })
 
 const emptyStateDescription = computed(() => {
 	if (query.value) {
-		return 'Check that your search query is correct!'
+		return t('empty-search-description', '请检查搜索关键词是否正确。')
 	}
 	if (currentFilterType.value !== DEFAULT_FILTER_TYPE) {
-		return `There are no ${currentFilterType.value.toLowerCase()} in the queue.`
+		return t('empty-filter-description', '队列中没有{type}。', {
+			type: filterTypeLabel(currentFilterType.value),
+		})
 	}
-	return 'you will probably never see this but if you do, congrats!!! :D'
+	return t('empty-queue-description', '队列当前没有待审核项目。')
 })
 
 function goToPage(page: number) {
@@ -567,8 +574,8 @@ async function startModeratingByIds(projectIds: string[], skipProcessedIds: bool
 
 		if (!targetProjectId) {
 			addNotification({
-				title: 'No projects available',
-				text: 'None of the provided projects are awaiting moderation or available to review.',
+				title: t('no-projects-available', '没有可审核的项目'),
+				text: t('ids-not-awaiting-review', '所提供的项目均未等待审核，或当前不可审核。'),
 				type: 'warning',
 			})
 			return
@@ -602,8 +609,8 @@ async function moderateAllInFilter() {
 
 		if (!targetProjectId) {
 			addNotification({
-				title: 'No projects available',
-				text: 'All projects in queue are already moderated or locked by others.',
+				title: t('no-projects-available', '没有可审核的项目'),
+				text: t('queue-already-reviewed', '队列中的项目均已审核，或已被其他审核员锁定。'),
 				type: 'warning',
 			})
 			return
@@ -627,8 +634,8 @@ async function startFromProject(projectId: string) {
 
 		if (!targetProjectId) {
 			addNotification({
-				title: 'No projects available',
-				text: 'All projects in queue are already moderated or locked by others.',
+				title: t('no-projects-available', '没有可审核的项目'),
+				text: t('queue-already-reviewed', '队列中的项目均已审核，或已被其他审核员锁定。'),
 				type: 'warning',
 			})
 			return
@@ -649,8 +656,11 @@ async function reviewSkippedQueue() {
 
 		if (!targetProjectId) {
 			addNotification({
-				title: 'No projects available',
-				text: 'All previously skipped projects are already moderated or locked by others.',
+				title: t('no-projects-available', '没有可审核的项目'),
+				text: t(
+					'skipped-projects-already-reviewed',
+					'此前跳过的项目均已审核，或已被其他审核员锁定。',
+				),
 				type: 'warning',
 			})
 			return

@@ -1,4 +1,4 @@
-name: Modrinth App build
+name: Moningm App build
 on:
   push:
     branches:

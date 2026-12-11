@@ -24,7 +24,7 @@ defineProps<{
 								/>
 							</Column>
 							<Column class="w-2/3 text-right align-top">
-								<Text class="m-0 mb-2 text-2xl text-base font-bold"> Rinth, Inc. </Text>
+								<Text class="m-0 mb-2 text-2xl text-base font-bold"> Lenjing Moningm. </Text>
 							</Column>
 						</Row>
 

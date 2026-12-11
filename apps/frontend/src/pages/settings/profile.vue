@@ -62,6 +62,6 @@ async function getAuthenticatedUser(): Promise<Labrinth.Users.v3.User> {
 }
 
 useHead({
-	title: () => `${formatMessage(commonSettingsMessages.profile)} - Modrinth`,
+	title: () => `${formatMessage(commonSettingsMessages.profile)} - Moningm`,
 })
 </script>

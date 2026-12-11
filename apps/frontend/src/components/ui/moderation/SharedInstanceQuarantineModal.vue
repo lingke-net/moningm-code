@@ -11,6 +11,7 @@ import {
 } from '@modrinth/ui'
 import { computed, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import { useSharedInstanceModeration } from '~/composables/shared-instance-moderation'
 
 const CUSTOM_REASON = -1
@@ -18,20 +19,27 @@ const QUARANTINE_REASON_MAX_LENGTH = 2000
 
 const props = defineProps<{
 	instance: { id: string; name: string; icon_url?: string | null }
+	forceChinese?: boolean
 }>()
+const t = useAdminChinese()
 
 const modal = ref<InstanceType<typeof NewModal> | null>(null)
 const editing = ref(false)
 const selectedReason = ref(CUSTOM_REASON)
 const message = ref('')
-const { pending, quarantine } = useSharedInstanceModeration()
+const { pending, quarantine } = useSharedInstanceModeration(props.forceChinese)
 
 const reasonOptions: ComboboxOption<number>[] = [
 	...sharedInstanceQuarantineReasons.map((reason, index) => ({
 		value: index,
 		label: reason.label,
 	})),
-	{ value: CUSTOM_REASON, label: 'Custom message' },
+	{
+		value: CUSTOM_REASON,
+		label: props.forceChinese
+			? t('shared-instances.custom-message', '自定义说明')
+			: 'Custom message',
+	},
 ]
 
 const trimmedMessage = computed(() => message.value.trim())
@@ -75,14 +83,24 @@ defineExpose({ show })
 					pad-transparent-corners
 				/>
 				<span class="truncate text-2xl font-semibold text-contrast">
-					{{ editing ? 'Edit quarantine message' : 'Quarantine instance' }}
+					{{
+						props.forceChinese
+							? editing
+								? t('shared-instances.edit-quarantine-message', '编辑隔离说明')
+								: t('shared-instances.quarantine-instance', '隔离实例')
+							: editing
+								? 'Edit quarantine message'
+								: 'Quarantine instance'
+					}}
 				</span>
 			</div>
 		</template>
 
 		<div class="flex flex-col gap-5">
 			<div class="flex flex-col gap-2">
-				<span id="quarantine-reason-label" class="font-semibold text-contrast">Reason</span>
+				<span id="quarantine-reason-label" class="font-semibold text-contrast">
+					{{ props.forceChinese ? t('shared-instances.reason', '原因') : 'Reason' }}
+				</span>
 				<Combobox
 					:model-value="selectedReason"
 					:options="reasonOptions"
@@ -93,19 +111,33 @@ defineExpose({ show })
 
 			<div class="flex flex-col gap-2">
 				<span class="font-semibold text-contrast">
-					Message to the owner
-					<span class="font-medium text-secondary">(optional)</span>
+					{{
+						props.forceChinese
+							? t('shared-instances.message-to-owner', '给所有者的说明')
+							: 'Message to the owner'
+					}}
+					<span class="font-medium text-secondary">
+						{{ props.forceChinese ? '（选填）' : '(optional)' }}
+					</span>
 				</span>
 				<MarkdownEditor
 					v-model="message"
 					:max-length="QUARANTINE_REASON_MAX_LENGTH"
-					placeholder="Explain why the instance was quarantined"
+					:placeholder="
+						props.forceChinese
+							? '请说明隔离该实例的原因'
+							: 'Explain why the instance was quarantined'
+					"
 				/>
 				<span class="text-sm text-secondary">
 					{{
 						trimmedMessage
-							? 'The owner will be notified.'
-							: "The owner will not be notified as there's no message."
+							? props.forceChinese
+								? '系统将通知所有者。'
+								: 'The owner will be notified.'
+							: props.forceChinese
+								? '未填写说明，不会通知所有者。'
+								: "The owner will not be notified as there's no message."
 					}}
 				</span>
 			</div>
@@ -115,7 +147,7 @@ defineExpose({ show })
 			<div class="flex justify-end gap-2">
 				<Button @click="modal?.hide()">
 					<XIcon />
-					Cancel
+					{{ props.forceChinese ? t('shared-instances.cancel', '取消') : 'Cancel' }}
 				</Button>
 				<Button
 					type="colored"
@@ -126,7 +158,15 @@ defineExpose({ show })
 				>
 					<SaveIcon v-if="editing" />
 					<LockIcon v-else />
-					{{ editing ? 'Save message' : 'Quarantine' }}
+					{{
+						props.forceChinese
+							? editing
+								? t('shared-instances.save-message', '保存说明')
+								: t('shared-instances.quarantine', '隔离')
+							: editing
+								? 'Save message'
+								: 'Quarantine'
+					}}
 				</Button>
 			</div>
 		</template>

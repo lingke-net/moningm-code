@@ -46,18 +46,18 @@ pub enum AppEventType {
         /// Whether the removed account was the one in use.
         was_active_account: bool,
     },
-    /// The user signed in to their Modrinth account.
+    /// The user signed in to their Moningm account.
     ModrinthSignIn {
         /// Time from opening the sign-in page to being signed in.
         duration_ms: u64,
     },
-    /// Signing in to a Modrinth account failed.
+    /// Signing in to a Moningm account failed.
     ModrinthSignInFailed {
         reason: ModrinthSignInFailureReason,
         /// Time from opening the sign-in page to the failure.
         duration_ms: u64,
     },
-    /// The user signed out of their Modrinth account.
+    /// The user signed out of their Moningm account.
     ModrinthSignOut {
         /// Whether the app signed out because refreshing the session failed,
         /// rather than the user signing out.
@@ -95,7 +95,7 @@ pub enum MicrosoftSignInFailureReason {
     Other,
 }
 
-/// Why signing in to a Modrinth account failed.
+/// Why signing in to a Moningm account failed.
 #[derive(Debug, Clone, Copy, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum ModrinthSignInFailureReason {
@@ -107,7 +107,7 @@ pub enum ModrinthSignInFailureReason {
     BrowserOpenFailed,
     /// The sign-in reply couldn't be decrypted or was malformed.
     InvalidReply,
-    /// Fetching the signed-in user from the Modrinth API failed.
+    /// Fetching the signed-in user from the Moningm API failed.
     FetchUserFailed,
     /// Any other error, such as a database error.
     Other,

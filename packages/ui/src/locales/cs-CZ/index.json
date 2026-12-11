@@ -108,7 +108,7 @@
     "defaultMessage": "Daň"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Obnovit odebírání Modrinth Hosting"
+    "defaultMessage": "Obnovit odebírání Moningm Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Používat uložené preference"
@@ -2961,16 +2961,16 @@
     "defaultMessage": "Přidávání platební metody"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Získat Modrinth App"
+    "defaultMessage": "Získat Moningm App"
   },
   "modal.open-in-app.opening-automatically": {
     "defaultMessage": "Modrinth App se otevře automaticky..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Otevírání Modrinth App"
+    "defaultMessage": "Otevírání Moningm App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Proč používat Modrinth App"
+    "defaultMessage": "Proč používat Moningm App"
   },
   "notification.error.title": {
     "defaultMessage": "Došlo k chybě"
@@ -3249,7 +3249,7 @@
     "defaultMessage": "{count, plural, one {projekt} few {projekty} other {projektů}}"
   },
   "profile.official-account": {
-    "defaultMessage": "Oficiální Modrinth účet"
+    "defaultMessage": "Oficiální Moningm účet"
   },
   "profile.unblock-user.error-title": {
     "defaultMessage": "Odblokování uživatele selhalo"
@@ -4587,7 +4587,7 @@
     "defaultMessage": "Nový server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Instalujte mody, zvěte přátele a hrajte společně, to vše z Modrinth App."
+    "defaultMessage": "Instalujte mody, zvěte přátele a hrajte společně, to vše z Moningm App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Vyberte si své oblíbené mody a o zbytek se postaráme."
@@ -4632,7 +4632,7 @@
     "defaultMessage": "Probíhá nahrávání"
   },
   "servers.manage.contact-support-button": {
-    "defaultMessage": "Kontaktovat Modrinth Podporu"
+    "defaultMessage": "Kontaktovat Moningm Podporu"
   },
   "servers.manage.error.details": {
     "defaultMessage": "Podrobnosti chyby:"
@@ -4773,7 +4773,7 @@
     "defaultMessage": "Kde byste chtěl/a mít umístěný svůj server?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Chybí vaše oblast? <link>Dejte nám vědět, kde byste chtěl/a vidět Modrinth Hosting příště!</link>"
+    "defaultMessage": "Chybí vaše oblast? <link>Dejte nám vědět, kde byste chtěl/a vidět Moningm Hosting příště!</link>"
   },
   "servers.remove-access-modal.added-label": {
     "defaultMessage": "Přidán/a {time}"
@@ -4818,7 +4818,7 @@
     "defaultMessage": "Nastavte si svůj server (~2min)"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Vítejte v Modrinth Hostingu"
+    "defaultMessage": "Vítejte v Moningm Hostingu"
   },
   "servers.setup.uploading-modpack.header": {
     "defaultMessage": "Nahrávání modpacku"
@@ -5283,7 +5283,7 @@
     "defaultMessage": "Tento uživatel pracuje jako moderátor obsahu pro Modrinth."
   },
   "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Moderátoři obsahu na Modrinthu kontrolují projekty, řeší nahlášení a pomáhají udržovat Modrinth bezpečný."
+    "defaultMessage": "Moderátoři obsahu na Modrinthu kontrolují projekty, řeší nahlášení a pomáhají udržovat Moningm bezpečný."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Moderátor obsahu"

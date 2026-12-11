@@ -17,12 +17,12 @@ VALUES
 			'Hi {user.name},',
 			CHR(10),
 			CHR(10),
-			'Modrinth user {inviter.name} has invited you to help manage {server.name} on Modrinth Hosting with the {server.role} role.',
+			'Modrinth user {inviter.name} has invited you to help manage {server.name} on Moningm Hosting with the {server.role} role.',
 			CHR(10),
 			CHR(10),
-			'To accept or reject this invitation, open your Modrinth notifications: https://modrinth.com/dashboard/notifications',
+			'To accept or reject this invitation, open your Moningm notifications: https://modrinth.com/dashboard/notifications',
 			CHR(10),
 			CHR(10),
-			'If you were not expecting this invitation, contact the server owner or reach out to Modrinth Support at https://support.modrinth.com'
+			'If you were not expecting this invitation, contact the server owner or reach out to Moningm Support at https://support.modrinth.com'
 		)
 	);

@@ -1,5 +1,5 @@
 ---
-title: Modrinth Website
+title: Moningm Website
 description: Guide for contributing to Modrinth's frontend
 sidebar:
   order: 2

@@ -1,25 +1,33 @@
 <template>
-	<NewModal ref="editModal" header="Edit external project">
+	<NewModal ref="editModal" :header="t('edit-external-project', '编辑外部项目')">
 		<form class="flex flex-col gap-2" @submit.prevent="saveExternalProjectEdit">
-			<label class="font-semibold text-contrast" for="edit-form-title">Title</label>
+			<label class="font-semibold text-contrast" for="edit-form-title">
+				{{ t('title-label', '标题') }}
+			</label>
 			<Input id="edit-form-title" v-model="editForm.title" type="text" />
-			<label class="mt-2 font-semibold text-contrast" for="edit-form-link">Link</label>
+			<label class="mt-2 font-semibold text-contrast" for="edit-form-link">
+				{{ t('link-label', '链接') }}
+			</label>
 			<Input id="edit-form-link" v-model="editForm.link" type="text" />
 			<label class="mt-2 font-semibold text-contrast" for="edit-form-cf-id">
-				CurseForge project ID
+				{{ t('curseforge-project-id', 'CurseForge 项目 ID') }}
 			</label>
 			<Input id="edit-form-cf-id" v-model="editForm.flameProjectId" type="text" />
-			<label class="mt-2 font-semibold text-contrast" for="edit-form-status">Allowed?</label>
+			<label class="mt-2 font-semibold text-contrast" for="edit-form-status">
+				{{ t('allowed-label', '是否允许？') }}
+			</label>
 			<Combobox
 				id="edit-form-status"
 				v-model="editForm.status"
 				:options="statusOptions"
 				class="!w-full"
 			/>
-			<label class="mt-2 font-semibold text-contrast" for="edit-form-proof">Proof</label>
+			<label class="mt-2 font-semibold text-contrast" for="edit-form-proof">
+				{{ t('proof-label', '证明材料') }}
+			</label>
 			<Textarea id="edit-form-proof" v-model="editForm.proof" resize="both" class="w-[30rem]" />
 			<label class="mt-2 font-semibold text-contrast" for="edit-form-exceptions">
-				Exceptions / notes
+				{{ t('exceptions-label', '例外情况 / 备注') }}
 			</label>
 			<Textarea
 				id="edit-form-exceptions"
@@ -28,9 +36,9 @@
 				class="w-[30rem]"
 			/>
 			<div class="flex justify-end gap-2">
-				<Button @click="closeEditModal">Cancel</Button>
+				<Button @click="closeEditModal">{{ t('cancel', '取消') }}</Button>
 				<Button type="colored" color="brand" native-type="submit" :disabled="isSavingEdit">
-					{{ isSavingEdit ? 'Saving...' : 'Save' }}
+					{{ isSavingEdit ? t('saving', '保存中……') : t('save', '保存') }}
 				</Button>
 			</div>
 		</form>
@@ -42,22 +50,22 @@
 				:icon="SearchIcon"
 				type="text"
 				autocomplete="off"
-				placeholder="Search external projects..."
+				:placeholder="t('search-external-projects', '搜索外部项目……')"
 				clearable
 				size="medium"
 				wrapper-class="min-w-0 flex-1"
 			/>
 			<Button type="colored" color="brand" size="lg" native-type="submit">
 				<SearchIcon aria-hidden="true" />
-				Search by title
+				{{ t('search-by-title', '按标题搜索') }}
 			</Button>
 			<Button size="lg" native-type="button" @click="executeFlameIdLookup">
 				<BinaryIcon aria-hidden="true" />
-				Lookup CurseForge ID
+				{{ t('lookup-curseforge-id', '查询 CurseForge ID') }}
 			</Button>
 			<Button size="lg" native-type="button" @click="executeSha1Lookup">
 				<HashIcon aria-hidden="true" />
-				Lookup SHA-1
+				{{ t('lookup-sha1', '查询 SHA-1') }}
 			</Button>
 		</form>
 		<div>
@@ -73,7 +81,7 @@
 					<EmptyState
 						v-if="isLoading"
 						type="no-search-result"
-						heading="Loading external projects..."
+						:heading="t('loading-external-projects', '正在加载外部项目……')"
 					/>
 					<div v-else-if="displayProjects.length > 0" class="mt-4 flex flex-col gap-3">
 						<ExternalProjectLookupCard
@@ -90,7 +98,7 @@
 							<template #actions>
 								<Button @click="openEditModal(project)">
 									<EditIcon />
-									Edit
+									{{ t('edit', '编辑') }}
 								</Button>
 							</template>
 						</ExternalProjectLookupCard>
@@ -101,8 +109,8 @@
 			<EmptyState
 				v-else
 				type="no-search-result"
-				heading="Enter a search term to get started"
-				description="Type at least 3 characters of a project's title to begin browsing."
+				:heading="t('search-start-heading', '输入搜索词以开始')"
+				:description="t('search-start-description', '输入至少 3 个字符的项目标题以开始搜索。')"
 			/>
 		</div>
 	</div>
@@ -125,6 +133,9 @@ import {
 	useVIntl,
 } from '@modrinth/ui'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
+const t = useModerationChinese()
 const { formatMessage } = useVIntl()
 
 const query = ref('')
@@ -133,7 +144,7 @@ const isSavingEdit = ref(false)
 const client = injectModrinthClient()
 const editModal = useTemplateRef<InstanceType<typeof NewModal>>('editModal')
 
-useHead({ title: 'External projects - Modrinth' })
+useHead({ title: t('external-projects-title', '外部项目 - Moningm') })
 
 type ExternalProject = {
 	id: number
@@ -190,13 +201,13 @@ const lookupNeedsInput = computed(() => {
 const lookupEmptyHeading = computed(() => {
 	const kind = lastSearchKind.value
 	if (kind === 'title') {
-		return 'Enter a search term to get started'
+		return t('search-start-heading', '输入搜索词以开始')
 	}
 	if (kind === 'flame_id') {
-		return 'Enter a CurseForge project ID'
+		return t('enter-curseforge-id', '请输入 CurseForge 项目 ID')
 	}
 	if (kind === 'sha1') {
-		return 'Enter a SHA-1 hash'
+		return t('enter-sha1', '请输入 SHA-1 哈希值')
 	}
 	return ''
 })
@@ -204,13 +215,13 @@ const lookupEmptyHeading = computed(() => {
 const lookupEmptyDescription = computed(() => {
 	const kind = lastSearchKind.value
 	if (kind === 'title') {
-		return "Type at least 3 characters of a project's title to begin browsing."
+		return t('search-title-instructions', '请输入至少 3 个字符的项目标题以开始搜索。')
 	}
 	if (kind === 'flame_id') {
-		return 'Type the numeric project ID, then use lookup for an exact match.'
+		return t('curseforge-id-instructions', '输入数字项目 ID，然后查询精确匹配结果。')
 	}
 	if (kind === 'sha1') {
-		return 'Paste the full 40-character hex hash, then use lookup for an exact match.'
+		return t('sha1-instructions', '粘贴完整的 40 位十六进制哈希值，然后查询精确匹配结果。')
 	}
 	return ''
 })
@@ -218,15 +229,15 @@ const lookupEmptyDescription = computed(() => {
 const noResultsHeading = computed(() => {
 	const kind = lastSearchKind.value
 	if (kind === 'title') {
-		return 'No projects matched that title search'
+		return t('no-title-results', '没有找到匹配该标题的项目')
 	}
 	if (kind === 'flame_id') {
-		return 'No external project has that CurseForge ID'
+		return t('no-curseforge-results', '未找到对应 CurseForge ID 的外部项目')
 	}
 	if (kind === 'sha1') {
-		return 'No external file has that SHA-1 hash'
+		return t('no-sha1-results', '未找到 SHA-1 哈希值对应的外部文件')
 	}
-	return 'No projects matched that title search'
+	return t('no-title-results', '没有找到匹配该标题的项目')
 })
 
 const statusOptions = computed<ComboboxOption<ExternalLicenseStatus>[]>(() => [

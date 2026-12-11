@@ -49,7 +49,7 @@ export const instanceAdmonitionsMessages = defineMessages({
 	sharedInstanceOwnerUpdateBody: {
 		id: 'app.instance.admonitions.shared-instance.owner-update-body',
 		defaultMessage:
-			'You pushed an update to this shared instance from another Modrinth App installation. Download the latest changes to keep managing it from here.',
+			'You pushed an update to this shared instance from another Moningm App installation. Download the latest changes to keep managing it from here.',
 	},
 	sharedInstanceOwnerUpdateButton: {
 		id: 'app.instance.admonitions.shared-instance.owner-update-button',
@@ -66,7 +66,7 @@ export const instanceAdmonitionsMessages = defineMessages({
 	},
 	sharedInstanceWrongAccountHeader: {
 		id: 'app.instance.shared-instance-wrong-account.warning-header',
-		defaultMessage: 'You are using the wrong Modrinth account',
+		defaultMessage: 'You are using the wrong Moningm account',
 	},
 	sharedInstanceSignedOutHeader: {
 		id: 'app.instance.shared-instance-wrong-account.signed-out-header',

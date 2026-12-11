@@ -1608,7 +1608,7 @@
     "defaultMessage": "Dit projekt har flere miløjer"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Vi har ændret miljø systemet på Modrinth og nye muligheder er nu tilgængelige. Venligst sikre den korrekte mulighed er valgt nedenunder og så klik \"Bekræft\" og så du færdig!"
+    "defaultMessage": "Vi har ændret miljø systemet på Moningm og nye muligheder er nu tilgængelige. Venligst sikre den korrekte mulighed er valgt nedenunder og så klik \"Bekræft\" og så du færdig!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Venligst gennemse mulighederne nedenunder"
@@ -1890,7 +1890,7 @@
     "defaultMessage": "Ny server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Installer mods, inviter venner og spil alle sammen fra Modrinth Appen."
+    "defaultMessage": "Installer mods, inviter venner og spil alle sammen fra Moningm Appen."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Vælg dine favorit mods og vi håndtere resten."
@@ -1917,7 +1917,7 @@
     "defaultMessage": "Advarsel"
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Dit Modrinth Hosting køb blev gennemført."
+    "defaultMessage": "Dit Moningm Hosting køb blev gennemført."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Køb gennemført"

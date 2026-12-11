@@ -1,15 +1,19 @@
 <template>
 	<ConfirmModal
 		ref="deleteEventModal"
-		title="Delete analytics event?"
+		:title="t('analytics.delete-title', '删除分析事件？')"
 		:description="deleteEventDescription"
-		proceed-label="Delete event"
+		:proceed-label="t('analytics.delete', '删除事件')"
 		@proceed="confirmDeleteEvent"
 	/>
 
 	<NewModal
 		ref="eventModal"
-		:header="modalMode === 'create' ? 'New event' : 'Edit event'"
+		:header="
+			modalMode === 'create'
+				? t('analytics.new-event', '新建事件')
+				: t('analytics.edit-event', '编辑事件')
+		"
 		width="480px"
 		max-width="calc(100vw - 2rem)"
 		:on-hide="resetForm"
@@ -17,21 +21,23 @@
 	>
 		<div class="flex flex-col gap-5" @submit.prevent="saveEvent">
 			<div class="flex flex-col gap-2">
-				<span class="label__title font-semibold">Title</span>
+				<span class="label__title font-semibold">{{ t('analytics.title-label', '标题') }}</span>
 				<Input
 					id="analytics-event-title"
 					ref="titleInput"
 					v-model="form.title"
 					type="text"
 					autocomplete="off"
-					placeholder="Event title..."
+					:placeholder="t('analytics.title-placeholder', '输入事件标题…')"
 					:maxlength="120"
 				/>
 			</div>
 
 			<div class="flex flex-col gap-2">
 				<div class="flex items-center justify-between">
-					<span class="label__title font-semibold">Announcement link (optional)</span>
+					<span class="label__title font-semibold">{{
+						t('analytics.announcement-label', '公告链接（选填）')
+					}}</span>
 
 					<ButtonLink
 						v-if="committedNormalizedAnnouncementUrl"
@@ -40,12 +46,12 @@
 						:href="committedNormalizedAnnouncementUrl"
 						target="_blank"
 						rel="noopener noreferrer"
-						aria-label="Check announcement link"
-						title="Check announcement link"
+						:aria-label="t('analytics.check-link', '检查公告链接')"
+						:title="t('analytics.check-link', '检查公告链接')"
 						class="!h-6 text-sm"
 					>
 						<ExternalIcon aria-hidden="true" />
-						Open link
+						{{ t('analytics.open-link', '打开链接') }}
 					</ButtonLink>
 				</div>
 				<div class="flex items-center gap-2">
@@ -54,7 +60,7 @@
 						v-model="form.announcementUrl"
 						type="url"
 						autocomplete="off"
-						placeholder="Announcement link..."
+						:placeholder="t('analytics.announcement-placeholder', '输入公告链接…')"
 						wrapper-class="w-full"
 						@change="commitAnnouncementUrl"
 					/>
@@ -63,15 +69,17 @@
 
 			<div class="flex flex-col gap-2">
 				<div class="flex flex-col gap-1">
-					<span class="label__title font-semibold">Start date ({{ EVENT_TIME_ZONE_LABEL }})</span>
+					<span class="label__title font-semibold">{{
+						t('analytics.start-date', '开始时间（{timezone}）', { timezone: EVENT_TIME_ZONE_LABEL })
+					}}</span>
 				</div>
 				<DatePicker
 					id="analytics-event-starts"
 					v-model="form.startsAt"
 					enable-time
 					date-format="Y-m-d H:i"
-					alt-format="F j, Y at h:i K"
-					placeholder="Select start..."
+					alt-format="Y年m月d日 H:i"
+					:placeholder="t('analytics.select-start', '选择开始时间…')"
 					input-class="w-full"
 					wrapper-class="w-full"
 					clearable
@@ -79,16 +87,18 @@
 				/>
 			</div>
 			<div class="flex flex-col gap-2">
-				<span class="label__title font-semibold"
-					>End date ({{ EVENT_TIME_ZONE_LABEL }}, optional)</span
-				>
+				<span class="label__title font-semibold">{{
+					t('analytics.end-date', '结束时间（{timezone}，选填）', {
+						timezone: EVENT_TIME_ZONE_LABEL,
+					})
+				}}</span>
 				<DatePicker
 					id="analytics-event-ends"
 					v-model="form.endsAt"
 					enable-time
 					date-format="Y-m-d H:i"
-					alt-format="F j, Y at h:i K"
-					placeholder="Select end..."
+					alt-format="Y年m月d日 H:i"
+					:placeholder="t('analytics.select-end', '选择结束时间…')"
 					input-class="w-full"
 					wrapper-class="w-full"
 					clearable
@@ -97,13 +107,13 @@
 			</div>
 
 			<div class="flex flex-col gap-2">
-				<span class="label__title font-semibold">Metric</span>
+				<span class="label__title font-semibold">{{ t('analytics.metric', '指标') }}</span>
 				<MultiSelect
 					v-model="form.metricKinds"
 					:options="metricKindOptions"
 					:clearable="false"
 					:max-tag-rows="2"
-					placeholder="Select metrics this applies to"
+					:placeholder="t('analytics.select-metrics', '选择适用的指标')"
 					include-select-all-option
 				/>
 			</div>
@@ -111,7 +121,9 @@
 
 		<template #actions>
 			<div class="flex justify-end gap-2">
-				<Button type="quiet" @click="eventModal?.hide()">Cancel</Button>
+				<Button type="quiet" @click="eventModal?.hide()">{{
+					t('analytics.cancel', '取消')
+				}}</Button>
 				<Button
 					type="colored"
 					color="brand"
@@ -119,7 +131,11 @@
 					@click="saveEvent"
 				>
 					<SaveIcon aria-hidden="true" />
-					{{ modalMode === 'create' ? 'Create event' : 'Save' }}
+					{{
+						modalMode === 'create'
+							? t('analytics.create-event', '创建事件')
+							: t('analytics.save', '保存')
+					}}
 				</Button>
 			</div>
 		</template>
@@ -127,19 +143,19 @@
 
 	<div class="flex flex-col gap-4">
 		<div class="flex items-center justify-between gap-4">
-			<h2 class="m-0 text-2xl font-semibold">Analytics events</h2>
+			<h2 class="m-0 text-2xl font-semibold">{{ t('analytics.events-title', '分析事件') }}</h2>
 			<div class="flex flex-wrap items-center gap-2">
 				<Input
 					v-model="searchQuery"
 					:icon="SearchIcon"
 					type="search"
-					placeholder="Search..."
+					:placeholder="t('analytics.search', '搜索…')"
 					clearable
 					wrapper-class="w-full sm:w-72"
 				/>
 				<Button type="colored" color="brand" :disabled="isSaving" @click="openCreateModal">
 					<PlusIcon aria-hidden="true" />
-					New event
+					{{ t('analytics.new-event', '新建事件') }}
 				</Button>
 			</div>
 		</div>
@@ -164,7 +180,7 @@
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-1 font-medium text-primary hover:text-contrast"
 				>
-					Open link
+					{{ t('analytics.open-link', '打开链接') }}
 					<ExternalIcon class="size-4" aria-hidden="true" />
 				</a>
 				<span v-else class="text-xs font-medium text-primary">—</span>
@@ -198,7 +214,7 @@
 					<IconButton
 						type="outlined"
 						class="[&:enabled:hover>svg]:!text-red"
-						:label="`Delete ${row.title}`"
+						:label="t('analytics.delete-row', '删除 {title}', { title: row.title })"
 						:disabled="isDeletingEvent(row.id)"
 						@click="openDeleteEventModal(row)"
 					>
@@ -209,7 +225,7 @@
 						:disabled="isSaving || isDeletingEvent(row.id)"
 						@click="openEditModal(row)"
 					>
-						Edit
+						{{ t('analytics.edit', '编辑') }}
 						<EditIcon aria-hidden="true" />
 					</Button>
 				</div>
@@ -219,9 +235,9 @@
 				<div class="flex h-64 items-center justify-center text-secondary">
 					<div v-if="isFetchingEvents" class="flex items-center gap-2">
 						<SpinnerIcon class="size-5 animate-spin" aria-hidden="true" />
-						Loading
+						{{ t('analytics.loading', '正在加载…') }}
 					</div>
-					<template v-else>No results.</template>
+					<template v-else>{{ t('analytics.no-results', '没有结果。') }}</template>
 				</div>
 			</template>
 		</Table>
@@ -258,6 +274,10 @@ import {
 import { isAdmin } from '@modrinth/utils'
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
+
+import { useAdminChinese } from '~/composables/admin-chinese'
+
+const t = useAdminChinese()
 
 definePageMeta({
 	middleware: [
@@ -301,21 +321,21 @@ const client = injectModrinthClient()
 const queryClient = useQueryClient()
 const analyticsEventsQueryKey = ['analytics-events'] as const
 const EVENT_TIME_ZONE = 'America/Los_Angeles'
-const EVENT_TIME_ZONE_LABEL = 'PST'
+const EVENT_TIME_ZONE_LABEL = '太平洋时间'
 
 const columns: TableColumn<EventColumnKey>[] = [
-	{ key: 'date', label: 'Date (PST)', width: '13rem', enableSorting: true },
-	{ key: 'title', label: 'Title' },
-	{ key: 'announcement', label: 'Link', width: '7rem' },
-	{ key: 'metrics', label: 'Metric', width: '10rem' },
-	{ key: 'actions', label: 'Actions', width: '9.5rem', align: 'right' },
+	{ key: 'date', label: '日期（太平洋时间）', width: '13rem', enableSorting: true },
+	{ key: 'title', label: '标题' },
+	{ key: 'announcement', label: '链接', width: '7rem' },
+	{ key: 'metrics', label: '指标', width: '10rem' },
+	{ key: 'actions', label: '操作', width: '9.5rem', align: 'right' },
 ]
 
 const metricKindOptions: MultiSelectOption<AnalyticsEventMetricKind>[] = [
-	{ value: 'views', label: 'Views' },
-	{ value: 'downloads', label: 'Downloads' },
-	{ value: 'revenue', label: 'Revenue' },
-	{ value: 'playtime', label: 'Playtime' },
+	{ value: 'views', label: '浏览量' },
+	{ value: 'downloads', label: '下载量' },
+	{ value: 'revenue', label: '收入' },
+	{ value: 'playtime', label: '游玩时长' },
 ]
 const allMetricKinds = metricKindOptions.map((option) => option.value)
 
@@ -361,7 +381,7 @@ watch(eventsError, (error) => {
 
 	notifiedEventsErrorMessage.value = message
 	addNotification({
-		title: 'Failed to load analytics events',
+		title: t('analytics.load-error', '加载分析事件失败'),
 		text: message,
 		type: 'error',
 	})
@@ -384,10 +404,12 @@ const canSaveEvent = computed(
 )
 const deleteEventDescription = computed(() => {
 	if (!pendingDeleteEvent.value) {
-		return 'This analytics event will be deleted. This cannot be undone.'
+		return t('analytics.delete-description', '此分析事件将被删除，且无法撤销。')
 	}
 
-	return `This will delete "${pendingDeleteEvent.value.title}" from analytics events. This cannot be undone.`
+	return t('analytics.delete-event-description', '这将从分析事件中删除“{title}”，且无法撤销。', {
+		title: pendingDeleteEvent.value.title,
+	})
 })
 
 const eventRows = computed<AnalyticsEventRow[]>(() =>
@@ -495,15 +517,18 @@ async function saveEvent() {
 		await queryClient.invalidateQueries({ queryKey: analyticsEventsQueryKey })
 		eventModal.value?.hide()
 		addNotification({
-			title: modalMode.value === 'edit' ? 'Analytics event updated' : 'Analytics event created',
+			title:
+				modalMode.value === 'edit'
+					? t('analytics.updated', '分析事件已更新')
+					: t('analytics.created', '分析事件已创建'),
 			type: 'success',
 		})
 	} catch (error) {
 		addNotification({
 			title:
 				modalMode.value === 'edit'
-					? 'Failed to update analytics event'
-					: 'Failed to create analytics event',
+					? t('analytics.update-error', '更新分析事件失败')
+					: t('analytics.create-error', '创建分析事件失败'),
 			text: getErrorMessage(error),
 			type: 'error',
 		})
@@ -533,12 +558,12 @@ async function deleteEvent(eventId: Labrinth.Analytics.v3.AnalyticsEventId) {
 		await client.labrinth.analytics_internal.deleteEvent(eventId)
 		await queryClient.invalidateQueries({ queryKey: analyticsEventsQueryKey })
 		addNotification({
-			title: 'Analytics event deleted',
+			title: t('analytics.deleted', '分析事件已删除'),
 			type: 'success',
 		})
 	} catch (error) {
 		addNotification({
-			title: 'Failed to delete analytics event',
+			title: t('analytics.delete-error', '删除分析事件失败'),
 			text: getErrorMessage(error),
 			type: 'error',
 		})
@@ -586,7 +611,7 @@ function commitAnnouncementUrl() {
 function buildEventPayload(): Labrinth.Analytics.Internal.AnalyticsEventUpsert {
 	const selectedRange = getEventFormDateRange()
 	if (!selectedRange) {
-		throw new Error('Select a valid start and end date')
+		throw new Error(t('analytics.invalid-date-range', '请选择有效的开始和结束时间。'))
 	}
 
 	const starts = parseDateTimeInputValue(selectedRange[0]).toISOString()
@@ -766,7 +791,7 @@ function getTimeZoneOffsetMs(date: Date, timeZone: string): number {
 function getTimeZoneDateParts(date: Date, timeZone: string) {
 	if (Number.isNaN(date.getTime())) return null
 
-	const parts = new Intl.DateTimeFormat('en-US', {
+	const parts = new Intl.DateTimeFormat('zh-CN', {
 		timeZone,
 		year: 'numeric',
 		month: '2-digit',
@@ -789,7 +814,7 @@ function getTimeZoneDateParts(date: Date, timeZone: string) {
 }
 
 function formatDateTime(date: Date): string {
-	return new Intl.DateTimeFormat(undefined, {
+	return new Intl.DateTimeFormat('zh-CN', {
 		month: 'short',
 		day: 'numeric',
 		year: 'numeric',
@@ -808,7 +833,7 @@ function formatMonthDayTime(date: Date): string {
 }
 
 function formatLongDate(date: Date): string {
-	return new Intl.DateTimeFormat(undefined, {
+	return new Intl.DateTimeFormat('zh-CN', {
 		month: 'short',
 		day: 'numeric',
 		year: 'numeric',
@@ -817,7 +842,7 @@ function formatLongDate(date: Date): string {
 }
 
 function formatMonthDay(date: Date): string {
-	return new Intl.DateTimeFormat(undefined, {
+	return new Intl.DateTimeFormat('zh-CN', {
 		month: 'short',
 		day: 'numeric',
 		timeZone: EVENT_TIME_ZONE,
@@ -825,7 +850,7 @@ function formatMonthDay(date: Date): string {
 }
 
 function formatTime(date: Date): string {
-	return new Intl.DateTimeFormat(undefined, {
+	return new Intl.DateTimeFormat('zh-CN', {
 		hour: 'numeric',
 		minute: '2-digit',
 		timeZone: EVENT_TIME_ZONE,

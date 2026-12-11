@@ -1,6 +1,13 @@
 packages:
   - 'apps/*'
   - 'packages/*'
+supportedArchitectures:
+  os:
+    - current
+    - win32
+  cpu:
+    - current
+    - arm64
 minimumReleaseAge: 10080 # 7 days
 strictPeerDependencies: false
 autoInstallPeers: true
@@ -36,4 +43,4 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
   vue-demi: true
-  workerd: true
+  workerd: false

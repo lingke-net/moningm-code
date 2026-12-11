@@ -217,7 +217,7 @@ const messages = defineMessages({
 	},
 	targetPlaceholder: {
 		id: 'servers.grant-access-modal.target.placeholder',
-		defaultMessage: 'Enter Modrinth username',
+		defaultMessage: 'Enter Moningm username',
 	},
 	noSuggestions: {
 		id: 'servers.grant-access-modal.target.no-suggestions',

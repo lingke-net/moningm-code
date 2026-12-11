@@ -215,7 +215,7 @@ let savedModalState: ManagedContentModalState | null = null
 function contentOwnerLink(owner: ContentOwner): NonNullable<ContentOwner['link']> {
 	if (owner.type === 'user') return `/user/${encodeURIComponent(owner.id)}`
 	return () => {
-		void openUrl(`https://modrinth.com/organization/${owner.id}`)
+		void openUrl(`https://moningm.com/organization/${owner.id}`)
 	}
 }
 

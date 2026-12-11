@@ -1,6 +1,6 @@
 <template>
 	<div>
-		<h2 class="m-0 mb-4 text-2xl font-semibold">User lookup</h2>
+		<h2 class="m-0 mb-4 text-2xl font-semibold">{{ t('user-lookup.title', '用户查询') }}</h2>
 		<form
 			v-if="isAdmin(auth.user)"
 			class="card flex flex-col gap-3"
@@ -9,7 +9,7 @@
 			<div class="flex flex-col gap-2">
 				<label for="user-email">
 					<span class="text-lg font-semibold text-contrast">
-						User email
+						{{ t('user-lookup.email-label', '用户邮箱') }}
 						<span class="text-brand-red">*</span>
 					</span>
 				</label>
@@ -18,7 +18,7 @@
 					v-model="userEmail"
 					type="email"
 					:maxlength="64"
-					placeholder="Enter user email..."
+					:placeholder="t('user-lookup.email-placeholder', '请输入用户邮箱…')"
 					:disabled="isLookingUp"
 					autocomplete="off"
 					required
@@ -33,7 +33,7 @@
 					:loading="isFetchingEmail"
 				>
 					<MailIcon aria-hidden="true" />
-					Get user account
+					{{ t('user-lookup.submit', '查询用户账号') }}
 				</Button>
 			</div>
 		</form>
@@ -41,7 +41,7 @@
 			<div class="flex flex-col gap-2">
 				<label for="discord-id">
 					<span class="text-lg font-semibold text-contrast">
-						Discord ID
+						{{ t('user-lookup.discord-label', 'Discord ID') }}
 						<span class="text-brand-red">*</span>
 					</span>
 				</label>
@@ -52,7 +52,7 @@
 					inputmode="numeric"
 					pattern="[0-9]+"
 					:maxlength="19"
-					placeholder="Enter Discord ID..."
+					:placeholder="t('user-lookup.discord-placeholder', '请输入 Discord ID…')"
 					:disabled="isLookingUp"
 					autocomplete="off"
 					required
@@ -67,7 +67,7 @@
 					:loading="isFetchingDiscord"
 				>
 					<DiscordIcon aria-hidden="true" />
-					Get user account
+					{{ t('user-lookup.submit', '查询用户账号') }}
 				</Button>
 			</div>
 		</form>
@@ -80,8 +80,11 @@ import { Button, injectNotificationManager, Input } from '@modrinth/ui'
 import { isAdmin } from '@modrinth/utils'
 import { useQuery } from '@tanstack/vue-query'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const { addNotification } = injectNotificationManager()
 const auth = await useAuth()
+const t = useAdminChinese()
 
 const userEmail = ref('')
 const discordId = ref('')
@@ -123,8 +126,8 @@ async function lookupUser(kind: 'email' | 'discord') {
 	} catch (err) {
 		console.error(err)
 		addNotification({
-			title: 'User lookup failed',
-			text: err instanceof Error ? err.message : 'User lookup failed',
+			title: t('user-lookup.error-title', '用户查询失败'),
+			text: err instanceof Error ? err.message : t('user-lookup.error', '用户查询失败。'),
 			type: 'error',
 		})
 	} finally {

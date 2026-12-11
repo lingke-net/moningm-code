@@ -108,7 +108,7 @@
     "defaultMessage": "Податок"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Відновити передплату на Modrinth Hosting"
+    "defaultMessage": "Відновити передплату на Moningm Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Застосувати збережені налаштування"
@@ -1371,7 +1371,7 @@
     "defaultMessage": "Якщо ми виявимо, що ви відправили несправжні чи змінені зображення, то ваш проєкт та обліковий запис можуть стати заблокованими."
   },
   "external-files.permissions-card.editor.proof-warning.title": {
-    "defaultMessage": "Персонал Modrinth може перевіряти відправлені докази"
+    "defaultMessage": "Персонал Moningm може перевіряти відправлені докази"
   },
   "external-files.permissions-card.editor.save": {
     "defaultMessage": "Зберегти атрибуцію"
@@ -1464,7 +1464,7 @@
     "defaultMessage": "Автоматично додано атрибуцію"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Ми вже бачили цей файл і підготували для вас атрибуцію. Якщо щось не так, зверніться до підтримки Modrinth через довідковий центр"
+    "defaultMessage": "Ми вже бачили цей файл і підготували для вас атрибуцію. Якщо щось не так, зверніться до підтримки Moningm через довідковий центр"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Ліцензія"
@@ -3519,16 +3519,16 @@
     "defaultMessage": "Зберігання файлів оновленими, попри зміни сервера"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Отримати Modrinth App"
+    "defaultMessage": "Отримати Moningm App"
   },
   "modal.open-in-app.opening-automatically": {
     "defaultMessage": "Modrinth App відкриється автоматично…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Відкриття Modrinth App"
+    "defaultMessage": "Відкриття Moningm App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Навіщо використовувати Modrinth App"
+    "defaultMessage": "Навіщо використовувати Moningm App"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Згорнути"
@@ -3738,7 +3738,7 @@
     "defaultMessage": "Користувач Modrinth."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} не зможе надсилати вам запити в друзі, запрошувати до спільних збірок чи на сервери Modrinth Hosting."
+    "defaultMessage": "{username} не зможе надсилати вам запити в друзі, запрошувати до спільних збірок чи на сервери Moningm Hosting."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Справді бажаєте заблокувати цього користувача?"
@@ -4449,7 +4449,7 @@
     "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} few {нещодавно грали} many {нещодавно грали} other {нещодавно грали}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} other {нещодавно грали}} з Modrinth за останні 2 тижні"
+    "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} other {нещодавно грали}} з Moningm за останні 2 тижні"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Цей проєкт використовує власну збірку"
@@ -4794,7 +4794,7 @@
     "defaultMessage": "Ваш проєкт має кілька середовищ"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Нещодавно ми оновили систему середовищ у Modrinth і вам тепер доступні нові налаштування. Переконайтесь, що вибрано правильні налаштування й натисніть «Підтвердити» коли закінчите!"
+    "defaultMessage": "Нещодавно ми оновили систему середовищ у Moningm і вам тепер доступні нові налаштування. Переконайтесь, що вибрано правильні налаштування й натисніть «Підтвердити» коли закінчите!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Перегляньте налаштування нижче"
@@ -5169,13 +5169,13 @@
     "defaultMessage": "Завантажувач"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "Ми не можемо гарантувати, що весь вміст на Modrinth позначено належним чином."
+    "defaultMessage": "Ми не можемо гарантувати, що весь вміст на Moningm позначено належним чином."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Інформація щодо наявности спалахів світла встановлюється самими авторами. Ці проєкти не проходили жодних перевірок безпеки."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "Використання будь-якого вмісту з Modrinth здійснюється на ваш власний ризик. Бережіть себе! 💚"
+    "defaultMessage": "Використання будь-якого вмісту з Moningm здійснюється на ваш власний ризик. Бережіть себе! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Більше не показувати"
@@ -5211,7 +5211,7 @@
     "defaultMessage": "Це видалить спільний примірник та його запрошення. Гравці більше не отримуватимуть оновлення спільного вмісту. Ваш сервер і його вміст залишаться доступними."
   },
   "server.settings.sharing.unpublish-description": {
-    "defaultMessage": "Видалить спільний примірник цього сервера з Modrinth та припинить відправляти оновлення гравцям. Ваш сервер та його вміст не будуть змінені."
+    "defaultMessage": "Видалить спільний примірник цього сервера з Moningm та припинить відправляти оновлення гравцям. Ваш сервер та його вміст не будуть змінені."
   },
   "servers.access-page.activity-log-filter.action-group.backups": {
     "defaultMessage": "Резервні копії"
@@ -6426,7 +6426,7 @@
     "defaultMessage": "Новий сервер"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із Modrinth App."
+    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із Moningm App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Виберіть свої улюблені моди, а ми подбаємо про решту."
@@ -6435,7 +6435,7 @@
     "defaultMessage": "Установлення в одне натискання"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Запросіть друзів пограти на вашому сервері в один клац з Modrinth App."
+    "defaultMessage": "Запросіть друзів пограти на вашому сервері в один клац з Moningm App."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Грайте з друзями"
@@ -6573,7 +6573,7 @@
     "defaultMessage": "Деталі помилки:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "Якщо ви недавно придбали сервер Modrinth Hosting, то він у черзі та з’явиться тут, щойно буде готовий. <warning>Не намагайтеся придбати новий сервер.</warning>"
+    "defaultMessage": "Якщо ви недавно придбали сервер Moningm Hosting, то він у черзі та з’явиться тут, щойно буде готовий. <warning>Не намагайтеся придбати новий сервер.</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "Якщо вам потрібна персональна підтримка щодо стану вашого сервера, зверніться до підтримки Modrinth."
@@ -6624,7 +6624,7 @@
     "defaultMessage": "Перезавантажити"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Під час поновлення передплати на сервер Modrinth сталася помилка."
+    "defaultMessage": "Під час поновлення передплати на сервер Moningm сталася помилка."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Помилка поновлення передплати"
@@ -6801,7 +6801,7 @@
     "defaultMessage": "Скопіювати адресу сервера"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Найпростіше грати з Modrinth App, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
+    "defaultMessage": "Найпростіше грати з Moningm App, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Запросити гравців"
@@ -6810,7 +6810,7 @@
     "defaultMessage": "Запустити сервер"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Грати через Modrinth App"
+    "defaultMessage": "Грати через Moningm App"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Установіть обовʼязковий уміст через бажаний запускач та додайте адресу сервера в грі, щоб приєднатися."
@@ -6930,7 +6930,7 @@
     "defaultMessage": "Запуск сервера призведе до того, що його зміни опублікуються. Гравцям доведеться оновити свій примірник наступного разу, коли вони гратимуть."
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Ваша покупка Modrinth Hosting була успішно завершена."
+    "defaultMessage": "Ваша покупка Moningm Hosting була успішно завершена."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Успішна покупка"
@@ -7032,7 +7032,7 @@
     "defaultMessage": "Де б ви хотіли розмістити свій сервер?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Регіону немає в списку? <link>Повідомте нам, де ви ще хотіли б побачити Modrinth Hosting!</link>"
+    "defaultMessage": "Регіону немає в списку? <link>Повідомте нам, де ви ще хотіли б побачити Moningm Hosting!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "Сингапур"
@@ -7218,7 +7218,7 @@
     "defaultMessage": "Налаштування сервера"
   },
   "servers.setup.onboarding.step.choose.description": {
-    "defaultMessage": "Виберіть свою улюблену збірку із Modrinth або виберіть завантажувач і додайте потрібні моди."
+    "defaultMessage": "Виберіть свою улюблену збірку із Moningm або виберіть завантажувач і додайте потрібні моди."
   },
   "servers.setup.onboarding.step.choose.title": {
     "defaultMessage": "Виберіть в що грати"
@@ -7230,7 +7230,7 @@
     "defaultMessage": "Налаштуйте свій світ"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "Запросіть друзів на свій сервер за допомогою посилання, щоб вони могли легко приєднатися через Modrinth App."
+    "defaultMessage": "Запросіть друзів на свій сервер за допомогою посилання, щоб вони могли легко приєднатися через Moningm App."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "Запросіть своїх друзів"
@@ -7242,7 +7242,7 @@
     "defaultMessage": "Ваш сервер готовий. Ось що вам потрібно зробити, щоб почати грати!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Ласкаво просимо до Modrinth Hosting"
+    "defaultMessage": "Ласкаво просимо до Moningm Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Ви відправляєте надто багато запитів. Спробуйте пізніше."
@@ -7284,7 +7284,7 @@
     "defaultMessage": "Призупинити відео"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в Modrinth App, ми створимо для них примірник, який керується вашим сервером."
+    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в Moningm App, ми створимо для них примірник, який керується вашим сервером."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Продовжити"
@@ -7419,7 +7419,7 @@
     "defaultMessage": "Темна"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Оберіть бажану колірну тему для Modrinth App."
+    "defaultMessage": "Оберіть бажану колірну тему для Moningm App."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Світла"
@@ -7464,7 +7464,7 @@
     "defaultMessage": "Результати пошуку"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Близько {percentage}% Modrinth App доступно цією мовою."
+    "defaultMessage": "Близько {percentage}% Moningm App доступно цією мовою."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "Підтримується на {percentage}%"
@@ -7566,7 +7566,7 @@
     "defaultMessage": "Надсилати вам запити в друзі"
   },
   "settings.social.blocked-users.restriction.hosting": {
-    "defaultMessage": "Запрошувати вас керувати сервером Modrinth Hosting"
+    "defaultMessage": "Запрошувати вас керувати сервером Moningm Hosting"
   },
   "settings.social.blocked-users.restriction.shared-instances": {
     "defaultMessage": "Запрошувати вас до спільних примірників"
@@ -7596,7 +7596,7 @@
     "defaultMessage": "Запити в друзі"
   },
   "settings.social.hosting-access.description": {
-    "defaultMessage": "Укажіть, хто може надсилати вам запрошення до керування сервером у Modrinth Hosting."
+    "defaultMessage": "Укажіть, хто може надсилати вам запрошення до керування сервером у Moningm Hosting."
   },
   "settings.social.hosting-access.title": {
     "defaultMessage": "Запрошення до керування серверами"
@@ -7629,7 +7629,7 @@
     "defaultMessage": "Запрошення до примірників"
   },
   "settings.social.sign-in-required.description": {
-    "defaultMessage": "З обліковим записом Modrinth ви можете налаштувати, хто може взаємодіяти з вами, або керувати заблокованими користувачами"
+    "defaultMessage": "З обліковим записом Moningm ви можете налаштувати, хто може взаємодіяти з вами, або керувати заблокованими користувачами"
   },
   "settings.social.sign-in-required.title": {
     "defaultMessage": "Потрібен обліковий запис Modrinth"
@@ -8496,58 +8496,58 @@
     "defaultMessage": "{download_sum} завантажень"
   },
   "user.profile.badge.early-datapack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати пакети даних на Modrinth перед їхнім запуском у січні 2023."
+    "defaultMessage": "Цей користувач допомагав нам тестувати пакети даних на Moningm перед їхнім запуском у січні 2023."
   },
   "user.profile.badge.early-datapack-adopter.name": {
     "defaultMessage": "Ранній тестувальник пакетів даних"
   },
   "user.profile.badge.early-modpack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати збірки на Modrinth перед їхнім запуском у травні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати збірки на Moningm перед їхнім запуском у травні 2022."
   },
   "user.profile.badge.early-modpack-adopter.name": {
     "defaultMessage": "Ранній тестувальник збірок"
   },
   "user.profile.badge.early-plugin-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати плагіни на Modrinth перед їхнім запуском у серпні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати плагіни на Moningm перед їхнім запуском у серпні 2022."
   },
   "user.profile.badge.early-plugin-adopter.name": {
     "defaultMessage": "Ранній тестувальник плагінів"
   },
   "user.profile.badge.early-resourcepack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати пакети ресурсів на Modrinth перед їхнім запуском у серпні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати пакети ресурсів на Moningm перед їхнім запуском у серпні 2022."
   },
   "user.profile.badge.early-resourcepack-adopter.name": {
     "defaultMessage": "Ранній тестувальник пакетів ресурсів"
   },
   "user.profile.badge.early-server-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати сервери на Modrinth перед їхнім запуском у березні 2026."
+    "defaultMessage": "Цей користувач допомагав нам тестувати сервери на Moningm перед їхнім запуском у березні 2026."
   },
   "user.profile.badge.early-server-adopter.name": {
     "defaultMessage": "Ранній тестувальник серверів"
   },
   "user.profile.badge.early-shader-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати шейдери на Modrinth перед їхнім запуском у січні 2023."
+    "defaultMessage": "Цей користувач допомагав нам тестувати шейдери на Moningm перед їхнім запуском у січні 2023."
   },
   "user.profile.badge.early-shader-adopter.name": {
     "defaultMessage": "Ранній тестувальник шейдерів"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "Цей користувач брав участь у закритому альфа-тестуванні Modrinth Hosting перед запуском бета-тестування в листопаді 2024."
+    "defaultMessage": "Цей користувач брав участь у закритому альфа-тестуванні Moningm Hosting перед запуском бета-тестування в листопаді 2024."
   },
   "user.profile.badge.hosting-alpha.name": {
-    "defaultMessage": "Альфа-тестувальник Modrinth Hosting"
+    "defaultMessage": "Альфа-тестувальник Moningm Hosting"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Цей користувач працює на Modrinth як модератор умісту."
+    "defaultMessage": "Цей користувач працює на Moningm як модератор умісту."
   },
   "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Модератори вмісту на Modrinth розглядають проєкти, опрацьовують скарги та допомагають тримати Modrinth у безпеці."
+    "defaultMessage": "Модератори вмісту на Moningm розглядають проєкти, опрацьовують скарги та допомагають тримати Moningm у безпеці."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Упорядник умісту"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "Цей користувач активно підтримує Modrinth і творців на платформі."
+    "defaultMessage": "Цей користувач активно підтримує Moningm і творців на платформі."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Натисніть, щоб дізнатися, як стати нашим учасником."

@@ -11,7 +11,7 @@ Every public-facing aspect of Modrinth, including everything from our [API/backe
 
 ## Development
 
-If you wish to contribute code to a specific project, here's the place to start. Most of Modrinth is written in the [Rust language](https://www.rust-lang.org), but some things are written in other languages/frameworks like [Nuxt.js](https://nuxtjs.org) or Java.
+If you wish to contribute code to a specific project, here's the place to start. Most of Moningm is written in the [Rust language](https://www.rust-lang.org), but some things are written in other languages/frameworks like [Nuxt.js](https://nuxtjs.org) or Java.
 
 Most of Modrinth's code is in our monorepo, which you can find [here](https://github.com/modrinth/code). Our monorepo is powered by [Turborepo](https://turborepo.org).
 
@@ -36,7 +36,7 @@ Follow the project-specific instructions below to get started:
 
 ## Contribution guidelines
 
-These guidelines apply to all Modrinth projects. Following them will help your contributions get reviewed and merged smoothly.
+These guidelines apply to all Moningm projects. Following them will help your contributions get reviewed and merged smoothly.
 
 ### Keep pull requests small and focused
 
@@ -75,7 +75,7 @@ If you intend to work on new features, to make significant codebase changes, or 
 
 ### Don't get discouraged
 
-At times, pull requests may be rejected or left unmerged for a variation of reasons. Don't take it personally, and don't get discouraged! Sometimes a contribution just isn't the right fit for the time, or it might have just been lost in the mess of other things to do. Remember, the core Modrinth team are often busy, whether it be on a specific project/task or on external factors such as offline responsibilities. It all falls back to the same thing: don't get discouraged!
+At times, pull requests may be rejected or left unmerged for a variation of reasons. Don't take it personally, and don't get discouraged! Sometimes a contribution just isn't the right fit for the time, or it might have just been lost in the mess of other things to do. Remember, the core Moningm team are often busy, whether it be on a specific project/task or on external factors such as offline responsibilities. It all falls back to the same thing: don't get discouraged!
 
 ### Code isn't the only way to contribute
 

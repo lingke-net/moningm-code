@@ -135,7 +135,7 @@
     "message": "全部接受"
   },
   "app.ads-consent.body": {
-    "message": "​广告维持着 Modrinth 的持续运营，并为创作者收益提供资金支持。我们的合作伙伴可能会在应用中存储或读取 Cookie，以提供个性化广告并评估广告效果。"
+    "message": "​广告维持着 Moningm 的持续运营，并为创作者收益提供资金支持。我们的合作伙伴可能会在应用中存储或读取 Cookie，以提供个性化广告并评估广告效果。"
   },
   "app.ads-consent.manage": {
     "message": "管理偏好设置"
@@ -165,7 +165,7 @@
     "message": "隐藏名牌"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "当 Minecraft 进程启动时，将 Modrinth App 最小化。"
+    "message": "当 Minecraft 进程启动时，将 Moningm App 最小化。"
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "最小化 App"
@@ -189,7 +189,7 @@
     "message": "隐藏右侧边栏"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "在安装非 Modrinth 托管的 Modrinth 整合包文件（.mrpack）前显示安全警告。"
+    "message": "在安装非 Moningm 托管的 Moningm 整合包文件（.mrpack）前显示安全警告。"
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "安装未知整合包前提醒我"
@@ -207,7 +207,7 @@
     "message": "主页与内容"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "在此设备上隐藏的实例。实例隐藏与否并不会同步到你的 Modrinth 账号。"
+    "message": "在此设备上隐藏的实例。实例隐藏与否并不会同步到你的 Moningm 账号。"
   },
   "app.behavior-settings.hidden-instances.empty": {
     "message": "你尚未隐藏任何实例。"
@@ -225,7 +225,7 @@
     "message": "当 Minecraft 退出时，将Modrinth App调至前台。"
   },
   "app.behavior-settings.refocus-on-game-close.title": {
-    "message": "当关闭 Minecraft 时，聚焦于 Modrinth App"
+    "message": "当关闭 Minecraft 时，聚焦于 Moningm App"
   },
   "app.behavior-settings.startup-and-navigation.title": {
     "message": "启动与导航"
@@ -234,7 +234,7 @@
     "message": "在你登录的所有设备上使用这些行为设置。关闭它后可以在设备上单独设置。"
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "登录 Modrinth 账户以同步设置。"
+    "message": "登录 Moningm 账户以同步设置。"
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "跨设备同步行为"
@@ -537,16 +537,16 @@
     "message": "查看实例"
   },
   "app.hosting.update-required.description": {
-    "message": "你需要更新才能通过 Modrinth App 使用 Modrinth Hosting"
+    "message": "你需要更新才能通过 Moningm App 使用 Moningm Hosting"
   },
   "app.hosting.update-required.download": {
     "message": "更新升级"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "兴奋的 Modrinth Bot"
+    "message": "兴奋的 Moningm Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "需要更新 Modrinth App"
+    "message": "需要更新 Moningm App"
   },
   "app.install.phase.downloading_content": {
     "message": "正在下载内容"
@@ -654,7 +654,7 @@
     "message": "本地更改尚未发布分享"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "您从其它的 Modrinth 应用程序安装向这个共享实例推送了一个更新。下载最新的更改以便从这里管理它。"
+    "message": "您从其它的 Moningm 应用程序安装向这个共享实例推送了一个更新。下载最新的更改以便从这里管理它。"
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "下载更新"
@@ -912,7 +912,7 @@
     "message": "才能接收此共享实例的更新。"
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "你当前使用的 Modrinth 账户不正确"
+    "message": "你当前使用的 Moningm 账户不正确"
   },
   "app.instance.shortcut.created": {
     "message": "已创建快捷方式"
@@ -1452,7 +1452,7 @@
     "message": "安装"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "这个邀请是由另一位 Modrinth 用户创建的，而不是 Modrinth 官方。只接受你信任的人的邀请。"
+    "message": "这个邀请是由另一位 Moningm 用户创建的，而不是 Moningm 官方。只接受你信任的人的邀请。"
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "此邀请由 <creator>{username}</creator> 创建，而非 Modrinth。只接受您信任的人发出的邀请。"
@@ -1491,7 +1491,7 @@
     "message": "为了寻求支持，请咨询我们的<support-link>支持团队</support-link>为了发漏洞请进开启我们的一个<github-link>github-漏洞报告</github-link>。"
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "未发布到 Modrinth 的文件未经过审核。"
+    "message": "未发布到 Moningm 的文件未经过审核。"
   },
   "app.modal.install-to-play.sandbox-and-install": {
     "message": "在沙盒中安装"
@@ -1512,7 +1512,7 @@
     "message": "服务器整合包不可用"
   },
   "app.modal.install-to-play.unknown-files-description": {
-    "message": "这个整合包包含一些未在 Modrinth 发布的文件。我们强烈建议只从你信任的来源安装文件。"
+    "message": "这个整合包包含一些未在 Moningm 发布的文件。我们强烈建议只从你信任的来源安装文件。"
   },
   "app.modal.install-to-play.unknown-files-warning": {
     "message": "未知文件警告"
@@ -2118,7 +2118,7 @@
     "message": "您的一些实例无法使用此设置"
   },
   "app.settings.game-options.compatibility.reason.launcher-controlled": {
-    "message": "此设置由 Modrinth 的启动设置管理。"
+    "message": "此设置由 Moningm 的启动设置管理。"
   },
   "app.settings.game-options.custom-value.placeholder": {
     "message": "输入一个值"
@@ -2961,16 +2961,16 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "广告使 Modrinth 得以运营，并为创作者报酬提供资金支持。我们的合作伙伴可能会在应用中存储或访问 Cookie，以便实现广告个性化和效果衡量。您可以在下方选择退出或管理您的偏好设置。"
+    "message": "广告使 Moningm 得以运营，并为创作者报酬提供资金支持。我们的合作伙伴可能会在应用中存储或访问 Cookie，以便实现广告个性化和效果衡量。您可以在下方选择退出或管理您的偏好设置。"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "在 Discord 上将 Modrinth App 显示为您当前的活动。这不会影响模组为游戏实例添加的 Rich Presence。需要重启应用生效。"
+    "message": "在 Discord 上将 Moningm App 显示为您当前的活动。这不会影响模组为游戏实例添加的 Rich Presence。需要重启应用生效。"
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth 会收集分析和使用数据，例如哪些功能被使用，以帮助我们改进应用。这些数据不会与你的姓名、邮箱或 Modrinth 账号关联。禁用此选项即表示你选择退出，你的数据将不再被收集。"
+    "message": "Modrinth 会收集分析和使用数据，例如哪些功能被使用，以帮助我们改进应用。这些数据不会与你的姓名、邮箱或 Moningm 账号关联。禁用此选项即表示你选择退出，你的数据将不再被收集。"
   },
   "app.settings.privacy.telemetry.enable.title": {
     "message": "启用遥测"
@@ -3090,13 +3090,13 @@
     "message": "路径复制失败"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "下次打开 Modrinth 应用时，您的应用目录将移动至 {path}。"
+    "message": "下次打开 Moningm 应用时，您的应用目录将移动至 {path}。"
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "应用目录"
   },
   "app.settings.resource-management.debug-info.description": {
-    "message": "导出应用日志和诊断数据到 ZIP 文件用于与 Modrinth 支持共享。"
+    "message": "导出应用日志和诊断数据到 ZIP 文件用于与 Moningm 支持共享。"
   },
   "app.settings.resource-management.debug-info.export": {
     "message": "导出调试信息"
@@ -3345,7 +3345,7 @@
     "message": "这些设置已在别处修改"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "当 Modrinth 在你的某个实例中找到模组添加的设置后，它们就会显示在这里。"
+    "message": "当 Moningm 在你的某个实例中找到模组添加的设置后，它们就会显示在这里。"
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "在不同的实例之间同步游戏设置。"
@@ -3693,7 +3693,7 @@
     "message": "Modrinth 精选"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "你在骄傲月期间为 Modrinth 的骄傲月筹款活动捐款，因此获得了这些皮肤。"
+    "message": "你在骄傲月期间为 Moningm 的骄傲月筹款活动捐款，因此获得了这些皮肤。"
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "群骑纷争"
@@ -3732,7 +3732,7 @@
     "message": "正在移动您的程序目录……"
   },
   "app.survey.body": {
-    "message": "您是否介意回答一些关于使用 Modrinth App 的问题？"
+    "message": "您是否介意回答一些关于使用 Moningm App 的问题？"
   },
   "app.survey.footer": {
     "message": "此反馈将直接发送给Modrinth团队，为今后的更新提供指导！"
@@ -3957,10 +3957,10 @@
     "message": "这可能与对方的 Minecraft 用户名不同！"
   },
   "friends.add-friend.username.placeholder": {
-    "message": "输入 Modrinth 用户名……"
+    "message": "输入 Moningm 用户名……"
   },
   "friends.add-friend.username.title": {
-    "message": "你好友的 Modrinth 用户名是什么？"
+    "message": "你好友的 Moningm 用户名是什么？"
   },
   "friends.add-friends-to-share": {
     "message": "<link>添加好友</link> 来看看他们都在玩什么！"
@@ -4104,7 +4104,7 @@
     "message": "解除共享实例关联"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "这将从 Modrinth 服务器上删除该共享实例。在 Modrinth App 中使用它的用户将停止接收更新，但你的本地实例及其内容仍会保留在此设备上。"
+    "message": "这将从 Moningm 服务器上删除该共享实例。在 Moningm App 中使用它的用户将停止接收更新，但你的本地实例及其内容仍会保留在此设备上。"
   },
   "instance.action.create-shortcut": {
     "message": "创建快捷方式"
@@ -4560,7 +4560,7 @@
     "message": "网络错误"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "一个新的版本被另一个的 Modrinth App 推送了。请下载后重试。"
+    "message": "一个新的版本被另一个的 Moningm App 推送了。请下载后重试。"
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "无法推送更新"
@@ -4743,7 +4743,7 @@
     "message": "登录 Modrinth"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "登录 Modrinth 账号"
+    "message": "登录 Moningm 账号"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "正在登录"
@@ -4761,7 +4761,7 @@
     "message": "登录 Minecraft 账号"
   },
   "onboarding-checklist.login-modrinth": {
-    "message": "登录 Modrinth 账号"
+    "message": "登录 Moningm 账号"
   },
   "onboarding-checklist.title": {
     "message": "新手引导"

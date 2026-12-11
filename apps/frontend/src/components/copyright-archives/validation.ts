@@ -5,16 +5,16 @@ function isObject(value: unknown): value is Record<string, unknown> {
 }
 
 export function validateArchive(value: unknown): string[] {
-	if (!isObject(value)) return ['Expected an archive object.']
+	if (!isObject(value)) return ['归档数据必须是一个对象。']
 	const errors: string[] = []
 	function requiredString(object: Record<string, unknown>, key: string, prefix = '') {
 		if (typeof object[key] !== 'string' || !object[key].trim()) {
-			errors.push(`${prefix}${key}: enter a non-empty string.`)
+			errors.push(`${prefix}${key}：请填写非空字符串。`)
 		}
 	}
 	function allowedFields(object: Record<string, unknown>, fields: string[], prefix = '') {
 		for (const key of Object.keys(object)) {
-			if (!fields.includes(key)) errors.push(`${prefix}${key}: unknown field.`)
+			if (!fields.includes(key)) errors.push(`${prefix}${key}：未知字段。`)
 		}
 	}
 	allowedFields(value, [
@@ -30,7 +30,7 @@ export function validateArchive(value: unknown): string[] {
 	requiredString(value, 'name')
 	requiredString(value, 'license')
 	if (value.modrinth_metadata != null) {
-		if (!isObject(value.modrinth_metadata)) errors.push('modrinth_metadata: expected an object.')
+		if (!isObject(value.modrinth_metadata)) errors.push('modrinth_metadata：必须是一个对象。')
 		else {
 			allowedFields(
 				value.modrinth_metadata,
@@ -43,14 +43,14 @@ export function validateArchive(value: unknown): string[] {
 		}
 	}
 	if (value.minecraft_metadata != null) {
-		if (!isObject(value.minecraft_metadata)) errors.push('minecraft_metadata: expected an object.')
+		if (!isObject(value.minecraft_metadata)) errors.push('minecraft_metadata：必须是一个对象。')
 		else {
 			allowedFields(value.minecraft_metadata, ['version'], 'minecraft_metadata.')
 			requiredString(value.minecraft_metadata, 'version', 'minecraft_metadata.')
 		}
 	}
 	if (value.license_terms != null) {
-		if (!isObject(value.license_terms)) errors.push('license_terms: expected an object.')
+		if (!isObject(value.license_terms)) errors.push('license_terms：必须是一个对象。')
 		else {
 			const terms = value.license_terms
 			allowedFields(
@@ -65,7 +65,7 @@ export function validateArchive(value: unknown): string[] {
 				'license_terms.',
 			)
 			if (terms.requires_source != null && typeof terms.requires_source !== 'string') {
-				errors.push('license_terms.requires_source: expected a string.')
+				errors.push('license_terms.requires_source：必须是字符串。')
 			}
 			for (const key of [
 				'redistribution_allowed',
@@ -73,7 +73,7 @@ export function validateArchive(value: unknown): string[] {
 				'attribution_required',
 			]) {
 				if (terms[key] != null && typeof terms[key] !== 'boolean') {
-					errors.push(`license_terms.${key}: expected true or false.`)
+					errors.push(`license_terms.${key}：必须为 true 或 false。`)
 				}
 			}
 			if (
@@ -84,44 +84,44 @@ export function validateArchive(value: unknown): string[] {
 					))
 			)
 				errors.push(
-					'license_terms.required_redistribution_license: expected an array of license strings.',
+					'license_terms.required_redistribution_license：必须是仅包含许可协议名称的数组。',
 				)
 		}
 	}
 	if (!Array.isArray(value.files))
-		errors.push(
-			'files: provide the complete file list to replace an archive; the API does not return it.',
-		)
+		errors.push('files：请提供完整文件列表以替换归档；API 不会返回此列表。')
 	else
 		value.files.forEach((file: unknown, index: number) => {
 			const prefix = `files[${index}].`
 			if (!isObject(file)) {
-				errors.push(`files[${index}]: expected an object.`)
+				errors.push(`files[${index}]：必须是一个对象。`)
 				return
 			}
 			allowedFields(file, ['path', 'sha512'], prefix)
-			if (typeof file.path !== 'string') errors.push(`${prefix}path: expected a string.`)
+			if (typeof file.path !== 'string') errors.push(`${prefix}path：必须是字符串。`)
 			if (typeof file.sha512 !== 'string' || !/^[a-f\d]{128}$/i.test(file.sha512)) {
-				errors.push(`${prefix}sha512: expected 128 hexadecimal characters.`)
+				errors.push(`${prefix}sha512：必须是 128 位十六进制字符串。`)
 			}
 		})
 	return errors
 }
 
 export function parseImport(json: string, existingIds: Set<string>): ArchiveInput[] {
-	const value: unknown = JSON.parse(json)
-	if (!Array.isArray(value) || !value.length)
-		throw new Error('Enter a non-empty JSON array of archives.')
+	let value: unknown
+	try {
+		value = JSON.parse(json)
+	} catch {
+		throw new Error('JSON 格式无效。')
+	}
+	if (!Array.isArray(value) || !value.length) throw new Error('请输入非空的归档 JSON 数组。')
 	const errors: string[] = []
 	const ids = new Set<string>()
 	value.forEach((entry: unknown, index: number) => {
-		for (const error of validateArchive(entry)) errors.push(`Archive ${index + 1}: ${error}`)
+		for (const error of validateArchive(entry)) errors.push(`第 ${index + 1} 条归档：${error}`)
 		if (isObject(entry) && typeof entry.id === 'string') {
-			if (ids.has(entry.id)) errors.push(`Archive ${index + 1}: duplicate ID "${entry.id}".`)
+			if (ids.has(entry.id)) errors.push(`第 ${index + 1} 条归档：ID“${entry.id}”重复。`)
 			if (!existingIds.has(entry.id))
-				errors.push(
-					`Archive ${index + 1}: unknown ID "${entry.id}". Omit the ID to create an archive.`,
-				)
+				errors.push(`第 ${index + 1} 条归档：ID“${entry.id}”不存在。新建归档时请省略 ID。`)
 			ids.add(entry.id)
 		}
 	})

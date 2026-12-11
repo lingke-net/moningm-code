@@ -132,7 +132,7 @@ const {
 } = defineProps<Props>()
 
 const SOURCE_CODE_URL =
-	'https://github.com/modrinth/code/blob/main/apps/frontend/src/components/ui/auth/CreateAccount.vue'
+	'https://github.com/lingke-net/moningm-code/blob/main/apps/frontend/src/components/ui/auth/CreateAccount.vue'
 
 const dateOfBirthModel = defineModel<string | null>('dateOfBirth', { default: '' })
 const usernameModel = defineModel<string>('username', { default: '' })
@@ -273,7 +273,7 @@ const messages = defineMessages({
 	},
 	subscribeLabel: {
 		id: 'auth.create-account.subscribe.label',
-		defaultMessage: 'Keep me updated on the cool things Modrinth is working on via email',
+		defaultMessage: 'Keep me updated on the cool things Moningm is working on via email',
 	},
 	completeSignUpButton: {
 		id: 'auth.create-account.complete-sign-up',

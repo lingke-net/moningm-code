@@ -76,7 +76,7 @@ pub(super) fn prepare_session(
 /// Whether a launch should run in the sandbox under `settings`.
 ///
 /// In [`SandboxMode::Unrecognized`], an instance is sandboxed when any
-/// enabled content entry isn't resolved to a Modrinth project version.
+/// enabled content entry isn't resolved to a Moningm project version.
 pub(super) async fn should_sandbox(
     settings: &SandboxSettings,
     content_set_id: &str,

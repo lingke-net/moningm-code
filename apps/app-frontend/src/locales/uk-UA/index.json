@@ -135,7 +135,7 @@
     "message": "Прийняти всі"
   },
   "app.ads-consent.body": {
-    "message": "Реклама підтримує існування Modrinth і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики."
+    "message": "Реклама підтримує існування Moningm і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики."
   },
   "app.ads-consent.manage": {
     "message": "Налаштувати"
@@ -165,7 +165,7 @@
     "message": "Приховати імʼя над скіном"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Згортати Modrinth App, коли запуститься Minecraft."
+    "message": "Згортати Moningm App, коли запуститься Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Згортати застосунок"
@@ -189,7 +189,7 @@
     "message": "Приховати праву бічну панель"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Показувати попередження про небезпеку встановлення Modrinth Pack (.mrpack), який не розміщено на Modrinth."
+    "message": "Показувати попередження про небезпеку встановлення Moningm Pack (.mrpack), який не розміщено на Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Попереджати перед установленням невідомих збірок"
@@ -222,7 +222,7 @@
     "message": "Приховані примірники"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Виводити Modrinth App на передній план, коли Minecraft закривається."
+    "message": "Виводити Moningm App на передній план, коли Minecraft закривається."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Повернути фокус при закритті Minecraft"
@@ -537,7 +537,7 @@
     "message": "Переглянути примірник"
   },
   "app.hosting.update-required.description": {
-    "message": "Вам потрібно оновитися, щоб використовувати Modrinth Hosting через застосунок Modrinth"
+    "message": "Вам потрібно оновитися, щоб використовувати Moningm Hosting через застосунок Modrinth"
   },
   "app.hosting.update-required.download": {
     "message": "Завантажити для оновлення"
@@ -546,7 +546,7 @@
     "message": "Схвильований бот Modrinth"
   },
   "app.hosting.update-required.title": {
-    "message": "Потрібне оновлення Modrinth App"
+    "message": "Потрібне оновлення Moningm App"
   },
   "app.install.phase.downloading_content": {
     "message": "Завантаження вмісту"
@@ -654,7 +654,7 @@
     "message": "Ви ще не поділилися своїми змінами"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "Ви опублікували оновлення для цього спільного примірника з іншої інсталяції Modrinth App. Завантажте останні оновлення, щоб мати змогу керувати ним."
+    "message": "Ви опублікували оновлення для цього спільного примірника з іншої інсталяції Moningm App. Завантажте останні оновлення, щоб мати змогу керувати ним."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Завантажити оновлення"
@@ -1524,7 +1524,7 @@
     "message": "Опубліковано з іншої інсталяції"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Ці зміни були опубліковані з іншої інсталяції Modrinth App. Неопубліковані зміни на цій інсталяції будуть перезаписані."
+    "message": "Ці зміни були опубліковані з іншої інсталяції Moningm App. Неопубліковані зміни на цій інсталяції будуть перезаписані."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Доступне оновлення"
@@ -2952,10 +2952,10 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "Реклама підтримує існування Modrinth і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики. Ви можете відмовитися від них або керувати налаштуваннями нижче."
+    "message": "Реклама підтримує існування Moningm і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики. Ви можете відмовитися від них або керувати налаштуваннями нижче."
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Показувати Modrinth App як вашу поточну активність у Discord. Це не впливає на активність, додану модами. Потребує перезапуску застосунку."
+    "message": "Показувати Moningm App як вашу поточну активність у Discord. Це не впливає на активність, додану модами. Потребує перезапуску застосунку."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
@@ -2967,7 +2967,7 @@
     "message": "Увімкнути телеметрію"
   },
   "app.settings.privacy.telemetry.installation-id.description": {
-    "message": "Ідентифікатор інсталяції генерується випадковим чином для цієї копії Modrinth App. Він не привʼязується до електронної пошти, імені чи облікового запису."
+    "message": "Ідентифікатор інсталяції генерується випадковим чином для цієї копії Moningm App. Він не привʼязується до електронної пошти, імені чи облікового запису."
   },
   "app.settings.privacy.telemetry.installation-id.title": {
     "message": "Ідентифікатор інсталяції"
@@ -3015,10 +3015,10 @@
     "message": "Змінити на усталену"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Де Modrinth App зберігає примірники та інші файли."
+    "message": "Де Moningm App зберігає примірники та інші файли."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "Ви не зможете користуватися Modrinth App, поки ми переносимо ваші дані. Це може зайняти багато часу."
+    "message": "Ви не зможете користуватися Moningm App, поки ми переносимо ваші дані. Це може зайняти багато часу."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "Усі ваші файли буде перенесено"
@@ -3081,7 +3081,7 @@
     "message": "Не вдалося скопіювати шлях"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Вашу директорію застосунку буде перенесено до {path}, коли Modrinth App запуститься."
+    "message": "Вашу директорію застосунку буде перенесено до {path}, коли Moningm App запуститься."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "Каталог застосунку"
@@ -3336,7 +3336,7 @@
     "message": "Ці налаштування змінилися десь ще"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "Додані модами налаштування будуть тут, коли Modrinth знайде їх в одному з ваших примірників."
+    "message": "Додані модами налаштування будуть тут, коли Moningm знайде їх в одному з ваших примірників."
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "Використовувати однакові налаштування гри у всіх примірниках."
@@ -3684,7 +3684,7 @@
     "message": "Modrinth Pride"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "Ви отримали ці скіни за участь у благодійній акції Modrinth Pride під час місяця прайду."
+    "message": "Ви отримали ці скіни за участь у благодійній акції Moningm Pride під час місяця прайду."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -3723,10 +3723,10 @@
     "message": "Переносимо директорію застосунку…"
   },
   "app.survey.body": {
-    "message": "Не бажаєте відповісти на кілька запитань про ваш досвід користування Modrinth App?"
+    "message": "Не бажаєте відповісти на кілька запитань про ваш досвід користування Moningm App?"
   },
   "app.survey.footer": {
-    "message": "Цей відгук надійде безпосередньо команді Modrinth і допоможе у створенні майбутніх оновлень!"
+    "message": "Цей відгук надійде безпосередньо команді Moningm і допоможе у створенні майбутніх оновлень!"
   },
   "app.survey.no-thanks": {
     "message": "Ні, дякую"
@@ -3822,7 +3822,7 @@
     "message": "Синхронізовані пакети ресурсів"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Завантажено Modrinth App версії {version}. Перезапустіть, щоб оновити, або ж застосунок зробить це самостійно, щойно ви його згорнете."
+    "message": "Завантажено Moningm App версії {version}. Перезапустіть, щоб оновити, або ж застосунок зробить це самостійно, щойно ви його згорнете."
   },
   "app.update-popup.body.linux": {
     "message": "Modrinth App v{version} вже доступно. Скористайтеся менеджером пакетів, щоб отримати найновіші функції та виправлення!"
@@ -3951,7 +3951,7 @@
     "message": "Уведіть ім’я користувача…"
   },
   "friends.add-friend.username.title": {
-    "message": "Яке ім’я користувача Modrinth у вашого друга?"
+    "message": "Яке ім’я користувача Moningm у вашого друга?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Додайте друзів</link>, щоб бачити, у що вони грають!"
@@ -3999,7 +3999,7 @@
     "message": "<link>Увійдіть в обліковий запис Modrinth</link>, щоб додати друзів і бачити, у що вони грають!"
   },
   "hosting.play.account-changed": {
-    "message": "Ваш обліковий запис Modrinth змінився. Натисніть «Грати на сервері» знову, щоб продовжити."
+    "message": "Ваш обліковий запис Moningm змінився. Натисніть «Грати на сервері» знову, щоб продовжити."
   },
   "hosting.play.no-address": {
     "message": "Сервер ще не має адреси підʼєднання."
@@ -4083,7 +4083,7 @@
     "message": "Відвʼязування..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "Видалити цей спільний примірник із Modrinth і припинити надсилати оновлення всім, хто ним користується. Це не вплине на ваш локальний примірник."
+    "message": "Видалити цей спільний примірник із Moningm і припинити надсилати оновлення всім, хто ним користується. Це не вплине на ваш локальний примірник."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "Це вплине лише на ваш локальний примірник. Установлений уміст залишиться на цьому пристрої, а спільний примірник й інші користувачі не зазнають змін."
@@ -4095,7 +4095,7 @@
     "message": "Відвʼязування спільного примірника"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Це видалить спільний примірник із серверів Modrinth. Користувачі Modrinth App припинять отримувати оновлення, але ваш локальний примірник і його вміст залишаться на цьому пристрої."
+    "message": "Це видалить спільний примірник із серверів Modrinth. Користувачі Moningm App припинять отримувати оновлення, але ваш локальний примірник і його вміст залишаться на цьому пристрої."
   },
   "instance.action.create-shortcut": {
     "message": "Створити ярлик"
@@ -4551,7 +4551,7 @@
     "message": "Помилка мережі"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "Опубліковано новішу версію з іншої інсталяції Modrinth App. Завантажте її, тоді спробуйте ще раз."
+    "message": "Опубліковано новішу версію з іншої інсталяції Moningm App. Завантажте її, тоді спробуйте ще раз."
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "Не вдалося опублікувати оновлення"

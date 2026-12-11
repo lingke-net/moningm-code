@@ -213,7 +213,7 @@ pub async fn tiltify_webhook(
     }
     .await
     .inspect_err(|err| {
-        warn!("Failed to resolve donation to Modrinth user: {err:?}")
+        warn!("Failed to resolve donation to Moningm user: {err:?}")
     })
     .ok();
 

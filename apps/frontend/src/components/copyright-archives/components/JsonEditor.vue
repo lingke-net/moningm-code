@@ -3,8 +3,11 @@ import { injectNotificationManager } from '@modrinth/ui'
 import type { Ace } from 'ace-builds'
 import { type Component, onMounted, ref, shallowRef } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const json = defineModel<string>({ required: true })
 defineProps<{ disabled: boolean; label: string; error?: boolean }>()
+const t = useAdminChinese()
 const editorComponent = shallowRef<Component | null>(null)
 const loadFailed = ref(false)
 const { addNotification } = injectNotificationManager()
@@ -27,8 +30,8 @@ onMounted(async () => {
 	} catch {
 		loadFailed.value = true
 		addNotification({
-			title: 'Could not load the JSON editor',
-			text: 'Reload the page to try again.',
+			title: t('copyright-archives.editor-load-error', '加载 JSON 编辑器失败'),
+			text: t('copyright-archives.editor-reload', '请刷新页面后重试。'),
 			type: 'error',
 		})
 	}
@@ -53,9 +56,11 @@ onMounted(async () => {
 			:style="{ height: 'min(28rem, 55vh)', fontSize: '0.875rem' }"
 			class="ace-modrinth"
 		/>
-		<div v-else-if="loadFailed" class="p-4 text-secondary">JSON editor unavailable.</div>
+		<div v-else-if="loadFailed" class="p-4 text-secondary">
+			{{ t('copyright-archives.editor-unavailable', 'JSON 编辑器不可用。') }}
+		</div>
 		<div v-else class="flex h-64 items-center justify-center text-secondary" role="status">
-			Loading JSON editor...
+			{{ t('copyright-archives.editor-loading', '正在加载 JSON 编辑器…') }}
 		</div>
 	</div>
 </template>

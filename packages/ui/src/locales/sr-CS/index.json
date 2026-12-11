@@ -489,7 +489,7 @@
     "defaultMessage": "{count} sklonjen (ugašen)"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "Fajlovi koji nisu objavljeni na Modrinth nisu pregledani."
+    "defaultMessage": "Fajlovi koji nisu objavljeni na Moningm nisu pregledani."
   },
   "content.diff-modal.unknown-content-body": {
     "defaultMessage": "Deo sadržaja na tvome serveru nije mogao biti analiziran i na njega može uticati ova promena."
@@ -1155,7 +1155,7 @@
     "defaultMessage": "Ukoliko se utvrdi da si lagao ili manipulisao otpremljenim slikama, tvoj projekat i račun mogu biti ukinuti."
   },
   "external-files.permissions-card.editor.proof-warning.title": {
-    "defaultMessage": "Osoblje platforme Modrinth može da proveri dostavljeni dokaz"
+    "defaultMessage": "Osoblje platforme Moningm može da proveri dostavljeni dokaz"
   },
   "external-files.permissions-card.editor.save": {
     "defaultMessage": "Sačuvaj pripisivanje"
@@ -2883,16 +2883,16 @@
     "defaultMessage": "Ažuriraj datoteke kada se server promeni"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Instaliraj Modrinth aplikaciju"
+    "defaultMessage": "Instaliraj Moningm aplikaciju"
   },
   "modal.open-in-app.opening-automatically": {
     "defaultMessage": "Modrinth aplikacija će se automatski otvoriti..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Otvaranje Modrinth aplikacije"
+    "defaultMessage": "Otvaranje Moningm aplikacije"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Zašto koristiti Modrinth aplikaciju"
+    "defaultMessage": "Zašto koristiti Moningm aplikaciju"
   },
   "notification.error.title": {
     "defaultMessage": "Došlo je do greške"
@@ -3078,7 +3078,7 @@
     "defaultMessage": "Modrinth korisnik."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} nece moci da vam šalje zahteve za prijateljstvo, poziva vas u zajedničke instance niti da vas poziva na Modrinth Hosting servere."
+    "defaultMessage": "{username} nece moci da vam šalje zahteve za prijateljstvo, poziva vas u zajedničke instance niti da vas poziva na Moningm Hosting servere."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Da li ste sigurni da želite blokirati ovog korisnika?"
@@ -3198,7 +3198,7 @@
     "defaultMessage": "{count, plural,one {projekat} other {projekta}}"
   },
   "profile.official-account": {
-    "defaultMessage": "Zvanični Modrinth nalog"
+    "defaultMessage": "Zvanični Moningm nalog"
   },
   "profile.official-account.bio": {
     "defaultMessage": "Zvanični nalog Modrinth-a. Dobiji pomoć putem <support-link></support-link> ili preko E-Mail-a na <email></email>"
@@ -4950,7 +4950,7 @@
     "defaultMessage": "Novi server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Instaliraj modove, pozvi prijatelje, i igraj skupa ave u Modrinth aplikaciji."
+    "defaultMessage": "Instaliraj modove, pozvi prijatelje, i igraj skupa ave u Moningm aplikaciji."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Izaberi svoje omiljene modove, a mi ćemo se pobrinuti za ostalo."
@@ -5016,7 +5016,7 @@
     "defaultMessage": "Tvoja pretplata će biti otkazana na<date>{formattedDate}</date>. "
   },
   "servers.listing.notice.suspended": {
-    "defaultMessage": "Tvoj server je suspendovan. Molimo te da kontaktiraš Modrinth podršku za dodatne informacije."
+    "defaultMessage": "Tvoj server je suspendovan. Molimo te da kontaktiraš Moningm podršku za dodatne informacije."
   },
   "servers.listing.notice.upgrading": {
     "defaultMessage": "Hardver tvojeg servera se trenutno unapređuje i uskoro će ponovo biti dostupan."
@@ -5049,7 +5049,7 @@
     "defaultMessage": "Postavljanje u toku"
   },
   "servers.manage.contact-support-button": {
-    "defaultMessage": "Kontaktiraj Modrinth podršku"
+    "defaultMessage": "Kontaktiraj Moningm podršku"
   },
   "servers.manage.error.alert-notice": {
     "defaultMessage": "Naši sistemi automatski obaveštavaju naš tim kada dođe do problema. Već radimo na tome da ih ponovo stavimo u funkciju."
@@ -5061,10 +5061,10 @@
     "defaultMessage": "Detalji greške:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "Ako si nedavno kupio svoj Modrinth Hosting server, on se trenutno nalazi u redu za čekanje i pojaviće se ovde čim bude spreman. <warning>Ne pokušavaj da kupiš novi server.</warning>"
+    "defaultMessage": "Ako si nedavno kupio svoj Moningm Hosting server, on se trenutno nalazi u redu za čekanje i pojaviće se ovde čim bude spreman. <warning>Ne pokušavaj da kupiš novi server.</warning>"
   },
   "servers.manage.error.support-notice": {
-    "defaultMessage": "Ako ti je potrebna personalizovana podrška u vezi sa statusom vašeg servera, molimo te da kontaktiraš Modrinth podršku."
+    "defaultMessage": "Ako ti je potrebna personalizovana podrška u vezi sa statusom vašeg servera, molimo te da kontaktiraš Moningm podršku."
   },
   "servers.manage.error.title": {
     "defaultMessage": "Serveri nisu mogali biti učitani"
@@ -5094,7 +5094,7 @@
     "defaultMessage": "Ponovno učitaj"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Došlo je do greške prilikom ponovnog pretplaćivanja na tvoj Modrinth server."
+    "defaultMessage": "Došlo je do greške prilikom ponovnog pretplaćivanja na tvoj Moningm server."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Greška pri ponovnom pretplaćivanju"
@@ -5133,10 +5133,10 @@
     "defaultMessage": "Tvoj probni period za Medal server je istekao i server je suspendovan. Molimo te da izvršiš nadogradnju kako bi nastavio da koristiš svoj server."
   },
   "servers.medal-listing.notice.suspended": {
-    "defaultMessage": "Tvoj server je suspendovan. Molimo te da ažuriraš podatke za naplatu ili kontaktiraj Modrinth podršku za dodatne informacije."
+    "defaultMessage": "Tvoj server je suspendovan. Molimo te da ažuriraš podatke za naplatu ili kontaktiraj Moningm podršku za dodatne informacije."
   },
   "servers.medal-listing.notice.suspended-with-reason": {
-    "defaultMessage": "Tvoj server je suspendovan: {reason}. Molimo te da ažuriraš podatke za naplatu ili kontaktiraj Modrinth podršku za dodatne informacije."
+    "defaultMessage": "Tvoj server je suspendovan: {reason}. Molimo te da ažuriraš podatke za naplatu ili kontaktiraj Moningm podršku za dodatne informacije."
   },
   "servers.medal-listing.notice.upgrading": {
     "defaultMessage": "Hardver tvojeg servera se trenutno unapređuje i uskoro će ponovo biti dostupan."
@@ -5184,7 +5184,7 @@
     "defaultMessage": "Neodbacivo"
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Tvoja kupovina Modrinth hostiranja je uspešno završena."
+    "defaultMessage": "Tvoja kupovina Moningm hostiranja je uspešno završena."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Kupovina uspešna"
@@ -5256,7 +5256,7 @@
     "defaultMessage": "Gde bi želio da se nalazi tvoj server?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Region nije naveden? <link>Javi nam gde bi želio da vidiš Modrinth hostiranje u budućnosti!</link>"
+    "defaultMessage": "Region nije naveden? <link>Javi nam gde bi želio da vidiš Moningm hostiranje u budućnosti!</link>"
   },
   "servers.remove-access-modal.added-label": {
     "defaultMessage": "Dodalo {time}"
@@ -5331,7 +5331,7 @@
     "defaultMessage": "Tvoj server je gotov! Evo šta treba da uradiš da bi počeo da igraš!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Dobrodošli na Modrinth hostiranje"
+    "defaultMessage": "Dobrodošli na Moningm hostiranje"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Broj tvojih zahteva je ograničen. Molimo te da pokušaš ponovo kasnije."
@@ -5997,16 +5997,16 @@
     "defaultMessage": "Nepoznate datoteke"
   },
   "user.profile.badge.alpha.about.1": {
-    "defaultMessage": "Ovaj koristnik je tu od Modrinth Alfa, koji je završio u novembru 2020."
+    "defaultMessage": "Ovaj koristnik je tu od Moningm Alfa, koji je završio u novembru 2020."
   },
   "user.profile.badge.alpha.name": {
     "defaultMessage": "Alfa tester"
   },
   "user.profile.badge.beta.about.1": {
-    "defaultMessage": "Ovaj koristnik je tu od Modrinth Beta, koji je završio u februaru 2022."
+    "defaultMessage": "Ovaj koristnik je tu od Moningm Beta, koji je završio u februaru 2022."
   },
   "user.profile.badge.beta.link": {
-    "defaultMessage": "Klikni da pročitaš o pokretu Modrinth Bete."
+    "defaultMessage": "Klikni da pročitaš o pokretu Moningm Bete."
   },
   "user.profile.badge.beta.name": {
     "defaultMessage": "Beta tester"
@@ -6054,13 +6054,13 @@
     "defaultMessage": "Rani usvojitelj shader packova"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "Ovaj korisnik je učestvovao u zatvorenom alfa testiranju Modrinth Hosting-a pre nego što smo pokrenuli Modrinth Hosting Beta u novembru 2024."
+    "defaultMessage": "Ovaj korisnik je učestvovao u zatvorenom alfa testiranju Moningm Hosting-a pre nego što smo pokrenuli Moningm Hosting Beta u novembru 2024."
   },
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Alfa tester hostinga Modrinth"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Ovaj koristnik radi za Modrinth kao moderator sadržaja."
+    "defaultMessage": "Ovaj koristnik radi za Moningm kao moderator sadržaja."
   },
   "user.profile.badge.moderator.about.2": {
     "defaultMessage": "Moderatori sadržaja na Modrinthu pregledaju projekate, obrađuju izveštaje, i pomože u održavanju bezbednosti Modrintha."
@@ -6069,7 +6069,7 @@
     "defaultMessage": "Moderator sadržaja"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "Ovaj korisnik se posebno trudi da podrži Modrinth i kreatore na platformi."
+    "defaultMessage": "Ovaj korisnik se posebno trudi da podrži Moningm i kreatore na platformi."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Klikni da saznaš kako možes postati član."

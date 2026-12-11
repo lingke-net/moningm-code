@@ -2,6 +2,7 @@
 import { PinIcon, RotateCounterClockwiseIcon, SearchIcon, XIcon } from '@modrinth/assets'
 import { moderationSettings } from '@modrinth/moderation'
 import {
+	defineMessage,
 	defineMessages,
 	IconButton,
 	Input,
@@ -30,76 +31,114 @@ const search = ref('')
 const settingsId = useId()
 const messages = defineMessages({
 	search: {
-		id: 'moderation.settings.search',
-		defaultMessage: 'Search settings…',
+		id: 'moderation.settings.zh.appearance.search',
+		defaultMessage: '搜索设置…',
 	},
 	noResults: {
-		id: 'moderation.settings.no-results',
-		defaultMessage: 'No settings match your search.',
+		id: 'moderation.settings.zh.appearance.no-results',
+		defaultMessage: '没有符合搜索条件的设置。',
 	},
 	panelAppearance: {
-		id: 'moderation.settings.review-panel-appearance',
-		defaultMessage: 'Review panel appearance',
+		id: 'moderation.settings.zh.appearance.panel-appearance',
+		defaultMessage: '审核面板外观',
 	},
 	highlights: {
-		id: 'moderation.settings.highlights-section',
-		defaultMessage: 'Highlights',
+		id: 'moderation.settings.zh.appearance.highlights',
+		defaultMessage: '高亮',
 	},
 	floatingPanel: {
-		id: 'moderation.settings.floating-panel-section',
-		defaultMessage: 'Floating review panel',
+		id: 'moderation.settings.zh.appearance.floating-panel',
+		defaultMessage: '浮动审核面板',
 	},
 	issueToggles: {
-		id: 'moderation.settings.issue-toggles-section',
-		defaultMessage: 'Issue toggles',
+		id: 'moderation.settings.zh.appearance.issue-toggles',
+		defaultMessage: '问题切换按钮',
 	},
 	controlLabel: {
-		id: 'moderation.settings.control-label',
-		defaultMessage: '{section}: {setting}',
+		id: 'moderation.settings.zh.appearance.control-label',
+		defaultMessage: '{section}：{setting}',
 	},
 	defaultValue: {
-		id: 'moderation.settings.default-value-styled',
-		defaultMessage: 'Default: <value></value>',
+		id: 'moderation.settings.zh.appearance.default-value',
+		defaultMessage: '默认值：<value></value>',
 	},
-	on: { id: 'moderation.settings.on', defaultMessage: 'On' },
-	off: { id: 'moderation.settings.off', defaultMessage: 'Off' },
+	on: { id: 'moderation.settings.zh.appearance.on', defaultMessage: '开启' },
+	off: { id: 'moderation.settings.zh.appearance.off', defaultMessage: '关闭' },
 	themeDefault: {
-		id: 'moderation.settings.theme-default',
-		defaultMessage: 'Theme orange',
+		id: 'moderation.settings.zh.appearance.theme-default',
+		defaultMessage: '主题橙色',
 	},
 	themeBorder: {
-		id: 'moderation.settings.theme-border',
-		defaultMessage: 'Theme orange (25% opacity)',
+		id: 'moderation.settings.zh.appearance.theme-border',
+		defaultMessage: '主题橙色（25% 不透明度）',
 	},
 	reset: {
-		id: 'moderation.settings.reset',
-		defaultMessage: 'Reset to default',
+		id: 'moderation.settings.zh.appearance.reset',
+		defaultMessage: '重置为默认值',
 	},
 	highlightPreview: {
-		id: 'moderation.settings.highlight-preview',
-		defaultMessage: 'Review highlight preview',
+		id: 'moderation.settings.zh.appearance.highlight-preview',
+		defaultMessage: '审核高亮预览',
 	},
 	issueTogglePreview: {
-		id: 'moderation.settings.issue-toggle-preview',
-		defaultMessage: 'Issue toggle preview',
+		id: 'moderation.settings.zh.appearance.issue-toggle-preview',
+		defaultMessage: '问题切换预览',
 	},
 	floatingPanelPreview: {
-		id: 'moderation.settings.floating-panel-preview',
-		defaultMessage: 'Floating panel preview',
+		id: 'moderation.settings.zh.appearance.floating-panel-preview',
+		defaultMessage: '浮动面板预览',
 	},
 	previewMissingInformation: {
-		id: 'moderation.settings.highlight-preview.missing-information',
-		defaultMessage: 'Missing information',
+		id: 'moderation.settings.zh.appearance.preview-missing-information',
+		defaultMessage: '缺少信息',
 	},
 	previewIncorrectFormatting: {
-		id: 'moderation.settings.highlight-preview.incorrect-formatting',
-		defaultMessage: 'Incorrect formatting',
+		id: 'moderation.settings.zh.appearance.preview-incorrect-formatting',
+		defaultMessage: '格式不正确',
 	},
 	previewNonEnglish: {
-		id: 'moderation.settings.highlight-preview.non-english',
-		defaultMessage: 'Non-English',
+		id: 'moderation.settings.zh.appearance.preview-non-english',
+		defaultMessage: '非英语内容',
 	},
 })
+const settingTranslations: Record<string, { title: string; description: string }> = {
+	'show-floating-panel-field-hover-highlight': {
+		title: '突出显示审核区域',
+		description: '鼠标悬停在审核区域或其浮动审核面板上时突出显示该区域。',
+	},
+	'show-inline-panel-hover-highlight': {
+		title: '突出显示内嵌审核面板',
+		description: '鼠标悬停或与内嵌审核面板交互时，为其添加背景高亮。',
+	},
+	'review-highlight-color': {
+		title: '颜色',
+		description: '已审核字段、内嵌审核面板和导航闪烁效果所使用的颜色。',
+	},
+	'review-highlight-opacity': {
+		title: '不透明度',
+		description: '审核高亮的背景不透明度。导航闪烁效果使用其两倍不透明度，最高为 100%。',
+	},
+	'issue-toggle-color': {
+		title: '选中颜色',
+		description: '已选中或部分选中的问题按钮颜色，并带有 25% 的背景色调。',
+	},
+	'floating-review-panel-border-color': {
+		title: '边框颜色',
+		description: '浮动审核面板的边框颜色。',
+	},
+	'floating-review-panel-background': {
+		title: '背景',
+		description: '浮动审核面板的背景色调。',
+	},
+	'floating-review-panel-background-opacity': {
+		title: '不透明度',
+		description: '浮动审核面板背景色调的不透明度。',
+	},
+	'floating-review-panel-border-width': {
+		title: '边框宽度',
+		description: '浮动审核面板的边框宽度。设为 0 可隐藏边框。',
+	},
+}
 const general = moderationSettings.General
 
 function createPreviewIssues() {
@@ -148,11 +187,32 @@ const filteredGroups = computed(() => {
 	return groups
 		.map((group) => ({
 			...group,
-			settings: group.settings.filter((setting) =>
-				[formatMessage(group.title), setting.title, setting.description].some((text) =>
-					text.toLocaleLowerCase().includes(query),
+			settings: group.settings
+				.map((setting) => {
+					const translation = settingTranslations[setting.id]
+					if (!translation)
+						throw new Error(`Missing Chinese moderation appearance translation: ${setting.id}`)
+					return {
+						...setting,
+						title: formatMessage(
+							defineMessage({
+								id: `moderation.settings.zh.appearance.setting.${setting.id}.title`,
+								defaultMessage: translation.title,
+							}),
+						),
+						description: formatMessage(
+							defineMessage({
+								id: `moderation.settings.zh.appearance.setting.${setting.id}.description`,
+								defaultMessage: translation.description,
+							}),
+						),
+					}
+				})
+				.filter((setting) =>
+					[formatMessage(group.title), setting.title, setting.description].some((text) =>
+						text.toLocaleLowerCase().includes(query),
+					),
 				),
-			),
 		}))
 		.filter((group) => group.settings.length)
 })

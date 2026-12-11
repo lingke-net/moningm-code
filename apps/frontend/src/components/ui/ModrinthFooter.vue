@@ -179,7 +179,7 @@ const footerLinks: {
 				}),
 			},
 			{
-				href: 'https://github.com/modrinth/code/issues',
+				href: 'https://github.com/lingke-net/moningm-code/issues',
 				label: defineMessage({
 					id: 'layout.footer.resources.report-issues',
 					defaultMessage: 'Report issues',
@@ -294,7 +294,7 @@ function developerModeIncrement() {
 							<ToggleRightIcon />
 						</ButtonLink>
 					</div>
-					<div class="flex flex-wrap justify-center gap-px sm:-mx-2">
+					<!--<div class="flex flex-wrap justify-center gap-px sm:-mx-2">
 						<ButtonLink
 							v-for="(social, index) in socialLinks"
 							:key="`footer-social-${index}`"
@@ -307,13 +307,14 @@ function developerModeIncrement() {
 						>
 							<component :is="social.icon" class="h-5 w-5" />
 						</ButtonLink>
-					</div>
+					</div>-->
 					<div class="mt-auto flex flex-wrap justify-center gap-3 md:flex-col">
 						<p class="m-0">
-							<IntlFormatted :message-id="messages.openSource">
+							Moningm 基于 Modrinth 修改.
+							<!--<IntlFormatted :message-id="messages.openSource">
 								<template #github-link="{ children }">
 									<a
-										href="https://github.com/modrinth/code"
+										href="https://github.com/lingke-net/moningm-code"
 										class="text-brand hover:underline"
 										target="_blank"
 										rel="noopener"
@@ -321,9 +322,9 @@ function developerModeIncrement() {
 										<component :is="() => children" />
 									</a>
 								</template>
-							</IntlFormatted>
+							</IntlFormatted>-->
 						</p>
-						<p class="m-0">© {{ state.buildYear ?? '2025' }} Rinth, Inc.</p>
+						<p class="m-0">© {{ state.buildYear ?? '2025' }} Lenjing Moningm.</p>
 					</div>
 				</div>
 				<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:contents">
@@ -378,14 +379,14 @@ function developerModeIncrement() {
 				</AutoLink>
 			</p>
 			<div class="flex justify-center text-center text-xs font-medium text-secondary opacity-50">
-				{{ formatMessage(messages.legalDisclaimer) }}
+				{{ formatMessage(messages.legalDisclaimer) }} Moningm 不属于 Rinth, Inc. 运营，与 Modrinth.com 无关联。
 			</div>
 		</div>
 	</footer>
 </template>
 <style scoped lang="scss">
 .footer-brand-background {
-	background: var(--brand-gradient-strong-bg);
+	background: var(--brand-blue-strong-bg);
 	border-color: var(--brand-gradient-border);
 }
 </style>

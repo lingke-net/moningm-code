@@ -1,466 +1,344 @@
 <template>
 	<div class="markdown-body">
-		<h1>Privacy Notice for California Residents</h1>
-		<p><strong>Effective Date: </strong><em>August 5th, 2023</em></p>
-		<p><strong>Last reviewed on: </strong><em>March 11th, 2025</em></p>
+		<h1>加利福尼亚州居民隐私声明</h1>
+		<p><strong>生效日期：</strong><em>2023 年 8 月 5 日</em></p>
+		<p><strong>最近审核日期：</strong><em>2025 年 3 月 11 日</em></p>
 		<p>
-			This Privacy Notice for California Residents supplements the information contained in the
-			<nuxt-link to="/legal/privacy">Privacy Policy</nuxt-link> of Rinth, Inc. (the "Company," "we,"
-			"us" or "our") and applies solely to all visitors, users, and others who reside in the State
-			of California ("consumers" or "you"). We adopt this notice to comply with the California
-			Consumer Privacy Act of 2018 (CCPA), as it may be amended, modified or supplemented from time
-			to time, and any terms defined in the CCPA have the same meaning when used in this notice.
+			本《加利福尼亚州居民隐私声明》是对 Lenjing Moningm.（以下简称“公司”“我们”或“我们的”）的
+			<nuxt-link to="/legal/privacy">《隐私政策》</nuxt-link>的补充，仅适用于居住在加利福尼亚州的访客、用户及其他人士（以下简称“消费者”或“你”）。我们制定本声明以遵守经不时修订、修改或补充的《2018 年加利福尼亚州消费者隐私法》（CCPA）；本声明中使用的 CCPA 定义术语与该法中的含义相同。
 		</p>
 
-		<h2>Information We Collect</h2>
+		<h2>我们收集的信息</h2>
 		<p>
-			Our Service collects information that identifies, relates to, describes, references, is
-			capable of being associated with, or could reasonably be linked, directly or indirectly, with
-			a particular consumer or device (<strong>"personal information"</strong>). In particular, our
-			Service has collected the following categories of personal information from its consumers
-			within the last twelve (12) months:
+			我们的服务会收集能够直接或间接识别、关联、描述、涉及或合理地与特定消费者或设备相联系的信息（以下简称
+			<strong>“个人信息”</strong>）。具体而言，在过去十二（12）个月内，我们的服务向消费者收集了以下类别的个人信息：
 		</p>
 		<table>
 			<tbody>
 				<tr>
-					<th>Category</th>
-					<th>Examples</th>
-					<th>Collected</th>
+					<th>类别</th>
+					<th>示例</th>
+					<th>是否收集</th>
 				</tr>
 				<tr>
-					<td>A. Identifiers.</td>
+					<td>A. 标识符。</td>
 					<td>
-						A real name, alias, postal address, unique personal identifier, online identifier,
-						Internet Protocol address, email address, account name, Social Security number, driver's
-						license number, passport number, or other similar identifiers.
+						真实姓名、别名、邮寄地址、唯一个人标识符、在线标识符、互联网协议地址、电子邮箱地址、账户名称、社会安全号码、驾驶执照号码、护照号码或其他类似标识符。
 					</td>
-					<td>YES</td>
+					<td>是</td>
 				</tr>
 				<tr>
 					<td>
-						B. Personal information categories listed in the California Customer Records statute
-						(Cal. Civ. Code § 1798.80(e)).
+						B.《加利福尼亚州客户记录法》（Cal. Civ. Code § 1798.80(e)）所列个人信息类别。
 					</td>
 					<td>
-						A name, signature, Social Security number, physical characteristics or description,
-						address, telephone number, passport number, driver's license or state identification
-						card number, insurance policy number, education, employment, employment history, bank
-						account number, credit card number, debit card number, or any other financial
-						information, medical information, or health insurance information. <br /><br />
-						Some personal information included in this category may overlap with other categories.
+						姓名、签名、社会安全号码、身体特征或描述、地址、电话号码、护照号码、驾驶执照或州身份证号码、保险单号码、教育经历、就业情况、工作经历、银行账户号码、信用卡号码、借记卡号码或其他金融、医疗或健康保险信息。<br /><br />
+						本类别中的部分个人信息可能与其他类别重叠。
 					</td>
-					<td>YES</td>
+					<td>是</td>
 				</tr>
 				<tr>
-					<td>C. Protected classification characteristics.</td>
+					<td>C. 受保护分类特征。</td>
 					<td>
-						Age (40 years or older), race, color, ancestry, national origin, citizenship, religion
-						or creed, marital status, medical condition, physical or mental disability, sex
-						(including gender, gender identity, gender expression, pregnancy or childbirth and
-						related medical conditions), sexual orientation, veteran or military status, genetic
-						information (including familial genetic information).
+						年龄（40 岁及以上）、种族、肤色、血统、原籍国、公民身份、宗教或信仰、婚姻状况、健康状况、身体或精神残障、性别（包括性别、性别认同、性别表达、怀孕或分娩及相关健康状况）、性取向、退伍军人或军人身份、遗传信息（包括家族遗传信息）。
 					</td>
-					<td>NO</td>
+					<td>否</td>
 				</tr>
 				<tr>
-					<td>D. Commercial information.</td>
+					<td>D. 商业信息。</td>
 					<td>
-						Records of personal property, products or services purchased, obtained, or considered,
-						or other purchasing or consuming histories or tendencies.
+						个人财产、已购买、已获得或考虑购买的产品或服务记录，或其他购买或消费历史及倾向。
 					</td>
-					<td>YES</td>
+					<td>是</td>
 				</tr>
 				<tr>
-					<td>E. Biometric information.</td>
+					<td>E. 生物识别信息。</td>
 					<td>
-						Genetic, physiological, behavioral, and biological characteristics, or activity patterns
-						used to extract a template or other identifier or identifying information, such as,
-						fingerprints, faceprints, and voiceprints, iris or retina scans, keystroke, gait, or
-						other physical patterns, and sleep, health, or exercise data.
+						用于提取模板或其他标识信息的遗传、生理、行为及生物特征或活动模式，例如指纹、人脸和声纹、虹膜或视网膜扫描、击键、步态或其他身体模式，以及睡眠、健康或运动数据。
 					</td>
-					<td>NO</td>
+					<td>否</td>
 				</tr>
 				<tr>
-					<td>F. Internet or other similar network activity.</td>
+					<td>F. 互联网或其他类似网络活动。</td>
 					<td>
-						Browsing history, search history, information on a consumer's interaction with a
-						website, application, or advertisement.
+						浏览记录、搜索记录、消费者与网站、应用程序或广告互动的信息。
 					</td>
-					<td>YES</td>
+					<td>是</td>
 				</tr>
 				<tr>
-					<td>G. Geolocation data.</td>
-					<td>Physical location or movements.</td>
-					<td>YES</td>
+					<td>G. 地理位置数据。</td>
+					<td>实际位置或移动轨迹。</td>
+					<td>是</td>
 				</tr>
 				<tr>
-					<td>H. Sensory data.</td>
-					<td>Audio, electronic, visual, thermal, olfactory, or similar information.</td>
-					<td>NO</td>
+					<td>H. 感官数据。</td>
+					<td>音频、电子、视觉、热感、嗅觉或类似信息。</td>
+					<td>否</td>
 				</tr>
 				<tr>
-					<td>I. Professional or employment-related information.</td>
-					<td>Current or past job history or performance evaluations.</td>
-					<td>NO</td>
+					<td>I. 职业或就业相关信息。</td>
+					<td>当前或过往工作经历或绩效评估。</td>
+					<td>否</td>
 				</tr>
 				<tr>
 					<td>
-						J. Non-public education information (per the Family Educational Rights and Privacy Act
-						(20 U.S.C. Section 1232g, 34 C.F.R. Part 99)).
+						J. 非公开教育信息（依据《家庭教育权利和隐私法》（20 U.S.C. Section 1232g, 34 C.F.R. Part 99））。
 					</td>
 					<td>
-						Education records directly related to a student maintained by an educational institution
-						or party acting on its behalf, such as grades, transcripts, class lists, student
-						schedules, student identification codes, student financial information, or student
-						disciplinary records.
+						由教育机构或其代表保存、与学生直接相关的教育记录，例如成绩、成绩单、班级名单、课程表、学生识别码、学生财务信息或学生纪律处分记录。
 					</td>
-					<td>NO</td>
+					<td>否</td>
 				</tr>
 				<tr>
-					<td>K. Inferences drawn from other personal information.</td>
+					<td>K. 根据其他个人信息推断得出的信息。</td>
 					<td>
-						Profile reflecting a person's preferences, characteristics, psychological trends,
-						predispositions, behavior, attitudes, intelligence, abilities, and aptitudes.
+						反映个人偏好、特征、心理趋势、倾向、行为、态度、智力、能力和天赋的个人档案。
 					</td>
-					<td>NO</td>
+					<td>否</td>
 				</tr>
 			</tbody>
 		</table>
-		<p>Personal information does not include:</p>
+		<p>个人信息不包括：</p>
 		<ul>
-			<li>Publicly available information from government records.</li>
-			<li>Deidentified or aggregated consumer information.</li>
-			<li>Information excluded from the CCPA's scope, like:</li>
+			<li>政府记录中公开可获取的信息；</li>
+			<li>去标识化或汇总后的消费者信息；</li>
+			<li>不属于 CCPA 适用范围的信息，例如：</li>
 			<ul>
 				<li>
-					health or medical information covered by the Health Insurance Portability and
-					Accountability Act of 1996 (HIPAA) and the California Confidentiality of Medical
-					Information Act (CMIA) or clinical trial data;
+					受《1996 年健康保险流通与责任法案》（HIPAA）和《加利福尼亚州医疗信息保密法》（CMIA）保护的健康或医疗信息，或临床试验数据；
 				</li>
 				<li>
-					personal information covered by certain sector-specific privacy laws, including the Fair
-					Credit Reporting Act (FRCA), the Gramm-Leach-Bliley Act (GLBA) or California Financial
-					Information Privacy Act (FIPA), and the Driver's Privacy Protection Act of 1994.
+					受特定行业隐私法保护的个人信息，包括《公平信用报告法》（FRCA）、《格雷姆-里奇-比利雷法案》（GLBA）、《加利福尼亚州金融信息隐私法》（FIPA）和《1994 年驾驶员隐私保护法》。
 				</li>
 			</ul>
 		</ul>
 		<p>
-			We obtain the categories of personal information listed above from the following categories of
-			sources:
+			我们从以下类别的来源获取上述个人信息：
 		</p>
 		<ul>
 			<li>
-				Directly from you. For example, from forms you complete or products and services you
-				purchase.
+				直接向你收集，例如通过你填写的表格，或你购买的产品和服务。
 			</li>
-			<li>Indirectly from you. For example, from observing your actions on our Service.</li>
+			<li>间接向你收集，例如观察你在我们服务中的操作。</li>
 		</ul>
 
-		<h2>Use of Personal Information</h2>
+		<h2>个人信息的使用</h2>
 		<p>
-			We may use or disclose the personal information we collect for one or more of the following
-			business purposes:
+			我们可能会出于以下一项或多项商业目的使用或披露所收集的个人信息：
 		</p>
 		<ul>
 			<li>
-				To fulfill or meet the reason you provided the information. For example, if you share your
-				name and contact information to request a price quote or ask a question about our products
-				or services, we will use that personal information to respond to your inquiry. If you
-				provide your personal information to purchase a product or service, we will use that
-				information to process your payment and facilitate delivery. We may also save your
-				information to facilitate new product orders or process returns.
+				实现或满足你提供信息的目的。例如，如果你提供姓名和联系信息以获取报价或咨询我们的产品或服务，我们会使用该个人信息回复你的咨询。如果你为购买产品或服务而提供个人信息，我们会使用该信息处理付款并安排交付。我们也可能保存你的信息，以便处理新的产品订单或退货。
 			</li>
-			<li>To provide, support, personalize, and develop our Service, products, and services.</li>
-			<li>To create, maintain, customize, and secure your account with us.</li>
+			<li>提供、支持、个性化和开发我们的服务、产品及服务项目。</li>
+			<li>创建、维护、定制和保护你在我们这里的账户。</li>
 			<li>
-				To process your requests, purchases, transactions, and payments and prevent transactional
-				fraud.
+				处理你的请求、购买、交易和付款，并防止交易欺诈。
 			</li>
 			<li>
-				To provide you with support and to respond to your inquiries, including to investigate and
-				address your concerns and monitor and improve our responses.
+				为你提供支持并回复咨询，包括调查和处理你的疑虑，以及监督和改进我们的答复。
 			</li>
 			<li>
-				To personalize your Service experience and to deliver content and product and service
-				offerings relevant to your interests, including targeted offers and ads through our Service,
-				third-party sites, and via email or text message (with your consent, where required by law).
+				个性化你的服务体验，并提供与你兴趣相关的内容、产品和服务，包括通过我们的服务、第三方网站、电子邮件或短信发送定向优惠和广告（法律要求时须事先征得你的同意）。
 			</li>
 			<li>
-				To help maintain the safety, security, and integrity of our Service, products and services,
-				databases and other technology assets, and business.
+				帮助维护我们的服务、产品和服务项目、数据库及其他技术资产和业务的安全性、可靠性与完整性。
 			</li>
 			<li>
-				For testing, research, analysis, and product development, including to develop and improve
-				our Service, products, and services.
+				用于测试、研究、分析和产品开发，包括开发和改进我们的服务、产品和服务项目。
 			</li>
 			<li>
-				To respond to law enforcement requests and as required by applicable law, court order, or
-				governmental regulations.
+				回应执法机关的请求，以及遵守适用法律、法院命令或政府法规的要求。
 			</li>
 			<li>
-				As described to you when collecting your personal information or as otherwise set forth in
-				the CCPA.
+				按照收集个人信息时向你说明的方式，或按照 CCPA 的其他规定使用。
 			</li>
 			<li>
-				To evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or
-				other sale or transfer of some or all of the Company's assets, whether as a going concern or
-				as part of bankruptcy, liquidation, or similar proceeding, in which personal information
-				held by the Company about our Service users is among the assets transferred.
+				评估或实施合并、分拆、重组、改组、解散或出售或转让公司部分或全部资产的其他交易，无论是作为持续经营业务的一部分，还是作为破产、清算或类似程序的一部分；在此情形下，公司持有的服务用户个人信息可能作为转让资产之一。
 			</li>
 		</ul>
 		<p>
-			We will not collect additional categories of personal information or use the personal
-			information we collected for materially different, unrelated, or incompatible purposes without
-			providing you notice.
+			未经通知，我们不会收集其他类别的个人信息，也不会将已收集的个人信息用于实质上不同、无关或不兼容的目的。
 		</p>
 
-		<h2>Sharing Personal Information</h2>
+		<h2>共享个人信息</h2>
 		<p>
-			We may disclose your personal information to a third party for a business purpose. When we
-			disclose personal information for a business purpose, we enter a contract that describes the
-			purpose and requires the recipient to both keep that personal information confidential and not
-			use it for any purpose except performing the contract. The CCPA prohibits third parties who
-			purchase the personal information we hold from reselling it unless you have received explicit
-			notice and an opportunity to opt-out of further sales.
+			我们可能会出于商业目的向第三方披露你的个人信息。为此披露个人信息时，我们会签订合同，说明披露目的，并要求接收方对个人信息保密，且不得将其用于履行合同以外的任何目的。除非你已收到明确通知并有机会选择退出后续出售，否则 CCPA 禁止购买我们所持个人信息的第三方再次出售该信息。
 		</p>
 
-		<h3>Disclosures of Personal Information for a Business Purpose</h3>
+		<h3>出于商业目的披露个人信息</h3>
 		<p>
-			In the preceding twelve (12) months, Company has disclosed the following categories of
-			personal information for a business purpose:
+			在过去十二（12）个月内，公司出于商业目的披露了以下类别的个人信息：
 		</p>
 		<ul>
-			<li>Category A: Identifiers.</li>
-			<li>Category F: Internet or other similar network activity.</li>
-			<li>Category G: Geolocation data.</li>
+			<li>A 类：标识符。</li>
+			<li>F 类：互联网或其他类似网络活动。</li>
+			<li>G 类：地理位置数据。</li>
 		</ul>
 		<p>
-			We disclose your personal information for a business purpose to the following categories of
-			third parties:
+			我们出于商业目的向以下类别的第三方披露你的个人信息：
 		</p>
 		<ul>
-			<li>Service providers.</li>
+			<li>服务提供商。</li>
 		</ul>
 
-		<h3>Sales of Personal Information</h3>
-		<p>In the preceding twelve (12) months, Company has not sold personal information.</p>
+		<h3>出售个人信息</h3>
+		<p>在过去十二（12）个月内，公司未出售个人信息。</p>
 
-		<h2>Your Rights and Choices</h2>
+		<h2>你的权利和选择</h2>
 		<p>
-			The CCPA provides consumers (California residents) with specific rights regarding their
-			personal information. This section describes your CCPA rights and explains how to exercise
-			those rights.
+			CCPA 赋予消费者（加利福尼亚州居民）有关其个人信息的特定权利。本节介绍你依据 CCPA 享有的权利，以及如何行使这些权利。
 		</p>
 
-		<h3>Access to Specific Information and Data Portability Rights</h3>
+		<h3>查阅特定信息和数据可携带权</h3>
 		<p>
-			You have the right to request that we disclose certain information to you about our collection
-			and use of your personal information over the past 12 months. Once we receive and confirm your
-			verifiable consumer request (see
-			<i>Exercising Access, Data Portability, and Deletion Rights</i>), we will disclose to you:
+			你有权要求我们披露过去 12 个月内收集和使用你个人信息的相关情况。收到并核实你的可验证消费者请求后（参见<i>行使查阅权、数据可携带权和删除权</i>），我们会向你披露：
 		</p>
 		<ul>
-			<li>The categories of personal information we collected about you.</li>
-			<li>The categories of sources for the personal information we collected about you.</li>
+			<li>我们收集的关于你的个人信息类别；</li>
+			<li>我们收集你的个人信息的来源类别；</li>
 			<li>
-				Our business or commercial purpose for collecting or selling that personal information.
+				收集或出售该个人信息的商业目的；
 			</li>
-			<li>The categories of third parties with whom we share that personal information.</li>
+			<li>与之共享该个人信息的第三方类别；</li>
 			<li>
-				The specific pieces of personal information we collected about you (also called a data
-				portability request).
+				我们收集的关于你的具体个人信息（亦称数据可携带请求）；
 			</li>
 			<li>
-				If we sold or disclosed your personal information for a business purpose, two separate lists
-				disclosing:
+				如果我们出售了你的个人信息或出于商业目的披露了你的个人信息，我们会分别提供以下清单：
 			</li>
 			<ul>
 				<li>
-					sales, identifying the personal information categories that each category of recipient
-					purchased; and
+					出售情况，列明各类接收方购买的个人信息类别；以及
 				</li>
 				<li>
-					disclosures for a business purpose, identifying the personal information categories that
-					each category of recipient obtained.
+					商业目的披露情况，列明各类接收方获取的个人信息类别。
 				</li>
 			</ul>
 		</ul>
 
-		<h3>Deletion Request Rights</h3>
+		<h3>删除请求权</h3>
 		<p>
-			You have the right to request that we delete any of your personal information that we
-			collected from you and retained, subject to certain exceptions. Once we receive and confirm
-			your verifiable consumer request (see
-			<i>Exercising Access, Data Portability, and Deletion Rights</i>), we will delete (and direct
-			our service providers to delete) your personal information from our records, unless an
-			exception applies.
+			除特定例外情况外，你有权要求我们删除向你收集并保留的个人信息。收到并核实你的可验证消费者请求后（参见<i>行使查阅权、数据可携带权和删除权</i>），除适用例外情况外，我们会从记录中删除你的个人信息，并指示服务提供商删除相关信息。
 		</p>
 		<p>
-			We may deny your deletion request if retaining the information is necessary for us or our
-			service provider(s) to:
+			如果我们或服务提供商有必要保留相关信息以用于以下目的，我们可能会拒绝你的删除请求：
 		</p>
 		<ol>
 			<li>
-				Complete the transaction for which we collected the personal information, provide a good or
-				service that you requested, take actions reasonably anticipated within the context of our
-				ongoing business relationship with you, or otherwise perform our contract with you.
+				完成收集个人信息所涉及的交易、提供你所请求的商品或服务、在与你持续的业务关系中采取合理预期的行动，或以其他方式履行与你的合同；
 			</li>
 			<li>
-				Detect security incidents, protect against malicious, deceptive, fraudulent, or illegal
-				activity, or prosecute those responsible for such activities.
+				检测安全事件、防范恶意、欺骗、欺诈或非法活动，或追究相关责任人的责任；
 			</li>
 			<li>
-				Debug products to identify and repair errors that impair existing intended functionality.
+				调试产品，以识别并修复影响现有预期功能的错误；
 			</li>
 			<li>
-				Exercise free speech, ensure the right of another consumer to exercise their free speech
-				rights, or exercise another right provided for by law.
+				行使言论自由、保障其他消费者行使言论自由的权利，或行使法律规定的其他权利；
 			</li>
 			<li>
-				Comply with the California Electronic Communications Privacy Act (Cal. Penal Code § 1546
-				<i>et. seq.</i>).
+				遵守《加利福尼亚州电子通信隐私法》（Cal. Penal Code § 1546<i>及后续条款</i>）；
 			</li>
 			<li>
-				Engage in public or peer-reviewed scientific, historical, or statistical research in the
-				public interest that adheres to all other applicable ethics and privacy laws, when the
-				information's deletion may likely render impossible or seriously impair the research's
-				achievement, if you previously provided informed consent.
+				在你此前已提供知情同意的情况下，为公共利益开展符合其他适用伦理和隐私法律的公开或经同行评审的科学、历史或统计研究，且删除信息可能导致研究无法完成或严重损害研究成果；
 			</li>
 			<li>
-				Enable solely internal uses that are reasonably aligned with consumer expectations based on
-				your relationship with us.
+				仅支持基于你与我们的关系、且与消费者预期合理一致的内部使用；
 			</li>
-			<li>Comply with a legal obligation.</li>
+			<li>遵守法律义务；</li>
 			<li>
-				Make other internal and lawful uses of that information that are compatible with the context
-				in which you provided it.
+				在与你提供信息时的情境相符的前提下，对该信息进行其他内部且合法的使用。
 			</li>
 		</ol>
 
-		<h3>Exercising Access, Data Portability, and Deletion Rights</h3>
+		<h3>行使查阅权、数据可携带权和删除权</h3>
 		<p>
-			To exercise the access, data portability, and deletion rights described above, please submit a
-			verifiable consumer request to us by emailing us at
-			<a href="mailto:support@modrinth.com">support@modrinth.com</a>.
+			如需行使上述查阅权、数据可携带权和删除权，请发送邮件至
+			<a href="mailto:support@modrinth.com">support@modrinth.com</a>，向我们提交可验证的消费者请求。
 		</p>
 		<p>
-			Only you, or a person registered with the California Secretary of State that you authorize to
-			act on your behalf, may make a verifiable consumer request related to your personal
-			information. You may also make a verifiable consumer request on behalf of your minor child.
+			只有你本人，或经你授权且已在加利福尼亚州州务卿处登记、代表你行事的人士，才能就你的个人信息提出可验证的消费者请求。你也可以代表未成年子女提出此类请求。
 		</p>
 		<p>
-			You may only make a verifiable consumer request for access or data portability twice within a
-			12-month period. The verifiable consumer request must:
+			在 12 个月内，你最多只能提出两次查阅或数据可携带的可验证消费者请求。该请求必须：
 		</p>
 		<ul>
 			<li>
-				Provide sufficient information that allows us to reasonably verify you are the person about
-				whom we collected personal information or an authorized representative.
+				提供足够信息，以便我们合理核实你是个人信息所涉及的本人或其授权代表；
 			</li>
 			<li>
-				Describe your request with sufficient detail that allows us to properly understand,
-				evaluate, and respond to it.
+				充分、详细地说明你的请求，以便我们正确理解、评估并作出答复。
 			</li>
 		</ul>
 		<p>
-			We cannot respond to your request or provide you with personal information if we cannot verify
-			your identity or authority to make the request and confirm the personal information relates to
-			you.
+			如果我们无法核实你的身份或提出请求的授权，也无法确认相关个人信息与你有关，则无法答复你的请求或向你提供个人信息。
 		</p>
 		<p>
-			Making a verifiable consumer request does not require you to create an account with us.
-			However, we do consider requests made through your password protected account sufficiently
-			verified when the request relates to personal information associated with that specific
-			account.
+			提出可验证的消费者请求不要求你在我们这里创建账户。不过，如果请求涉及与你特定账户关联的个人信息，我们会认为通过受密码保护的账户提出的请求已得到充分核实。
 		</p>
 		<p>
-			We will only use personal information provided in a verifiable consumer request to verify the
-			requestor's identity or authority to make the request.
+			我们只会使用可验证消费者请求中提供的个人信息来核实请求者的身份或提出请求的授权。
 		</p>
 		<p>
-			For instructions on exercising sale opt-out rights, see
-			<i>Personal Information Sales Opt-Out and Opt-In Rights.</i>
+			有关如何行使退出出售的权利，请参见<i>个人信息出售的退出和加入权利</i>。
 		</p>
 
-		<h3>Response Timing and Format</h3>
+		<h3>答复时间和形式</h3>
 		<p>
-			We endeavor to respond to a verifiable consumer request within forty-five (45) days of its
-			receipt. If we require more time (up to 90 days), we will inform you of the reason and
-			extension period in writing.
+			我们会尽力在收到可验证消费者请求后的四十五（45）天内作出答复。如果需要更多时间（最多可延长至 90 天），我们会以书面形式告知你延期原因和期限。
 		</p>
 		<p>
-			If you have an account with us, we will deliver our written response to that account. If you
-			do not have an account with us, we will deliver our written response by mail or
-			electronically, at your option.
+			如果你在我们这里拥有账户，我们会通过该账户发送书面答复。如果你没有账户，我们会按照你的选择通过邮寄或电子方式发送书面答复。
 		</p>
 		<p>
-			Any disclosures we provide will only cover the 12-month period preceding the verifiable
-			consumer request's receipt. The response we provide will also explain the reasons we cannot
-			comply with a request, if applicable. For data portability requests, we will select a format
-			to provide your personal information that is readily useable and should allow you to transmit
-			the information from one entity to another entity without hindrance.
+			我们提供的披露信息仅涵盖收到可验证消费者请求前的 12 个月。若我们无法满足请求，答复中也会说明原因。对于数据可携带请求，我们会选择易于使用的格式提供个人信息，并尽可能使你能够顺利地将信息从一个实体转移至另一个实体。
 		</p>
 		<p>
-			We do not charge a fee to process or respond to your verifiable consumer request unless it is
-			excessive, repetitive, or manifestly unfounded. If we determine that the request warrants a
-			fee, we will tell you why we made that decision and provide you with a cost estimate before
-			completing your request.
+			除非你的可验证消费者请求过度、重复或明显缺乏依据，否则我们不会收取处理或答复费用。如果我们认为应收取费用，会在完成请求前向你说明理由并提供费用估算。
 		</p>
 
-		<h2>Non-Discrimination</h2>
+		<h2>不歧视</h2>
 		<p>
-			We will not discriminate against you for exercising any of your CCPA rights. Unless permitted
-			by the CCPA, we will not:
+			我们不会因你行使 CCPA 赋予的任何权利而歧视你。除 CCPA 允许的情况外，我们不会：
 		</p>
 		<ul>
-			<li>Deny you goods or services.</li>
+			<li>拒绝向你提供商品或服务；</li>
 			<li>
-				Charge you different prices or rates for goods or services, including through granting
-				discounts or other benefits, or imposing penalties.
+				对你收取不同的商品或服务价格或费率，包括给予折扣或其他优惠，或施加处罚；
 			</li>
-			<li>Provide you a different level or quality of goods or services.</li>
+			<li>向你提供不同水平或质量的商品或服务；</li>
 			<li>
-				Suggest that you may receive a different price or rate for goods or services or a different
-				level or quality of goods or services.
+				暗示你可能会获得不同价格或费率，或不同水平或质量的商品或服务。
 			</li>
 		</ul>
 		<p>
-			However, we may offer you certain financial incentives permitted by the CCPA that
-			<strong>can result</strong>
-			in different prices, rates, or quality levels. Any CCPA-permitted financial incentive we offer
-			will reasonably relate to your personal information's value and contain written terms that
-			describe the program's material aspects. Participation in a financial incentive program
-			requires your prior opt in consent, which you may revoke at any time.
+			但是，我们可能会提供 CCPA 允许的某些财务激励，这些激励<strong>可能导致</strong>价格、费率或质量水平不同。我们提供的任何 CCPA 允许的财务激励都应与个人信息的价值合理相关，并以书面条款说明计划的重要内容。参与财务激励计划须事先征得你的加入同意，你可以随时撤回该同意。
 		</p>
-		<h2>Changes to Our Privacy Notice</h2>
+		<h2>隐私声明的变更</h2>
 		<p>
-			We reserve the right to amend this privacy notice at our discretion and at any time. When we
-			make changes to this privacy notice, we will post the updated notice on the Service and update
-			the notice's effective date.
+			我们保留自行决定随时修订本隐私声明的权利。修订后，我们会在服务中发布更新后的声明并更新生效日期。
 			<strong
-				>Your continued use of our Service following the posting of changes constitutes your
-				acceptance of such changes.
+				>变更发布后，你继续使用我们的服务，即表示接受这些变更。
 			</strong>
 		</p>
-		<h2>Contact Information</h2>
+		<h2>联系信息</h2>
 		<p>
-			If you have any questions or comments about this notice, the ways in which we collect and use
-			your information described below and in the
-			<nuxt-link to="/legal/privacy">Privacy Policy</nuxt-link>, your choices and rights regarding
-			such use, or wish to exercise your rights under California law, please do not hesitate to
-			contact us at <a href="mailto:support@modrinth.com">support@modrinth.com</a>.
+			如果你对本声明、我们在本声明和
+			<nuxt-link to="/legal/privacy">《隐私政策》</nuxt-link>中说明的信息收集和使用方式、你对此类使用的选择和权利有疑问或意见，或希望行使加利福尼亚州法律赋予的权利，请通过
+			<a href="mailto:support@modrinth.com">support@modrinth.com</a>联系我们。
 		</p>
 	</div>
 </template>
 
 <script setup>
 const description =
-	'The California Privacy Notice of Modrinth, an open source modding platform focused on Minecraft.'
+	'Moningm 加利福尼亚州居民隐私声明。'
 
 useSeoMeta({
-	title: 'California Privacy Notice - Modrinth',
+	title: '加利福尼亚州居民隐私声明 - Moningm',
 	description,
-	ogTitle: 'California Privacy Notice',
+	ogTitle: '加利福尼亚州居民隐私声明',
 	ogDescription: description,
 })
 </script>

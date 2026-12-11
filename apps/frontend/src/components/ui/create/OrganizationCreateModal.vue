@@ -28,7 +28,7 @@
 					</span>
 				</label>
 				<div class="text-input-wrapper">
-					<div class="text-input-wrapper__before">https://modrinth.com/organization/</div>
+					<div class="text-input-wrapper__before">https://moningm.com/organization/</div>
 					<Input
 						id="slug"
 						v-model="slug"

@@ -33,4 +33,4 @@ pnpm storybook
 
 ## License
 
-Licensed under the GNU General Public License v3. Modrinth branding is excluded, see [COPYING.md](./COPYING.md) for details.
+Licensed under the GNU General Public License v3. Moningm branding is excluded, see [COPYING.md](./COPYING.md) for details.

@@ -1,10 +1,12 @@
 <template>
-	<section class="flex flex-col gap-3" aria-label="File scan patterns">
+	<section class="flex flex-col gap-3" :aria-label="t('file-scan-patterns', '文件扫描模式')">
 		<div class="flex flex-wrap items-center justify-between gap-2">
-			<h3 class="m-0 text-base font-semibold text-contrast">File scan patterns</h3>
+			<h3 class="m-0 text-base font-semibold text-contrast">
+				{{ t('file-scan-patterns', '文件扫描模式') }}
+			</h3>
 			<Button :disabled="disabled" @click="patterns.push({ name: '', pattern: '' })">
 				<PlusIcon />
-				Add pattern
+				{{ t('add-pattern', '添加模式') }}
 			</Button>
 		</div>
 		<Table :columns="columns" :data="rows" row-key="index" :row-below-visible="hasError">
@@ -13,7 +15,7 @@
 					:id="`file-pattern-name-${row.index}`"
 					v-model="row.entry.name"
 					:disabled="disabled"
-					aria-label="Pattern name"
+					:aria-label="t('pattern-name', '模式名称')"
 					placeholder="pattern_name"
 					autocomplete="off"
 					@keydown.enter.prevent
@@ -24,8 +26,8 @@
 					:id="`file-pattern-regex-${row.index}`"
 					v-model="row.entry.pattern"
 					:disabled="disabled"
-					aria-label="Regex pattern"
-					placeholder="(?i)forbidden text"
+					:aria-label="t('regex-pattern', '正则表达式模式')"
+					:placeholder="t('regex-pattern-example', '(?i)违规内容')"
 					input-class="font-mono"
 					autocomplete="off"
 					:spellcheck="false"
@@ -33,13 +35,13 @@
 				/>
 			</template>
 			<template #header-actions>
-				<span class="sr-only">Remove</span>
+				<span class="sr-only">{{ t('remove', '移除') }}</span>
 			</template>
 			<template #cell-actions="{ row }">
 				<IconButton
 					:disabled="disabled"
 					:circular="false"
-					:label="`Remove pattern ${row.index + 1}`"
+					:label="t('remove-pattern', '移除第 {index} 条模式', { index: row.index + 1 })"
 					@click="patterns.splice(row.index, 1)"
 				>
 					<TrashIcon />
@@ -58,6 +60,9 @@ import { PlusIcon, TrashIcon } from '@modrinth/assets'
 import { Button, IconButton, Input, Table, type TableColumn } from '@modrinth/ui'
 import { computed } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
+const t = useModerationChinese()
 export interface FileScanPattern {
 	name: string
 	pattern: string
@@ -67,8 +72,8 @@ const patterns = defineModel<FileScanPattern[]>({ required: true })
 const props = defineProps<{ disabled?: boolean; errors: string[] }>()
 const rows = computed(() => patterns.value.map((entry, index) => ({ entry, index })))
 const columns: TableColumn<'name' | 'regex' | 'actions'>[] = [
-	{ key: 'name', label: 'Name', width: '35%', cellClass: 'pr-2 py-2' },
-	{ key: 'regex', label: 'Regex', cellClass: 'pr-2 py-2' },
+	{ key: 'name', label: t('name', '名称'), width: '35%', cellClass: 'pr-2 py-2' },
+	{ key: 'regex', label: t('regex', '正则表达式'), cellClass: 'pr-2 py-2' },
 	{ key: 'actions', width: '3.5rem', align: 'right' },
 ]
 

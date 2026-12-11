@@ -37,7 +37,7 @@
 			<ProjectSidebarCreators
 				:organization="organization"
 				:members="members"
-				:org-link="(slug) => `https://modrinth.com/organization/${slug}`"
+				:org-link="(slug) => `https://moningm.com/organization/${slug}`"
 				:user-link="(username) => `/user/${encodeURIComponent(username)}`"
 				link-target="_blank"
 				:user-link-target="null"

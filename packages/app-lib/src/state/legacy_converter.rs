@@ -819,7 +819,7 @@ struct LegacyProject {
 #[derive(Deserialize, Clone, Debug)]
 #[serde(tag = "type", rename_all = "snake_case")]
 enum LegacyProjectMetadata {
-    Modrinth {
+    Moningm {
         // project: Box<LegacyModrinthProject>,
         version: Box<LegacyModrinthVersion>,
         members: Vec<LegacyModrinthTeamMember>,

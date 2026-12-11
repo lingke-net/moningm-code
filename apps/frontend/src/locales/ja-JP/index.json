@@ -9,7 +9,7 @@
     "message": "すべて同意"
   },
   "ads-consent.body": {
-    "message": "Modrinthは広告収益によって運営され、クリエイターへの報酬もその収益から支払われています。当社のパートナーは、広告のパーソナライズや効果測定のために、サイト内でCookieを保存・利用する場合があります。"
+    "message": "Moningmは広告収益によって運営され、クリエイターへの報酬もその収益から支払われています。当社のパートナーは、広告のパーソナライズや効果測定のために、サイト内でCookieを保存・利用する場合があります。"
   },
   "ads-consent.manage": {
     "message": "設定の管理"
@@ -18,7 +18,7 @@
     "message": "すべて拒否する"
   },
   "ads-consent.title": {
-    "message": "プライバシーと広告がModrinthを支える仕組み"
+    "message": "プライバシーと広告がMoningmを支える仕組み"
   },
   "analytics.action.add": {
     "message": "追加"
@@ -111,10 +111,10 @@
     "message": "ディスプレイ"
   },
   "analytics.chart.controls.modrinth-events": {
-    "message": "Modrinth"
+    "message": "Moningm"
   },
   "analytics.chart.controls.no-modrinth-events": {
-    "message": "Modrinthのイベントがありません。"
+    "message": "Moningmのイベントがありません。"
   },
   "analytics.chart.controls.no-project-events": {
     "message": "プロジェクトのイベントがありません。"
@@ -144,7 +144,7 @@
     "message": "収益に関する分析の詳細を表示"
   },
   "analytics.chart.legend.monetization-details.description": {
-    "message": "収益化に向けてModrinthを介して行われたビューとダウンロードのみが表示され、ダウンロードにはログインが必要です。"
+    "message": "収益化に向けてMoningmを介して行われたビューとダウンロードのみが表示され、ダウンロードにはログインが必要です。"
   },
   "analytics.chart.legend.monetization-details.title": {
     "message": "収益の詳細"
@@ -228,10 +228,10 @@
     "message": "更新"
   },
   "analytics.download-source.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "analytics.download-source.website": {
-    "message": "Modrinth Web"
+    "message": "Moningm Web"
   },
   "analytics.downloads.suffix": {
     "message": "ダウンロード"
@@ -417,7 +417,7 @@
     "message": "ダウンロード"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Modrinthを通じて行われた閲覧およびダウンロードが収益の対象となります。また、Webからの場合は不正防止のためのフィルターを通過する必要があり、アプリからの場合は先述のフィルターに加え、Modrinthにログインされたユーザーに限ります。注意として、すべてのプロジェクトにおいて、収益の対象となる操作の割合はほぼ均一に保たれるため、最終的な収益で不公平が生まれることはありません。"
+    "message": "Moningmを通じて行われた閲覧およびダウンロードが収益の対象となります。また、Webからの場合は不正防止のためのフィルターを通過する必要があり、アプリからの場合は先述のフィルターに加え、Moningmにログインされたユーザーに限ります。注意として、すべてのプロジェクトにおいて、収益の対象となる操作の割合はほぼ均一に保たれるため、最終的な収益で不公平が生まれることはありません。"
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "もっと詳しく"
@@ -456,7 +456,7 @@
     "message": "{start}から{end}"
   },
   "analytics.table.csv.filename": {
-    "message": "Modrinth アナリティクス {breakdown} 内訳 - {dateRange}"
+    "message": "Moningm アナリティクス {breakdown} 内訳 - {dateRange}"
   },
   "analytics.table.csv.header.playtime-seconds": {
     "message": "プレイ時間 (秒)"
@@ -573,7 +573,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Modrinth AppのLinux版は、特定のシステムや構成において<issues-link>問題が発生することが確認されています</issues-link>。お使いのシステムでModrinthアプリが不安定な場合は、Modrinthコンテンツを簡単にインストールできる<prism-link>Prism Launcher</prism-link>などの他のランチャーをお試しください。"
+    "message": "Moningm AppのLinux版は、特定のシステムや構成において<issues-link>問題が発生することが確認されています</issues-link>。お使いのシステムでMoningmアプリが不安定な場合は、Moningmコンテンツを簡単にインストールできる<prism-link>Prism Launcher</prism-link>などの他のランチャーをお試しください。"
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -582,16 +582,16 @@
     "message": "ダウンロードオプション"
   },
   "app-marketing.download.terms": {
-    "message": "Modrinth Appをダウンロードすることで、<terms-link>利用規約</terms-link>および <privacy-link>プライバシーポリシー</privacy-link> に同意したとみなします。"
+    "message": "Moningm Appをダウンロードすることで、<terms-link>利用規約</terms-link>および <privacy-link>プライバシーポリシー</privacy-link> に同意したとみなします。"
   },
   "app-marketing.download.title": {
-    "message": "Modrinth App (ベータ版) をダウンロードする"
+    "message": "Moningm App (ベータ版) をダウンロードする"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
   },
   "app-marketing.features.importing.description": {
-    "message": "以前に使用していたランチャーから既存のゲームインスタンスをすべてインポートし、数秒でModrinth Appを開始しましょう！"
+    "message": "以前に使用していたランチャーから既存のゲームインスタンスをすべてインポートし、数秒でMoningm Appを開始しましょう！"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -615,7 +615,7 @@
     "message": "{author} より"
   },
   "app-marketing.features.mod-management.description": {
-    "message": "Modrinthを使えば、すべてのModを一箇所で簡単に管理できます。ワンクリックでModのインストール、アンインストール、アップデートが可能です。"
+    "message": "Moningmを使えば、すべてのModを一箇所で簡単に管理できます。ワンクリックでModのインストール、アンインストール、アップデートが可能です。"
   },
   "app-marketing.features.mod-management.installed-mods": {
     "message": "インストールされたMod"
@@ -633,7 +633,7 @@
     "message": "バージョン"
   },
   "app-marketing.features.open-source.description": {
-    "message": "Modrinth Appは完全にオープンソースです。ソースコードは<github-link>GitHub</github-link>にてご覧いただけます！"
+    "message": "Moningm Appは完全にオープンソースです。ソースコードは<github-link>GitHub</github-link>にてご覧いただけます！"
   },
   "app-marketing.features.open-source.title": {
     "message": "オープンソース"
@@ -645,7 +645,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Modrinth Appは多くの主要なModマネージャーよりも効率的です！"
+    "message": "Moningm Appは多くの主要なModマネージャーよりも効率的です！"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -657,7 +657,7 @@
     "message": "Google Chrome"
   },
   "app-marketing.features.performance.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "10億%"
@@ -675,7 +675,7 @@
     "message": "効率的"
   },
   "app-marketing.features.play.description": {
-    "message": "Modrinth Appを使用して、お気に入りのModとModパックをダウンロードしてプレイしましょう。"
+    "message": "Moningm Appを使用して、お気に入りのModとModパックをダウンロードしてプレイしましょう。"
   },
   "app-marketing.features.play.title": {
     "message": "お気に入りのModで遊ぶ"
@@ -687,7 +687,7 @@
     "message": "設定の同期"
   },
   "app-marketing.features.sharing.description": {
-    "message": "Modrinthでホストされている何千ものModやModパックのいずれかを使用して、Modパックを構築、共有、プレイできます。"
+    "message": "Moningmでホストされている何千ものModやModパックのいずれかを使用して、Modパックを構築、共有、プレイできます。"
   },
   "app-marketing.features.sharing.modpack": {
     "message": "Modパック"
@@ -702,7 +702,7 @@
     "message": "他のランチャーと異なる点"
   },
   "app-marketing.features.website.description": {
-    "message": "Modrinth Appはウェブサイトと完全に統合されているため、あなたはすべてのお気に入りのプロジェクトにアプリからアクセスできます！"
+    "message": "Moningm Appはウェブサイトと完全に統合されているため、あなたはすべてのお気に入りのプロジェクトにアプリからアクセスできます！"
   },
   "app-marketing.features.website.title": {
     "message": "ウェブサイトとの統合"
@@ -711,19 +711,19 @@
     "message": "以前に使用したことある"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Modrinth Appのスクリーンショット。Cobblemonインスタンスで「コンテンツ」ページが開かれている。"
+    "message": "Moningm Appのスクリーンショット。Cobblemonインスタンスで「コンテンツ」ページが開かれている。"
   },
   "app-marketing.hero.description": {
-    "message": "Modrinth Appは、お気に入りのModで遊んだり、アップデートを簡単に管理できる、独自のオープンソースランチャーです。"
+    "message": "Moningm Appは、お気に入りのModで遊んだり、アップデートを簡単に管理できる、独自のオープンソースランチャーです。"
   },
   "app-marketing.hero.download-button": {
-    "message": "Modrinth Appをダウンロードする"
+    "message": "Moningm Appをダウンロードする"
   },
   "app-marketing.hero.download-modrinth-app": {
-    "message": "Modrinth Appをダウンロードする"
+    "message": "Moningm Appをダウンロードする"
   },
   "app-marketing.hero.download-modrinth-app-for-os": {
-    "message": "{os}向けのModrinth Appをダウンロード"
+    "message": "{os}向けのMoningm Appをダウンロード"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Cobblemonインスタンスのメインメニューのスクリーンショット。"
@@ -783,7 +783,7 @@
     "message": "生年月日"
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
-    "message": "Modrinthアカウントを作成するための年齢を満たしていません。"
+    "message": "Moningmアカウントを作成するための年齢を満たしていません。"
   },
   "auth.create-account.date-of-birth.placeholder": {
     "message": "生年月日を選んでください"
@@ -795,7 +795,7 @@
     "message": "生年月日が必要です"
   },
   "auth.create-account.date-of-birth.under13-helper": {
-    "message": "あなたが13歳以上でない限り、Modrinthでアカウントを作成することはできません。"
+    "message": "あなたが13歳以上でない限り、Moningmでアカウントを作成することはできません。"
   },
   "auth.create-account.info-panel.source-code-link": {
     "message": "関連するソースコード"
@@ -810,7 +810,7 @@
     "message": "セキュリティチェック"
   },
   "auth.create-account.subscribe.label": {
-    "message": "Modrinthが進めている面白いプロジェクトについて、メールで最新情報を教えてください"
+    "message": "Moningmが進めている面白いプロジェクトについて、メールで最新情報を教えてください"
   },
   "auth.create-account.title": {
     "message": "アカウントを作成"
@@ -894,7 +894,7 @@
     "message": "アカウントを追加"
   },
   "auth.sign-in.choose-account": {
-    "message": "Modrinth Appで使用するアカウントを選択"
+    "message": "Moningm Appで使用するアカウントを選択"
   },
   "auth.sign-in.choose-existing-account": {
     "message": "既存のアカウントを使う"
@@ -918,25 +918,25 @@
     "message": "前回に使用"
   },
   "auth.sign-in.launcher.callback.title": {
-    "message": "Modrinth アプリのサインインコールバック"
+    "message": "Moningm アプリのサインインコールバック"
   },
   "auth.sign-in.launcher.complete.go-to-website": {
-    "message": "Modrinth.comへ移動"
+    "message": "Moningm.comへ移動"
   },
   "auth.sign-in.launcher.complete.return-button": {
-    "message": "Modrinth Appを開く"
+    "message": "Moningm Appを開く"
   },
   "auth.sign-in.launcher.handoff-failed": {
-    "message": "Modrinth アプリへのサインインに失敗しました　もう一度やり直してください。"
+    "message": "Moningm アプリへのサインインに失敗しました　もう一度やり直してください。"
   },
   "auth.sign-in.launcher.opening.description": {
     "message": "アプリが開かない場合は、下のボタンを使用してサインインしてください。"
   },
   "auth.sign-in.launcher.opening.title": {
-    "message": "Modrinth Appを開いています…"
+    "message": "Moningm Appを開いています…"
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "Modrinthへサインイン"
+    "message": "Moningmへサインイン"
   },
   "auth.sign-in.no-account": {
     "message": "アカウントを持っていませんか？"
@@ -945,7 +945,7 @@
     "message": "他のアカウントを使う"
   },
   "auth.sign-in.sign-in-with": {
-    "message": "Modrinthへサインイン"
+    "message": "Moningmへサインイン"
   },
   "auth.sign-in.title": {
     "message": "ログイン"
@@ -957,7 +957,7 @@
     "message": "メールアドレスで続ける"
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "アカウントを作成すると、Modrinthの <terms-link>利用規約</terms-link> および <privacy-policy-link>プライバシーポリシー</privacy-policy-link>に同意したものとみなされます。"
+    "message": "アカウントを作成すると、Moningmの <terms-link>利用規約</terms-link> および <privacy-policy-link>プライバシーポリシー</privacy-policy-link>に同意したものとみなされます。"
   },
   "auth.sign-up.show-fewer-options": {
     "message": "表示する選択肢を減らす"
@@ -1041,7 +1041,7 @@
     "message": "本当にこのコレクションを削除しますか？"
   },
   "collection.description": {
-    "message": "{description} - Modrinth の {username} によるコレクション {name} を表示します"
+    "message": "{description} - Moningm の {username} によるコレクション {name} を表示します"
   },
   "collection.description-placeholder": {
     "message": "このコレクションは…"
@@ -1170,7 +1170,7 @@
     "message": "スレッドに返信する"
   },
   "conversation-thread.reply-modal.help-center-note": {
-    "message": "モデレーションチームに連絡する必要がある場合は、<help-center-link>Modrinthヘルプセンター</help-center-link>を利用し、右下の青い吹き出しをクリックしてサポートにお問い合わせください。"
+    "message": "モデレーションチームに連絡する必要がある場合は、<help-center-link>Moningmヘルプセンター</help-center-link>を利用し、右下の青い吹き出しをクリックしてサポートにお問い合わせください。"
   },
   "conversation-thread.reply.addresses": {
     "message": "この返信は、次の要求された説明に対応します。"
@@ -1584,7 +1584,7 @@
     "message": "税務申告書が未記入"
   },
   "dashboard.creator-tax-form-modal.security.description": {
-    "message": "Modrinthでは、納税申告書類を安全に収集・保管するため、サードパーティプロバイダーの「Track1099」を利用しています。詳細については<security-link>こちらをご覧ください。</security-link>"
+    "message": "Moningmでは、納税申告書類を安全に収集・保管するため、サードパーティプロバイダーの「Track1099」を利用しています。詳細については<security-link>こちらをご覧ください。</security-link>"
   },
   "dashboard.creator-tax-form-modal.security.header": {
     "message": "セキュリティ対策"
@@ -1764,7 +1764,7 @@
     "message": "利用可能な残高 <b>{available}</b> をすべて出金するには、以下の書類に記入してください。これは納税報告のために必要な手続きで、一度完了すれば再入力の必要はありません。"
   },
   "dashboard.creator-withdraw-modal.tax-form-required.body-with-limit": {
-    "message": "税法を遵守するため、Modrinthの税務記録用としてW-9フォーム（主に米国居住者）またはW-8フォーム（主に米国外居住者）への記入が必須となっています。"
+    "message": "税法を遵守するため、Moningmの税務記録用としてW-9フォーム（主に米国居住者）またはW-8フォーム（主に米国外居住者）への記入が必須となっています。"
   },
   "dashboard.creator-withdraw-modal.tax-form-required.header": {
     "message": "納税申告書が必要"
@@ -1827,7 +1827,7 @@
     "message": "未承認のメールアドレス"
   },
   "dashboard.creator-withdraw-modal.tremendous-details.unverified-email-message": {
-    "message": "入力された配送先メールアドレスは、Modrinthアカウントに紐付けられていません。誤ったアドレスに送られた報酬を、Modrinth側で回収・復元することはできません。"
+    "message": "入力された配送先メールアドレスは、Moningmアカウントに紐付けられていません。誤ったアドレスに送られた報酬を、Moningm側で回収・復元することはできません。"
   },
   "dashboard.creator-withdraw-modal.tremendous-details.usd-paypal-warning-header": {
     "message": "より安い手数料が利用可能です"
@@ -1851,7 +1851,7 @@
     "message": "出金限度額の <b>{withdrawLimit}</b> に達しました。これ以上の額を出金するには、納税申告書類を記入する必要があります。"
   },
   "dashboard.discord-roles.banner.body": {
-    "message": "あなたは {roles}の資格を持っています。Modrinth 経由であなたのDiscordアカウントをリンクすると、自動的に同期されます。"
+    "message": "あなたは {roles}の資格を持っています。Moningm 経由であなたのDiscordアカウントをリンクすると、自動的に同期されます。"
   },
   "dashboard.discord-roles.banner.cta": {
     "message": "Discordをリンクする"
@@ -2034,7 +2034,7 @@
     "message": "推定収益額は、利用可能になるまで変更される場合があります。"
   },
   "dashboard.revenue.estimated-tooltip.msg2": {
-    "message": "Modrinthの収益取り扱いに関する詳細はこちらをご覧ください。"
+    "message": "Moningmの収益取り扱いに関する詳細はこちらをご覧ください。"
   },
   "dashboard.revenue.estimated-with-date": {
     "message": "{date}（予定）"
@@ -2055,7 +2055,7 @@
     "message": "出金済み"
   },
   "dashboard.revenue.tos": {
-    "message": "Modrinthへのプロジェクトのアップロード、およびアカウントからの出金を行うことで、当サイトの<terms-link>報酬プログラム利用規約</terms-link>に同意したものとみなされます。詳細は<info-link>報酬プログラム</info-link>についてをご覧ください。"
+    "message": "Moningmへのプロジェクトのアップロード、およびアカウントからの出金を行うことで、当サイトの<terms-link>報酬プログラム利用規約</terms-link>に同意したものとみなされます。詳細は<info-link>報酬プログラム</info-link>についてをご覧ください。"
   },
   "dashboard.revenue.transactions.btn.download-csv": {
     "message": "CSVでダウンロード"
@@ -2244,7 +2244,7 @@
     "message": "リセット後にインストールするコンテンツを選択"
   },
   "discover.seo.description": {
-    "message": "Modrinth で何千ものMinecraft {projectType} を検索し、正確な検索結果を表示します。私たちのフィルターは最高のMinecraft {projectType}をすばやく見つけるのに役立ちます。"
+    "message": "Moningm で何千ものMinecraft {projectType} を検索し、正確な検索結果を表示します。私たちのフィルターは最高のMinecraft {projectType}をすばやく見つけるのに役立ちます。"
   },
   "discover.seo.title": {
     "message": "{projectType}を検索"
@@ -2259,7 +2259,7 @@
     "message": "このコレクションは非公開に設定されている可能性があります。"
   },
   "error.collection.404.list_item.3": {
-    "message": "このコレクションは、<tou-link>利用規約</tou-link>に違反したため、Modrinthのモデレーションチームによって削除された可能性があります。"
+    "message": "このコレクションは、<tou-link>利用規約</tou-link>に違反したため、Moningmのモデレーションチームによって削除された可能性があります。"
   },
   "error.collection.404.list_title": {
     "message": "なぜ？"
@@ -2292,10 +2292,10 @@
     "message": "法的な理由によりコンテンツを利用できません"
   },
   "error.generic.default.list_item.1": {
-    "message": "Modrinthがダウンしていないか、<status-link>ステータスページ</status-link>で確認してください。"
+    "message": "Moningmがダウンしていないか、<status-link>ステータスページ</status-link>で確認してください。"
   },
   "error.generic.default.list_item.support": {
-    "message": "この問題が繰り返し発生する場合は、<support-link>サポートポータル</support-link>からModrinthチームにご連絡ください。"
+    "message": "この問題が繰り返し発生する場合は、<support-link>サポートポータル</support-link>からMoningmチームにご連絡ください。"
   },
   "error.generic.default.list_title": {
     "message": "数分後に再度試してください。"
@@ -2313,7 +2313,7 @@
     "message": "組織の所有者がURLを変更したか、削除した可能性があります。"
   },
   "error.organization.404.list_item.3": {
-    "message": "この組織は、<tou-link>利用規約</tou-link>に違反したため、Modrinthのモデレーションチームによって削除された可能性があります。"
+    "message": "この組織は、<tou-link>利用規約</tou-link>に違反したため、Moningmのモデレーションチームによって削除された可能性があります。"
   },
   "error.organization.404.list_title": {
     "message": "なぜ？"
@@ -2328,7 +2328,7 @@
     "message": "プロジェクトの所有者がURLを変更したか、非公開に設定したか、あるいは削除した可能性があります。"
   },
   "error.project.404.list_item.3": {
-    "message": "このプロジェクトは、<tou-link>利用規約</tou-link>に違反したため、Modrinthのモデレーションチームによって取り下げられた可能性があります。"
+    "message": "このプロジェクトは、<tou-link>利用規約</tou-link>に違反したため、Moningmのモデレーションチームによって取り下げられた可能性があります。"
   },
   "error.project.404.list_title": {
     "message": "なぜ？"
@@ -2343,7 +2343,7 @@
     "message": "ユーザー名が変更された、もしくはアカウントが削除された可能性があります。"
   },
   "error.user.404.list_item.3": {
-    "message": "このユーザーのアカウントは、Modrinthの<tou-link>利用規約</tou-link>に違反したため、停止された可能性があります。"
+    "message": "このユーザーのアカウントは、Moningmの<tou-link>利用規約</tou-link>に違反したため、停止された可能性があります。"
   },
   "error.user.404.list_title": {
     "message": "なぜ？"
@@ -2385,10 +2385,10 @@
     "message": "サーバーに高い負荷がかかっている場合、ラグの発生や不安定さを軽減するために、一時的に追加のCPUスレッドへのアクセスを許可します。これにより、TPSが20を下回るのを防ぎ、可能な限りスムーズな動作を実現します。これらの追加のCPUスレッドの負荷が高いときにのみ短時間利用可能となるため、Sparkレポートなどのプロファイリングツールには表示されない場合があります。"
   },
   "hosting-marketing.faq.cpu-kind": {
-    "message": "Modrinth Hostingのサーバーはどのような種類のCPUを使用していますか？"
+    "message": "Moningm Hostingのサーバーはどのような種類のCPUを使用していますか？"
   },
   "hosting-marketing.faq.cpu-kind.answer": {
-    "message": "Modrinth Hostingのサーバーは、AMD Ryzen 7950X または 9950X 相当のCPUと、DDR5メモリを搭載しています。"
+    "message": "Moningm Hostingのサーバーは、AMD Ryzen 7950X または 9950X 相当のCPUと、DDR5メモリを搭載しています。"
   },
   "hosting-marketing.faq.currency": {
     "message": "価格はどの通貨で表示されていますか？"
@@ -2397,19 +2397,19 @@
     "message": "価格はすべて米ドル（USD）で表示されています。"
   },
   "hosting-marketing.faq.ddos-protection": {
-    "message": "Modrinth HostingのサーバーにはDDoS攻撃対策が施されていますか？"
+    "message": "Moningm HostingのサーバーにはDDoS攻撃対策が施されていますか？"
   },
   "hosting-marketing.faq.ddos-protection.answer": {
-    "message": "はい。Modrinth HostingのすべてのサーバーにはDDoS対策が施されており、一部のロケーションでは最大17Tbpsの防御容量に対応しています。"
+    "message": "はい。Moningm HostingのすべてのサーバーにはDDoS対策が施されており、一部のロケーションでは最大17Tbpsの防御容量に対応しています。"
   },
   "hosting-marketing.faq.heading": {
     "message": "よくある質問"
   },
   "hosting-marketing.faq.how-fast": {
-    "message": "Modrinthでホストするサーバーの速度はどのくらいですか？"
+    "message": "Moningmでホストするサーバーの速度はどのくらいですか？"
   },
   "hosting-marketing.faq.how-fast.answer.one": {
-    "message": "Modrinth Hostingのサーバーは非常に近代的で高性能なハードウェア上でホストされていますが、サーバーの実効速度がどの程度になるかは断言が難しいです。サーバー上で稼働しているMod、データパック、プラグイン、さらにはユーザーの行動など、速度に影響を与える要素が多岐にわたるためです。"
+    "message": "Moningm Hostingのサーバーは非常に近代的で高性能なハードウェア上でホストされていますが、サーバーの実効速度がどの程度になるかは断言が難しいです。サーバー上で稼働しているMod、データパック、プラグイン、さらにはユーザーの行動など、速度に影響を与える要素が多岐にわたるためです。"
   },
   "hosting-marketing.faq.how-fast.answer.two": {
     "message": "多くのパフォーマンスの問題は、最適化されていないModパック、Mod、データパック、プラグインが原因で、サーバーに遅延が生じる傾向があります。当社のサーバーは非常に高性能であるため、サーバーで実行するコンテンツに適したプランを選択すれば、大きな問題に直面することはありません。"
@@ -2418,10 +2418,10 @@
     "message": "サーバーの容量を増やすことはできますか？"
   },
   "hosting-marketing.faq.increase-storage.answer": {
-    "message": "はい、サーバーの容量は追加料金無しで増やすことが出来ます。もし、容量の拡張が必要なら、Modrinthサポートへお問い合わせください。"
+    "message": "はい、サーバーの容量は追加料金無しで増やすことが出来ます。もし、容量の拡張が必要なら、Moningmサポートへお問い合わせください。"
   },
   "hosting-marketing.faq.location": {
-    "message": "Modrinthでホストするサーバーはどこにありますか？地域を選択できますか？"
+    "message": "Moningmでホストするサーバーはどこにありますか？地域を選択できますか？"
   },
   "hosting-marketing.faq.location.answer": {
     "message": "現時点では、北アメリカ、ヨーロッパ、東南アジア、オーストラリアのサーバーを購入時に選択できます。今後、より多くの地域に対応予定です！地域を変更したい場合はサポートまでお問い合わせください。"
@@ -2430,7 +2430,7 @@
     "message": "どのMinecraftのバージョンとローダーが使えますか？"
   },
   "hosting-marketing.faq.versions-loaders.answer.one": {
-    "message": "Modrinthホストサーバーは、スナップショットバージョンを含めて、バージョン1.2.5以降のMinecraft: Java Editonのバージョンを実行できます。"
+    "message": "Moningmホストサーバーは、スナップショットバージョンを含めて、バージョン1.2.5以降のMinecraft: Java Editonのバージョンを実行できます。"
   },
   "hosting-marketing.faq.versions-loaders.answer.two": {
     "message": "また、Mod用のFabric、Quilt、Forge、NeoForge、プラグイン用のPaperやPurpurも含む、幅広い範囲のModやプラグインのローダーをサポートしています。利用可能かどうかは、選択したMinecraftバージョンをそのModまたはプラグインのローダーがサポートしているかどうかに依存します。"
@@ -2448,10 +2448,10 @@
     "message": "あなたのサーバーを始める"
   },
   "hosting-marketing.hero.host-with-modrinth": {
-    "message": "Modrinth Hostingで次のサーバーをホストしよう"
+    "message": "Moningm Hostingで次のサーバーをホストしよう"
   },
   "hosting-marketing.hero.hosting-description": {
-    "message": "Modrinth Hostingは、Minecraft: Java Editionサーバーを最も簡単にホストする方法です。お気に入りのModやModパックをすべてModrinthプラットフォーム内で、シームレスにインストールしてプレイできます。"
+    "message": "Moningm Hostingは、Minecraft: Java Editionサーバーを最も簡単にホストする方法です。お気に入りのModやModパックをすべてMoningmプラットフォーム内で、シームレスにインストールしてプレイできます。"
   },
   "hosting-marketing.included.advanced-networking": {
     "message": "高度なネットワーク管理"
@@ -2472,7 +2472,7 @@
     "message": "カスタム <contrast>modrinth.gg</contrast> URLでサーバーを共有できます。"
   },
   "hosting-marketing.included.description": {
-    "message": "全てのサーバーにはModrinthだけが提供できるホスティング体験を提供するために設計された一連の機能が含まれています。"
+    "message": "全てのサーバーにはMoningmだけが提供できるホスティング体験を提供するために設計された一連の機能が含まれています。"
   },
   "hosting-marketing.included.file-manager": {
     "message": "使いやすいファイルマネージャー"
@@ -2487,19 +2487,19 @@
     "message": "必要なときに助けを得る"
   },
   "hosting-marketing.included.help.description": {
-    "message": "サーバーのサポートが必要な場合は、いつでもModrinthチームに連絡してください。"
+    "message": "サーバーのサポートが必要な場合は、いつでもMoningmチームに連絡してください。"
   },
   "hosting-marketing.included.powerful-console": {
     "message": "強力なコンソール、サーバー設定管理ツールなど"
   },
   "hosting-marketing.included.powerful-console.description": {
-    "message": "Modrinth Hostingには、サーバーを管理するための強力なツールが備わっています。"
+    "message": "Moningm Hostingには、サーバーを管理するための強力なツールが備わっています。"
   },
   "hosting-marketing.included.sftp-access": {
     "message": "SFTPアクセス"
   },
   "hosting-marketing.included.sftp-access.description": {
-    "message": "Modrinth Hosting に組み込まれた SFTP を使って、サーバーのファイルに直接アクセスできます。"
+    "message": "Moningm Hosting に組み込まれた SFTP を使って、サーバーのファイルに直接アクセスできます。"
   },
   "hosting-marketing.included.with-your-server": {
     "message": "サーバーに含まれています"
@@ -2541,19 +2541,19 @@
     "message": "誰にでも合うサーバーがあります"
   },
   "hosting-marketing.why.all-on-modrinth": {
-    "message": "すべてをModrinthで管理"
+    "message": "すべてをMoningmで管理"
   },
   "hosting-marketing.why.all-on-modrinth.description": {
-    "message": "あなたのサーバー、Mod、プレイヤーなどはすべてModrinthにあります。プラットフォームを切り替える必要はありません。"
+    "message": "あなたのサーバー、Mod、プレイヤーなどはすべてMoningmにあります。プラットフォームを切り替える必要はありません。"
   },
   "hosting-marketing.why.consistently-fast": {
     "message": "常に最速"
   },
   "hosting-marketing.why.consistently-fast.description": {
-    "message": "当社のインフラは過負荷になることがありません。つまり、Modrinthでホストされている各サーバーは常に最高のパフォーマンスで稼働します。"
+    "message": "当社のインフラは過負荷になることがありません。つまり、Moningmでホストされている各サーバーは常に最高のパフォーマンスで稼働します。"
   },
   "hosting-marketing.why.description": {
-    "message": "Modrinthの数千ものModパックから選ぶか、自分だけのModパックを作成しよう。プレイの準備ができたら、フレンドを招待しよう。"
+    "message": "Moningmの数千ものModパックから選ぶか、自分だけのModパックを作成しよう。プレイの準備ができたら、フレンドを招待しよう。"
   },
   "hosting-marketing.why.heading": {
     "message": "Modパックを探しましょう。それでサーバーの誕生です。"
@@ -2562,22 +2562,22 @@
     "message": "モダンで信頼性の高いホスティングを体験"
   },
   "hosting-marketing.why.modern-reliable-hosting.description": {
-    "message": "Modrinth Hostingのサーバーは、<contrast>高性能AMD CPUおよびDDR5 RAM</contrast>を採用し、カスタムソフトウェアにより安定したパフォーマンスを提供します。"
+    "message": "Moningm Hostingのサーバーは、<contrast>高性能AMD CPUおよびDDR5 RAM</contrast>を採用し、カスタムソフトウェアにより安定したパフォーマンスを提供します。"
   },
   "hosting-marketing.why.where-mods-are": {
     "message": "あなたのModがある場所でプレイする"
   },
   "hosting-marketing.why.where-mods-are.description": {
-    "message": "Modrinth Hostingは、サーバーへのModおよびModパックのインストールの過程をシームレスに統合します。"
+    "message": "Moningm Hostingは、サーバーへのModおよびModパックのインストールの過程をシームレスに統合します。"
   },
   "hosting-marketing.why.why-modrinth-hosting": {
-    "message": "なぜModrinth Hostingなのか？"
+    "message": "なぜMoningm Hostingなのか？"
   },
   "hosting-marketing.why.your-favorite-mods": {
     "message": "すべてのお気に入りのMod"
   },
   "hosting-marketing.why.your-favorite-mods.description": {
-    "message": "Vanilla、Fabric、Forge、Quilt、NeoForgeから選択してください。Modrinth上で動作するものは、あなたのサーバーでも実行可能です。"
+    "message": "Vanilla、Fabric、Forge、Quilt、NeoForgeから選択してください。Moningm上で動作するものは、あなたのサーバーでも実行可能です。"
   },
   "hosting.plan.out-of-stock": {
     "message": "品切れ"
@@ -2592,7 +2592,7 @@
     "message": "ダッシュボードへ移動"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "Modrinthチームの継続的なアップデートで、Mod開発を最高の体験に"
+    "message": "Moningmチームの継続的なアップデートで、Mod開発を最高の体験に"
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "絶えず進化し続ける"
@@ -2636,14 +2636,11 @@
   "landing.feature.follow.heading": {
     "message": "気に入ったプロジェクトをフォロー"
   },
-  "landing.feature.launcher.description": {
-    "message": "ModrinthのオープンソースAPIにより、各種ランチャーとの高度な連携が可能です。<link>公式アプリ</link>のほか、ATLauncher、MultiMC、Prism Launcherといった人気のランチャーからもModrinthを利用できます。"
-  },
   "landing.feature.launcher.heading": {
     "message": "好きなランチャーで遊ぶ"
   },
   "landing.feature.search.description": {
-    "message": "Modrinthの高速な検索と強力なフィルターで目的のものをすぐ発見"
+    "message": "Moningmの高速な検索と強力なフィルターで目的のものをすぐ発見"
   },
   "landing.feature.search.heading": {
     "message": "探しているものを、素早く簡単に"
@@ -2676,10 +2673,10 @@
     "message": "ATLauncher"
   },
   "landing.launcher.graphic-alt": {
-    "message": "Minecraftのウィンドウを簡略化したイラスト。Mojang StudiosのロゴがModrinthのブランドカラーである緑で描かれています。"
+    "message": "Minecraftのウィンドウを簡略化したイラスト。Mojang StudiosのロゴがMoningmのブランドカラーである緑で描かれています。"
   },
   "landing.launcher.modrinth-app-label": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2726,9 +2723,6 @@
   "layout.action.create-new": {
     "message": "新規作成…"
   },
-  "layout.action.external-projects": {
-    "message": "外部プロジェクト"
-  },
   "layout.action.file-lookup": {
     "message": "ファイル検索"
   },
@@ -2750,12 +2744,6 @@
   "layout.action.publish": {
     "message": "公開する"
   },
-  "layout.action.reports": {
-    "message": "レビューレポート"
-  },
-  "layout.action.review-projects": {
-    "message": "プロジェクトレビュー"
-  },
   "layout.action.user-lookup": {
     "message": "ユーザー検索"
   },
@@ -2769,13 +2757,13 @@
     "message": "アカウント設定にアクセス"
   },
   "layout.banner.add-email.description": {
-    "message": "セキュリティ上の理由から、Modrinthではアカウントにメールアドレスを登録する必要があります。"
+    "message": "セキュリティ上の理由から、Moningmではアカウントにメールアドレスを登録する必要があります。"
   },
   "layout.banner.build-fail.always-ignore": {
     "message": "常に無視"
   },
   "layout.banner.build-fail.description": {
-    "message": "Modrinthのフロントエンドのデプロイで、APIからのステート生成に失敗しました。APIの障害、または設定エラーの可能性があります。APIが利用可能になったら再ビルドしてください。エラーコード: {errors}; 現在のAPI URL: {url}"
+    "message": "Moningmのフロントエンドのデプロイで、APIからのステート生成に失敗しました。APIの障害、または設定エラーの可能性があります。APIが利用可能になったら再ビルドしてください。エラーコード: {errors}; 現在のAPI URL: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "無視"
@@ -2784,16 +2772,16 @@
     "message": "ビルド時にAPIからステートを生成できませんでした。"
   },
   "layout.banner.preview.description": {
-    "message": "公式の Modrinth ウェブサイトにアクセスする場合は、{url} をご利用ください。このプレビュー環境は、Modrinth スタッフがテストのために使用しているものです。{ref} に基づいて構築されています。"
+    "message": "公式の Moningm ウェブサイトにアクセスする場合は、{url} をご利用ください。このプレビュー環境は、Moningm スタッフがテストのために使用しているものです。{ref} に基づいて構築されています。"
   },
   "layout.banner.preview.title": {
-    "message": "これはModrinthウェブサイトのプレビューデプロイです。"
+    "message": "これはMoningmウェブサイトのプレビューデプロイです。"
   },
   "layout.banner.staging.description": {
-    "message": "ステージング環境は、本番のModrinthデータベースとは完全に分離されています。これはテストやデバッグ目的で使用され、本番環境よりも新しい、開発中のModrinthバックエンドやフロントエンドのバージョンで動作している可能性があります。"
+    "message": "ステージング環境は、本番のMoningmデータベースとは完全に分離されています。これはテストやデバッグ目的で使用され、本番環境よりも新しい、開発中のMoningmバックエンドやフロントエンドのバージョンで動作している可能性があります。"
   },
   "layout.banner.staging.title": {
-    "message": "Modrinthのステージング環境を表示しています"
+    "message": "Moningmのステージング環境を表示しています"
   },
   "layout.banner.subscription-payment-failed.button": {
     "message": "請求の情報を更新"
@@ -2808,7 +2796,7 @@
     "message": "納税申告書を記入"
   },
   "layout.banner.tax.description": {
-    "message": "Modrinthからの今年の引き出し額は、すでに{threshold}を超えています。税法を遵守するため、税務フォームを提出いただく必要があります。このフォームが提出されるまで、引き出しは一時停止されます。"
+    "message": "Moningmからの今年の引き出し額は、すでに{threshold}を超えています。税法を遵守するため、税務フォームを提出いただく必要があります。このフォームが提出されるまで、引き出しは一時停止されます。"
   },
   "layout.banner.tax.title": {
     "message": "納税申告書が必要"
@@ -2826,7 +2814,7 @@
     "message": "認証メールを再送信"
   },
   "layout.banner.verify-email.description": {
-    "message": "セキュリティ上の理由により、Modrinthではアカウントに関連付けられたメールアドレスの確認が必要です。"
+    "message": "セキュリティ上の理由により、Moningmではアカウントに関連付けられたメールアドレスの確認が必要です。"
   },
   "layout.footer.about": {
     "message": "このサービスについて"
@@ -2883,22 +2871,22 @@
     "message": "利用規約"
   },
   "layout.footer.modrinth-information": {
-    "message": "Modrinthについて"
+    "message": "Moningmについて"
   },
   "layout.footer.open-source": {
-    "message": "Modrinthは<github-link>オープンソース</github-link>です。"
+    "message": "Moningmは<github-link>オープンソース</github-link>です。"
   },
   "layout.footer.products": {
     "message": "製品"
   },
   "layout.footer.products.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.footer.products.plus": {
-    "message": "Modrinth+"
+    "message": "Moningm+"
   },
   "layout.footer.products.servers": {
-    "message": "Modrinth Hosting"
+    "message": "Moningm Hosting"
   },
   "layout.footer.resources": {
     "message": "リソース"
@@ -2940,7 +2928,7 @@
     "message": "メニューを切り替える"
   },
   "layout.meta.description": {
-    "message": "ModrinthでMinecraftのMod、プラグイン、データパック、シェーダー、リソースパック、そしてModパックをダウンロードしましょう。Modrinthでは、モダンで使いやすいインターフェースとAPIを使って、プロジェクトを探索したり公開したりできます。"
+    "message": "MoningmでMinecraftのMod、プラグイン、データパック、シェーダー、リソースパック、そしてModパックをダウンロードしましょう。Moningmでは、モダンで使いやすいインターフェースとAPIを使って、プロジェクトを探索したり公開したりできます。"
   },
   "layout.meta.og-description": {
     "message": "Minecraftのコンテンツを探索、公開してみよう！"
@@ -2961,7 +2949,7 @@
     "message": "探索"
   },
   "layout.nav.get-modrinth-app": {
-    "message": "Modrinth Appを入手"
+    "message": "Moningm Appを入手"
   },
   "layout.nav.home": {
     "message": "ホーム"
@@ -2970,10 +2958,10 @@
     "message": "サーバーをホスト"
   },
   "layout.nav.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "Modrinthホームページ"
+    "message": "Moningmホームページ"
   },
   "layout.nav.my-servers": {
     "message": "自分のサーバー"
@@ -3006,13 +2994,13 @@
     "message": "アカウントの切り替えに失敗しました。 再度お試しください。"
   },
   "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "Modrinth+にアップグレード"
+    "message": "Moningm+にアップグレード"
   },
   "layout.nav.use-signed-out": {
     "message": "サインアウトを使用"
   },
   "layout.publish.email-verification-required.description": {
-    "message": "Modrinthに公開する前にメールアドレスを確認する必要があります。"
+    "message": "Moningmに公開する前にメールアドレスを確認する必要があります。"
   },
   "layout.publish.email-verification-required.title": {
     "message": "メール認証が必要です"
@@ -3030,178 +3018,25 @@
     "message": "変更時に共有コンテンツを最新の状態に保ちます"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Modrinth Appを取得"
+    "message": "Moningm Appを取得"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "管理者"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Modrinth Appは自動的に開きます…"
+    "message": "Moningm Appは自動的に開きます…"
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Modrinth Appで開く"
+    "message": "Moningm Appで開く"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Modrinth Appの良いところ"
-  },
-  "moderation.appearance.apply": {
-    "message": "テーマを適用"
-  },
-  "moderation.appearance.copied": {
-    "message": "コピー完了しました！"
-  },
-  "moderation.appearance.copy": {
-    "message": "JSONをコピー"
-  },
-  "moderation.appearance.copy-error": {
-    "message": "自動的にコピーできませんでした。下記の JSON を選択してコピーしてください。"
-  },
-  "moderation.appearance.download": {
-    "message": "JSONをダウンロード"
-  },
-  "moderation.appearance.export": {
-    "message": "テーマをエクスポート"
-  },
-  "moderation.appearance.export-help": {
-    "message": "JSON としてコピーするか、後で共有・インポートできるようダウンロードしてください。"
-  },
-  "moderation.appearance.file": {
-    "message": "JSONファイルを選択"
-  },
-  "moderation.appearance.file-error": {
-    "message": "このファイルを読み取ることができませんでした。64 KB 未満の JSON ファイルを選択してください。"
-  },
-  "moderation.appearance.import": {
-    "message": "テーマをインポート"
-  },
-  "moderation.appearance.import-help": {
-    "message": "テーマのJSONを貼り付けるか、JSONファイルを選択し、適用して外観をプレビューします。"
-  },
-  "moderation.appearance.invalid": {
-    "message": "無効なテーマです。レビュー表示設定をバージョン1の形式でエクスポートしたデータを使用してください。七つの値すべてに加え、有効なカラーコード、不透明度0～100、枠線の幅0～8が必要です。"
-  },
-  "moderation.appearance.json": {
-    "message": "テーマ JSON"
+    "message": "Moningm Appの良いところ"
   },
   "moderation.c2pa-scan.failed": {
     "message": "AIが生成したファイルのスキャンに失敗しました。"
   },
   "moderation.c2pa-scan.no-ai-files": {
     "message": "AIによって生成されたファイルが見つかりません。"
-  },
-  "moderation.exclude-technical-review": {
-    "message": "TRを除外"
-  },
-  "moderation.keybinds.change": {
-    "message": "{setting}: {binding}。有効にするには割り当てを変更します。"
-  },
-  "moderation.keybinds.composer": {
-    "message": "スレッドの返信とプライベートメモ"
-  },
-  "moderation.keybinds.conflict-summary": {
-    "message": "{count, plural, other {#件のアクションは割り当てが重複しています。}}これらのショートカットは、一緒に利用可能な場合に競合することがあります。バインディングを変更するか、録画中にEscを押して削除します。"
-  },
-  "moderation.keybinds.conflicts": {
-    "message": "重複: {actions}"
-  },
-  "moderation.keybinds.decisions": {
-    "message": "結果とキューを確認する"
-  },
-  "moderation.keybinds.global": {
-    "message": "ホストを切り替えてURLをコピー"
-  },
-  "moderation.keybinds.items": {
-    "message": "項目とチェックを確認する"
-  },
-  "moderation.keybinds.listen": {
-    "message": "キーを押してください…"
-  },
-  "moderation.keybinds.navigation": {
-    "message": "ナビゲーションとパネルを確認する"
-  },
-  "moderation.keybinds.no-results": {
-    "message": "検索条件に一致するキーバインドがありません。"
-  },
-  "moderation.keybinds.not-bound": {
-    "message": "割り当てなし"
-  },
-  "moderation.keybinds.panel-toggles": {
-    "message": "パネルの切り替え"
-  },
-  "moderation.keybinds.project": {
-    "message": "公開プロジェクトページからコピー"
-  },
-  "moderation.keybinds.recording": {
-    "message": "{setting}: ショートカットの入力を受け付けています。Escキーを押して解除します。"
-  },
-  "moderation.keybinds.reset-default": {
-    "message": "デフォルトにリセット"
-  },
-  "moderation.keybinds.scope-global": {
-    "message": "ウェブサイト上のどこでも使用できます。"
-  },
-  "moderation.keybinds.scope-project-page": {
-    "message": "プロジェクトページのショートカットが有効な場合にプロジェクトページで使用されます。"
-  },
-  "moderation.keybinds.scope-tech": {
-    "message": "技術レビューページ内で使用されます。"
-  },
-  "moderation.keybinds.search": {
-    "message": "キー割り当てを検索…"
-  },
-  "moderation.keybinds.self-conflict": {
-    "message": "このアクションの他の割り当て"
-  },
-  "moderation.keybinds.technical": {
-    "message": "技術レビューページ"
-  },
-  "moderation.keybinds.title": {
-    "message": "キー割り当て"
-  },
-  "moderation.keybinds.transfer.apply": {
-    "message": "キー割り当てを適用"
-  },
-  "moderation.keybinds.transfer.copied": {
-    "message": "コピーしました！"
-  },
-  "moderation.keybinds.transfer.copy": {
-    "message": "JSONをコピー"
-  },
-  "moderation.keybinds.transfer.copy-error": {
-    "message": "自動的にコピーできませんでした。下記の JSON を選択してコピーしてください。"
-  },
-  "moderation.keybinds.transfer.download": {
-    "message": "JSONをダウンロード"
-  },
-  "moderation.keybinds.transfer.export": {
-    "message": "キー割り当てを書き出す"
-  },
-  "moderation.keybinds.transfer.export-help": {
-    "message": "共有したり後で読み込んだりするために、カスタマイズしたキー割り当てをJSONとしてコピーするか、ダウンロードします。"
-  },
-  "moderation.keybinds.transfer.file": {
-    "message": "JSONファイルを選択"
-  },
-  "moderation.keybinds.transfer.file-error": {
-    "message": "このファイルを読み取ることができませんでした。64 KB 未満の JSON ファイルを選択してください。"
-  },
-  "moderation.keybinds.transfer.import": {
-    "message": "キー割り当てを読み込む"
-  },
-  "moderation.keybinds.transfer.import-help": {
-    "message": "キーバインドJSONを貼り付けるか、JSONファイルを選択します。キーバインドを置き換えると、省略されたアクションはデフォルトに戻ります。"
-  },
-  "moderation.keybinds.transfer.invalid": {
-    "message": "無効なキーバインドです。既知のアクションID、キー定義の配列、およびブール型修飾子を使用して、バージョン 1 のレビューキー割り当てのエクスポートを使用します。"
-  },
-  "moderation.keybinds.transfer.json": {
-    "message": "キーバインドJSON"
-  },
-  "moderation.keybinds.transfer.too-large": {
-    "message": "これらのキー割り当ては、保存したモデレーション設定で使用可能なスペースを超過しています。カスタムの割り当ての数を減らして、もう一度試してください。"
-  },
-  "moderation.moderate": {
-    "message": "適度"
   },
   "moderation.page.delphi-rules": {
     "message": "Delphiルール"
@@ -3250,63 +3085,6 @@
   },
   "moderation.project-review.withheldCount": {
     "message": "{count}件の保留"
-  },
-  "moderation.settings.control-label": {
-    "message": "{section}: {setting}"
-  },
-  "moderation.settings.default-value-styled": {
-    "message": "デフォルト: <value></value>"
-  },
-  "moderation.settings.floating-panel-preview": {
-    "message": "フローティングパネルのプレビュー"
-  },
-  "moderation.settings.floating-panel-section": {
-    "message": "フローティングレビューパネル"
-  },
-  "moderation.settings.highlight-preview": {
-    "message": "ハイライトのプレビューを確認"
-  },
-  "moderation.settings.highlight-preview.incorrect-formatting": {
-    "message": "入力形式が正しくありません"
-  },
-  "moderation.settings.highlight-preview.missing-information": {
-    "message": "情報がありません"
-  },
-  "moderation.settings.highlight-preview.non-english": {
-    "message": "非英語"
-  },
-  "moderation.settings.highlights-section": {
-    "message": "ハイライト"
-  },
-  "moderation.settings.issue-toggle-preview": {
-    "message": "課題の切り替えプレビュー"
-  },
-  "moderation.settings.issue-toggles-section": {
-    "message": "課題の切り替え"
-  },
-  "moderation.settings.no-results": {
-    "message": "検索条件に一致する設定はありません。"
-  },
-  "moderation.settings.off": {
-    "message": "オフ"
-  },
-  "moderation.settings.on": {
-    "message": "オン"
-  },
-  "moderation.settings.reset": {
-    "message": "デフォルトにリセット"
-  },
-  "moderation.settings.review-panel-appearance": {
-    "message": "パネルの外観を確認"
-  },
-  "moderation.settings.search": {
-    "message": "設定を検索…"
-  },
-  "moderation.settings.theme-border": {
-    "message": "テーマオレンジ (25%不透明度)"
-  },
-  "moderation.settings.theme-default": {
-    "message": "テーマオレンジ"
   },
   "modpack-scan-modal.batch.label": {
     "message": "一括処理ごとに{amount}"
@@ -3720,7 +3498,7 @@
     "message": "レビューを再提出する"
   },
   "project-moderation-nags.resubmit-for-review-desc": {
-    "message": "あなたのプロジェクトはModrinthのスタッフにより{status, select, rejected {却下} withheld {保留} other {{status}}}されました。ほとんどの場合、スタッフからのメッセージに対応した後、再審査を申請することができます。"
+    "message": "あなたのプロジェクトはMoningmのスタッフにより{status, select, rejected {却下} withheld {保留} other {{status}}}されました。ほとんどの場合、スタッフからのメッセージに対応した後、再審査を申請することができます。"
   },
   "project-moderation-nags.submit-checklist-tooltip": {
     "message": "公開チェックリストに記載されている必須手順を踏んでいる必要があります！"
@@ -3834,7 +3612,7 @@
     "message": "Modパックリスキャン"
   },
   "project.actions.servers-promo.description": {
-    "message": "Modrinth Hostingは手間を掛けず、簡単にフレンドと遊べます！"
+    "message": "Moningm Hostingは手間を掛けず、簡単にフレンドと遊べます！"
   },
   "project.actions.servers-promo.pricing": {
     "message": "{price}<small> / 月</small>から"
@@ -3852,10 +3630,10 @@
     "message": "{projectType} の依存関係を表示"
   },
   "project.ai-image-warning-modal.body.1": {
-    "message": "プロジェクトを紹介する画像には、AIで生成した画像を使用できません。検出を回避しようとした場合、Modrinthアカウントの利用が停止されることがあります。"
+    "message": "プロジェクトを紹介する画像には、AIで生成した画像を使用できません。検出を回避しようとした場合、Moningmアカウントの利用が停止されることがあります。"
   },
   "project.ai-image-warning-modal.body.2": {
-    "message": "生成型AIに関するポリシーの詳細については、<rules>Modrinthのコンテンツルール</rules>のセクション6をご覧ください。"
+    "message": "生成型AIに関するポリシーの詳細については、<rules>Moningmのコンテンツルール</rules>のセクション6をご覧ください。"
   },
   "project.ai-image-warning-modal.title": {
     "message": "AI生成画像の使用は禁止されています"
@@ -3969,13 +3747,13 @@
     "message": "{title}は{platform}の{gameVersion}に対応していません"
   },
   "project.download.install-with-app": {
-    "message": "Modrinth Appでインストール"
+    "message": "Moningm Appでインストール"
   },
   "project.download.manually": {
     "message": "手動でダウンロード"
   },
   "project.download.no-app": {
-    "message": "Modrinth Appをお持ちでないですか？"
+    "message": "Moningm Appをお持ちでないですか？"
   },
   "project.download.no-game-versions-found": {
     "message": "バージョンが見当たりません"
@@ -4020,7 +3798,7 @@
     "message": "ダウンロードに失敗しました"
   },
   "project.environment.migration-no-permission.message": {
-    "message": "Modrinthの環境システムを全面的に見直し、新たなオプションが利用可能になりました。これらの設定を変更する権限はありませんが、環境メタデータの検証が必要であることをプロジェクトの他のメンバーにお知らせください。"
+    "message": "Moningmの環境システムを全面的に見直し、新たなオプションが利用可能になりました。これらの設定を変更する権限はありませんが、環境メタデータの検証が必要であることをプロジェクトの他のメンバーにお知らせください。"
   },
   "project.environment.migration-no-permission.title": {
     "message": "環境メタデータの確認が必要です"
@@ -4029,7 +3807,7 @@
     "message": "この変更について詳しく見る"
   },
   "project.environment.migration.message": {
-    "message": "Modrinthの環境システムを全面的に見直し、新たなオプションが利用可能になりました。メタデータが正しいことをご確認ください。"
+    "message": "Moningmの環境システムを全面的に見直し、新たなオプションが利用可能になりました。メタデータが正しいことをご確認ください。"
   },
   "project.environment.migration.review-button": {
     "message": "環境設定を確認する"
@@ -4056,10 +3834,10 @@
     "message": "あなたのプロジェクトは非公開です。あなたと招待した人のみ閲覧することができます。"
   },
   "project.moderation.admonition.approved.body.public": {
-    "message": "あなたのプロジェクトはModrinthに公開され、閲覧できるようになりました。"
+    "message": "あなたのプロジェクトはMoningmに公開され、閲覧できるようになりました。"
   },
   "project.moderation.admonition.approved.body.unlisted": {
-    "message": "プロジェクトはリストに追加されていません。つまり、直接リンクでのみアクセスでき、Modrinth では見つかりません。"
+    "message": "プロジェクトはリストに追加されていません。つまり、直接リンクでのみアクセスでき、Moningm では見つかりません。"
   },
   "project.moderation.admonition.approved.body.visibility-message": {
     "message": "プロジェクトの <visibility-settings-link>表示設定</visibility-settings-link> でプロジェクトの表示を変更できます。"
@@ -4068,13 +3846,13 @@
     "message": "プロジェクトが承認されました"
   },
   "project.moderation.admonition.draft.body": {
-    "message": "これは下書きです。\nModrinthのモデレーターによって審査、承認されるまで、他のユーザーには表示されません。"
+    "message": "これは下書きです。\nMoningmのモデレーターによって審査、承認されるまで、他のユーザーには表示されません。"
   },
   "project.moderation.admonition.draft.header": {
     "message": "ドラフト"
   },
   "project.moderation.admonition.draft.submit-for-review": {
-    "message": "すべての必要なステップを完了し、プロジェクトがModrinthの<rules-link>Content Rules</rules-link>に遵守していればプロジェクトをレビューに送信できます。"
+    "message": "すべての必要なステップを完了し、プロジェクトがMoningmの<rules-link>Content Rules</rules-link>に遵守していればプロジェクトをレビューに送信できます。"
   },
   "project.moderation.admonition.rejected.address-all-concerns": {
     "message": "このプロジェクトを再送信する前に、以下のメッセージに記載されている問題を含むすべてのモデレーションの懸念に対処してください。"
@@ -4089,7 +3867,7 @@
     "message": "あなたのプロジェクトはモデレーターによる審査待ちとなっております。"
   },
   "project.moderation.admonition.under-review.body.2": {
-    "message": "あなたのプロジェクトはスキャンされ、その後、人間のモデレーターによって審査され、Modrinth の <rules-link>コンテンツルール</rules-link> および <terms-link>利用規約</terms-link> に準拠しているかどうかが確認されます。"
+    "message": "あなたのプロジェクトはスキャンされ、その後、人間のモデレーターによって審査され、Moningm の <rules-link>コンテンツルール</rules-link> および <terms-link>利用規約</terms-link> に準拠しているかどうかが確認されます。"
   },
   "project.moderation.admonition.under-review.body.3": {
     "message": "審査を待っている間もプロジェクトを編集することができます。編集をしても審査の順番が変わるわけではございません。"
@@ -4101,7 +3879,7 @@
     "message": "プロジェクトの審査は一週間以内に行うことを目標としていますが、遅れが発生する場合があります。審査の遅れは、プロジェクトに問題があることを意味するものではありません。"
   },
   "project.moderation.admonition.under-review.body.5": {
-    "message": "<emphasis>モデレーターがModrinthの安全を守るために尽くしております。ご協力お願いします。皆様のプロジェクト審査をサポートできることを楽しみにしております💚</emphasis>"
+    "message": "<emphasis>モデレーターがMoningmの安全を守るために尽くしております。ご協力お願いします。皆様のプロジェクト審査をサポートできることを楽しみにしております💚</emphasis>"
   },
   "project.moderation.admonition.under-review.header": {
     "message": "プロジェクトは審査中です"
@@ -4125,10 +3903,10 @@
     "message": "コンテンツモデレータは、ほとんどの問題に対してサポートを提供することはできません。このスレッドへのメッセージはスタッフに通知しません。"
   },
   "project.moderation.thread.help-center-note.2": {
-    "message": "サポートが必要な場合、または追加のお問い合わせがある場合は、 <help-center-link>Modrinth Help Center</help-center-link> にアクセスし、青い吹き出しをクリックしてサポートに連絡してください。"
+    "message": "サポートが必要な場合、または追加のお問い合わせがある場合は、 <help-center-link>Moningm Help Center</help-center-link> にアクセスし、青い吹き出しをクリックしてサポートに連絡してください。"
   },
   "project.moderation.thread.private-description": {
-    "message": "これはModrinthモデレーターとのプライベートな会話スレッドです。このプロジェクトに関する問題について、メッセージが送られることがあります。"
+    "message": "これはMoningmモデレーターとのプライベートな会話スレッドです。このプロジェクトに関する問題について、メッセージが送られることがあります。"
   },
   "project.moderation.thread.title": {
     "message": "モデレーション メッセージ"
@@ -4197,10 +3975,10 @@
     "message": "本当にプロジェクトを削除しますか？"
   },
   "project.settings.delete-project.description.1": {
-    "message": "このプロジェクトをModrinthから完全に削除します。削除したプロジェクトはModrinthのスタッフやサポートでも<emphasis>復元できません</emphasis>。"
+    "message": "このプロジェクトをMoningmから完全に削除します。削除したプロジェクトはMoningmのスタッフやサポートでも<emphasis>復元できません</emphasis>。"
   },
   "project.settings.delete-project.description.2": {
-    "message": "ModrinthでホストされているModパックでアクティブに使用されているこのプロジェクトにアップロードされたファイルは、引き続き存在する可能性があります。"
+    "message": "MoningmでホストされているModパックでアクティブに使用されているこのプロジェクトにアップロードされたファイルは、引き続き存在する可能性があります。"
   },
   "project.settings.delete-project.title": {
     "message": "プロジェクトを削除"
@@ -4221,10 +3999,10 @@
     "message": "このプロジェクトに他の作品の広告、スポンサーシップ、またはプロモーションが含まれている場合、有効にする必要があります。"
   },
   "project.settings.disclosures.advertising.description.2": {
-    "message": "これは、金銭的な直接的な価値のない関連コンテンツの控えめなプロモーションには関係しません（独自の設定メニューのModrinthプロファイルへのリンクなど）。 また、プロジェクトページの広告に該当するものではありません。"
+    "message": "これは、金銭的な直接的な価値のない関連コンテンツの控えめなプロモーションには関係しません（独自の設定メニューのMoningmプロファイルへのリンクなど）。 また、プロジェクトページの広告に該当するものではありません。"
   },
   "project.settings.disclosures.advertising.note-placeholder": {
-    "message": "例: Modrinth SMP サーバーを自動的にサーバーリストに追加します。"
+    "message": "例: Moningm SMP サーバーを自動的にサーバーリストに追加します。"
   },
   "project.settings.disclosures.advertising.title": {
     "message": "広告を含む"
@@ -4248,7 +4026,7 @@
     "message": "例: 中国語とアラビア語の翻訳はAIによって生成されます。"
   },
   "project.settings.disclosures.ai.still-unsure": {
-    "message": "不明な点がありますか？詳しい情報は<faq-link>Disclosure and Usage of AI</faq-link>と<rules>Modrinth's Content Rules</rules>のセクション6を参照してください。"
+    "message": "不明な点がありますか？詳しい情報は<faq-link>Disclosure and Usage of AI</faq-link>と<rules>Moningm's Content Rules</rules>のセクション6を参照してください。"
   },
   "project.settings.disclosures.ai.title": {
     "message": "AI生成コンテンツが含まれています"
@@ -4302,7 +4080,7 @@
     "message": "派生コンテンツを含む"
   },
   "project.settings.disclosures.description": {
-    "message": "<rules>Modrinth の Content Rules</rules> に従って、該当するコンテンツの開示事項をプロジェクトに追加する必要があります。"
+    "message": "<rules>Moningm の Content Rules</rules> に従って、該当するコンテンツの開示事項をプロジェクトに追加する必要があります。"
   },
   "project.settings.disclosures.description.2": {
     "message": "プロジェクトにコンテンツの開示事項を適用する方法がわからない場合は、 <faq-link>コンテンツの開示事項に関する FAQ</faq-link> をご覧ください。"
@@ -4614,7 +4392,7 @@
     "message": "プロジェクトに関する情報、ドキュメント、ヘルプが掲載されているページ。"
   },
   "project.settings.monetization.description": {
-    "message": "Modrinthのプロジェクトは、<rewards-program-link>報酬プログラム</rewards-program-link>に自動で参加します。このプロジェクトで収益を得たくない場合（または法的な理由で収益を得られない場合）は、ここで収益化を無効にできます。"
+    "message": "Moningmのプロジェクトは、<rewards-program-link>報酬プログラム</rewards-program-link>に自動で参加します。このプロジェクトで収益を得たくない場合（または法的な理由で収益を得られない場合）は、ここで収益化を無効にできます。"
   },
   "project.settings.monetization.disabled-description": {
     "message": "このプロジェクトは収益化の対象外です。誤りだと思われる場合は、<contact-support-link>サポートにお問い合わせください</contact-support-link>。"
@@ -4635,7 +4413,7 @@
     "message": "{count, plural, =0 {審査待ちはありません} other {#件が審査待ち}}"
   },
   "project.settings.permissions.bad-proof.description": {
-    "message": "一部の外部コンテンツについて、提出された許可情報がModrinthのモデレーションチームに却下されました。以下の項目を確認し、有効な証拠を提出するか、該当するコンテンツを削除してください。"
+    "message": "一部の外部コンテンツについて、提出された許可情報がMoningmのモデレーションチームに却下されました。以下の項目を確認し、有効な証拠を提出するか、該当するコンテンツを削除してください。"
   },
   "project.settings.permissions.bad-proof.title": {
     "message": "一部の証拠が却下されました"
@@ -4674,13 +4452,13 @@
     "message": "すべて展開する"
   },
   "project.settings.permissions.fail.description": {
-    "message": "プロジェクトに含まれる一部の外部コンテンツについて、再配布が許可されていない可能性があります。Modrinthで公開するには、該当するコンテンツを削除するか、使用許可を示す証拠を提出してください。"
+    "message": "プロジェクトに含まれる一部の外部コンテンツについて、再配布が許可されていない可能性があります。Moningmで公開するには、該当するコンテンツを削除するか、使用許可を示す証拠を提出してください。"
   },
   "project.settings.permissions.fail.title": {
     "message": "一部のコンテンツを含められません"
   },
   "project.settings.permissions.info-banner.description": {
-    "message": "Modrinthで配布されていないコンテンツを含める場合は、その入手元とファイルの配布許可を確認できる情報をお知らせください。詳しくは、<link>新しい仕組みについてのお知らせ</link>をご覧ください！"
+    "message": "Moningmで配布されていないコンテンツを含める場合は、その入手元とファイルの配布許可を確認できる情報をお知らせください。詳しくは、<link>新しい仕組みについてのお知らせ</link>をご覧ください！"
   },
   "project.settings.permissions.info-banner.title": {
     "message": "配布許可について詳しく見る"
@@ -4695,7 +4473,7 @@
     "message": "検索条件に一致する外部ファイルがありません。"
   },
   "project.settings.permissions.not-allowed.description": {
-    "message": "含まれる外部コンテンツの一部は、当社のコンテンツルールに違反しているため、Modrinth に配布できず、削除する必要があります。"
+    "message": "含まれる外部コンテンツの一部は、当社のコンテンツルールに違反しているため、Moningm に配布できず、削除する必要があります。"
   },
   "project.settings.permissions.open-image-in-new-tab": {
     "message": "画像を新しいタブで開く"
@@ -4905,7 +4683,7 @@
     "message": "{item}が見つかりませんでした"
   },
   "report.for.violation": {
-    "message": "Modrinthの<rules-link>ルール</rules-link>または<terms-link>利用規約</terms-link>に違反している"
+    "message": "Moningmの<rules-link>ルール</rules-link>または<terms-link>利用規約</terms-link>に違反している"
   },
   "report.for.violation.description": {
     "message": "たとえば、悪意あるもの、スパム、詐欺的なもの、誤解を招くもの、違法なものなどが含まれます。"
@@ -4932,7 +4710,7 @@
     "message": "現在、報告に適切に対応できるようモデレーションツールを作り直しているため、AI生成画像の報告はまだ受け付けていません。"
   },
   "report.note.check-back-later.b": {
-    "message": "近日中に受付を開始する予定です。お待ちいただき、より安全で使いやすいModrinthづくりにご協力いただきありがとうございます！"
+    "message": "近日中に受付を開始する予定です。お待ちいただき、より安全で使いやすいMoningmづくりにご協力いただきありがとうございます！"
   },
   "report.note.copyright.1": {
     "message": "ご注意ください：これはDMCA削除要請ではなく、再アップロードされたコンテンツへの報告です。"
@@ -4962,7 +4740,7 @@
     "message": "どの種類のコンテンツに関する報告ですか？"
   },
   "report.question.report-reason": {
-    "message": "この{item}は、Modrinthのどのルールに違反していますか？"
+    "message": "この{item}は、Moningmのどのルールに違反していますか？"
   },
   "report.report-content": {
     "message": "コンテンツをモデレーターに報告する"
@@ -5169,7 +4947,7 @@
     "message": "レポートの書き込み"
   },
   "scopes.sessionAccess.description": {
-    "message": "Modrinthが発行したセッションにアクセス"
+    "message": "Moningmが発行したセッションにアクセス"
   },
   "scopes.sessionAccess.label": {
     "message": "セッションにアクセス"
@@ -5268,34 +5046,7 @@
     "message": "サーバーと同期"
   },
   "servers.manage.content.title": {
-    "message": "コンテンツ - {serverName} - Modrinth"
-  },
-  "servers.notice.actions": {
-    "message": "アクション"
-  },
-  "servers.notice.begins": {
-    "message": "開始"
-  },
-  "servers.notice.dismissable": {
-    "message": "無視可能"
-  },
-  "servers.notice.expires": {
-    "message": "有効期限"
-  },
-  "servers.notice.id": {
-    "message": "ID"
-  },
-  "servers.notice.level": {
-    "message": "レベル"
-  },
-  "servers.notice.undismissable": {
-    "message": "無視不可能"
-  },
-  "servers.notices.create-notice": {
-    "message": "お知らせを作成する"
-  },
-  "servers.notices.no-notices": {
-    "message": "お知らせはありません"
+    "message": "コンテンツ - {serverName} - Moningm"
   },
   "servers.plan.large.description": {
     "message": "15〜25人のプレイヤー、Modパック、または大規模なMod導入に最適です。"
@@ -5328,7 +5079,7 @@
     "message": "アップデートを見る"
   },
   "servers.sharing-update.web-description": {
-    "message": "サーバーを友達と直接共有できるようになりました。友達がModrinthアプリで招待を承諾すると、サーバーが管理するインスタンスが作成されます。"
+    "message": "サーバーを友達と直接共有できるようになりました。友達がMoningmアプリで招待を承諾すると、サーバーが管理するインスタンスが作成されます。"
   },
   "settings.account.button.complete-setup": {
     "message": "セットアップを完了"
@@ -5343,13 +5094,13 @@
     "message": "エクスポートを生成中…"
   },
   "settings.account.data-export.description": {
-    "message": "Modrinthにアップロードされたあなたのすべての個人データのコピーをリクエストします。これには数分かかることがあります。"
+    "message": "Moningmにアップロードされたあなたのすべての個人データのコピーをリクエストします。これには数分かかることがあります。"
   },
   "settings.account.data-export.title": {
     "message": "データのエクスポート"
   },
   "settings.account.delete.confirm.description": {
-    "message": "これにより**即座にあなたのすべてのユーザーデータとフォローが削除されます**。プロジェクトは削除されません。アカウントの削除は取り消せません。<br><br>アカウントについてサポートが必要な場合は、[Modrinth Discord](https://discord.modrinth.com)にてご連絡ください。"
+    "message": "これにより**即座にあなたのすべてのユーザーデータとフォローが削除されます**。プロジェクトは削除されません。アカウントの削除は取り消せません。<br><br>アカウントについてサポートが必要な場合は、[Moningm Discord](https://discord.modrinth.com)にてご連絡ください。"
   },
   "settings.account.delete.confirm.proceed": {
     "message": "このアカウントを削除"
@@ -5361,7 +5112,7 @@
     "message": "アカウントを削除"
   },
   "settings.account.delete.section.description": {
-    "message": "一度アカウントを削除すると元に戻せません。アカウントを削除すると、プロジェクトを除くすべてのデータがModrinthのサーバーから削除されます。"
+    "message": "一度アカウントを削除すると元に戻せません。アカウントを削除すると、プロジェクトを除くすべてのデータがMoningmのサーバーから削除されます。"
   },
   "settings.account.delete.section.title": {
     "message": "アカウントを削除"
@@ -5637,7 +5388,7 @@
     "message": "本当にこのアプリケーションを削除してもよろしいですか？"
   },
   "settings.applications.description.intro": {
-    "message": "アプリケーションを使用することで、Modrinthのユーザーをご自身の製品で認証できます。\n詳細については<docs-link>ModrinthのAPIドキュメント</docs-link>をご覧ください。"
+    "message": "アプリケーションを使用することで、Moningmのユーザーをご自身の製品で認証できます。\n詳細については<docs-link>MoningmのAPIドキュメント</docs-link>をご覧ください。"
   },
   "settings.applications.empty-state.description": {
     "message": "作成したアプリケーションがここに表示されます。"
@@ -5700,7 +5451,7 @@
     "message": "{user}によって作成されました"
   },
   "settings.authorizations.description": {
-    "message": "Modrinthアカウントでアプリケーションを認証すると、そのアプリケーションにアカウントへのアクセス権を付与したことになります。アカウントへのアクセス権は、いつでもこちらから管理・確認できます。"
+    "message": "Moningmアカウントでアプリケーションを認証すると、そのアプリケーションにアカウントへのアクセス権を付与したことになります。アカウントへのアクセス権は、いつでもこちらから管理・確認できます。"
   },
   "settings.authorizations.empty-state.description": {
     "message": "認証したアプリがここに表示されます。"
@@ -5712,7 +5463,7 @@
     "message": "承認"
   },
   "settings.authorizations.official-tooltip": {
-    "message": "このアプリは、Modrinth公式アカウントによって作成されています。"
+    "message": "このアプリは、Moningm公式アカウントによって作成されています。"
   },
   "settings.authorizations.revoke.action": {
     "message": "取り消す"
@@ -5724,7 +5475,7 @@
     "message": "アプリケーションのアクセス権を取り消してもよろしいですか？"
   },
   "settings.authorizations.unofficial-disclosure": {
-    "message": "このアプリは、その名前に反して、Modrinthとは一切関係ありません。"
+    "message": "このアプリは、その名前に反して、Moningmとは一切関係ありません。"
   },
   "settings.billing.charges.title": {
     "message": "過去の請求"
@@ -5742,13 +5493,13 @@
     "message": "年"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "ウェブ版のmodrinth.comとModrinthアプリで広告なしで閲覧"
+    "message": "ウェブ版のmodrinth.comとMoningmアプリで広告なしで閲覧"
   },
   "settings.billing.midas.benefits.badge": {
-    "message": "Modrinth+バッジをプロフィールに表示"
+    "message": "Moningm+バッジをプロフィールに表示"
   },
   "settings.billing.midas.benefits.support": {
-    "message": "Modrinthとクリエイターを直接支援"
+    "message": "Moningmとクリエイターを直接支援"
   },
   "settings.billing.midas.benefits.title": {
     "message": "特典"
@@ -5769,7 +5520,7 @@
     "message": "決済を処理中です。 特典は決済の完了後に有効になります。"
   },
   "settings.billing.midas.upsell": {
-    "message": "Modrinth Plusに加入しよう！"
+    "message": "Moningm Plusに加入しよう！"
   },
   "settings.billing.modal.cancel.action": {
     "message": "サブスクリプションを解除する"
@@ -5826,7 +5577,7 @@
     "message": "{shared}個の共有されたCPU ({bursts}個のCPUに増加)"
   },
   "settings.billing.pyro.linked-server.not-found": {
-    "message": "このサブスクリプションに紐づくサーバーが見つかりませんでした。いくつかの理由が考えられます。サーバーを購入したばかりなら、セットアップに最大一時間かかることがあります。購入から時間が経っている場合は、サーバーの利用が停止された可能性があります。お心当たりがない場合は、以下の情報を添えてModrinthサポートにお問い合わせください："
+    "message": "このサブスクリプションに紐づくサーバーが見つかりませんでした。いくつかの理由が考えられます。サーバーを購入したばかりなら、セットアップに最大一時間かかることがあります。購入から時間が経っている場合は、サーバーの利用が停止された可能性があります。お心当たりがない場合は、以下の情報を添えてMoningmサポートにお問い合わせください："
   },
   "settings.billing.pyro.linked-server.server-id": {
     "message": "サーバーID: {id}"
@@ -5838,7 +5589,7 @@
     "message": "{gb}GB RAM"
   },
   "settings.billing.pyro.resubscribe.error.text": {
-    "message": "Modrinthサーバーの再登録中にエラーが発生しました。"
+    "message": "Moningmサーバーの再登録中にエラーが発生しました。"
   },
   "settings.billing.pyro.resubscribe.error.title": {
     "message": "再登録エラー"
@@ -5865,10 +5616,10 @@
     "message": "{gb} GB スワップ領域"
   },
   "settings.billing.pyro_subscription.description": {
-    "message": "Modrinth Server のサブスクリプションを管理する。"
+    "message": "Moningm Server のサブスクリプションを管理する。"
   },
   "settings.billing.pyro_subscription.title": {
-    "message": "Modrinth Server のサブスクリプション"
+    "message": "Moningm Server のサブスクリプション"
   },
   "settings.billing.renews": {
     "message": "次の更新日: {date}"
@@ -5883,7 +5634,7 @@
     "message": "加入"
   },
   "settings.billing.subscription.description": {
-    "message": "Modrinth のサブスクリプションを管理する。"
+    "message": "Moningm のサブスクリプションを管理する。"
   },
   "settings.billing.subscription.title": {
     "message": "サブスクリプション"
@@ -5901,7 +5652,7 @@
     "message": "開発者モードを無効にする"
   },
   "settings.display.banner.developer-mode.description": {
-    "message": "<strong>開発者モード</strong> が有効です。これにより、Modrinth全体の様々な内部IDを表示することができ、Modrinth APIを使用する開発に役立ちます。ページの下部にあるModrinthロゴを5回クリックすると、開発者モードが切り替わります。"
+    "message": "<strong>開発者モード</strong> が有効です。これにより、Moningm全体の様々な内部IDを表示することができ、Moningm APIを使用する開発に役立ちます。ページの下部にあるMoningmロゴを5回クリックすると、開発者モードが切り替わります。"
   },
   "settings.display.notification.developer-mode-deactivated.text": {
     "message": "開発者モードが無効になりました"
@@ -5916,7 +5667,7 @@
     "message": "PATを作成"
   },
   "settings.pats.description": {
-    "message": "PATはModrinthのAPIにアクセスするために使用できます。いつでも作成と取り消しができます。詳しくは<doc-link>Modrinth APIドキュメント</doc-link>を確認してください。"
+    "message": "PATはMoningmのAPIにアクセスするために使用できます。いつでも作成と取り消しができます。詳しくは<doc-link>Moningm APIドキュメント</doc-link>を確認してください。"
   },
   "settings.pats.empty-state.description": {
     "message": "作成したトークンがここに表示されます。"
@@ -5988,7 +5739,7 @@
     "message": "現在のセッション"
   },
   "settings.sessions.description.1": {
-    "message": "現在Modrinthアカウントにログインしている端末の一覧です。各端末のセッションを無効にすると、個別にログアウトできます。心当たりのない端末があれば、すぐにその端末をログアウトさせ、Modrinthアカウントのパスワードを変更してください。"
+    "message": "現在Moningmアカウントにログインしている端末の一覧です。各端末のセッションを無効にすると、個別にログアウトできます。心当たりのない端末があれば、すぐにその端末をログアウトさせ、Moningmアカウントのパスワードを変更してください。"
   },
   "settings.sessions.description.2": {
     "message": "位置情報はIPアドレスに基づく概算です。VPNや一部のインターネット接続サービスを利用している場合、実際の場所と異なることがあります。"
@@ -6006,7 +5757,7 @@
     "message": "最終アクセス: {ago}"
   },
   "settings.sessions.modrinth-app": {
-    "message": "Modrinthアプリ"
+    "message": "Moningmアプリ"
   },
   "settings.sessions.unknown-os": {
     "message": "不明なOS"
@@ -6027,7 +5778,7 @@
     "message": "招待を受け入れる"
   },
   "shared-instance.invite.inviter.unknown": {
-    "message": "Modrinthユーザー"
+    "message": "Moningmユーザー"
   },
   "shared-instance.invite.joined-count": {
     "message": "すでに {count, plural, other {# 人}}が参加しています"
@@ -6039,7 +5790,7 @@
     "message": "{name}さんからゲームへの招待が届いています"
   },
   "shared-instance.invite.trust.description": {
-    "message": "この招待はModrinthではなく、別のModrinthユーザーによって作成されたものです。信頼できる人からの招待のみ受け入れてください。"
+    "message": "この招待はMoningmではなく、別のMoningmユーザーによって作成されたものです。信頼できる人からの招待のみ受け入れてください。"
   },
   "shared-instance.invite.trust.heading": {
     "message": "このユーザーを知っていますか？"
@@ -6171,13 +5922,13 @@
     "message": "削除済みのメッセージを投稿しました。"
   },
   "thread.message.legacy-project-message": {
-    "message": "このプロジェクトは、モデレーションスレッドが導入される前にModrinthで公開されたため、モデレーション履歴の一部が表示されない場合があります。"
+    "message": "このプロジェクトは、モデレーションスレッドが導入される前にMoningmで公開されたため、モデレーション履歴の一部が表示されない場合があります。"
   },
   "thread.message.moderator": {
     "message": "モデレーター"
   },
   "thread.message.modrinth-team": {
-    "message": "Modrinthチーム"
+    "message": "Moningmチーム"
   },
   "thread.message.more-options": {
     "message": "その他のオプション"
@@ -6219,7 +5970,7 @@
     "message": "プロジェクトを審査に提出しました。"
   },
   "thread.message.system": {
-    "message": "Modrinth"
+    "message": "Moningm"
   },
   "thread.message.tech-review-completed": {
     "message": "技術審査を完了し、プロジェクトを<status>と判定しました。</status>"
@@ -6246,7 +5997,7 @@
     "message": "スレッドを再開しました。"
   },
   "ui.latest-news-row.latest-news": {
-    "message": "Modrinthの最新ニュース"
+    "message": "Moningmの最新ニュース"
   },
   "ui.latest-news-row.view-all": {
     "message": "すべてのニュースを見る"
@@ -6258,7 +6009,7 @@
     "message": "チャンネル登録したよ！"
   },
   "ui.newsletter-button.tooltip": {
-    "message": "Modrinthのニュースレターに登録する"
+    "message": "Moningmのニュースレターに登録する"
   },
   "ui.two-factor-code.authentication-code": {
     "message": "六桁の認証コード"
@@ -6378,10 +6129,10 @@
     "message": "Maven座標："
   },
   "version.section.content.dev-info.maven-description": {
-    "message": "Modrinthのプロジェクトは、<gradle-link>Gradle</gradle-link>などのJVMビルドツールで利用できるMavenリポジトリから自動的に取得できます。Modrinth Maven APIの詳細については、<article-link>こちら</article-link>をご覧ください。"
+    "message": "Moningmのプロジェクトは、<gradle-link>Gradle</gradle-link>などのJVMビルドツールで利用できるMavenリポジトリから自動的に取得できます。Moningm Maven APIの詳細については、<article-link>こちら</article-link>をご覧ください。"
   },
   "version.section.content.dev-info.maven-note": {
-    "message": "注: 利用可能な場合は、Modrinth Maven APIではなく、クリエイターのMavenリポジトリを使用することをおすすめします。クリエイターのMavenリポジトリには、Modrinth Maven APIでは提供されない推移的依存関係の情報が含まれているためです。また、Modrinthとそれ以外のMavenリポジトリを組み合わせて依存関係を指定すると、重複した依存関係が発生する場合があります。これは、Modrinth Maven APIを介して提供される場合、グループ識別子が異なるためです。"
+    "message": "注: 利用可能な場合は、Moningm Maven APIではなく、クリエイターのMavenリポジトリを使用することをおすすめします。クリエイターのMavenリポジトリには、Moningm Maven APIでは提供されない推移的依存関係の情報が含まれているためです。また、Moningmとそれ以外のMavenリポジトリを組み合わせて依存関係を指定すると、重複した依存関係が発生する場合があります。これは、Moningm Maven APIを介して提供される場合、グループ識別子が異なるためです。"
   },
   "version.section.content.dev-info.version-id": {
     "message": "バージョンID："

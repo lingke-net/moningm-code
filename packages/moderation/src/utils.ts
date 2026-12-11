@@ -363,53 +363,53 @@ export function flattenProjectVariables(
 	})
 
 	// Navigation related variables
-	vars[`PROJECT_PERMANENT_LINK`] = `https://modrinth.com/project/${project.id}`
-	vars[`PROJECT_SETTINGS_LINK`] = `https://modrinth.com/project/${project.id}/settings`
-	vars[`PROJECT_SETTINGS_FLINK`] = `[Settings](https://modrinth.com/project/${project.id}/settings)`
-	vars[`PROJECT_ICON_FLINK`] = `[Icon](https://modrinth.com/project/${project.id}/settings)`
-	vars[`PROJECT_TITLE_FLINK`] = `[Name](https://modrinth.com/project/${project.id}/settings)`
-	vars[`PROJECT_SLUG_FLINK`] = `[URL](https://modrinth.com/project/${project.id}/settings)`
-	vars[`PROJECT_SUMMARY_FLINK`] = `[Summary](https://modrinth.com/project/${project.id}/settings)`
+	vars[`PROJECT_PERMANENT_LINK`] = `https://moningm.com/project/${project.id}`
+	vars[`PROJECT_SETTINGS_LINK`] = `https://moningm.com/project/${project.id}/settings`
+	vars[`PROJECT_SETTINGS_FLINK`] = `[Settings](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_ICON_FLINK`] = `[Icon](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_TITLE_FLINK`] = `[Name](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_SLUG_FLINK`] = `[URL](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_SUMMARY_FLINK`] = `[Summary](https://moningm.com/project/${project.id}/settings)`
 	vars[`PROJECT_ENVIRONMENT_FLINK`] =
-		`[Environment Information](https://modrinth.com/project/${project.id}/settings/environment)` // Depreciated
-	vars[`PROJECT_TAGS_LINK`] = `https://modrinth.com/project/${project.id}/settings/tags`
-	vars[`PROJECT_TAGS_FLINK`] = `[Tags](https://modrinth.com/project/${project.id}/settings/tags)`
+		`[Environment Information](https://moningm.com/project/${project.id}/settings/environment)` // Depreciated
+	vars[`PROJECT_TAGS_LINK`] = `https://moningm.com/project/${project.id}/settings/tags`
+	vars[`PROJECT_TAGS_FLINK`] = `[Tags](https://moningm.com/project/${project.id}/settings/tags)`
 	vars[`PROJECT_DESCRIPTION_LINK`] =
-		`https://modrinth.com/project/${project.id}/settings/description`
+		`https://moningm.com/project/${project.id}/settings/description`
 	vars[`PROJECT_DESCRIPTION_FLINK`] =
-		`[Description](https://modrinth.com/project/${project.id}/settings/description)`
-	vars[`PROJECT_LICENSE_LINK`] = `https://modrinth.com/project/${project.id}/settings/license`
+		`[Description](https://moningm.com/project/${project.id}/settings/description)`
+	vars[`PROJECT_LICENSE_LINK`] = `https://moningm.com/project/${project.id}/settings/license`
 	vars[`PROJECT_LICENSE_FLINK`] =
-		`[License](https://modrinth.com/project/${project.id}/settings/license)`
-	vars[`PROJECT_LINKS_LINK`] = `https://modrinth.com/project/${project.id}/settings/links`
+		`[License](https://moningm.com/project/${project.id}/settings/license)`
+	vars[`PROJECT_LINKS_LINK`] = `https://moningm.com/project/${project.id}/settings/links`
 	vars[`PROJECT_LINKS_FLINK`] =
-		`[External Links](https://modrinth.com/project/${project.id}/settings/links)`
-	vars[`PROJECT_GALLERY_LINK`] = `https://modrinth.com/project/${project.id}/gallery`
+		`[External Links](https://moningm.com/project/${project.id}/settings/links)`
+	vars[`PROJECT_GALLERY_LINK`] = `https://moningm.com/project/${project.id}/gallery`
 	vars[`PROJECT_GALLERY_FLINK`] =
-		`[Gallery](https://modrinth.com/project/${project.id}/settings/gallery)`
-	vars[`PROJECT_VERSIONS_LINK`] = `https://modrinth.com/project/${project.id}/versions`
+		`[Gallery](https://moningm.com/project/${project.id}/settings/gallery)`
+	vars[`PROJECT_VERSIONS_LINK`] = `https://moningm.com/project/${project.id}/versions`
 	vars[`PROJECT_VERSIONS_FLINK`] =
-		`[Versions](https://modrinth.com/project/${project.id}/settings/versions)`
-	vars[`PROJECT_MODERATION_LINK`] = `https://modrinth.com/project/${project.id}/moderation`
+		`[Versions](https://moningm.com/project/${project.id}/settings/versions)`
+	vars[`PROJECT_MODERATION_LINK`] = `https://moningm.com/project/${project.id}/moderation`
 	vars[`PROJECT_MODERATION_FLINK`] =
-		`[moderation tab](https://modrinth.com/project/${project.id}/moderation)`
-	vars[`PROJECT_SERVER_SETTINGS`] = `https://modrinth.com/project/${project.id}/settings/server`
+		`[moderation tab](https://moningm.com/project/${project.id}/moderation)`
+	vars[`PROJECT_SERVER_SETTINGS`] = `https://moningm.com/project/${project.id}/settings/server`
 	vars[`PROJECT_SERVER_SETTINGS_FLINK`] =
-		`[Server Settings](https://modrinth.com/project/${project.id}/settings/server)`
-	vars[`PROJECT_LANGUAGE_SETTINGS`] = `https://modrinth.com/project/${project.id}/settings/server`
+		`[Server Settings](https://moningm.com/project/${project.id}/settings/server)`
+	vars[`PROJECT_LANGUAGE_SETTINGS`] = `https://moningm.com/project/${project.id}/settings/server`
 	vars[`PROJECT_LANGUAGE_SETTINGS_FLINK`] =
-		`[Language Settings](https://modrinth.com/project/${project.id}/settings/server)`
+		`[Language Settings](https://moningm.com/project/${project.id}/settings/server)`
 	vars[`PROJECT_PERMISSIONS_LINK`] =
-		`https://modrinth.com/project/${project.id}/settings/permissions`
+		`https://moningm.com/project/${project.id}/settings/permissions`
 	vars[`PROJECT_PERMISSIONS_FLINK`] =
-		`[Permissions settings](https://modrinth.com/project/${project.id}/settings/permissions)`
-	vars[`PROJECT_MONETIZATION_SETTINGS_LINK`] = `https://modrinth.com/project/${project.id}/settings`
+		`[Permissions settings](https://moningm.com/project/${project.id}/settings/permissions)`
+	vars[`PROJECT_MONETIZATION_SETTINGS_LINK`] = `https://moningm.com/project/${project.id}/settings`
 	vars[`PROJECT_MONETIZATION_SETTINGS_FLINK`] =
-		`[Monetization settings](https://modrinth.com/project/${project.id}/settings)`
+		`[Monetization settings](https://moningm.com/project/${project.id}/settings)`
 	vars[`PROJECT_CONTENT_DISCLOSURES_LINK`] =
-		`https://modrinth.com/project/${project.id}/settings/disclosures`
+		`https://moningm.com/project/${project.id}/settings/disclosures`
 	vars[`PROJECT_CONTENT_DISCLOSURES_FLINK`] =
-		`[Content Disclosures](https://modrinth.com/project/${project.id}/settings/disclosures)`
+		`[Content Disclosures](https://moningm.com/project/${project.id}/settings/disclosures)`
 
 	return vars
 }

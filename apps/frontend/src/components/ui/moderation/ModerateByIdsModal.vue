@@ -6,6 +6,9 @@ import ButtonFrame from '@modrinth/ui/src/components/base/buttons/ButtonFrame.vu
 import FileInput from '@modrinth/ui/src/components/base/FileInput.vue'
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
+const t = useModerationChinese()
 const props = defineProps<{
 	skipProcessedIds?: boolean
 }>()
@@ -49,7 +52,10 @@ function parseProjectIds(
 						(typeof item === 'string' || typeof item === 'object'),
 				)
 			) {
-				error.value = 'All items in the array must be of the same type, strings or objects.'
+				error.value = t(
+					'ids-array-same-type-error',
+					'数组中的所有项目必须为相同类型：字符串或对象。',
+				)
 				return []
 			} else if (typeof parsed[0] === 'string') {
 				return parsed.map(normalizeId)
@@ -135,7 +141,7 @@ function hide() {
 
 function apply() {
 	if (output.value.length === 0) {
-		error.value = 'Enter at least one project ID.'
+		error.value = t('ids-required-error', '请至少输入一个项目 ID。')
 		return
 	}
 
@@ -168,21 +174,28 @@ watch(output, (parsed, _) => {
 </script>
 
 <template>
-	<NewModal ref="modalRef" header="Moderate by IDs" width="36rem" max-width="calc(100vw - 2rem)">
+	<NewModal
+		ref="modalRef"
+		:header="t('moderate-by-ids', '按 ID 审核')"
+		width="36rem"
+		max-width="calc(100vw - 2rem)"
+	>
 		<div class="flex flex-col gap-4">
 			<div class="flex flex-col gap-4">
 				<div class="flex flex-col gap-2">
 					<div class="flex items-center justify-between">
 						<div class="flex flex-col content-start gap-1">
-							<span class="text-left font-semibold text-contrast">Input IDs</span>
+							<span class="text-left font-semibold text-contrast">{{
+								t('input-ids', '输入 ID')
+							}}</span>
 							<span class="text-sm text-secondary">
-								Enter IDs or upload a file containing IDs.
+								{{ t('input-ids-description', '输入 ID 或上传包含 ID 的文件。') }}
 							</span>
 						</div>
 						<Button size="sm">
 							<FileInput
 								accept="text/csv,text/plain,.csv,.tsv,.json"
-								:prompt="'Upload File'"
+								:prompt="t('upload-file', '上传文件')"
 								should-always-reset
 								clear-on-change
 								class="flex cursor-pointer items-center gap-1"
@@ -200,7 +213,7 @@ watch(output, (parsed, _) => {
 						:rows="3"
 						:error="!!error"
 						resize="vertical"
-						placeholder="Enter IDs or links, or paste JSON, CSV, or TSV"
+						:placeholder="t('ids-input-placeholder', '输入 ID 或链接，或粘贴 JSON、CSV、TSV 内容')"
 						wrapper-class="min-h-48 flex flex-col !px-0"
 						input-class="px-3 border-solid border-b border-surface-5"
 						@input="error = ''"
@@ -209,7 +222,7 @@ watch(output, (parsed, _) => {
 							<div class="flex items-center gap-2 px-3">
 								<Checkbox id="moderation-skip-processed-ids" v-model="skipProcessedIds" />
 								<label class="text-xs text-secondary" for="moderation-skip-processed-ids">
-									Skip IDs that have already been processed
+									{{ t('skip-processed-ids', '跳过已处理的 ID') }}
 								</label>
 							</div>
 						</template>
@@ -223,8 +236,12 @@ watch(output, (parsed, _) => {
 					class="flex flex-col gap-2"
 				>
 					<div class="flex flex-col content-start gap-1">
-						<span class="text-left font-semibold text-contrast">Column Mapping</span>
-						<span class="text-sm text-secondary">Select columns to use for IDs.</span>
+						<span class="text-left font-semibold text-contrast">{{
+							t('column-mapping', '列映射')
+						}}</span>
+						<span class="text-sm text-secondary">{{
+							t('column-mapping-description', '选择要用于 ID 的列。')
+						}}</span>
 					</div>
 
 					<div
@@ -238,7 +255,7 @@ watch(output, (parsed, _) => {
 							v-model="selectedColumn"
 							trigger-type="outlined"
 							:options="[
-								{ label: 'Unset', value: '' },
+								{ label: t('unset-column', '未设置'), value: '' },
 								...Object.keys(output).map((item) => ({ label: item, value: item })),
 							]"
 						/>
@@ -248,10 +265,12 @@ watch(output, (parsed, _) => {
 				<Accordion button-class="p-0 w-full py-4">
 					<template #title>
 						<div class="flex flex-col content-start gap-1">
-							<span class="text-left font-semibold text-contrast"
-								>Preview ({{ projectIds.length }} IDs)</span
-							>
-							<span class="text-sm text-secondary">Preview the IDs that will be moderated.</span>
+							<span class="text-left font-semibold text-contrast">{{
+								t('preview-ids', '预览（{count} 个 ID）', { count: projectIds.length })
+							}}</span>
+							<span class="text-sm text-secondary">{{
+								t('preview-ids-description', '预览即将审核的 ID。')
+							}}</span>
 						</div>
 					</template>
 
@@ -264,7 +283,9 @@ watch(output, (parsed, _) => {
 						</div>
 						<div class="flex max-h-32 flex-col overflow-y-auto">
 							<div v-if="projectIds.length === 0" class="flex items-center justify-center py-4">
-								<span class="text-sm text-secondary">No IDs to preview</span>
+								<span class="text-sm text-secondary">{{
+									t('no-ids-to-preview', '没有可预览的 ID')
+								}}</span>
 							</div>
 							<div
 								v-for="(id, index) in projectIds"
@@ -282,11 +303,11 @@ watch(output, (parsed, _) => {
 			<div class="flex justify-end gap-2">
 				<Button @click="hide">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('cancel', '取消') }}
 				</Button>
 				<Button type="colored" color="brand" @click="apply">
 					<CheckIcon aria-hidden="true" />
-					Apply
+					{{ t('apply', '应用') }}
 				</Button>
 			</div>
 		</div>

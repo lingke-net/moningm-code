@@ -20,6 +20,8 @@ import {
 } from '@modrinth/ui'
 import { computed, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 import ArchiveModal from './components/ArchiveModal.vue'
 import BulkImportModal from './components/BulkImportModal.vue'
 import JsonEditor from './components/JsonEditor.vue'
@@ -43,6 +45,7 @@ const {
 	save,
 	reset,
 } = useArchiveEditor()
+const t = useAdminChinese()
 const { confirmLeaveModal } = usePageLeaveSafety(hasChanges)
 const archiveModal = ref<InstanceType<typeof ArchiveModal>>()
 const bulkModal = ref<InstanceType<typeof BulkImportModal>>()
@@ -52,12 +55,30 @@ const sortColumn = ref<string | undefined>('name')
 const sortDirection = ref<SortDirection>('asc')
 const columns: TableColumn[] = [
 	{ key: 'expand', width: '48px' },
-	{ key: 'name', label: 'Project name', enableSorting: true },
-	{ key: 'source', label: 'Source / type', width: '20%' },
-	{ key: 'license', label: 'License', width: '16%', enableSorting: true },
-	{ key: 'fileCount', label: 'Files', width: '10%', enableSorting: true },
+	{ key: 'name', label: t('copyright-archives.project-name', '项目名称'), enableSorting: true },
+	{ key: 'source', label: t('copyright-archives.source-type', '来源 / 类型'), width: '20%' },
+	{
+		key: 'license',
+		label: t('copyright-archives.license', '许可协议'),
+		width: '16%',
+		enableSorting: true,
+	},
+	{
+		key: 'fileCount',
+		label: t('copyright-archives.files', '文件数'),
+		width: '10%',
+		enableSorting: true,
+	},
 	{ key: 'delete', width: '64px', align: 'right' },
 ]
+const projectTypeNames: Record<string, string> = {
+	mod: '模组',
+	modpack: '整合包',
+	plugin: '插件',
+	resourcepack: '资源包',
+	shader: '光影包',
+	datapack: '数据包',
+}
 const rows = computed(() => {
 	const query = search.value.trim().toLowerCase()
 	return archives.value
@@ -65,10 +86,14 @@ const rows = computed(() => {
 			...archive,
 			fileCount: archive.files?.length ?? null,
 			source: archive.modrinth_metadata
-				? `Modrinth / ${archive.modrinth_metadata.project_type}`
+				? t('copyright-archives.project-source', 'Modrinth / {type}', {
+						type:
+							projectTypeNames[archive.modrinth_metadata.project_type] ??
+							archive.modrinth_metadata.project_type,
+					})
 				: archive.minecraftJson.trim()
-					? 'Minecraft'
-					: 'Other',
+					? t('copyright-archives.minecraft-source', 'Minecraft')
+					: t('copyright-archives.other-source', '其他'),
 			expand: '',
 			delete: '',
 		}))
@@ -78,7 +103,7 @@ const rows = computed(() => {
 			if (sortColumn.value === 'fileCount')
 				return ((a.fileCount ?? -1) - (b.fileCount ?? -1)) * direction
 			const key = sortColumn.value === 'license' ? 'license' : 'name'
-			return a[key].localeCompare(b[key], 'en') * direction
+			return a[key].localeCompare(b[key], 'zh-CN') * direction
 		})
 })
 function toggleArchive(archive: ArchiveDraft) {
@@ -133,28 +158,30 @@ function createArchive() {
 			:saving="saving"
 		/>
 		<div class="flex flex-wrap items-center justify-between gap-4">
-			<h2 class="m-0 text-2xl font-semibold">Copyright archives</h2>
+			<h2 class="m-0 text-2xl font-semibold">{{ t('copyright-archives.title', '版权档案') }}</h2>
 			<div class="flex flex-wrap items-center gap-2">
 				<Input
 					v-model="search"
 					:icon="SearchIcon"
 					type="search"
-					placeholder="Search archive metadata..."
+					:placeholder="t('copyright-archives.search', '搜索档案信息…')"
 					clearable
 					wrapper-class="w-full sm:w-72"
 				/>
 				<Button type="outlined" :disabled="busy" @click="bulkModal?.show()">
-					<DownloadIcon aria-hidden="true" />Bulk import
+					<DownloadIcon aria-hidden="true" />{{ t('copyright-archives.bulk-import', '批量导入') }}
 				</Button>
 				<Button type="colored" color="brand" :disabled="busy" @click="createArchive"
-					><PlusIcon />Archive</Button
+					><PlusIcon />{{ t('copyright-archives.create', '新建档案') }}</Button
 				>
 			</div>
 		</div>
 
 		<div v-if="loadError" role="alert" class="flex flex-col items-start gap-2">
-			<p class="m-0 text-red">Could not load archives. Retry to load them.</p>
-			<Button type="outlined" @click="load">Retry</Button>
+			<p class="m-0 text-red">
+				{{ t('copyright-archives.load-description', '无法加载档案，请重试。') }}
+			</p>
+			<Button type="outlined" @click="load">{{ t('copyright-archives.retry', '重试') }}</Button>
 		</div>
 		<template v-else>
 			<Table
@@ -182,7 +209,7 @@ function createArchive() {
 							:aria-controls="`archive-json-${row.id}`"
 							:disabled="busy"
 						>
-							{{ row.name || 'Untitled archive' }}
+							{{ row.name || t('copyright-archives.untitled', '未命名档案') }}
 						</button>
 					</div>
 				</template>
@@ -193,7 +220,7 @@ function createArchive() {
 					><span class="break-words pr-2">{{ row.license || '—' }}</span></template
 				>
 				<template #cell-fileCount="{ row }">
-					<span>{{ row.fileCount ?? 'Unavailable' }}</span>
+					<span>{{ row.fileCount ?? t('copyright-archives.unavailable', '不可用') }}</span>
 				</template>
 				<template #cell-delete="{ row }">
 					<div class="flex justify-end" data-no-row-click>
@@ -201,7 +228,7 @@ function createArchive() {
 							type="outlined"
 							:disabled="busy"
 							class="[&:enabled:hover>svg]:!text-red"
-							:label="`Delete ${row.name}`"
+							:label="t('copyright-archives.delete', '删除 {name}', { name: row.name })"
 							@click="deleteArchive(row.id)"
 						>
 							<TrashIcon class="transition-colors duration-150 ease-out" aria-hidden="true" />
@@ -213,7 +240,7 @@ function createArchive() {
 						<div class="flex flex-col gap-3">
 							<JsonEditor
 								v-model="archiveJson[row.id]"
-								:label="`${row.name} JSON`"
+								:label="t('copyright-archives.json-label', '{name} JSON', { name: row.name })"
 								:disabled="saving"
 								:error="!!validationErrors[row.id]"
 							/>
@@ -224,10 +251,10 @@ function createArchive() {
 					<div class="flex h-64 items-center justify-center text-secondary">
 						{{
 							loading
-								? 'Loading archives...'
+								? t('copyright-archives.loading', '正在加载档案…')
 								: search.trim()
-									? 'No matching archives.'
-									: 'No archives yet. Create an archive or import JSON to add project archives.'
+									? t('copyright-archives.no-matches', '没有符合条件的档案。')
+									: t('copyright-archives.empty', '暂无档案。新建档案或导入 JSON 以添加项目档案。')
 						}}
 					</div>
 				</template>
@@ -238,7 +265,7 @@ function createArchive() {
 			:modified="{ archives: currentSnapshot }"
 			:saving="saving"
 			:can-save="!busy"
-			save-label="Save"
+			:save-label="t('copyright-archives.save', '保存')"
 			@save="saveAll"
 			@reset="resetAll"
 		/>

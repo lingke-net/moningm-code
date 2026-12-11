@@ -11,12 +11,15 @@
 			</div>
 			<div class="flex flex-wrap items-center gap-2">
 				<template v-if="trace.local_status !== 'pending'">
-					<span class="text-sm text-secondary">Local</span>
-					<Badge :type="trace.local_status" />
+					<span class="text-sm text-secondary">{{ t('local', '本地') }}</span>
+					<Badge
+						:type="verdictLabel(trace.local_status)"
+						:color="verdictColor(trace.local_status)"
+					/>
 				</template>
 				<ButtonLink :to="localTraceLink">
 					<ExternalIcon aria-hidden="true" />
-					View
+					{{ t('view', '查看') }}
 				</ButtonLink>
 			</div>
 		</div>
@@ -29,7 +32,9 @@ import { ExternalIcon } from '@modrinth/assets'
 import { Badge, ButtonLink } from '@modrinth/ui'
 
 import IssueDetailPath from '~/components/ui/moderation/IssueDetailPath.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 
+const t = useModerationChinese()
 const props = defineProps<{
 	trace: Labrinth.TechReview.Internal.GlobalIssueDetailTrace
 }>()
@@ -40,4 +45,26 @@ const localTraceLink = computed(
 			props.trace.detail_id,
 		)}`,
 )
+
+function verdictLabel(verdict: Labrinth.TechReview.Internal.DelphiReportIssueStatus) {
+	switch (verdict) {
+		case 'safe':
+			return t('safe-verdict', '安全')
+		case 'unsafe':
+			return t('unsafe-verdict', '不安全')
+		case 'pending':
+			return t('pending-verdict', '待处理')
+	}
+}
+
+function verdictColor(verdict: Labrinth.TechReview.Internal.DelphiReportIssueStatus) {
+	switch (verdict) {
+		case 'safe':
+			return 'green'
+		case 'unsafe':
+			return 'red'
+		case 'pending':
+			return 'orange'
+	}
+}
 </script>

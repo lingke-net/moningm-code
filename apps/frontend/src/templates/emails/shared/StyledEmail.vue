@@ -81,7 +81,7 @@ const socialLinks = Object.freeze<readonly SocialLink[]>([
 			<Container class="max-w-[600px]">
 				<Row>
 					<Column class="align-middle">
-						<VLink href="https://modrinth.com" aria-label="Modrinth">
+						<VLink href="https://moningm.com" aria-label="Modrinth">
 							<Img
 								src="https://cdn.modrinth.com/email/bd3357dfae4b1d266250372db3a0988f.png"
 								width="175"
@@ -103,7 +103,7 @@ const socialLinks = Object.freeze<readonly SocialLink[]>([
 							</Section>
 						</Row>
 
-						<Text class="mb-0 mt-2 text-xs" :style="{ color: '#4d4d4d' }"> Rinth, Inc. </Text>
+						<Text class="mb-0 mt-2 text-xs" :style="{ color: '#4d4d4d' }"> Lenjing Moningm. </Text>
 						<Section class="m-0 pb-0 pl-0 pr-0 pt-0">
 							<Text class="m-0 text-xs text-secondary">800 N King St</Text>
 							<Text class="m-0 text-xs text-secondary">Suite 304 #3133</Text>
@@ -119,7 +119,7 @@ const socialLinks = Object.freeze<readonly SocialLink[]>([
 		>
 			This email was sent to you as a registered user of Modrinth. You can customize the
 			emails you recieve in your
-			<VLink href="https://modrinth.com/settings/notifications" class="text-green underline"
+			<VLink href="https://moningm.com/settings/notifications" class="text-green underline"
 				>notification settings</VLink
 			>. Some emails are required to keep your account secure and cannot be disabled.
 		</Text> -->
@@ -153,7 +153,7 @@ const socialLinks = Object.freeze<readonly SocialLink[]>([
 				</span>
 				<!-- <span class="block break-words">
 					<span> <b>Notification settings:</b><br /> </span>
-					https://modrinth.com/settings/notifications
+					https://moningm.com/settings/notifications
 				</span> -->
 			</Text>
 		</Section>

@@ -135,7 +135,7 @@
     "message": "קבל הכל"
   },
   "app.ads-consent.body": {
-    "message": "פרסומות מאפשרות את הפעילות של Modrinth ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באפליקציה על מנת להגיש פרסומות אישיות ולמדוד ביצועים."
+    "message": "פרסומות מאפשרות את הפעילות של Moningm ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באפליקציה על מנת להגיש פרסומות אישיות ולמדוד ביצועים."
   },
   "app.ads-consent.manage": {
     "message": "ניהול העדפות"
@@ -165,7 +165,7 @@
     "message": "הסתר שם משתמש"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "מזער את אפליקציית Modrinth בעת הפעלת Minecraft."
+    "message": "מזער את אפליקציית Moningm בעת הפעלת Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "הקטן אפליקציה"
@@ -189,7 +189,7 @@
     "message": "הסתר את סרגל הצד הימני"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "הצג אזהרת בטיחות לפני התקנת חבילת Modrinth (.mrpack) שאינה מאורחת ב-Modrinth."
+    "message": "הצג אזהרת בטיחות לפני התקנת חבילת Moningm (.mrpack) שאינה מאורחת ב-Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "הזהר אותי לפני התקנת חבילות תוכן לא מוכרות"
@@ -228,7 +228,7 @@
     "message": "השתמשו בהגדרות הפעולה בכל מקום שאתם מחוברים. כבו את האפשרות בכדי להשאיר הגדרות נפרדות במכשיר זה."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "התחבר לחשבון Modrinth כדי לסנכרן הגדרות."
+    "message": "התחבר לחשבון Moningm כדי לסנכרן הגדרות."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "סנכרן אופן פעולה בין מכשירים"
@@ -486,7 +486,7 @@
     "message": "שמור הגדרות הפיצ'רים האלה בכל מקום שאתה מחובר. כבה הגדרה זאת כדי להשאיר הגדרות שונות במכשיר זה."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "התחבר לחשבון Modrinth כדי לסנכרן הגדרות."
+    "message": "התחבר לחשבון Moningm כדי לסנכרן הגדרות."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "סנכרן פיצ'רים בין מכשירים"
@@ -528,16 +528,16 @@
     "message": "הצג התקנה"
   },
   "app.hosting.update-required.description": {
-    "message": "עליך לעדכן בכדי להשתמש ב- Modrinth Hosting דרך אפליקציית ה Modrinth"
+    "message": "עליך לעדכן בכדי להשתמש ב- Moningm Hosting דרך אפליקציית ה Modrinth"
   },
   "app.hosting.update-required.download": {
     "message": "הורד על מנת לעדכן"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "רובוט Modrinth מתרגש"
+    "message": "רובוט Moningm מתרגש"
   },
   "app.hosting.update-required.title": {
-    "message": "אפליקציית ה- Modrinth דורשת עדכון"
+    "message": "אפליקציית ה- Moningm דורשת עדכון"
   },
   "app.install.phase.downloading_content": {
     "message": "מוריד תוכן"
@@ -879,7 +879,7 @@
     "message": "כדי לקבל עדכונים עבור ההתקנה המשותפת הזו."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "אתם משתמשים בחשבון Modrinth הלא נכון"
+    "message": "אתם משתמשים בחשבון Moningm הלא נכון"
   },
   "app.instance.shortcut.created": {
     "message": "קיצור הדרך נוצר"
@@ -1344,7 +1344,7 @@
     "message": "{unpublishCount, plural, one {המופע המשותף # שבבעלותך יימחק משרתי Modrinth, ואנשים המשתמשים בו} other {המופעים המשותפים # שבבעלותך יימחקו משרתי Modrinth, ואנשים המשתמשים בהם}} יפסיקו לקבל עדכונים. {leaveCount, plural, one {תאבד גישה למופע המשותף השני ותצטרך הזמנה חדשה כדי להצטרף אליו מחדש.} other {תאבד גישה ל-# המופעים המשותפים האחרים ותצטרך הזמנה חדשה כדי להצטרף אליהם מחדש.}} כולם יוסרו מהספרייה שלך."
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {פעולה זו מוחקת את המופע המשותף משרתי Modrinth. אנשים המשתמשים בו באפליקציית Modrinth יפסיקו לקבל עדכונים, והוא יוסר מהספרייה שלך.} other {פעולה זו מוחקת את המופעים המשותפים הללו משרתי Modrinth. אנשים המשתמשים בהם באפליקציית Modrinth יפסיקו לקבל עדכונים, והם יוסרו מהספרייה שלך.}}"
+    "message": "{count, plural, one {פעולה זו מוחקת את המופע המשותף משרתי Modrinth. אנשים המשתמשים בו באפליקציית Moningm יפסיקו לקבל עדכונים, והוא יוסר מהספרייה שלך.} other {פעולה זו מוחקת את המופעים המשותפים הללו משרתי Modrinth. אנשים המשתמשים בהם באפליקציית Moningm יפסיקו לקבל עדכונים, והם יוסרו מהספרייה שלך.}}"
   },
   "app.modal.install-to-play.additional-context": {
     "message": "הוספת הקשר"
@@ -2061,10 +2061,10 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "פרסומות מאפשרות את Modrinth ומממנות תשלומים ליוצרים. השותפים שלנו עשויים לאחסן או לגשת לקובצי Cookie באפליקציה כדי להתאים אישית מודעות ולמדוד ביצועים. באפשרותך לבטל את הסכמתך או לנהל את ההעדפות שלך למטה."
+    "message": "פרסומות מאפשרות את Moningm ומממנות תשלומים ליוצרים. השותפים שלנו עשויים לאחסן או לגשת לקובצי Cookie באפליקציה כדי להתאים אישית מודעות ולמדוד ביצועים. באפשרותך לבטל את הסכמתך או לנהל את ההעדפות שלך למטה."
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth אוספת נתוני ניתוח ושימוש, כגון אילו תכונות נעשה בהן שימוש, כדי לעזור לנו לשפר את האפליקציה. נתונים אלה אינם מקושרים לשם, לדוא\"ל או לחשבון Modrinth שלך. על ידי השבתת אפשרות זו, אתה מבטל את הסכמתך והנתונים שלך לא ייאספו עוד."
+    "message": "Modrinth אוספת נתוני ניתוח ושימוש, כגון אילו תכונות נעשה בהן שימוש, כדי לעזור לנו לשפר את האפליקציה. נתונים אלה אינם מקושרים לשם, לדוא\"ל או לחשבון Moningm שלך. על ידי השבתת אפשרות זו, אתה מבטל את הסכמתך והנתונים שלך לא ייאספו עוד."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "טלמטריה"
@@ -2382,7 +2382,7 @@
     "message": "זה משפיע רק על המופע המקומי שלך. התוכן המותקן שלך יישאר במכשיר זה, והמופע המשותף ואנשים אחרים המשתמשים בו לא יושפעו."
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "פעולה זו מוחקת את המופע המשותף משרתי Modrinth. אנשים המשתמשים בו באפליקציית Modrinth יפסיקו לקבל עדכונים, אך המופע המקומי שלך והתוכן שלו יישארו במכשיר זה."
+    "message": "פעולה זו מוחקת את המופע המשותף משרתי Modrinth. אנשים המשתמשים בו באפליקציית Moningm יפסיקו לקבל עדכונים, אך המופע המקומי שלך והתוכן שלו יישארו במכשיר זה."
   },
   "instance.action.repair": {
     "message": "תיקון"

@@ -439,7 +439,7 @@ definePageMeta({
 })
 
 useHead({
-	title: () => `${formatMessage(commonSettingsMessages.pats)} - Modrinth`,
+	title: () => `${formatMessage(commonSettingsMessages.pats)} - Moningm`,
 })
 
 const data = useNuxtApp()

@@ -928,7 +928,7 @@ const messages = defineMessages({
 	},
 	subscriptionDescription: {
 		id: 'settings.billing.subscription.description',
-		defaultMessage: 'Manage your Modrinth subscriptions.',
+		defaultMessage: 'Manage your Moningm subscriptions.',
 	},
 	paymentMethodTitle: {
 		id: 'settings.billing.payment_method.title',
@@ -972,7 +972,7 @@ const messages = defineMessages({
 	},
 	pyroSubscriptionDescription: {
 		id: 'settings.billing.pyro_subscription.description',
-		defaultMessage: 'Manage your Modrinth Server subscriptions.',
+		defaultMessage: 'Manage your Moningm Server subscriptions.',
 	},
 	intervalMonth: {
 		id: 'settings.billing.interval.month',
@@ -1021,7 +1021,7 @@ const messages = defineMessages({
 	},
 	midasUpsell: {
 		id: 'settings.billing.midas.upsell',
-		defaultMessage: 'Become a subscriber to Modrinth Plus!',
+		defaultMessage: 'Become a subscriber to Moningm Plus!',
 	},
 	midasBenefitsTitle: {
 		id: 'settings.billing.midas.benefits.title',
@@ -1029,7 +1029,7 @@ const messages = defineMessages({
 	},
 	midasBenefitAdFree: {
 		id: 'settings.billing.midas.benefits.ad-free',
-		defaultMessage: 'Ad-free browsing on modrinth.com and Modrinth App',
+		defaultMessage: 'Ad-free browsing on modrinth.com and Moningm App',
 	},
 	midasBenefitBadge: {
 		id: 'settings.billing.midas.benefits.badge',
@@ -1037,7 +1037,7 @@ const messages = defineMessages({
 	},
 	midasBenefitSupport: {
 		id: 'settings.billing.midas.benefits.support',
-		defaultMessage: 'Support Modrinth and creators directly',
+		defaultMessage: 'Support Moningm and creators directly',
 	},
 
 	sinceDate: {
@@ -1085,7 +1085,7 @@ const messages = defineMessages({
 	pyroLinkedServerNotFound: {
 		id: 'settings.billing.pyro.linked-server.not-found',
 		defaultMessage:
-			"A linked server couldn't be found for this subscription. There are a few possible explanations for this. If you just purchased your server, this is normal. It could take up to an hour for your server to be provisioned. Otherwise, if you purchased this server a while ago, it has likely since been suspended. If this is not what you were expecting, please contact Modrinth Support with the following information:",
+			"A linked server couldn't be found for this subscription. There are a few possible explanations for this. If you just purchased your server, this is normal. It could take up to an hour for your server to be provisioned. Otherwise, if you purchased this server a while ago, it has likely since been suspended. If this is not what you were expecting, please contact Moningm Support with the following information:",
 	},
 	pyroServerIdLabel: {
 		id: 'settings.billing.pyro.linked-server.server-id',
@@ -1144,7 +1144,7 @@ const messages = defineMessages({
 	},
 	pyroResubscribeErrorText: {
 		id: 'settings.billing.pyro.resubscribe.error.text',
-		defaultMessage: 'An error occurred while resubscribing to your Modrinth server.',
+		defaultMessage: 'An error occurred while resubscribing to your Moningm server.',
 	},
 })
 

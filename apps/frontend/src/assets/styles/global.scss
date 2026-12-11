@@ -292,8 +292,9 @@ html {
 	--color-secondary: #9b9e98;
 	--color-contrast: #e6e2d1;
 
-	--color-brand: #4d9227;
-	--color-brand-highlight: #25421e;
+	--color-brand: #1f68c0;
+	--color-brand-highlight: rgba(31, 104, 192, 0.25);
+	--color-brand-shadow: rgba(31, 104, 192, 0.7);
 	--color-accent-contrast: #ffffff;
 	--color-ad: var(--color-brand-highlight);
 	--color-ad-raised: var(--color-brand);
@@ -313,6 +314,18 @@ html {
 	--color-blue-highlight: rgba(9, 159, 239, 0.25);
 	--color-purple-highlight: rgba(139, 129, 230, 0.25);
 	--color-gray-highlight: rgba(113, 128, 150, 0.25);
+}
+
+html,
+.light-mode,
+.light,
+.dark-mode,
+.dark,
+:root[data-theme='dark'],
+.oled-mode {
+	--color-brand: var(--color-blue);
+	--color-brand-highlight: var(--color-blue-highlight);
+	--color-brand-shadow: color-mix(in srgb, var(--color-brand) 70%, transparent);
 }
 
 body {

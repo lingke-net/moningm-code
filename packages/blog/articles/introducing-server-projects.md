@@ -46,10 +46,10 @@ For the initial release, we support two compatibility models: vanilla and requir
 When setting up your server project, you define this in the Server Compatibility section. It comes in three types:
 
 - Vanilla server
-- Modded server (published Modrinth pack)
+- Modded server (published Moningm pack)
 - Modded server (uploaded custom pack)
 
-Each type defines different requirements to join. Vanilla servers specify supported and recommended Minecraft versions. Modded servers either link a Modrinth pack or upload a custom pack, which enforces the required version and mod loader.
+Each type defines different requirements to join. Vanilla servers specify supported and recommended Minecraft versions. Modded servers either link a Moningm pack or upload a custom pack, which enforces the required version and mod loader.
 
 <div class="video-wrapper mb-8">
 	<video autoplay loop muted playsinline>
@@ -73,7 +73,7 @@ Additionally, Server Projects are the only project type **not eligible for payou
 Server Projects use two new discovery metrics instead of downloads to help surface new servers over time. These are:
 
 - **Players online:** The live player count reported by the server.
-- **Verified plays:** Joins from the Modrinth App in the last two weeks.
+- **Verified plays:** Joins from the Moningm App in the last two weeks.
 
 ![Server discovery](./project-discovery.webp)
 

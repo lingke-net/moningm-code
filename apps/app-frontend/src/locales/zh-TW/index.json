@@ -135,7 +135,7 @@
     "message": "全部接受"
   },
   "app.ads-consent.body": {
-    "message": "廣告使 Modrinth 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。"
+    "message": "廣告使 Moningm 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。"
   },
   "app.ads-consent.manage": {
     "message": "管理偏好設定"
@@ -165,7 +165,7 @@
     "message": "隱藏名牌"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "當 Minecraft 啟動時將 Modrinth App 最小化。"
+    "message": "當 Minecraft 啟動時將 Moningm App 最小化。"
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "最小化應用程式"
@@ -189,7 +189,7 @@
     "message": "隱藏右側邊欄"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "在安裝非託管於 Modrinth 的 Modrinth Pack（.mrpack）之前，顯示安全警告。"
+    "message": "在安裝非託管於 Moningm 的 Moningm Pack（.mrpack）之前，顯示安全警告。"
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "在安裝未知模組包前發出警告"
@@ -207,7 +207,7 @@
     "message": "首頁與內容"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "你這部裝置的遊戲庫中隱藏的實例。隱藏的實例不會與你的 Modrinth 帳號同步。"
+    "message": "你這部裝置的遊戲庫中隱藏的實例。隱藏的實例不會與你的 Moningm 帳號同步。"
   },
   "app.behavior-settings.hidden-instances.empty": {
     "message": "你沒有隱藏任何實例。"
@@ -222,7 +222,7 @@
     "message": "隱藏的實例"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "當 Minecraft 關閉時，將 Modrinth App 切換至前景。"
+    "message": "當 Minecraft 關閉時，將 Moningm App 切換至前景。"
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Minecraft 關閉後開啟應用程式"
@@ -234,7 +234,7 @@
     "message": "在你登入的所有裝置套用這些行為設定。如果要在這個裝置上單獨設定，請關閉這個選項。"
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "登入 Modrinth 帳號即可同步設定。"
+    "message": "登入 Moningm 帳號即可同步設定。"
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "同步所有裝置的行為"
@@ -495,7 +495,7 @@
     "message": "在你登入的所有裝置套用這些功能設定。如果要在這個裝置上單獨設定，請關閉這個選項。"
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "登入 Modrinth 帳號即可同步設定。"
+    "message": "登入 Moningm 帳號即可同步設定。"
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "同步所有裝置的功能"
@@ -537,16 +537,16 @@
     "message": "查看實例"
   },
   "app.hosting.update-required.description": {
-    "message": "你需要更新才能透過 Modrinth App 使用 Modrinth Hosting"
+    "message": "你需要更新才能透過 Moningm App 使用 Moningm Hosting"
   },
   "app.hosting.update-required.download": {
     "message": "下載即可更新"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "興奮的 Modrinth Bot"
+    "message": "興奮的 Moningm Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "需要更新 Modrinth App"
+    "message": "需要更新 Moningm App"
   },
   "app.install.phase.downloading_content": {
     "message": "正在下載內容"
@@ -654,7 +654,7 @@
     "message": "變更尚未共用"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "你已從另一個安裝的 Modrinth App 推送更新至這個共用實例。請下載最新變更以繼續在這裡管理。"
+    "message": "你已從另一個安裝的 Moningm App 推送更新至這個共用實例。請下載最新變更以繼續在這裡管理。"
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "下載更新"
@@ -912,7 +912,7 @@
     "message": "登入才能收到這個共用實例的更新。"
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "你目前使用的 Modrinth 帳號不正確"
+    "message": "你目前使用的 Moningm 帳號不正確"
   },
   "app.instance.shortcut.created": {
     "message": "已建立捷徑"
@@ -1404,7 +1404,7 @@
     "message": "取消發布並離開 {count} 個共用實例"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, =1 {這將從 Modrinth 的伺服器中刪除這個共用實例。在 Modrinth App 中使用這個實例的使用者將不再收到更新，實例也會從你的遊戲庫中移除。} other {這將從 Modrinth 的伺服器中刪除這些共用實例。在 Modrinth App 中使用這些實例的使用者將不再收到更新，實例也會從你的遊戲庫中移除。}}"
+    "message": "{count, plural, =1 {這將從 Moningm 的伺服器中刪除這個共用實例。在 Moningm App 中使用這個實例的使用者將不再收到更新，實例也會從你的遊戲庫中移除。} other {這將從 Moningm 的伺服器中刪除這些共用實例。在 Moningm App 中使用這些實例的使用者將不再收到更新，實例也會從你的遊戲庫中移除。}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, =1 {取消發布共用實例} other {取消發布 # 個共用實例}}"
@@ -1440,10 +1440,10 @@
     "message": "安裝"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "這份邀請是由另一位 Modrinth 使用者建立，並非由 Modrinth 官方建立。請僅接受來自你信任的人的邀請。"
+    "message": "這份邀請是由另一位 Moningm 使用者建立，並非由 Moningm 官方建立。請僅接受來自你信任的人的邀請。"
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
-    "message": "這份邀請是由 <creator>{username}</creator> 建立，並非由 Modrinth 官方建立。請僅接受來自你信任的人的邀請。"
+    "message": "這份邀請是由 <creator>{username}</creator> 建立，並非由 Moningm 官方建立。請僅接受來自你信任的人的邀請。"
   },
   "app.modal.install-to-play.managed-content.modpack-header": {
     "message": "模組包內容"
@@ -1479,7 +1479,7 @@
     "message": "如需客服支援，請聯絡我們的<support-link>客服團隊</support-link>。如需回報錯誤，請<github-link>在 GitHub 上提交 issue</github-link>。"
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "未在 Modrinth 上發布的檔案未經過審查。"
+    "message": "未在 Moningm 上發布的檔案未經過審查。"
   },
   "app.modal.install-to-play.sandbox-and-install": {
     "message": "在沙盒中安裝"
@@ -1491,7 +1491,7 @@
     "message": "共用實例的內容"
   },
   "app.modal.install-to-play.shared-instance-unknown-files-description": {
-    "message": "這個共用實例包含未在 Modrinth 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
+    "message": "這個共用實例包含未在 Moningm 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
   },
   "app.modal.install-to-play.unavailable-description": {
     "message": "這個伺服器所使用的模組包版本目前無法下載。該模組包可能已下架或正在審查中。請稍後再試，或聯絡伺服器擁有者。"
@@ -1500,7 +1500,7 @@
     "message": "這個伺服器的模組包無法使用"
   },
   "app.modal.install-to-play.unknown-files-description": {
-    "message": "這個伺服器模組包中包含未在 Modrinth 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
+    "message": "這個伺服器模組包中包含未在 Moningm 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
   },
   "app.modal.install-to-play.unknown-files-warning": {
     "message": "未知檔案警告"
@@ -1521,7 +1521,7 @@
     "message": "已從另一部裝置推送"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "這些變更是從另一部裝置的 Modrinth App 推送的。這裡尚未推送的共用內容變更將會被取代。"
+    "message": "這些變更是從另一部裝置的 Moningm App 推送的。這裡尚未推送的共用內容變更將會被取代。"
   },
   "app.modal.update-to-play.owner-header": {
     "message": "有可用的更新"
@@ -1530,7 +1530,7 @@
     "message": "已移除"
   },
   "app.modal.update-to-play.server-modpack-unknown-files-description": {
-    "message": "這個伺服器模組包更新包含未在 Modrinth 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
+    "message": "這個伺服器模組包更新包含未在 Moningm 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
   },
   "app.modal.update-to-play.shared-instance-added-label": {
     "message": "已新增"
@@ -1539,7 +1539,7 @@
     "message": "已移除"
   },
   "app.modal.update-to-play.shared-instance-unknown-files-description": {
-    "message": "這個共用實例更新包含未在 Modrinth 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
+    "message": "這個共用實例更新包含未在 Moningm 上發布的檔案。強烈建議你僅安裝來自信任來源的檔案。"
   },
   "app.modal.update-to-play.update-required": {
     "message": "需要更新"
@@ -2106,7 +2106,7 @@
     "message": "你的部分實例無法使用這項設定"
   },
   "app.settings.game-options.compatibility.reason.launcher-controlled": {
-    "message": "這項設定由 Modrinth 的啟動設定管理。"
+    "message": "這項設定由 Moningm 的啟動設定管理。"
   },
   "app.settings.game-options.custom-value.placeholder": {
     "message": "輸入一個值"
@@ -2949,22 +2949,22 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "廣告使 Modrinth 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。你可以在下方選擇退出或管理偏好設定。"
+    "message": "廣告使 Moningm 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。你可以在下方選擇退出或管理偏好設定。"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "在 Discord 上將 Modrinth App 顯示為目前活動。這不會影響模組為實例新增的豐富狀態。需要重新啟動應用程式。"
+    "message": "在 Discord 上將 Moningm App 顯示為目前活動。這不會影響模組為實例新增的豐富狀態。需要重新啟動應用程式。"
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord 豐富狀態"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth 會收集分析與使用資料（例如哪些功能被使用），以協助我們改善應用程式。這些資料不會與你的姓名、電子郵件或 Modrinth 帳號相關聯。若停用此選項，即表示你選擇退出，你的資料將不再被收集。"
+    "message": "Modrinth 會收集分析與使用資料（例如哪些功能被使用），以協助我們改善應用程式。這些資料不會與你的姓名、電子郵件或 Moningm 帳號相關聯。若停用此選項，即表示你選擇退出，你的資料將不再被收集。"
   },
   "app.settings.privacy.telemetry.enable.title": {
     "message": "啟用遙測"
   },
   "app.settings.privacy.telemetry.installation-id.description": {
-    "message": "安裝 ID 是專為這份 Modrinth App 複本所隨機生成的識別碼。它不會與你的姓名、電子郵件或帳號相關聯。"
+    "message": "安裝 ID 是專為這份 Moningm App 複本所隨機生成的識別碼。它不會與你的姓名、電子郵件或帳號相關聯。"
   },
   "app.settings.privacy.telemetry.installation-id.title": {
     "message": "安裝 ID"
@@ -2988,7 +2988,7 @@
     "message": "在快取完成重建前，應用程式的載入速度可能會比較慢。"
   },
   "app.settings.resource-management.app-cache.description": {
-    "message": "清除快取資料，並從 Modrinth 重新下載。在快取完成重建前，應用程式的載入速度可能會比較慢。"
+    "message": "清除快取資料，並從 Moningm 重新下載。在快取完成重建前，應用程式的載入速度可能會比較慢。"
   },
   "app.settings.resource-management.app-cache.title": {
     "message": "應用程式快取"
@@ -3015,7 +3015,7 @@
     "message": "Modrinth App 儲存實例及其他檔案的位置。"
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "在我們遷移你的資料期間，你將無法使用 Modrinth App。這可能需要一段時間。"
+    "message": "在我們遷移你的資料期間，你將無法使用 Moningm App。這可能需要一段時間。"
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "你的所有檔案將被移動"
@@ -3078,13 +3078,13 @@
     "message": "無法複製路徑"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "下次開啟 Modrinth App 時，你的應用程式資料夾將移至 {path}。"
+    "message": "下次開啟 Moningm App 時，你的應用程式資料夾將移至 {path}。"
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "應用程式資料夾"
   },
   "app.settings.resource-management.debug-info.description": {
-    "message": "將應用程式紀錄與診斷資料匯出為 ZIP 檔案，以便與 Modrinth 客服團隊分享。"
+    "message": "將應用程式紀錄與診斷資料匯出為 ZIP 檔案，以便與 Moningm 客服團隊分享。"
   },
   "app.settings.resource-management.debug-info.export": {
     "message": "匯出除錯資訊"
@@ -3333,7 +3333,7 @@
     "message": "這些設定已在其他地方變更"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "當 Modrinth 在你的實例中找到模組新增的設定後，便會顯示在這裡。"
+    "message": "當 Moningm 在你的實例中找到模組新增的設定後，便會顯示在這裡。"
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "在所有實例中使用相同的遊戲選項。"
@@ -3681,7 +3681,7 @@
     "message": "Modrinth 驕傲"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "這些外觀是你在驕傲月期間捐款給 Modrinth 驕傲月籌款活動所獲得的。"
+    "message": "這些外觀是你在驕傲月期間捐款給 Moningm 驕傲月籌款活動所獲得的。"
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "群騎紛爭"
@@ -3720,10 +3720,10 @@
     "message": "正在移動應用程式資料夾..."
   },
   "app.survey.body": {
-    "message": "你方便回答幾個關於 Modrinth App 使用體驗的問題嗎？"
+    "message": "你方便回答幾個關於 Moningm App 使用體驗的問題嗎？"
   },
   "app.survey.footer": {
-    "message": "你的回覆將直接傳送給 Modrinth 團隊，作為未來更新方向的指引！"
+    "message": "你的回覆將直接傳送給 Moningm 團隊，作為未來更新方向的指引！"
   },
   "app.survey.no-thanks": {
     "message": "不用了，謝謝"
@@ -3819,7 +3819,7 @@
     "message": "已同步資源包"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} 已完成下載！立即重新載入以更新，或在關閉 Modrinth App 時自動更新。"
+    "message": "Modrinth App v{version} 已完成下載！立即重新載入以更新，或在關閉 Moningm App 時自動更新。"
   },
   "app.update-popup.body.linux": {
     "message": "Modrinth App v{version} 現已推出。請使用軟體包管理員進行更新，以取得最新的功能與修正！"
@@ -3945,10 +3945,10 @@
     "message": "這可能與對方的 Minecraft 使用者名稱不同！"
   },
   "friends.add-friend.username.placeholder": {
-    "message": "輸入 Modrinth 使用者名稱..."
+    "message": "輸入 Moningm 使用者名稱..."
   },
   "friends.add-friend.username.title": {
-    "message": "你好友的 Modrinth 使用者名稱是什麼？"
+    "message": "你好友的 Moningm 使用者名稱是什麼？"
   },
   "friends.add-friends-to-share": {
     "message": "<link>新增好友</link>即可查看他們正在玩什麼！"
@@ -3993,10 +3993,10 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>登入 Modrinth 帳號</link>即可新增好友並查看他們正在玩什麼！"
+    "message": "<link>登入 Moningm 帳號</link>即可新增好友並查看他們正在玩什麼！"
   },
   "hosting.play.account-changed": {
-    "message": "你的 Modrinth 帳號已變更。請再次點擊「啟動伺服器 (Play server)」以繼續。"
+    "message": "你的 Moningm 帳號已變更。請再次點擊「啟動伺服器 (Play server)」以繼續。"
   },
   "hosting.play.no-address": {
     "message": "此伺服器未有連線位址。"
@@ -4080,7 +4080,7 @@
     "message": "正在取消連結..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "在 Modrinth 上移除這個共用實例，並停止向任何使用者推送更新。你的本機實例不會受到影響。"
+    "message": "在 Moningm 上移除這個共用實例，並停止向任何使用者推送更新。你的本機實例不會受到影響。"
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "這只會影響你的本機實例。你已安裝的內容仍會保留在此裝置上，共用實例及其他使用者都不會受到影響。"
@@ -4092,7 +4092,7 @@
     "message": "取消連結共用實例"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "這將從 Modrinth 的伺服器刪除共用實例。在 Modrinth App 使用該實例的使用者將不再收到更新，但本機實例及其內容仍會保留在此裝置上。"
+    "message": "這將從 Moningm 的伺服器刪除共用實例。在 Moningm App 使用該實例的使用者將不再收到更新，但本機實例及其內容仍會保留在此裝置上。"
   },
   "instance.action.create-shortcut": {
     "message": "建立捷徑"
@@ -4548,7 +4548,7 @@
     "message": "網路錯誤"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "另一部裝置的 Modrinth App 已推送較新版本。請先下載該版本，然後再試一次。"
+    "message": "另一部裝置的 Moningm App 已推送較新版本。請先下載該版本，然後再試一次。"
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "無法推送更新"
@@ -4719,7 +4719,7 @@
     "message": "建立帳號"
   },
   "modal.modrinth-account-required.description": {
-    "message": "你必須登入 Modrinth 帳號才能使用這個功能。"
+    "message": "你必須登入 Moningm 帳號才能使用這個功能。"
   },
   "modal.modrinth-account-required.header": {
     "message": "需要帳號"
@@ -4731,7 +4731,7 @@
     "message": "登入 Modrinth"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "登入 Modrinth 帳號"
+    "message": "登入 Moningm 帳號"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "登入"

@@ -14,63 +14,62 @@ const keybinds = useModerationKeybinds()
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	import: {
-		id: 'moderation.keybinds.transfer.import',
-		defaultMessage: 'Import keybinds',
+		id: 'moderation.keybinds.transfer.zh.import',
+		defaultMessage: '导入快捷键',
 	},
 	export: {
-		id: 'moderation.keybinds.transfer.export',
-		defaultMessage: 'Export keybinds',
+		id: 'moderation.keybinds.transfer.zh.export',
+		defaultMessage: '导出快捷键',
 	},
 	json: {
-		id: 'moderation.keybinds.transfer.json',
-		defaultMessage: 'Keybind JSON',
+		id: 'moderation.keybinds.transfer.zh.json',
+		defaultMessage: '快捷键 JSON',
 	},
 	importHelp: {
-		id: 'moderation.keybinds.transfer.import-help',
+		id: 'moderation.keybinds.transfer.zh.import-help',
 		defaultMessage:
-			'Paste keybind JSON or choose a JSON file. Applying replaces your keybinds; omitted actions return to defaults.',
+			'粘贴快捷键 JSON 或选择 JSON 文件。应用后将替换当前快捷键；未包含的操作将恢复为默认值。',
 	},
 	exportHelp: {
-		id: 'moderation.keybinds.transfer.export-help',
-		defaultMessage: 'Copy your custom keybinds as JSON or download them to share or import later.',
+		id: 'moderation.keybinds.transfer.zh.export-help',
+		defaultMessage: '将自定义快捷键复制为 JSON 或下载，以便分享或稍后导入。',
 	},
 	file: {
-		id: 'moderation.keybinds.transfer.file',
-		defaultMessage: 'Choose JSON file',
+		id: 'moderation.keybinds.transfer.zh.file',
+		defaultMessage: '选择 JSON 文件',
 	},
 	download: {
-		id: 'moderation.keybinds.transfer.download',
-		defaultMessage: 'Download JSON',
+		id: 'moderation.keybinds.transfer.zh.download',
+		defaultMessage: '下载 JSON',
 	},
 	copy: {
-		id: 'moderation.keybinds.transfer.copy',
-		defaultMessage: 'Copy JSON',
+		id: 'moderation.keybinds.transfer.zh.copy',
+		defaultMessage: '复制 JSON',
 	},
 	copied: {
-		id: 'moderation.keybinds.transfer.copied',
-		defaultMessage: 'Copied!',
+		id: 'moderation.keybinds.transfer.zh.copied',
+		defaultMessage: '已复制！',
 	},
 	apply: {
-		id: 'moderation.keybinds.transfer.apply',
-		defaultMessage: 'Apply keybinds',
+		id: 'moderation.keybinds.transfer.zh.apply',
+		defaultMessage: '应用快捷键',
 	},
 	invalid: {
-		id: 'moderation.keybinds.transfer.invalid',
+		id: 'moderation.keybinds.transfer.zh.invalid',
 		defaultMessage:
-			'Invalid keybinds. Use a version 1 review keybind export with known action IDs, arrays of key definitions, and boolean modifiers.',
+			'快捷键数据无效。请使用版本 1 的审核快捷键导出数据，且包含已知操作 ID、按键定义数组和布尔类型修饰键。',
 	},
 	tooLarge: {
-		id: 'moderation.keybinds.transfer.too-large',
-		defaultMessage:
-			'These keybinds exceed the space available in your saved moderation settings. Reduce the number of custom bindings and try again.',
+		id: 'moderation.keybinds.transfer.zh.too-large',
+		defaultMessage: '这些快捷键超出已保存审核设置的空间限制。请减少自定义快捷键数量后重试。',
 	},
 	fileError: {
-		id: 'moderation.keybinds.transfer.file-error',
-		defaultMessage: 'Could not read this file. Choose a JSON file smaller than 64 KB.',
+		id: 'moderation.keybinds.transfer.zh.file-error',
+		defaultMessage: '无法读取此文件。请选择小于 64 KB 的 JSON 文件。',
 	},
 	copyError: {
-		id: 'moderation.keybinds.transfer.copy-error',
-		defaultMessage: 'Could not copy automatically. Select and copy the JSON below.',
+		id: 'moderation.keybinds.transfer.zh.copy-error',
+		defaultMessage: '无法自动复制。请选中并复制下方的 JSON。',
 	},
 })
 const root = ref<HTMLElement>()

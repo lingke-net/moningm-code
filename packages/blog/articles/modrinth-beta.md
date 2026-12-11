@@ -1,13 +1,13 @@
 ---
-title: Welcome to Modrinth Beta
-summary: 'After six months of work, Modrinth enters Beta, helping modders host their mods with ease!'
+title: Welcome to Moningm Beta
+summary: 'After six months of work, Moningm enters Beta, helping modders host their mods with ease!'
 date: 2020-12-01
 authors: ['Dc7EYhxG']
 ---
 
-After six months of work, Modrinth enters Beta, helping modders host their mods with ease!
+After six months of work, Moningm enters Beta, helping modders host their mods with ease!
 
-Six months ago, in order to fill a void in the modding community, the project that would eventually become Modrinth was founded. Modrinth was created to bring change to an otherwise stagnant landscape of hosts. Today, Modrinth enters Beta, a huge step forward for Modrinth!
+Six months ago, in order to fill a void in the modding community, the project that would eventually become Moningm was founded. Moningm was created to bring change to an otherwise stagnant landscape of hosts. Today, Moningm enters Beta, a huge step forward for Modrinth!
 
 ![Modrinth's brand new design, rolling out with the launch of Beta](./new-design.jpg)
 
@@ -15,7 +15,7 @@ Six months ago, in order to fill a void in the modding community, the project th
 
 ## What's new?
 
-If you've checked out Modrinth in the past, here's the main things you'll notice that have changed:
+If you've checked out Moningm in the past, here's the main things you'll notice that have changed:
 
 - All new clean and modern design in both light and dark modes
 - Mods now display download counts correctly

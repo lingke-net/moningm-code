@@ -10,6 +10,6 @@ import { commonSettingsMessages, LanguageSettings, useVIntl } from '@modrinth/ui
 const { formatMessage } = useVIntl()
 
 useHead({
-	title: () => `${formatMessage(commonSettingsMessages.language)} - Modrinth`,
+	title: () => `${formatMessage(commonSettingsMessages.language)} - Moningm`,
 })
 </script>

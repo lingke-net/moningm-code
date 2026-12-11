@@ -9,7 +9,7 @@
     "message": "אשר הכול"
   },
   "ads-consent.body": {
-    "message": "פרסומות מאפשרות את הפעילות של Modrinth ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באתר על מנת להגיש פרסומות אישיות ולמדוד ביצועים."
+    "message": "פרסומות מאפשרות את הפעילות של Moningm ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באתר על מנת להגיש פרסומות אישיות ולמדוד ביצועים."
   },
   "ads-consent.manage": {
     "message": "ניהול העדפות"
@@ -18,7 +18,7 @@
     "message": "דחיית כל השינויים"
   },
   "ads-consent.title": {
-    "message": "הפרטיות שלך ואיך פרסומות תומכות ב-Modrinth"
+    "message": "הפרטיות שלך ואיך פרסומות תומכות ב-Moningm"
   },
   "analytics.action.add": {
     "message": "לְהוֹסִיף"
@@ -108,7 +108,7 @@
     "message": "יחס"
   },
   "analytics.chart.legend.monetization-details.description": {
-    "message": "רק צפיות והורדות שבוצעו דרך Modrinth נספרות לצורך מונטיזציה, והורדות מחייבות את המשתמשים להיות מחוברים לחשבונם."
+    "message": "רק צפיות והורדות שבוצעו דרך Moningm נספרות לצורך מונטיזציה, והורדות מחייבות את המשתמשים להיות מחוברים לחשבונם."
   },
   "analytics.chart.render-limit.header": {
     "message": "להציג את כל {count} הקווים בגרף?"
@@ -279,7 +279,7 @@
     "message": "הורדות"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "רק צפיות והורדות שבוצעו דרך Modrinth זכאיות למונטיזציה וחייבות לעבור סינון למניעת הונאות. הורדות של אפליקציית Modrinth דורשות גם כניסה למערכת. מכיוון שלכל הפרויקטים יש יחס דומה של הורדות שמונעות רווח, ההכנסות שלך לא ישתנו באופן משמעותי אם כל ההורדות ייספרו."
+    "message": "רק צפיות והורדות שבוצעו דרך Moningm זכאיות למונטיזציה וחייבות לעבור סינון למניעת הונאות. הורדות של אפליקציית Moningm דורשות גם כניסה למערכת. מכיוון שלכל הפרויקטים יש יחס דומה של הורדות שמונעות רווח, ההכנסות שלך לא ישתנו באופן משמעותי אם כל ההורדות ייספרו."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "מידע נוסף"
@@ -372,7 +372,7 @@
     "message": "אפשרויות הורדה"
   },
   "app-marketing.download.terms": {
-    "message": "בעת הורדת אפליקציית Modrinth, הינך מסכים ל<terms-link>תנאי השימוש</terms-link> ול<privacy-link>מדיניות הפרטיות</privacy-link> שלנו."
+    "message": "בעת הורדת אפליקציית Moningm, הינך מסכים ל<terms-link>תנאי השימוש</terms-link> ול<privacy-link>מדיניות הפרטיות</privacy-link> שלנו."
   },
   "app-marketing.download.title": {
     "message": "הורד את אפליקציית מודרינת' (בטא)"
@@ -417,7 +417,7 @@
     "message": "גרסה"
   },
   "app-marketing.features.open-source.description": {
-    "message": "Modrinth App הינו קוד פתוח לחלוטין. אתם יכולים לראות את הקוד מקור ב<github-link>גיטהאב</github-link> שלנו!"
+    "message": "Moningm App הינו קוד פתוח לחלוטין. אתם יכולים לראות את הקוד מקור ב<github-link>גיטהאב</github-link> שלנו!"
   },
   "app-marketing.features.open-source.title": {
     "message": "קוד פתוח"
@@ -438,7 +438,7 @@
     "message": "גוגל כרום"
   },
   "app-marketing.features.performance.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 מיליארד %"
@@ -456,7 +456,7 @@
     "message": "ביצועי"
   },
   "app-marketing.features.play.description": {
-    "message": "השתמש ב-Modrinth App כדי להוריד ולשחק עם המודים וחבילות המודים המועדפים עליך."
+    "message": "השתמש ב-Moningm App כדי להוריד ולשחק עם המודים וחבילות המודים המועדפים עליך."
   },
   "app-marketing.features.play.title": {
     "message": "שחק עם המודים האהובים עליך"
@@ -492,13 +492,13 @@
     "message": "אפליקציית מודרינת' היא משגר (launcher) מיוחד, קוד פתוח, שמאפשר לכם לשחק עם המודים שאתם אוהבים, ושומר עליהם מעודכנים. הכל בחבילה אחת, קומפקטית ומסודרת."
   },
   "app-marketing.hero.download-button": {
-    "message": "הורד את Modrinth App"
+    "message": "הורד את Moningm App"
   },
   "app-marketing.hero.download-modrinth-app": {
     "message": "הורד את אפליקציית מודרינת'"
   },
   "app-marketing.hero.download-modrinth-app-for-os": {
-    "message": "הורד את Modrinth App עבור {os}"
+    "message": "הורד את Moningm App עבור {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "תמונה ראשית מהפנורמה של המודפק cobblemon."
@@ -540,7 +540,7 @@
     "message": "בדיקת אבטחה"
   },
   "auth.create-account.subscribe.label": {
-    "message": "עדכנו אותי בדברים המגניבים ש-Modrinth עובד עליהם דרך האימייל"
+    "message": "עדכנו אותי בדברים המגניבים ש-Moningm עובד עליהם דרך האימייל"
   },
   "auth.create-account.title": {
     "message": "יצירת חשבון"
@@ -621,7 +621,7 @@
     "message": "הוסף חשבון"
   },
   "auth.sign-in.choose-account": {
-    "message": "בחר משתמש בשביל להשתמש ב-Modrinth App"
+    "message": "בחר משתמש בשביל להשתמש ב-Moningm App"
   },
   "auth.sign-in.choose-existing-account": {
     "message": "השתמש במשתמש קיים"
@@ -633,7 +633,7 @@
     "message": "הכנס"
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "כליצור את החשבון, אתם מסכימים ל<terms-link>תנאים</terms-link> ו<privacy-policy-link>מדיניות פרטיות</privacy-policy-link> של Modrinth."
+    "message": "כליצור את החשבון, אתם מסכימים ל<terms-link>תנאים</terms-link> ו<privacy-policy-link>מדיניות פרטיות</privacy-policy-link> של Moningm."
   },
   "auth.sign-up.sign-in-option.title": {
     "message": "כבר יש לכם חשבון?"
@@ -741,7 +741,7 @@
     "message": "הפרויקט שלך כבר אושר. לפיכך, צוות הניהול אינו עוקב באופן פעיל אחר השרשור הזה. עם זאת, הם עדיין עשויים לראות את ההודעה שלך אם יש בעיה בפרויקט שלך."
   },
   "conversation-thread.reply-modal.help-center-note": {
-    "message": "אם אתם צריכים ליצור קשר עם צוות הניהול, אנא השתמשו ב<help-center-link>מרכז העזרה של Modrinth</help-center-link> ולחצו על הבועה הכחולה בפינה הימנית התחתונה כדי ליצור קשר עם התמיכה."
+    "message": "אם אתם צריכים ליצור קשר עם צוות הניהול, אנא השתמשו ב<help-center-link>מרכז העזרה של Moningm</help-center-link> ולחצו על הבועה הכחולה בפינה הימנית התחתונה כדי ליצור קשר עם התמיכה."
   },
   "conversation-thread.resubmit-modal.description.auto-approval": {
     "message": "אתה שולח מחדש את <project-title>{projectTitle}</project-title>. אם כל בעיות הניהול ייפתרו, ייתכן שהפרויקט יאושר אוטומטית. אחרת, הוא יישלח למנהלים לבדיקה."
@@ -978,7 +978,7 @@
     "message": "קובץ מס"
   },
   "dashboard.creator-tax-form-modal.security.description": {
-    "message": "Modrinth משתמשים בגוף החיצוני Track1099 על מנת לאסוף ולשמור בבטיחות את קבצי המס שלך.\n<security-link>עוד מידע כאן.</security-link>"
+    "message": "Moningm משתמשים בגוף החיצוני Track1099 על מנת לאסוף ולשמור בבטיחות את קבצי המס שלך.\n<security-link>עוד מידע כאן.</security-link>"
   },
   "dashboard.creator-tax-form-modal.security.header": {
     "message": "הליכים בטחונים"
@@ -1149,7 +1149,7 @@
     "message": "כדי למשוך את מלוא היתרה הזמינה שלך בסך <b>{available}</b>, עליך למלא את הטופס להלן. הוא נדרש לצורכי דיווח מס ויש לבצע זאת פעם אחת בלבד."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.body-with-limit": {
-    "message": "עליך למלא טופס W-9 או W-8 עבור רישומי המס של Modrinth, כדי שנוכל להישאר בציות לתקנות המס."
+    "message": "עליך למלא טופס W-9 או W-8 עבור רישומי המס של Moningm, כדי שנוכל להישאר בציות לתקנות המס."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.header": {
     "message": "נדרש טופס מס"
@@ -1191,7 +1191,7 @@
     "message": "אימייל לא מאומת"
   },
   "dashboard.creator-withdraw-modal.tremendous-details.unverified-email-message": {
-    "message": "כתובת האימייל למשלוח שהזנת אינה מקושרת לחשבון ה-Modrinth שלך. Modrinth לא תוכל לשחזר פרסים שיישלחו לכתובת אימייל שגויה."
+    "message": "כתובת האימייל למשלוח שהזנת אינה מקושרת לחשבון ה-Moningm שלך. Moningm לא תוכל לשחזר פרסים שיישלחו לכתובת אימייל שגויה."
   },
   "dashboard.creator-withdraw-modal.tremendous-details.usd-paypal-warning-header": {
     "message": "קיימות עמלות נמוכות יותר"
@@ -1251,7 +1251,7 @@
     "message": "ההכנסה המשוערת עשויה להשתנות עד שתהיה זמינה."
   },
   "dashboard.revenue.estimated-tooltip.msg2": {
-    "message": "לחצו כאן כדי לקרוא כיצד Modrinth מנהלת את ההכנסות שלכם."
+    "message": "לחצו כאן כדי לקרוא כיצד Moningm מנהלת את ההכנסות שלכם."
   },
   "dashboard.revenue.estimated-with-date": {
     "message": "משוער ל-{date}"
@@ -1272,7 +1272,7 @@
     "message": "משיכה"
   },
   "dashboard.revenue.tos": {
-    "message": "בהעלאת פרויקטים ל-Modrinth ובמשיכת כספים מחשבונך, הנך מסכים ל<terms-link>תנאי תוכנית התגמולים</terms-link> שלנו. למידע נוסף על <info-link>תוכנית התגמולים</info-link>."
+    "message": "בהעלאת פרויקטים ל-Moningm ובמשיכת כספים מחשבונך, הנך מסכים ל<terms-link>תנאי תוכנית התגמולים</terms-link> שלנו. למידע נוסף על <info-link>תוכנית התגמולים</info-link>."
   },
   "dashboard.revenue.transactions.btn.download-csv": {
     "message": "הורד כקובץ CSV"
@@ -1413,7 +1413,7 @@
     "message": "חזרה לשרת"
   },
   "discover.seo.description": {
-    "message": "חפש ועיין באלפי Minecraft {projectType} ב-Modrinth עם תוצאות חיפוש מיידיות ומדויקות. המסננים שלנו עוזרים לך למצוא במהירות את Minecraft {projectType} הטוב ביותר."
+    "message": "חפש ועיין באלפי Minecraft {projectType} ב-Moningm עם תוצאות חיפוש מיידיות ומדויקות. המסננים שלנו עוזרים לך למצוא במהירות את Minecraft {projectType} הטוב ביותר."
   },
   "error.collection.404.list_item.1": {
     "message": "ייתכן שהקלדת כתובת URL שגויה של האוסף."
@@ -1422,7 +1422,7 @@
     "message": "ייתכן שהאוסף פרטי."
   },
   "error.collection.404.list_item.3": {
-    "message": "יכול להיות שהקובץ שלך נסתר על ידי צוות Modrinth משום שפגע ב<tou-link>תנאי השימוש</tou-link>."
+    "message": "יכול להיות שהקובץ שלך נסתר על ידי צוות Moningm משום שפגע ב<tou-link>תנאי השימוש</tou-link>."
   },
   "error.collection.404.list_title": {
     "message": "למה?"
@@ -1443,7 +1443,7 @@
     "message": "תוכן לא נגיש מסיבות משפטיות"
   },
   "error.generic.default.list_item.1": {
-    "message": "בדוק אם Modrinth אינו זמין ב<status-link>דף הסטטוס</status-link> שלנו."
+    "message": "בדוק אם Moningm אינו זמין ב<status-link>דף הסטטוס</status-link> שלנו."
   },
   "error.generic.default.list_title": {
     "message": "נסו שוב בעוד מספר דקות."
@@ -1461,7 +1461,7 @@
     "message": "ייתכן שבעל הארגון שינה את כתובת ה-URL או מחק אותה."
   },
   "error.organization.404.list_item.3": {
-    "message": "ייתכן שצוות הפיקוח והבקרה של Modrinth הסיר את הארגון בשל הפרת <tou-link>תנאי השימוש</tou-link> שלנו."
+    "message": "ייתכן שצוות הפיקוח והבקרה של Moningm הסיר את הארגון בשל הפרת <tou-link>תנאי השימוש</tou-link> שלנו."
   },
   "error.organization.404.list_title": {
     "message": "מדוע?"
@@ -1476,7 +1476,7 @@
     "message": "ייתכן שבעל הפרויקט שינה את כתובת ה-URL, הפך את הפרויקט לפרטי או מחק אותו."
   },
   "error.project.404.list_item.3": {
-    "message": "ייתכן שצוות הפיקוח והבקרה של Modrinth הסיר את הארגון בשל הפרת <tou-link>תנאי השימוש</tou-link> שלנו."
+    "message": "ייתכן שצוות הפיקוח והבקרה של Moningm הסיר את הארגון בשל הפרת <tou-link>תנאי השימוש</tou-link> שלנו."
   },
   "error.project.404.list_title": {
     "message": "מדוע?"
@@ -1491,7 +1491,7 @@
     "message": "אולי משתמש זה שונה את השם המשתמש או מחק את החשבון."
   },
   "error.user.404.list_item.3": {
-    "message": "אולי חשבון של משתמש זה היה מושעה בגלל <tou-link>תנאי שימוש</tou-link> של Modrinth."
+    "message": "אולי חשבון של משתמש זה היה מושעה בגלל <tou-link>תנאי שימוש</tou-link> של Moningm."
   },
   "error.user.404.list_title": {
     "message": "למה?"
@@ -1530,7 +1530,7 @@
     "message": "כאשר השרת שלך נמצא תחת עומס כבד, אנו מעניקים לו באופן זמני גישה ל-threads נוספים של המעבד כדי לסייע במתן קפיצות השהייה וחוסר יציבות. זה עוזר למנוע מה-TPS לרדת מתחת ל-20, מה שמבטיח את החוויה החלקה ביותר האפשרית. מכיוון שה-threads הנוספים של המעבד זמינים רק לזמן קצר בתקופות עומס גבוה, ייתכן שהם לא יופיעו בדוחות Spark או בכלי פרופילציה אחרים."
   },
   "hosting-marketing.faq.cpu-kind": {
-    "message": "על אילו מעבדים (CPUs) רצים השרתים של Modrinth Hosting?"
+    "message": "על אילו מעבדים (CPUs) רצים השרתים של Moningm Hosting?"
   },
   "hosting-marketing.faq.currency": {
     "message": "באיזה מטבע מוצגים המחירים?"
@@ -1539,19 +1539,19 @@
     "message": "כל המחירים נקובים בדולר אמריקאי (USD)."
   },
   "hosting-marketing.faq.ddos-protection": {
-    "message": "האם שרתי האחסון של Modrinth כוללים הגנת DDoS?"
+    "message": "האם שרתי האחסון של Moningm כוללים הגנת DDoS?"
   },
   "hosting-marketing.faq.ddos-protection.answer": {
-    "message": "כן. כל שרתי האחסון של Modrinth כוללים הגנת DDoS מובנית, עם קיבולת של עד 17Tbps במיקומים מסוימים."
+    "message": "כן. כל שרתי האחסון של Moningm כוללים הגנת DDoS מובנית, עם קיבולת של עד 17Tbps במיקומים מסוימים."
   },
   "hosting-marketing.faq.heading": {
     "message": "שאלות נפוצות"
   },
   "hosting-marketing.faq.how-fast": {
-    "message": "מהי המהירות של שרתי האחסון של Modrinth?"
+    "message": "מהי המהירות של שרתי האחסון של Moningm?"
   },
   "hosting-marketing.faq.how-fast.answer.one": {
-    "message": "שרתי Modrinth Hosting מאוחסנים על חומרה מודרנית מאוד בעלת ביצועים גבוהים, אך קשה לומר כיצד בדיוק זה יתורגם למהירות הפעלת השרת שלכם מכיוון שיש כל כך הרבה גורמים שמשפיעים על כך, כמו המודים, חבילות הנתונים או התוספים שאתם מפעילים בשרת שלכם, ואפילו התנהגות המשתמש."
+    "message": "שרתי Moningm Hosting מאוחסנים על חומרה מודרנית מאוד בעלת ביצועים גבוהים, אך קשה לומר כיצד בדיוק זה יתורגם למהירות הפעלת השרת שלכם מכיוון שיש כל כך הרבה גורמים שמשפיעים על כך, כמו המודים, חבילות הנתונים או התוספים שאתם מפעילים בשרת שלכם, ואפילו התנהגות המשתמש."
   },
   "hosting-marketing.faq.how-fast.answer.two": {
     "message": "רוב בעיות הביצועים שמתעוררות נובעות בדרך כלל מחבילת מוד, מוד, חבילת נתונים או תוסף לא אופטימליים שגורמים לשרת להשהות. מכיוון שהשרתים שלנו הם מתקדמים מאוד, לא אמורים להיתקל בבעיות גדולות כל עוד תבחרו תוכנית מתאימה לתוכן שאתם מפעילים בשרת."
@@ -1560,10 +1560,10 @@
     "message": "האם ניתן להגדיל את שטח האחסון בשרת שלי?"
   },
   "hosting-marketing.faq.increase-storage.answer": {
-    "message": "כן, ניתן להגדיל את שטח האחסון בשרת שלך ללא עלות נוספת. אם דרוש לך שטח אחסון נוסף, פנה לתמיכה של Modrinth."
+    "message": "כן, ניתן להגדיל את שטח האחסון בשרת שלך ללא עלות נוספת. אם דרוש לך שטח אחסון נוסף, פנה לתמיכה של Moningm."
   },
   "hosting-marketing.faq.location": {
-    "message": "היכן ממוקמים שרתי האחסון של Modrinth? האם ניתן לבחור אזור?"
+    "message": "היכן ממוקמים שרתי האחסון של Moningm? האם ניתן לבחור אזור?"
   },
   "hosting-marketing.faq.location.answer": {
     "message": "השרתים שלנו זמינים כעת ברחבי צפון אמריקה, אירופה, דרום-מזרח אסיה ואוסטרליה, וניתן לבחור ביניהם בעת הרכישה. אזורים נוספים יתווספו בעתיד! אם ברצונך לשנות את האזור שנבחר, יש ליצור קשר עם התמיכה."
@@ -1572,7 +1572,7 @@
     "message": "באילו גרסאות של מיינקראפט ובאילו Loaders ניתן להשתמש?"
   },
   "hosting-marketing.faq.versions-loaders.answer.one": {
-    "message": "שרתי האחסון של Modrinth יכולים להריץ כל גרסה של Minecraft: Java Edition החל מגרסה 1.2.5 ועד היום, כולל גרסאות Snapshot."
+    "message": "שרתי האחסון של Moningm יכולים להריץ כל גרסה של Minecraft: Java Edition החל מגרסה 1.2.5 ועד היום, כולל גרסאות Snapshot."
   },
   "hosting-marketing.faq.versions-loaders.answer.two": {
     "message": "אנו תומכים גם במגוון רחב של טועני מודים ותוספים, כולל Fabric, Quilt, Forge ו-NeoForge עבור מודים, כמו גם Paper ו-Purpur עבור תוספים. הזמינות תלויה בתמיכה של טוען המודים או התוספים בגרסת Minecraft שנבחרה."
@@ -1590,10 +1590,10 @@
     "message": "הפעל את השרת שלך"
   },
   "hosting-marketing.hero.host-with-modrinth": {
-    "message": "אחסנו את השרת הבא שלכם ב-Modrinth Hosting"
+    "message": "אחסנו את השרת הבא שלכם ב-Moningm Hosting"
   },
   "hosting-marketing.hero.hosting-description": {
-    "message": "Modrinth Hosting היא הדרך הקלה ביותר לאחסן שרת Minecraft: Java Edition משלכם. התקינו ושחקו במודים ובחבילות המודים האהובים עליכם בצורה חלקה, והכול מתוך הפלטפורמה של Modrinth."
+    "message": "Moningm Hosting היא הדרך הקלה ביותר לאחסן שרת Minecraft: Java Edition משלכם. התקינו ושחקו במודים ובחבילות המודים האהובים עליכם בצורה חלקה, והכול מתוך הפלטפורמה של Moningm."
   },
   "hosting-marketing.included.advanced-networking": {
     "message": "ניהול רשת מתקדם"
@@ -1614,7 +1614,7 @@
     "message": "שתפו את השרת שלכם באמצעות כתובת <contrast>modrinth.gg</contrast> מותאמת אישית."
   },
   "hosting-marketing.included.description": {
-    "message": "כל שרת מגיע עם חבילת כלים שעוצבה במיוחד כדי להעניק חוויית אחסון שרק Modrinth יכולה להציע."
+    "message": "כל שרת מגיע עם חבילת כלים שעוצבה במיוחד כדי להעניק חוויית אחסון שרק Moningm יכולה להציע."
   },
   "hosting-marketing.included.file-manager": {
     "message": "ניהול קבצים קל ונוח"
@@ -1629,19 +1629,19 @@
     "message": "עזרה בדיוק כשצריך"
   },
   "hosting-marketing.included.help.description": {
-    "message": "צרו קשר עם צוות Modrinth לקבלת עזרה בשרת שלכם בכל עת."
+    "message": "צרו קשר עם צוות Moningm לקבלת עזרה בשרת שלכם בכל עת."
   },
   "hosting-marketing.included.powerful-console": {
     "message": "קונסול עוצמתי, ניהול הגדרות שרת ועוד"
   },
   "hosting-marketing.included.powerful-console.description": {
-    "message": "Modrinth Hosting כוללת כלים עוצמתיים לניהול השרת שלכם."
+    "message": "Moningm Hosting כוללת כלים עוצמתיים לניהול השרת שלכם."
   },
   "hosting-marketing.included.sftp-access": {
     "message": "גישת SFTP"
   },
   "hosting-marketing.included.sftp-access.description": {
-    "message": "גשו לקבצי השרת שלכם ישירות באמצעות גישת SFTP המובנית ב-Modrinth Hosting."
+    "message": "גשו לקבצי השרת שלכם ישירות באמצעות גישת SFTP המובנית ב-Moningm Hosting."
   },
   "hosting-marketing.included.with-your-server": {
     "message": "כלול בשרת שלכם"
@@ -1665,19 +1665,19 @@
     "message": "יש שרת לכל אחד"
   },
   "hosting-marketing.why.all-on-modrinth": {
-    "message": "נהלו את הכל ב-Modrinth"
+    "message": "נהלו את הכל ב-Moningm"
   },
   "hosting-marketing.why.all-on-modrinth.description": {
-    "message": "השרת, המודים, השחקנים ועוד. כולם נמצאים ב-Modrinth. אין צורך לעבור בין פלטפורמות שונות."
+    "message": "השרת, המודים, השחקנים ועוד. כולם נמצאים ב-Moningm. אין צורך לעבור בין פלטפורמות שונות."
   },
   "hosting-marketing.why.consistently-fast": {
     "message": "מהירות עקבית ויציבה"
   },
   "hosting-marketing.why.consistently-fast.description": {
-    "message": "התשתיות שלנו לעולם אינן עמוסות, מה שאומר שכל שרת ב-Modrinth תמיד פועל בשיא הביצועים שלו."
+    "message": "התשתיות שלנו לעולם אינן עמוסות, מה שאומר שכל שרת ב-Moningm תמיד פועל בשיא הביצועים שלו."
   },
   "hosting-marketing.why.description": {
-    "message": "בחרו מתוך אלפי חבילות מודים ב-Modrinth או צרו אחת משלכם. כשתהיו מוכנים לשחק – הזמינו את החברים."
+    "message": "בחרו מתוך אלפי חבילות מודים ב-Moningm או צרו אחת משלכם. כשתהיו מוכנים לשחק – הזמינו את החברים."
   },
   "hosting-marketing.why.heading": {
     "message": "מוצאים מודפאק. וזהו, יש לכם שרת."
@@ -1686,22 +1686,22 @@
     "message": "תחוו אירוח מודרני ואמין"
   },
   "hosting-marketing.why.modern-reliable-hosting.description": {
-    "message": "שרתי Modrinth Hosting מאוחסנים על <contrast>מעבדי AMD בעלי ביצועים גבוהים עם זיכרון DDR5 RAM</contrast>, ופועלים על תוכנה שנבנתה במיוחד כדי להבטיח שהשרת שלכם ירוץ בצורה חלקה."
+    "message": "שרתי Moningm Hosting מאוחסנים על <contrast>מעבדי AMD בעלי ביצועים גבוהים עם זיכרון DDR5 RAM</contrast>, ופועלים על תוכנה שנבנתה במיוחד כדי להבטיח שהשרת שלכם ירוץ בצורה חלקה."
   },
   "hosting-marketing.why.where-mods-are": {
     "message": "תשחקו איפה שהמודים שלכם נמצאים"
   },
   "hosting-marketing.why.where-mods-are.description": {
-    "message": "Modrinth Hosting משלב בצורה חלקה את תהליך ההתקנה של מודים וחבילות מודים (modpacks) ישירות בשרת שלך."
+    "message": "Moningm Hosting משלב בצורה חלקה את תהליך ההתקנה של מודים וחבילות מודים (modpacks) ישירות בשרת שלך."
   },
   "hosting-marketing.why.why-modrinth-hosting": {
-    "message": "למה כדאי לך להשתמש ב-Modrinth Hosting?"
+    "message": "למה כדאי לך להשתמש ב-Moningm Hosting?"
   },
   "hosting-marketing.why.your-favorite-mods": {
     "message": "כל המודים האהובים עליכם"
   },
   "hosting-marketing.why.your-favorite-mods.description": {
-    "message": "בחרו בין Vanilla, Fabric, Forge, Quilt ו-NeoForge. אם זה נמצא ב-Modrinth, זה יכול לרוץ על השרת שלכם."
+    "message": "בחרו בין Vanilla, Fabric, Forge, Quilt ו-NeoForge. אם זה נמצא ב-Moningm, זה יכול לרוץ על השרת שלכם."
   },
   "hosting.plan.out-of-stock": {
     "message": "אזל מהמלאי"
@@ -1716,7 +1716,7 @@
     "message": "עבור ללוח הבקרה"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "קבל את חוויית המודים הכי טובה שאפשר עם עדכונים שוטפים מצוות Modrinth"
+    "message": "קבל את חוויית המודים הכי טובה שאפשר עם עדכונים שוטפים מצוות Moningm"
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "בפיתוח מתמיד"
@@ -1760,14 +1760,11 @@
   "landing.feature.follow.heading": {
     "message": "עקבו אחר פרויקטים שאתם אוהבים"
   },
-  "landing.feature.launcher.description": {
-    "message": "ה-API הפתוח של Modrinth מאפשר למפעילים לשלב אינטגרציה עמוקה עם Modrinth. ניתן להשתמש ב-Modrinth דרך <link>האפליקציה שלנו</link>, וגם באמצעות כמה מהמפעילים הפופולריים ביותר, כמו ATLauncher, MultiMC ו-Prism Launcher."
-  },
   "landing.feature.launcher.heading": {
     "message": "שחק עם המפעיל האהוב עליך"
   },
   "landing.feature.search.description": {
-    "message": "מערכת החיפוש הזריזה והפילטרים העוצמתיים של Modrinth מאפשרים למצוא את מה שמחפשים בזמן כתיבה."
+    "message": "מערכת החיפוש הזריזה והפילטרים העוצמתיים של Moningm מאפשרים למצוא את מה שמחפשים בזמן כתיבה."
   },
   "landing.feature.search.heading": {
     "message": "מצא מה שתרצא, בקלות ובמהירות"
@@ -1800,10 +1797,10 @@
     "message": "ATLauncher"
   },
   "landing.launcher.graphic-alt": {
-    "message": "הצגה של חלון מיינקראפט מופשט, עם לוגו Mojang בצבע ירוק Modrinth."
+    "message": "הצגה של חלון מיינקראפט מופשט, עם לוגו Mojang בצבע ירוק Moningm."
   },
   "landing.launcher.modrinth-app-label": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -1865,12 +1862,6 @@
   "layout.action.publish": {
     "message": "פרסם"
   },
-  "layout.action.reports": {
-    "message": "סקירת דיווחים"
-  },
-  "layout.action.review-projects": {
-    "message": "סקירת פרויקט"
-  },
   "layout.avatar.alt": {
     "message": "אוותר חשבון"
   },
@@ -1881,10 +1872,10 @@
     "message": "בקר הגדרות חשבון"
   },
   "layout.banner.add-email.description": {
-    "message": "מטעמי אבטחה, Modrinth דורשת ממך לרשום כתובת אימייל בחשבונך."
+    "message": "מטעמי אבטחה, Moningm דורשת ממך לרשום כתובת אימייל בחשבונך."
   },
   "layout.banner.build-fail.description": {
-    "message": "פריסה זו של ממשק ה-Frontend של Modrinth נכשלה ביצירת נתונים מהAPI. ייתכן שהדבר נובע מהשבתה או משגיאה בהגדרות. יש לבצע בנייה מחדש כאשר ה-API יהיה זמין. קודי שגיאה: {errors}; כתובת ה-API הנוכחית היא: {url}"
+    "message": "פריסה זו של ממשק ה-Frontend של Moningm נכשלה ביצירת נתונים מהAPI. ייתכן שהדבר נובע מהשבתה או משגיאה בהגדרות. יש לבצע בנייה מחדש כאשר ה-API יהיה זמין. קודי שגיאה: {errors}; כתובת ה-API הנוכחית היא: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "התעלם"
@@ -1893,16 +1884,16 @@
     "message": "שגיאה ביצירת נתונים מהAPI במהלך הבנייה."
   },
   "layout.banner.preview.description": {
-    "message": "אם התכוונת לגשת לאתר הרשמי של Modrinth, בקר בכתובת {url}. פריסת תצוגה מקדימה זו משמשת את צוות Modrinth למטרות בדיקה. היא נבנתה באמצעות {ref}."
+    "message": "אם התכוונת לגשת לאתר הרשמי של Moningm, בקר בכתובת {url}. פריסת תצוגה מקדימה זו משמשת את צוות Moningm למטרות בדיקה. היא נבנתה באמצעות {ref}."
   },
   "layout.banner.preview.title": {
-    "message": "זוהי פריסת תצוגה מקדימה של אתר Modrinth."
+    "message": "זוהי פריסת תצוגה מקדימה של אתר Moningm."
   },
   "layout.banner.staging.description": {
-    "message": "סביבת ההפעלה (staging) נפרדת לחלוטין ממסד הנתונים של Modrinth בתקופת הייצור. מסד הנתונים משמש למטרות בדיקה וניפוי שגיאות, וייתכן שהוא מפעיל גרסאות פיתוח של קצה השרת או הקצה הקדמי של Modrinth, חדשות יותר מדגם הייצור."
+    "message": "סביבת ההפעלה (staging) נפרדת לחלוטין ממסד הנתונים של Moningm בתקופת הייצור. מסד הנתונים משמש למטרות בדיקה וניפוי שגיאות, וייתכן שהוא מפעיל גרסאות פיתוח של קצה השרת או הקצה הקדמי של Moningm, חדשות יותר מדגם הייצור."
   },
   "layout.banner.staging.title": {
-    "message": "אתה צופה בסביבת הבימוי של Modrinth"
+    "message": "אתה צופה בסביבת הבימוי של Moningm"
   },
   "layout.banner.subscription-payment-failed.button": {
     "message": "עדכן את פרטי החיוב"
@@ -1917,7 +1908,7 @@
     "message": "השלם את טופס המס"
   },
   "layout.banner.tax.description": {
-    "message": "משכת כבר מעל {threshold} מ-Modrinth השנה. כדי לעמוד בתקנות המס, עליך למלא טופס מס. משיכות הכספים שלך מושהות עד להגשת הטופס."
+    "message": "משכת כבר מעל {threshold} מ-Moningm השנה. כדי לעמוד בתקנות המס, עליך למלא טופס מס. משיכות הכספים שלך מושהות עד להגשת הטופס."
   },
   "layout.banner.tax.title": {
     "message": "נדרש טופס מס"
@@ -1971,19 +1962,19 @@
     "message": "תנאי שימוש"
   },
   "layout.footer.modrinth-information": {
-    "message": "מידע על Modrinth"
+    "message": "מידע על Moningm"
   },
   "layout.footer.open-source": {
-    "message": "Modrinth הוא <github-link>קוד פתוח</github-link>."
+    "message": "Moningm הוא <github-link>קוד פתוח</github-link>."
   },
   "layout.footer.products": {
     "message": "מוצרים"
   },
   "layout.footer.products.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.footer.products.plus": {
-    "message": "Modrinth+"
+    "message": "Moningm+"
   },
   "layout.footer.resources": {
     "message": "משאבים"
@@ -2022,7 +2013,7 @@
     "message": "לא ידוע"
   },
   "layout.meta.description": {
-    "message": "הורד מצבי Minecraft, תוספים, ערקי נתונים, צללים, משאבים ומודדים במודרינץ '. גלה ופרסם פרויקטים ב- Modrinth עם ממשק מודרני, קל לשימוש וממשק API."
+    "message": "הורד מצבי Minecraft, תוספים, ערקי נתונים, צללים, משאבים ומודדים במודרינץ '. גלה ופרסם פרויקטים ב- Moningm עם ממשק מודרני, קל לשימוש וממשק API."
   },
   "layout.nav.active-reports": {
     "message": "דוחות פעילים"
@@ -2031,16 +2022,16 @@
     "message": "גלה"
   },
   "layout.nav.get-modrinth-app": {
-    "message": "להוריד אפליקציאת Modrinth"
+    "message": "להוריד אפליקציאת Moningm"
   },
   "layout.nav.home": {
     "message": "דף בית"
   },
   "layout.nav.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "דף הבית של Modrinth"
+    "message": "דף הבית של Moningm"
   },
   "layout.nav.my-servers": {
     "message": "השרתים שלי"
@@ -2064,31 +2055,13 @@
     "message": "חיפוש"
   },
   "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "שדרגו ל-Modrinth+"
-  },
-  "moderation.appearance.copied": {
-    "message": "מועתק!"
-  },
-  "moderation.keybinds.conflict-summary": {
-    "message": "{count, plural, one {לפעולה אחת יש מקשי קיצור חופפים.} other {ל־# פעולות יש מקשי קיצור חופפים.}} קיצורי הדרך האלה עלולים להתנגש כאשר הם זמינים בו־זמנית. שנה את שיוך המקשים, או לחץ על Escape במהלך ההקלטה כדי להסיר אותו."
-  },
-  "moderation.keybinds.title": {
-    "message": "שילוב מקשים"
-  },
-  "moderation.keybinds.transfer.copied": {
-    "message": "מועתק!"
+    "message": "שדרגו ל-Moningm+"
   },
   "moderation.page.projects": {
     "message": "פרויקטים"
   },
   "moderation.page.reports": {
     "message": "דיווחים"
-  },
-  "moderation.settings.off": {
-    "message": "כבוי"
-  },
-  "moderation.settings.on": {
-    "message": "פעיל"
   },
   "modpack-scan-modal.failed": {
     "message": "נכשל"
@@ -2319,7 +2292,7 @@
     "message": "שלח שוב לבדיקה"
   },
   "project-moderation-nags.resubmit-for-review-desc": {
-    "message": "צוות Modrinth {status, select, rejected {דחה} withheld {עיכב} other {{status}}} את הפרויקט שלך. ברוב המקרים, אפשר לשלוח אותו שוב לבדיקה אחרי שתטפל במה שכתבו לך."
+    "message": "צוות Moningm {status, select, rejected {דחה} withheld {עיכב} other {{status}}} את הפרויקט שלך. ברוב המקרים, אפשר לשלוח אותו שוב לבדיקה אחרי שתטפל במה שכתבו לך."
   },
   "project-moderation-nags.submit-checklist-tooltip": {
     "message": "חובה להשלים את שלבי החובה ברשימת הפרסום!"
@@ -2412,7 +2385,7 @@
     "message": "אל תציג שוב"
   },
   "project.actions.servers-promo.description": {
-    "message": "Modrinth Hosting היא הדרך הקלה ביותר לשחק עם חברים בלי כאב ראש!"
+    "message": "Moningm Hosting היא הדרך הקלה ביותר לשחק עם חברים בלי כאב ראש!"
   },
   "project.actions.servers-promo.pricing": {
     "message": "החל מ-{price}<small> לחודש</small>"
@@ -2442,7 +2415,7 @@
     "message": "{title} אינו תומך ב-{gameVersion} עבור {platform}"
   },
   "project.download.no-app": {
-    "message": "אין לכם את אפליקציית Modrinth?"
+    "message": "אין לכם את אפליקציית Moningm?"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "{title} אינו תומך ב-{platform} עבור {gameVersion}"
@@ -2460,7 +2433,7 @@
     "message": "הורדת {title}"
   },
   "project.environment.migration-no-permission.message": {
-    "message": "שדרגנו את מערכת הסביבות (Environments) ב-Modrinth ואפשרויות חדשות זמינות כעת. אין לך הרשאות לעדכן את ההגדרות הללו, אך נשמח אם תעדכן חבר פרויקט אחר שיש לאמת את נתוני הסביבה (Metadata)."
+    "message": "שדרגנו את מערכת הסביבות (Environments) ב-Moningm ואפשרויות חדשות זמינות כעת. אין לך הרשאות לעדכן את ההגדרות הללו, אך נשמח אם תעדכן חבר פרויקט אחר שיש לאמת את נתוני הסביבה (Metadata)."
   },
   "project.environment.migration-no-permission.title": {
     "message": "ש לבדוק את נתוני הסביבה"
@@ -2469,7 +2442,7 @@
     "message": "למידע נוסף על השינוי"
   },
   "project.environment.migration.message": {
-    "message": "שדרגנו את מערכת הסביבות ב-Modrinth ואפשרויות חדשות זמינות כעת. אנא ודאו שנתוני הסביבה נכונים."
+    "message": "שדרגנו את מערכת הסביבות ב-Moningm ואפשרויות חדשות זמינות כעת. אנא ודאו שנתוני הסביבה נכונים."
   },
   "project.environment.migration.review-button": {
     "message": "בדיקת הגדרות סביבה"
@@ -2490,16 +2463,16 @@
     "message": "גלריה"
   },
   "project.moderation.admonition.draft.submit-for-review": {
-    "message": "לאחר שתשלים את כל השלבים הנדרשים ותוודא שהפרויקט שלך עומד ב<rules-link>כללי התוכן</rules-link> של Modrinth, תוכל להגיש את הפרויקט שלך לבדיקה."
+    "message": "לאחר שתשלים את כל השלבים הנדרשים ותוודא שהפרויקט שלך עומד ב<rules-link>כללי התוכן</rules-link> של Moningm, תוכל להגיש את הפרויקט שלך לבדיקה."
   },
   "project.moderation.admonition.under-review.body.2": {
-    "message": "הפרויקט שלך ייסרק ולאחר מכן ייבדק על ידי מנהלים אנושיים כדי לוודא שהוא עומד ב<rules-link>כללי התוכן</rules-link> וב<terms-link>תנאי השימוש</terms-link> של Modrinth."
+    "message": "הפרויקט שלך ייסרק ולאחר מכן ייבדק על ידי מנהלים אנושיים כדי לוודא שהוא עומד ב<rules-link>כללי התוכן</rules-link> וב<terms-link>תנאי השימוש</terms-link> של Moningm."
   },
   "project.moderation.admonition.withheld.body": {
     "message": "הפרויקט שלך לא יופיע באופן פומבי וניתן יהיה לגשת אליו רק באמצעות קישור ישיר.{requestedStatus, select, unlisted { בהתבסס על <visibility-settings-link>הגדרות הנראות</visibility-settings-link> שבחרת, סביר להניח שאין צורך בפעולה.} other { אנא טפל בכל חששות הניהול, כולל כל בעיה המפורטת בהודעות שלהלן לפני הגשת פרויקט זה מחדש.}}"
   },
   "project.moderation.thread.help-center-note.2": {
-    "message": "אם אתם זקוקים לעזרה או שיש לכם שאלות נוספות, אנא בקרו ב<help-center-link>מרכז העזרה של Modrinth</help-center-link> ולחצו על הבועה הכחולה כדי ליצור קשר עם התמיכה."
+    "message": "אם אתם זקוקים לעזרה או שיש לכם שאלות נוספות, אנא בקרו ב<help-center-link>מרכז העזרה של Moningm</help-center-link> ולחצו על הבועה הכחולה כדי ליצור קשר עם התמיכה."
   },
   "project.moderation.title": {
     "message": "פיקוח ובקרה"
@@ -2523,13 +2496,13 @@
     "message": "ניתן להקליד כאן תיאור מורחב של הפרויקט. התיאור חייב לתאר בצורה ברורה וכנה את מטרת הפרויקט ותפקידו. ראה סעיף 2.1 של <rules>כללי התוכן</rules> לקבלת הדרישות המלאות."
   },
   "project.settings.disclosures.advertising.description.2": {
-    "message": "אין זה חל על קידום דיסקרטי של תוכן רלוונטי ללא ערך כספי ישיר (כגון קישור לפרופיל של Modrinth בתפריט התצורה שלך), ואין זה חל על פרסומות בדף הפרויקט כגון באנרים ממומנים בתיאור."
+    "message": "אין זה חל על קידום דיסקרטי של תוכן רלוונטי ללא ערך כספי ישיר (כגון קישור לפרופיל של Moningm בתפריט התצורה שלך), ואין זה חל על פרסומות בדף הפרויקט כגון באנרים ממומנים בתיאור."
   },
   "project.settings.disclosures.ai.description.2": {
     "message": "חשוב להיות כנים אם לבינה מלאכותית גנרית היה תפקיד משמעותי בהפקה או בפרסום של תוכן זה. דרך קלה לחשוב על כך היא שאם הייתם מחשיבים את הבינה המלאכותית כמחבר שותף של הפרויקט, עליכם לחשוף זאת כאן."
   },
   "project.settings.disclosures.ai.still-unsure": {
-    "message": "עדיין לא בטוחים? עיינו במדריך שלנו ל-<faq-link>גילוי ושימוש בבינה מלאכותית</faq-link> ובסעיף 6 של <rules>כללי התוכן של Modrinth</rules> למידע נוסף."
+    "message": "עדיין לא בטוחים? עיינו במדריך שלנו ל-<faq-link>גילוי ושימוש בבינה מלאכותית</faq-link> ובסעיף 6 של <rules>כללי התוכן של Moningm</rules> למידע נוסף."
   },
   "project.settings.disclosures.telemetry.data-description": {
     "message": "ניתן להוסיף מדיניות פרטיות, או רשימה של סוגי הנתונים שנאספים. זכרו לציין אם הנתונים אנונימיים או מכילים מידע המאפשר זיהוי אישי (PII)."
@@ -2613,16 +2586,16 @@
     "message": "קישורים"
   },
   "project.settings.monetization.description": {
-    "message": "פרויקטים ב-Modrinth נרשמים אוטומטית ל-<rewards-program-link>תוכנית התגמולים</rewards-program-link>. אם אינך רוצה (או לא יכול מסיבות משפטיות) להרוויח הכנסות מפרויקט זה, תוכל לכבות אותה כאן."
+    "message": "פרויקטים ב-Moningm נרשמים אוטומטית ל-<rewards-program-link>תוכנית התגמולים</rewards-program-link>. אם אינך רוצה (או לא יכול מסיבות משפטיות) להרוויח הכנסות מפרויקט זה, תוכל לכבות אותה כאן."
   },
   "project.settings.permissions.bad-proof.description": {
-    "message": "צוות הניהול של Modrinth דחה את פרטי ההרשאה שסיפקת עבור תוכן חיצוני מסוים. אנא עיין בפריטים שנדחו להלן וספק הוכחה מקובלת או הסר את התוכן."
+    "message": "צוות הניהול של Moningm דחה את פרטי ההרשאה שסיפקת עבור תוכן חיצוני מסוים. אנא עיין בפריטים שנדחו להלן וספק הוכחה מקובלת או הסר את התוכן."
   },
   "project.settings.permissions.fail.description": {
-    "message": "ייתכן שאין לך הרשאה להפיץ מחדש חלק מהתוכן החיצוני בפרויקט שלך. על מנת לפרסם ב-Modrinth, אנא הסר תוכן זה או ספק הוכחה שיש לך הרשאה להשתמש בו."
+    "message": "ייתכן שאין לך הרשאה להפיץ מחדש חלק מהתוכן החיצוני בפרויקט שלך. על מנת לפרסם ב-Moningm, אנא הסר תוכן זה או ספק הוכחה שיש לך הרשאה להשתמש בו."
   },
   "project.settings.permissions.info-banner.description": {
-    "message": "אם אתם כוללים תוכן שאינו מאוחסן ב-Modrinth, עליכם ליידע אותנו מהיכן הוא הגיע ולאמת שיש לכם הרשאה להפיץ את הקבצים. עיינו ב-<link>ההכרזה שלנו על מערכת חדשה זו</link> למידע נוסף!"
+    "message": "אם אתם כוללים תוכן שאינו מאוחסן ב-Moningm, עליכם ליידע אותנו מהיכן הוא הגיע ולאמת שיש לכם הרשאה להפיץ את הקבצים. עיינו ב-<link>ההכרזה שלנו על מערכת חדשה זו</link> למידע נוסף!"
   },
   "project.settings.permissions.sort.rejected": {
     "message": "נדחה"
@@ -2673,7 +2646,7 @@
     "message": "נשמח לקבל פרטים נוספים על הדיווח שלך"
   },
   "report.for.violation": {
-    "message": "הפרה של <rules-link>חוקי Modrinth</rules-link> או <terms-link>תנאי השימוש</terms-link>"
+    "message": "הפרה של <rules-link>חוקי Moningm</rules-link> או <terms-link>תנאי השימוש</terms-link>"
   },
   "report.for.violation.description": {
     "message": "הדוגמאות כוללות תוכן זדוני, ספאם, פוגעני, מטעה או לא חוקי."
@@ -2778,7 +2751,7 @@
     "message": "כתוב דוחות"
   },
   "scopes.sessionAccess.description": {
-    "message": "גישה לחיבורים שהונפקו על ידי Modrinth"
+    "message": "גישה לחיבורים שהונפקו על ידי Moningm"
   },
   "scopes.sessionAccess.label": {
     "message": "מפגשי גישה"
@@ -2873,33 +2846,6 @@
   "search.filter.locked.server.sync": {
     "message": "סנכרון מול השרת"
   },
-  "servers.notice.actions": {
-    "message": "פעולות"
-  },
-  "servers.notice.begins": {
-    "message": "מתחיל ב-"
-  },
-  "servers.notice.dismissable": {
-    "message": "ניתן לסגירה"
-  },
-  "servers.notice.expires": {
-    "message": "פג תוקף"
-  },
-  "servers.notice.id": {
-    "message": "ID"
-  },
-  "servers.notice.level": {
-    "message": "רמה"
-  },
-  "servers.notice.undismissable": {
-    "message": "לא ניתן לסגירה"
-  },
-  "servers.notices.create-notice": {
-    "message": "יצירת הודעה"
-  },
-  "servers.notices.no-notices": {
-    "message": "אין הודעות"
-  },
   "servers.plan.large.description": {
     "message": "אידיאלי עבור 15–25 שחקנים, חבילות מודים (Modpacks) או מודים כבדים."
   },
@@ -2913,10 +2859,10 @@
     "message": "התעלם"
   },
   "settings.account.data-export.description": {
-    "message": "תבקש עותק של כל הדאטה האישי שהעלית ל-Modrinth. זה יכול לקחת כמה דקות."
+    "message": "תבקש עותק של כל הדאטה האישי שהעלית ל-Moningm. זה יכול לקחת כמה דקות."
   },
   "settings.account.delete.confirm.description": {
-    "message": "פעולה זו **תמחק באופן מיידי את כל נתוני המשתמש והמעקבים שלך**. פעולה זו לא תמחק את הפרויקטים שלך. מחיקת החשבון שלך אינה ניתנת לביטול.<br><br>אם אתה זקוק לעזרה עם החשבון שלך, קבל תמיכה ב-[Modrinth Discord](https://discord.modrinth.com)."
+    "message": "פעולה זו **תמחק באופן מיידי את כל נתוני המשתמש והמעקבים שלך**. פעולה זו לא תמחק את הפרויקטים שלך. מחיקת החשבון שלך אינה ניתנת לביטול.<br><br>אם אתה זקוק לעזרה עם החשבון שלך, קבל תמיכה ב-[Moningm Discord](https://discord.modrinth.com)."
   },
   "settings.account.providers.action.add": {
     "message": "הוספה"
@@ -2961,7 +2907,7 @@
     "message": "מחק"
   },
   "settings.applications.description.intro": {
-    "message": "ניתן להשתמש באפליקציות כדי לאמת את משתמשי Modrinth עם המוצרים שלך. למידע נוסף, עיין בתיעוד <docs-link>API של Modrinth</docs-link>."
+    "message": "ניתן להשתמש באפליקציות כדי לאמת את משתמשי Moningm עם המוצרים שלך. למידע נוסף, עיין בתיעוד <docs-link>API של Moningm</docs-link>."
   },
   "settings.applications.field.icon": {
     "message": "סמל"
@@ -2982,7 +2928,7 @@
     "message": "https://example.com"
   },
   "settings.authorizations.description": {
-    "message": "כאשר אתה מאשר אפליקציה עם חשבון Modrinth שלך, אתה מעניק לה גישה לחשבונך. תוכל לנהל ולבדוק את הגישה לחשבונך כאן בכל עת."
+    "message": "כאשר אתה מאשר אפליקציה עם חשבון Moningm שלך, אתה מעניק לה גישה לחשבונך. תוכל לנהל ולבדוק את הגישה לחשבונך כאן בכל עת."
   },
   "settings.authorizations.revoke.action": {
     "message": "ביטול"
@@ -3003,19 +2949,19 @@
     "message": "עיקרי"
   },
   "settings.billing.pyro.linked-server.not-found": {
-    "message": "לא נמצא שרת מקושר עבור מנוי זה. ישנן מספר הסברים אפשריים לכך. אם רכשת את השרת שלך זה עתה, זה נורמלי. ייתכן שיחלפו עד שעה עד שהשרת שלך יוקם. אחרת, אם רכשת שרת זה לפני זמן מה, סביר להניח שהוא הושעה מאז. אם זה לא מה שציפית, אנא צור קשר עם התמיכה של Modrinth עם המידע הבא:"
+    "message": "לא נמצא שרת מקושר עבור מנוי זה. ישנן מספר הסברים אפשריים לכך. אם רכשת את השרת שלך זה עתה, זה נורמלי. ייתכן שיחלפו עד שעה עד שהשרת שלך יוקם. אחרת, אם רכשת שרת זה לפני זמן מה, סביר להניח שהוא הושעה מאז. אם זה לא מה שציפית, אנא צור קשר עם התמיכה של Moningm עם המידע הבא:"
   },
   "settings.billing.pyro_subscription.title": {
-    "message": "מנויים לשרתי Modrinth"
+    "message": "מנויים לשרתי Moningm"
   },
   "settings.billing.upgrade": {
     "message": "עדכן"
   },
   "settings.display.banner.developer-mode.description": {
-    "message": "<strong> מצב מפתח </strong> פעיל. זה יאפשר לך להציג את המזהים הפנימיים של דברים שונים ברחבי המודרינץ 'שעשויים להועיל אם אתה מפתח המשתמש בממשק ה- API של Modrinth. לחץ על הלוגו של Modrinth בתחתית העמוד 5 פעמים כדי לעבור את מצב המפתח."
+    "message": "<strong> מצב מפתח </strong> פעיל. זה יאפשר לך להציג את המזהים הפנימיים של דברים שונים ברחבי המודרינץ 'שעשויים להועיל אם אתה מפתח המשתמש בממשק ה- API של Moningm. לחץ על הלוגו של Moningm בתחתית העמוד 5 פעמים כדי לעבור את מצב המפתח."
   },
   "settings.pats.description": {
-    "message": "ניתן להשתמש ב-PATs כדי לגשת ל-API של Modrinth. ניתן ליצור ולבטל אותם בכל עת. למידע נוסף, עיין בתיעוד <doc-link>API של Modrinth</doc-link>."
+    "message": "ניתן להשתמש ב-PATs כדי לגשת ל-API של Moningm. ניתן ליצור ולבטל אותם בכל עת. למידע נוסף, עיין בתיעוד <doc-link>API של Moningm</doc-link>."
   },
   "settings.pats.modal.create.action": {
     "message": "צור PAT"
@@ -3033,7 +2979,7 @@
     "message": "מעולם לא נעשה שימוש"
   },
   "settings.sessions.description.1": {
-    "message": "אלו כל המכשירים המחוברים כעת עם חשבון Modrinth שלך. ניתן להתנתק מכל אחד מהם בנפרד על ידי ביטול ההפעלה שלו. אם אינך מזהה מכשיר, התנתק מאותו מכשיר ושנה את סיסמת חשבון Modrinth שלך באופן מיידי."
+    "message": "אלו כל המכשירים המחוברים כעת עם חשבון Moningm שלך. ניתן להתנתק מכל אחד מהם בנפרד על ידי ביטול ההפעלה שלו. אם אינך מזהה מכשיר, התנתק מאותו מכשיר ושנה את סיסמת חשבון Moningm שלך באופן מיידי."
   },
   "settings.sessions.unknown-os": {
     "message": "מערכת הפעלה לא מוכרת"
@@ -3078,7 +3024,7 @@
     "message": "מדווח"
   },
   "thread.message.system": {
-    "message": "Modrinth"
+    "message": "Moningm"
   },
   "ui.newsletter-button.subscribe": {
     "message": "הירשם כמנוי"
@@ -3090,10 +3036,10 @@
     "message": "עריכת קבצים"
   },
   "version.section.content.dev-info.maven-description": {
-    "message": "פרויקטים ב-Modrinth זמינים אוטומטית דרך מאגר Maven לשימוש עם כלי בניית JVM כגון <gradle-link>Gradle</gradle-link>. למידע נוסף על ה-API של Modrinth Maven, <article-link>לחצו כאן</article-link>."
+    "message": "פרויקטים ב-Moningm זמינים אוטומטית דרך מאגר Maven לשימוש עם כלי בניית JVM כגון <gradle-link>Gradle</gradle-link>. למידע נוסף על ה-API של Moningm Maven, <article-link>לחצו כאן</article-link>."
   },
   "version.section.content.dev-info.maven-note": {
-    "message": "הערה: כאשר הוא זמין, עליך להשתמש במאגר maven של היוצר, מכיוון שהוא יכיל מידע תלויות טרנזיטיבי שאין ל-API של Modrinth Maven. ייתכן שתמצא תלויות כפולות אם תשתמש בשילוב של מאגרים של Modrinth ומאגרים שאינם של Modrinth Maven עבור התלויות שלך, מכיוון שמזהה הקבוצה יהיה שונה כאשר הוא מוגש דרך API של Modrinth Maven."
+    "message": "הערה: כאשר הוא זמין, עליך להשתמש במאגר maven של היוצר, מכיוון שהוא יכיל מידע תלויות טרנזיטיבי שאין ל-API של Moningm Maven. ייתכן שתמצא תלויות כפולות אם תשתמש בשילוב של מאגרים של Moningm ומאגרים שאינם של Moningm Maven עבור התלויות שלך, מכיוון שמזהה הקבוצה יהיה שונה כאשר הוא מוגש דרך API של Moningm Maven."
   },
   "version.supplementary-resources.copy-hash-sha1": {
     "message": "העתק SHA-1"

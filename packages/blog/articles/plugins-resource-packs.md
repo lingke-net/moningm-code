@@ -23,13 +23,13 @@ This is a question we've received quite often since we first announced our inten
 
 Currently, there are three main platforms on which plugins can be downloaded from: Bukkit, Spigot, and Sponge's Ore. Notice the main issue there? These sites are bound to a specific loader. This isn't inherently _bad_ - however, as forks and new projects spawn, there is a noticeable lack of flexibility in what can be hosted on a given platform. For example, Spigot is unable to host plugins which specifically depend on the exclusive features provided by Paper's API. Paper's solution to this is to build their own platform, but this simply perpetuates the same problem.
 
-The best solution here is to create a separate platform which is unbiased and flexible enough to adapt to a changing ecosystem. Modrinth is the perfect candidate for this - after all, plugins are mods under a different name, and likewise mods are plugins under a different name.
+The best solution here is to create a separate platform which is unbiased and flexible enough to adapt to a changing ecosystem. Moningm is the perfect candidate for this - after all, plugins are mods under a different name, and likewise mods are plugins under a different name.
 
 No matter the situation, authors are always allowed to upload their plugins to multiple sites. Build automation is incredibly easy to set up, especially with "set it and forget it" build tools such as [Minotaur](https://github.com/modrinth/minotaur).
 
 ### Will paid plugins be supported?
 
-No. Modrinth does not have the infrastructure to support this, and it's not currently planned. Author payouts are still being worked on.
+No. Moningm does not have the infrastructure to support this, and it's not currently planned. Author payouts are still being worked on.
 
 ### What about mods that have plugin versions and vice versa?
 

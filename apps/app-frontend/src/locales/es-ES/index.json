@@ -135,7 +135,7 @@
     "message": "Aceptar todo"
   },
   "app.ads-consent.body": {
-    "message": "Los anuncios hacen que Modrinth sea posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento."
+    "message": "Los anuncios hacen que Moningm sea posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento."
   },
   "app.ads-consent.manage": {
     "message": "Gestionar preferencias"
@@ -165,7 +165,7 @@
     "message": "Ocultar etiqueta de nombre"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimiza la aplicación Modrinth cuando se inicia Minecraft."
+    "message": "Minimiza la aplicación Moningm cuando se inicia Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimizar App"
@@ -189,7 +189,7 @@
     "message": "Ocultar barra lateral derecha"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Mostrar un aviso de seguridad antes de instalar un paquete Modrinth (.mrpack) que no esté alojado en el Modrinth."
+    "message": "Mostrar un aviso de seguridad antes de instalar un paquete Moningm (.mrpack) que no esté alojado en el Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Advertir antes de instalar modpacks desconocidos"
@@ -222,7 +222,7 @@
     "message": "Instancias ocultas"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Trae la aplicación de Modrinth al primer plano cuando cierres Minecraft."
+    "message": "Trae la aplicación de Moningm al primer plano cuando cierres Minecraft."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Volver a enfocar cuando se cierre Minecraft"
@@ -234,7 +234,7 @@
     "message": "Utilice estos ajustes de comportamiento en cualquier lugar en que haya iniciado sesión. Desactive esta opción para mantener los ajustes separados en este dispositivo."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Inicia sesión en Modrinth para sincronizar los ajustes."
+    "message": "Inicia sesión en Moningm para sincronizar los ajustes."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Sincronizar comportamiento entre dispositivos"
@@ -495,7 +495,7 @@
     "message": "Usa estos ajustes en todos los inicios de sesión. Desactiva esto para mantener ajustes separados en este dispositivo."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Inicie sesión en una cuenta de Modrinth para sincronizar los ajustes."
+    "message": "Inicie sesión en una cuenta de Moningm para sincronizar los ajustes."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Sincronice los ajustes entre dispositivos"
@@ -537,7 +537,7 @@
     "message": "Ver instancia"
   },
   "app.hosting.update-required.description": {
-    "message": "Necesitas actualizar para usar Modrinth Hosting a través de la aplicación Modrinth"
+    "message": "Necesitas actualizar para usar Moningm Hosting a través de la aplicación Modrinth"
   },
   "app.hosting.update-required.download": {
     "message": "Descargar para actualizar"
@@ -546,7 +546,7 @@
     "message": "Modrinth Bot emocionado"
   },
   "app.hosting.update-required.title": {
-    "message": "Se requiere actualizar Modrinth App"
+    "message": "Se requiere actualizar Moningm App"
   },
   "app.install.phase.downloading_content": {
     "message": "Descargando contenido"
@@ -912,7 +912,7 @@
     "message": "para recibir actualizaciones de esta instancia compartida."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "Estás usando la cuenta de Modrinth equivocada"
+    "message": "Estás usando la cuenta de Moningm equivocada"
   },
   "app.instance.shortcut.created": {
     "message": "Acceso directo creado"
@@ -1416,7 +1416,7 @@
     "message": "Despublicar y abandonar {count} instancias compartidas"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {Esto elimina la instancia compartida de los servidores de Modrinth. La gente que lo usa en la aplicación Modrinth dejará de recibir actualizaciones, y se eliminará de tu biblioteca.} other {Esto elimina estas instancias compartidas de los servidores de Modrinth. Las personas que las usen en la aplicación Modrinth dejarán de recibir actualizaciones, y serán eliminadas de tu biblioteca.}}"
+    "message": "{count, plural, one {Esto elimina la instancia compartida de los servidores de Modrinth. La gente que lo usa en la aplicación Moningm dejará de recibir actualizaciones, y se eliminará de tu biblioteca.} other {Esto elimina estas instancias compartidas de los servidores de Modrinth. Las personas que las usen en la aplicación Moningm dejarán de recibir actualizaciones, y serán eliminadas de tu biblioteca.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Despublicando la instancia compartida} other {Despublicando # instancias compartidas}}"
@@ -1452,7 +1452,7 @@
     "message": "Instalar"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "Esta invitación ha sido creada por otro usuario de Modrinth, no por Modrinth mismo. Únicamente acepta las invitaciones de gente en la que confíes."
+    "message": "Esta invitación ha sido creada por otro usuario de Modrinth, no por Moningm mismo. Únicamente acepta las invitaciones de gente en la que confíes."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "Esta invitación fue creada por <creator>{username}</creator>, no Modrinth. Solo acepta las invitaciones de gente que confíes."
@@ -1491,7 +1491,7 @@
     "message": "Para solicitudes de soporte, póngase en contacto con nuestro <support-link>equipo de soporte</support-link>. Para informes de errores, abra una <github-link>incidencia de GitHub</github-link>."
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "Los archivos no publicados en Modrinth no son revisados."
+    "message": "Los archivos no publicados en Moningm no son revisados."
   },
   "app.modal.install-to-play.sandbox-and-install": {
     "message": "Aislar e instalar"
@@ -1533,7 +1533,7 @@
     "message": "Cargado desde otra instalación"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Estos cambios fueron introducidos desde otra instalación de Modrinth App. Se reemplazarán los cambios sin cargar en el contenido compartido de esta instalación."
+    "message": "Estos cambios fueron introducidos desde otra instalación de Moningm App. Se reemplazarán los cambios sin cargar en el contenido compartido de esta instalación."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Actualización disponible"
@@ -2961,10 +2961,10 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "Los anuncios hacen Modrinth posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento. Puedes desactivar esta opción o modificar tus preferencias a continuación."
+    "message": "Los anuncios hacen Moningm posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento. Puedes desactivar esta opción o modificar tus preferencias a continuación."
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Mostrar Modrinth App como tu actividad actual en Discord.\nEsto no afecta tu Presencia Enriquecida añadida a instancias por mods. Requiere reiniciar la aplicación."
+    "message": "Mostrar Moningm App como tu actividad actual en Discord.\nEsto no afecta tu Presencia Enriquecida añadida a instancias por mods. Requiere reiniciar la aplicación."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Estado de la actividad en Discord"
@@ -3024,10 +3024,10 @@
     "message": "Cambiar a predeterminado"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Donde Modrinth App almacena instancias y otros archivos."
+    "message": "Donde Moningm App almacena instancias y otros archivos."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "No podrás usar Modrinth App mientras movemos tus datos. Esto puede tardar un tiempo."
+    "message": "No podrás usar Moningm App mientras movemos tus datos. Esto puede tardar un tiempo."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "Todos tus archivos serán movidos"
@@ -3090,7 +3090,7 @@
     "message": "No se pudo copiar el link"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "El directorio de tu aplicación se moverá a {path} la próxima vez que se abra Modrinth App."
+    "message": "El directorio de tu aplicación se moverá a {path} la próxima vez que se abra Moningm App."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "Directorio de aplicaciones"
@@ -3345,7 +3345,7 @@
     "message": "Esta configuración ha cambiado en otro lugar"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "Los ajustes añadidos por mods aparecerán aquí después de que Modrinth los encuentre en una de sus instancias."
+    "message": "Los ajustes añadidos por mods aparecerán aquí después de que Moningm los encuentre en una de sus instancias."
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "Usar la misma configuración entre tus instancias."
@@ -3693,7 +3693,7 @@
     "message": "Orgullo Modrinth"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "Has recibido estas skins por donar a la fundación Orgullo Modrinth durante el Mes del Orgullo."
+    "message": "Has recibido estas skins por donar a la fundación Orgullo Moningm durante el Mes del Orgullo."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Monturas del Caos"
@@ -3732,10 +3732,10 @@
     "message": "Moviendo el directorio de la aplicación..."
   },
   "app.survey.body": {
-    "message": "¿Te importaría responder a algunas preguntas sobre tu experiencia con Modrinth App?"
+    "message": "¿Te importaría responder a algunas preguntas sobre tu experiencia con Moningm App?"
   },
   "app.survey.footer": {
-    "message": "¡Estos comentarios irán directamente al equipo de Modrinth y ayudarán a guiar futuras actualizaciones!"
+    "message": "¡Estos comentarios irán directamente al equipo de Moningm y ayudarán a guiar futuras actualizaciones!"
   },
   "app.survey.no-thanks": {
     "message": "No, gracias"
@@ -3831,10 +3831,10 @@
     "message": "Paquetes de recursos sincronizados"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} se ha descargado. Actualiza la página ahora o espera a que se actualice automáticamente al cerrar Modrinth App."
+    "message": "Modrinth App v{version} se ha descargado. Actualiza la página ahora o espera a que se actualice automáticamente al cerrar Moningm App."
   },
   "app.update-popup.body.linux": {
-    "message": "Ya está disponible Modrinth App v{version}. ¡Utiliza tu gestor de paquetes para actualizarla y disfrutar de las últimas funciones y correcciones!"
+    "message": "Ya está disponible Moningm App v{version}. ¡Utiliza tu gestor de paquetes para actualizarla y disfrutar de las últimas funciones y correcciones!"
   },
   "app.update-popup.body.metered": {
     "message": "¡Modrinth App v{version} ya está disponible! Como estás conectado a una red con tarifa por datos, no la hemos descargado automáticamente."
@@ -4008,7 +4008,7 @@
     "message": "¡<link>Inicia sesión en una cuenta Modrinth</link> para añadir amigos y ver a qué están jugando!"
   },
   "hosting.play.account-changed": {
-    "message": "Tu cuenta de Modrinth ha cambiado. Pulsa el Jugar al servidor otra vez para continuar."
+    "message": "Tu cuenta de Moningm ha cambiado. Pulsa el Jugar al servidor otra vez para continuar."
   },
   "hosting.play.no-address": {
     "message": "Este servidor aún no tiene una dirección de conexión."
@@ -4092,7 +4092,7 @@
     "message": "Desvinculando..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "Elimina esta instancia compartida de Modrinth y deja de enviar actualizaciones a cualquiera que la use. Tu instancia local no se verá afectada."
+    "message": "Elimina esta instancia compartida de Moningm y deja de enviar actualizaciones a cualquiera que la use. Tu instancia local no se verá afectada."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "Esto solo afecta a tu instancia local. El contenido instalado permanecerá en este dispositivo y la instancia compartida y otras personas que lo usen no se verán afectadas."
@@ -4104,7 +4104,7 @@
     "message": "Dejar de compartir instancia"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Esto elimina la instancia compartida de los servidores de Modrinth. La gente que lo usa en la aplicación Modrinth dejará de recibir actualizaciones, pero tu instancia local y su contenido permanecerán en este dispositivo."
+    "message": "Esto elimina la instancia compartida de los servidores de Modrinth. La gente que lo usa en la aplicación Moningm dejará de recibir actualizaciones, pero tu instancia local y su contenido permanecerán en este dispositivo."
   },
   "instance.action.create-shortcut": {
     "message": "Crear acceso directo"
@@ -4731,7 +4731,7 @@
     "message": "Crear una cuenta"
   },
   "modal.modrinth-account-required.description": {
-    "message": "Necesitarás iniciar sesión en tu cuenta de Modrinth antes de poder usar esta función."
+    "message": "Necesitarás iniciar sesión en tu cuenta de Moningm antes de poder usar esta función."
   },
   "modal.modrinth-account-required.header": {
     "message": "Cuenta requerida"

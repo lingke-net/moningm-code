@@ -8,7 +8,7 @@ If the files listed are your own, please follow the instructions below, otherwis
 
 ## Source Code Requested
 
-To ensure the safety of all Modrinth users, we ask that you provide the source code or equivalent origin for any native code or binary files in use by this project.
+To ensure the safety of all Moningm users, we ask that you provide the source code or equivalent origin for any native code or binary files in use by this project.
 
 If these files are your own work:
 

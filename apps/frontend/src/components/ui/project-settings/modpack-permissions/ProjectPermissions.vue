@@ -369,7 +369,7 @@ const messages = defineMessages({
 	},
 	notAllowedDescription: {
 		id: 'project.settings.permissions.not-allowed.description',
-		defaultMessage: `Some of the external content included cannot be distributed on Modrinth because it violates our Content Rules and must be removed.`,
+		defaultMessage: `Some of the external content included cannot be distributed on Moningm because it violates our Content Rules and must be removed.`,
 	},
 	badProofTitle: {
 		id: 'project.settings.permissions.bad-proof.title',

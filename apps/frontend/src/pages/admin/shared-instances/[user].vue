@@ -1,10 +1,11 @@
 <template>
 	<SharedInstanceInspectorModal
 		ref="inspectorModal"
+		force-chinese
 		@hide="clearInspectorQuery"
 		@instance-change="setInspectorQuery"
 	/>
-	<SharedInstanceBanModal ref="banModal" :username="username" subject="user" />
+	<SharedInstanceBanModal ref="banModal" :username="username" subject="user" force-chinese />
 
 	<div class="normal-page no-sidebar !pb-6">
 		<div class="normal-page__content flex flex-col gap-4">
@@ -20,14 +21,14 @@
 						circle
 					/>
 					<h1 class="m-0 min-w-0 truncate text-2xl font-extrabold text-contrast">
-						{{ username }}'s shared instances
+						{{ t('shared-instances.user-title', '{username} 的共享实例', { username }) }}
 					</h1>
 				</div>
 
 				<div class="flex flex-wrap gap-2">
 					<ButtonLink :to="`/user/${user?.id ?? userId}`" target="_blank">
 						<UserIcon />
-						User profile
+						{{ t('shared-instances.user-profile', '用户资料') }}
 						<ExternalIcon class="size-4" />
 					</ButtonLink>
 					<Button
@@ -37,7 +38,7 @@
 						@click="unbanUser(userSummary)"
 					>
 						<UndoIcon />
-						Unban from shared instances
+						{{ t('shared-instances.unban', '解除共享实例封禁') }}
 					</Button>
 					<Button
 						v-else
@@ -48,7 +49,7 @@
 						@click="promptBan"
 					>
 						<BanIcon />
-						Ban from shared instances
+						{{ t('shared-instances.ban', '封禁共享实例权限') }}
 					</Button>
 				</div>
 			</header>
@@ -56,19 +57,29 @@
 			<Admonition
 				v-if="userError"
 				type="critical"
-				header="Failed to load user"
-				:body="getRequestErrorMessage(userError, 'The user could not be loaded.')"
+				:header="t('shared-instances.user-load-error', '加载用户失败')"
+				:body="
+					getRequestErrorMessage(
+						userError,
+						t('shared-instances.user-load-description', '无法加载该用户。'),
+					)
+				"
 				show-actions-underneath
 			>
 				<template #actions>
 					<Button :disabled="userFetching" @click="refetchUser()">
 						<LoaderCircleIcon v-if="userFetching" class="animate-spin" />
-						Try again
+						{{ t('shared-instances.retry', '重试') }}
 					</Button>
 				</template>
 			</Admonition>
 
-			<SharedInstanceUserInstancesPanel v-else :user-id="userId" @inspect="openInspector" />
+			<SharedInstanceUserInstancesPanel
+				v-else
+				:user-id="userId"
+				force-chinese
+				@inspect="openInspector"
+			/>
 		</div>
 	</div>
 </template>
@@ -82,6 +93,7 @@ import { computed, onMounted, onServerPrefetch, ref } from 'vue'
 import SharedInstanceInspectorModal from '~/components/ui/moderation/shared-instance-inspector/index.vue'
 import SharedInstanceBanModal from '~/components/ui/moderation/SharedInstanceBanModal.vue'
 import SharedInstanceUserInstancesPanel from '~/components/ui/moderation/SharedInstanceUserInstancesPanel.vue'
+import { useAdminChinese } from '~/composables/admin-chinese'
 import { sharedInstanceQueryOptions } from '~/composables/queries/shared-instance'
 import { useSharedInstanceModeration } from '~/composables/shared-instance-moderation'
 import { getRequestErrorMessage } from '~/helpers/shared-instance-moderation'
@@ -89,6 +101,7 @@ import { getRequestErrorMessage } from '~/helpers/shared-instance-moderation'
 const route = useRoute()
 const router = useRouter()
 const client = injectModrinthClient()
+const t = useAdminChinese()
 const { pending: actionPending, banUser, unbanUser } = useSharedInstanceModeration()
 
 const userId = computed(() => String(route.params.user ?? ''))
@@ -122,7 +135,11 @@ const userSummary = computed(() => ({
 }))
 
 useHead({
-	title: computed(() => `${username.value}'s shared instances - Modrinth`),
+	title: computed(() =>
+		t('shared-instances.page-title', '{username} 的共享实例 - Moningm', {
+			username: username.value,
+		}),
+	),
 })
 
 onServerPrefetch(userSuspense)

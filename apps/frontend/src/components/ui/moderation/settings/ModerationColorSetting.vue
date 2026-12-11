@@ -15,8 +15,8 @@ const model = defineModel<string>({ required: true })
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	reset: {
-		id: 'moderation.settings.reset',
-		defaultMessage: 'Reset to default',
+		id: 'moderation.settings.zh.color-setting.reset',
+		defaultMessage: '重置为默认值',
 	},
 })
 const theme = useTheme()

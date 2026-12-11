@@ -108,7 +108,7 @@
     "defaultMessage": "Налог"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Возобновление подписки на Modrinth Hosting"
+    "defaultMessage": "Возобновление подписки на Moningm Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Вернуть мои настройки"
@@ -1455,7 +1455,7 @@
     "defaultMessage": "Атрибутировано автоматически"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Мы уже видели этот файл и подготовили для вас ссылку на источник. Если что-то не так, пожалуйста, обратитесь в службу поддержки Modrinth через справочный центр"
+    "defaultMessage": "Мы уже видели этот файл и подготовили для вас ссылку на источник. Если что-то не так, пожалуйста, обратитесь в службу поддержки Moningm через справочный центр"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Лицензия"
@@ -3705,7 +3705,7 @@
     "defaultMessage": "Пользователь Modrinth."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} не сможет отправлять вам запросы дружбы, приглашать вас в сборки или приглашать вас управлять сервером Modrinth Hosting."
+    "defaultMessage": "{username} не сможет отправлять вам запросы дружбы, приглашать вас в сборки или приглашать вас управлять сервером Moningm Hosting."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Точно заблокировать пользователя?"
@@ -3780,7 +3780,7 @@
     "defaultMessage": "{count, plural, one {# проект} few {# проекта} other {# проектов}}"
   },
   "profile.details.error.github-popup-blocked": {
-    "defaultMessage": "Разрешите всплывающие окна для Modrinth и повторите попытку."
+    "defaultMessage": "Разрешите всплывающие окна для Moningm и повторите попытку."
   },
   "profile.details.error.github-profile-message": {
     "defaultMessage": "Не удалось получить профиль GitHub. Повторите попытку."
@@ -5172,7 +5172,7 @@
     "defaultMessage": "Совместная сборка будет удалена, а ссылки отключены. Игроки перестанут получать изменения. Ваш сервер и его контент останутся доступны."
   },
   "server.settings.sharing.unpublish-description": {
-    "defaultMessage": "Удалите общий экземпляр этого сервера из Modrinth и прекратите отправлять обновления контента игрокам. Это не повлияет на ваш сервер и его контент."
+    "defaultMessage": "Удалите общий экземпляр этого сервера из Moningm и прекратите отправлять обновления контента игрокам. Это не повлияет на ваш сервер и его контент."
   },
   "servers.access-page.activity-log-filter.action-group.backups": {
     "defaultMessage": "Резервные копии"
@@ -6399,7 +6399,7 @@
     "defaultMessage": "Установка модов в один клик"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Пригласите ваших друзей поиграть на вашем сервере в один клик в Modrinth App."
+    "defaultMessage": "Пригласите ваших друзей поиграть на вашем сервере в один клик в Moningm App."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Совместная игра"
@@ -6462,7 +6462,7 @@
     "defaultMessage": "Ваша подписка будет отменена <date>{formattedDate}</date>. "
   },
   "servers.listing.notice.suspended": {
-    "defaultMessage": "Ваш сервер был приостановлен. Пожалуйста, свяжитесь с поддержкой Modrinth для получения большей информации."
+    "defaultMessage": "Ваш сервер был приостановлен. Пожалуйста, свяжитесь с поддержкой Moningm для получения большей информации."
   },
   "servers.listing.notice.upgrading": {
     "defaultMessage": "Аппаратное обеспечение вашего сервера в настоящее время обновляется и вскоре будет снова подключено к сети."
@@ -6648,10 +6648,10 @@
     "defaultMessage": "Ваша пробная версия Medal server закончилась, и работа вашего сервера была приостановлена. Пожалуйста, улучшите его, чтобы продолжить пользоваться вашим сервером."
   },
   "servers.medal-listing.notice.suspended": {
-    "defaultMessage": "Ваш сервер был приостановлен. Пожалуйста, обновите вашу платежную информацию и свяжитесь с поддержкой Modrinth для получения большей информации."
+    "defaultMessage": "Ваш сервер был приостановлен. Пожалуйста, обновите вашу платежную информацию и свяжитесь с поддержкой Moningm для получения большей информации."
   },
   "servers.medal-listing.notice.suspended-with-reason": {
-    "defaultMessage": "Ваш сервер был приостановлен: {reason}. Пожалуйста, обновите вашу платежную информацию и свяжитесь с поддержкой Modrinth для получения большей информации."
+    "defaultMessage": "Ваш сервер был приостановлен: {reason}. Пожалуйста, обновите вашу платежную информацию и свяжитесь с поддержкой Moningm для получения большей информации."
   },
   "servers.medal-listing.notice.upgrading": {
     "defaultMessage": "Аппаратное обеспечение вашего сервера в настоящее время обновляется и вскоре будет снова подключено к сети."
@@ -6765,7 +6765,7 @@
     "defaultMessage": "Копировать адрес сервера"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Простейший способ игры — Modrinth App. Нужный контент сразу будет установлен для вас игроков сервера."
+    "defaultMessage": "Простейший способ игры — Moningm App. Нужный контент сразу будет установлен для вас игроков сервера."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Пригласить игроков"
@@ -6774,7 +6774,7 @@
     "defaultMessage": "Запустить сервер"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Играть через Modrinth App"
+    "defaultMessage": "Играть через Moningm App"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Установите необходимое через лаунчер и введите адрес сервера в игре, чтобы присоединиться."
@@ -6891,7 +6891,7 @@
     "defaultMessage": "Запуск сервера отправит изменения всем приглашённым игрокам. Им будет предложено обновить их сборку перед началом игры."
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Ваша покупка Modrinth Hosting успешно завершена."
+    "defaultMessage": "Ваша покупка Moningm Hosting успешно завершена."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Успешная покупка"
@@ -7191,7 +7191,7 @@
     "defaultMessage": "Настройте ваш мир"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "Приглашайте друзей с помощью ссылки, чтобы они присоединились одним кликом в Modrinth App."
+    "defaultMessage": "Приглашайте друзей с помощью ссылки, чтобы они присоединились одним кликом в Moningm App."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "Пригласите своих друзей"
@@ -7203,7 +7203,7 @@
     "defaultMessage": "Ваш сервер готов. Вот что вам нужно сделать до начала игры!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Добро пожаловать в Modrinth Hosting"
+    "defaultMessage": "Добро пожаловать в Moningm Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Слишком много запросов. Пожалуйста, попробуйте позже."
@@ -7245,7 +7245,7 @@
     "defaultMessage": "Приостановить видео"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Получите сервер и делитесь им с друзьями. После принятия в Modrinth App будет создана управляемая им сборка."
+    "defaultMessage": "Получите сервер и делитесь им с друзьями. После принятия в Moningm App будет создана управляемая им сборка."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Возобновить"
@@ -7359,7 +7359,7 @@
     "defaultMessage": "Расширенные эффекты"
   },
   "settings.display.sidebar.external-links-new-tab.description": {
-    "defaultMessage": "Открывать ссылки за пределы Modrinth в новой вкладке. Ссылки внутри домена и в Markdown открываются всегда в той же вкладке; реклама и страницы редактирования — всегда в новой."
+    "defaultMessage": "Открывать ссылки за пределы Moningm в новой вкладке. Ссылки внутри домена и в Markdown открываются всегда в той же вкладке; реклама и страницы редактирования — всегда в новой."
   },
   "settings.display.sidebar.external-links-new-tab.title": {
     "defaultMessage": "Внешние ссылки в новой вкладке"
@@ -7425,7 +7425,7 @@
     "defaultMessage": "Результаты поиска"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Около {percentage}% Modrinth App переведено на этот язык."
+    "defaultMessage": "Около {percentage}% Moningm App переведено на этот язык."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "Поддерживается {percentage}%"
@@ -8505,7 +8505,7 @@
     "defaultMessage": "Модератор контента"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "Этот пользователь активно поддерживает Modrinth и авторов на платформе."
+    "defaultMessage": "Этот пользователь активно поддерживает Moningm и авторов на платформе."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Нажмите, чтобы узнать, как стать подписчиком."

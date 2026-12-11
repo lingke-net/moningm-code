@@ -99,7 +99,7 @@ VALUES
 			CHR(10),
 			'Please sign in to view the message and reply if requested. It''s important to address feedback from the moderation team promptly.',
 			CHR(10),
-			'Your project''s moderation thread: https://modrinth.com/project/{project.id}/moderation',
+			'Your project''s moderation thread: https://moningm.com/project/{project.id}/moderation',
 			CHR(10),
 			CHR(10),
 			'Thank you for publishing on Modrinth!'
@@ -123,7 +123,7 @@ VALUES
 			CHR(10),
 			'Please sign in to view the message and reply if requested. It''s important to address feedback from the moderation team promptly.',
 			CHR(10),
-			'Your project''s moderation thread: https://modrinth.com/project/{project.id}/moderation',
+			'Your project''s moderation thread: https://moningm.com/project/{project.id}/moderation',
 			CHR(10),
 			CHR(10),
 			'Thank you for publishing on Modrinth!'
@@ -148,7 +148,7 @@ VALUES
 			'You can view the full report thread to see the update. If you have more information to add, please reply in the report thread for our moderators to review.',
 			CHR(10),
 			CHR(10),
-			'Thank you for helping keep Modrinth safe and welcoming for everyone.'
+			'Thank you for helping keep Moningm safe and welcoming for everyone.'
 		)
 	);
 
@@ -173,7 +173,7 @@ VALUES
 			'If you have any additional information about this report, you can view it here: https://modrinth.com/dashboard/report/{newreport.id}',
 			CHR(10),
 			CHR(10),
-			'Thank you for helping keep Modrinth safe and welcoming for everyone.'
+			'Thank you for helping keep Moningm safe and welcoming for everyone.'
 		)
 	);
 
@@ -192,13 +192,13 @@ VALUES
 			'Your project {project.name} has been approved by the moderation team!',
 			CHR(10),
 			CHR(10),
-			'View your project here: https://modrinth.com/project/{project.id}',
+			'View your project here: https://moningm.com/project/{project.id}',
 			CHR(10),
 			CHR(10),
 			'If you have questions or believe something isn''t correct, you can reply to this email or reach out via the Support Portal.',
 			CHR(10),
 			CHR(10),
-			'Thank you for sharing your work with the Modrinth community!'
+			'Thank you for sharing your work with the Moningm community!'
 		)
 	);
 
@@ -217,7 +217,7 @@ VALUES
 			'Your project''s status has been changed from {project.oldstatus} to {project.newstatus} by the moderation team. Please review any messages left in the moderation thread which might be relevant to why the status was changed.',
 			CHR(10),
 			CHR(10),
-			'View your project here: https://modrinth.com/project/{project.id}/moderation',
+			'View your project here: https://moningm.com/project/{project.id}/moderation',
 			CHR(10),
 			CHR(10),
 			'If you believe this status was applied in error, you can reply in the moderation thread or contact support through our Support Portal or by replying to this email.',
@@ -239,10 +239,10 @@ VALUES
 			'Hi {user.name},',
 			CHR(10),
 			CHR(10),
-			'The ownership of {project.name} has been successfully transferred to the Modrinth {new_owner.type_capitalized} {new_owner.name}.',
+			'The ownership of {project.name} has been successfully transferred to the Moningm {new_owner.type_capitalized} {new_owner.name}.',
 			CHR(10),
 			CHR(10),
-			'View the project here: https://modrinth.com/project/{project.id}',
+			'View the project here: https://moningm.com/project/{project.id}',
 			CHR(10),
 			CHR(10),
 			'If you did not initiate this transfer, please contact support immediately through the Support Portal or by replying to this email.'

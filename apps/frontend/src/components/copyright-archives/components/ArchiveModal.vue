@@ -2,6 +2,8 @@
 import { NewModal } from '@modrinth/ui'
 import { ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 import type { ArchiveInput } from '../types'
 import ArchiveJsonForm from './ArchiveJsonForm.vue'
 
@@ -9,6 +11,7 @@ defineProps<{
 	persist: (entries: ArchiveInput[]) => Promise<boolean>
 	saving: boolean
 }>()
+const t = useAdminChinese()
 const modal = ref<InstanceType<typeof NewModal>>()
 const json = ref('')
 const formKey = ref(0)
@@ -25,7 +28,7 @@ defineExpose({ show })
 <template>
 	<NewModal
 		ref="modal"
-		header="New copyright archive"
+		:header="t('copyright-archives.new-title', '新建版权档案')"
 		width="860px"
 		max-width="calc(100vw - 2rem)"
 		:close-on-click-outside="false"

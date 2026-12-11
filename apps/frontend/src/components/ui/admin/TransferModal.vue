@@ -1,18 +1,22 @@
 <template>
 	<NewModal ref="modal">
 		<template #title>
-			<span class="text-lg font-extrabold text-contrast">Schedule transfer</span>
+			<span class="text-lg font-extrabold text-contrast">{{
+				t('transfer.schedule-title', '安排迁移')
+			}}</span>
 		</template>
 		<div class="flex w-[550px] max-w-[90vw] flex-col gap-6">
 			<div class="flex flex-col gap-2">
 				<label class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Type </span>
-					<span>Select transfer type.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('transfer.type', '迁移类型')
+					}}</span>
+					<span>{{ t('transfer.type-help', '选择迁移类型。') }}</span>
 				</label>
 				<Combobox
 					v-model="mode"
 					:options="modeOptions"
-					placeholder="Select type"
+					:placeholder="t('transfer.select-type', '选择类型')"
 					class="max-w-[10rem]"
 				/>
 			</div>
@@ -20,10 +24,10 @@
 			<div v-if="mode === 'servers'" class="flex flex-col gap-2">
 				<label for="server-ids" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Server IDs
+						{{ t('transfer.server-ids', '服务器 ID') }}
 						<span class="text-brand-red">*</span>
 					</span>
-					<span>Server IDs (one per line or comma-separated.)</span>
+					<span>{{ t('transfer.server-ids-help', '服务器 ID（每行一个，或用逗号分隔）。') }}</span>
 				</label>
 				<Textarea
 					id="server-ids"
@@ -33,7 +37,11 @@
 					placeholder="123e4569-e89b-12d3-a456-426614174005&#10;123e9569-e89b-12d3-a456-413678919876"
 				/>
 				<span v-if="parsedServerIds.length" class="text-sm text-secondary">
-					{{ parsedServerIds.length }} server{{ parsedServerIds.length === 1 ? '' : 's' }} selected
+					{{
+						t('transfer.servers-selected', '已选择 {count} 台服务器', {
+							count: parsedServerIds.length,
+						})
+					}}
 				</span>
 			</div>
 
@@ -41,10 +49,10 @@
 				<div class="flex flex-col gap-2">
 					<label for="node-input" class="flex flex-col gap-1">
 						<span class="text-lg font-semibold text-contrast">
-							Node hostnames
+							{{ t('transfer.node-hostnames', '节点主机名') }}
 							<span class="text-brand-red">*</span>
 						</span>
-						<span>Add nodes to transfer (comma or space-separated).</span>
+						<span>{{ t('transfer.node-help', '添加要迁移的节点（用逗号或空格分隔）。') }}</span>
 					</label>
 					<div class="flex items-center gap-2">
 						<Input
@@ -62,7 +70,7 @@
 							@click="addNodes"
 						>
 							<PlusIcon />
-							Add
+							{{ t('transfer.add', '添加') }}
 						</Button>
 					</div>
 					<div v-if="selectedNodes.length" class="mt-1 flex flex-wrap gap-2">
@@ -74,19 +82,28 @@
 				</div>
 				<div class="flex flex-col gap-3">
 					<label for="cordon-nodes" class="flex flex-col gap-1">
-						<span class="text-lg font-semibold text-contrast">Cordon nodes now</span>
+						<span class="text-lg font-semibold text-contrast">{{
+							t('transfer.cordon-nodes', '立即隔离节点')
+						}}</span>
 						<span>
-							Prevent new servers from being provisioned on the transferred nodes from now on.<br /><br />
-							Note that if this option isn't chosen, new servers provisioned onto transferred nodes
-							between now and the scheduled time will still be transferred.
+							{{ t('transfer.cordon-help', '从现在起，禁止在待迁移节点上新建服务器。')
+							}}<br /><br />
+							{{
+								t(
+									'transfer.cordon-note',
+									'如果不启用此选项，直到计划迁移时间之前新建在这些节点上的服务器仍会一并迁移。',
+								)
+							}}
 						</span>
 					</label>
 					<Toggle id="cordon-nodes" v-model="cordonNodes" />
 				</div>
 				<div class="flex flex-col gap-2">
 					<label for="tag-nodes" class="flex flex-col gap-1">
-						<span class="text-lg font-semibold text-contrast">Tag transferred nodes</span>
-						<span>Optional tag to add to the transferred nodes.</span>
+						<span class="text-lg font-semibold text-contrast">{{
+							t('transfer.tag-nodes', '为迁移节点添加标签')
+						}}</span>
+						<span>{{ t('transfer.tag-nodes-help', '可选：为迁移的节点添加标签。') }}</span>
 					</label>
 					<Input
 						id="tag-nodes"
@@ -99,21 +116,25 @@
 
 			<div class="flex flex-col gap-2">
 				<label for="region-select" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Target region </span>
-					<span>Select the destination region for transferred servers.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('transfer.region', '目标区域')
+					}}</span>
+					<span>{{ t('transfer.region-help', '选择服务器迁移后的目标区域。') }}</span>
 				</label>
 				<Combobox
 					v-model="selectedRegion"
 					:options="regions"
-					placeholder="Select region"
+					:placeholder="t('transfer.select-region', '选择区域')"
 					class="max-w-[24rem]"
 				/>
 			</div>
 
 			<div class="flex flex-col gap-2">
 				<label for="tag-input" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Node tags </span>
-					<span>Optional preferred node tags for node selection.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('transfer.node-tags', '节点标签')
+					}}</span>
+					<span>{{ t('transfer.node-tags-help', '可选：用于筛选节点的首选标签。') }}</span>
 				</label>
 				<div class="flex items-center gap-2">
 					<Input
@@ -144,7 +165,9 @@
 
 			<div class="flex flex-col gap-2">
 				<label class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Schedule </span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('transfer.schedule', '迁移时间')
+					}}</span>
 				</label>
 				<Chips
 					v-model="scheduleOption"
@@ -164,17 +187,17 @@
 			<div class="flex flex-col gap-2">
 				<label for="reason" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Reason
+						{{ t('transfer.reason', '迁移原因') }}
 						<span class="text-brand-red">*</span>
 					</span>
-					<span>Provide a reason for this transfer batch.</span>
+					<span>{{ t('transfer.reason-help', '请填写此迁移批次的原因。') }}</span>
 				</label>
 				<Textarea
 					id="reason"
 					v-model="reason"
 					:rows="2"
 					input-class="bg-surface-3"
-					placeholder="Node maintenance scheduled"
+					:placeholder="t('transfer.reason-placeholder', '例如：计划进行节点维护')"
 				/>
 			</div>
 
@@ -186,11 +209,13 @@
 					@click="submit"
 				>
 					<SendIcon aria-hidden="true" />
-					{{ submitting ? 'Scheduling...' : 'Schedule transfer' }}
+					{{
+						submitting ? t('transfer.scheduling', '正在安排…') : t('transfer.submit', '安排迁移')
+					}}
 				</Button>
 				<Button @click="modal?.hide?.()">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('transfer.cancel', '取消') }}
 				</Button>
 			</div>
 		</div>
@@ -216,18 +241,21 @@ import {
 import dayjs from 'dayjs'
 import { computed, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const emit = defineEmits<{
 	success: []
 }>()
 
 const { addNotification } = injectNotificationManager()
 const client = injectModrinthClient()
+const t = useAdminChinese()
 
 const modal = ref<InstanceType<typeof NewModal>>()
 
 const modeOptions = [
-	{ value: 'servers', label: 'Servers' },
-	{ value: 'nodes', label: 'Nodes' },
+	{ value: 'servers', label: t('transfer.servers', '服务器') },
+	{ value: 'nodes', label: t('transfer.nodes', '节点') },
 ]
 const mode = ref<string>('servers')
 
@@ -256,8 +284,8 @@ const selectedTags = ref<string[]>([])
 
 const scheduleOptions: ('now' | 'later')[] = ['now', 'later']
 const scheduleOptionLabels: Record<string, string> = {
-	now: 'Now',
-	later: 'Schedule for later',
+	now: t('transfer.now', '立即'),
+	later: t('transfer.later', '稍后安排'),
 }
 const scheduleOption = ref<'now' | 'later'>('now')
 const scheduledDate = ref<string>('')
@@ -311,7 +339,7 @@ function addNodes() {
 
 	if (unknownNodes.length > 0) {
 		addNotification({
-			title: `Unknown node${unknownNodes.length > 1 ? 's' : ''}`,
+			title: t('transfer.unknown-nodes', '未知节点（{count}）', { count: unknownNodes.length }),
 			text: unknownNodes.join(', '),
 			type: 'error',
 		})
@@ -359,7 +387,11 @@ async function ensureOverview() {
 			selectedRegion.value = regions.value[0].value
 		}
 	} catch (err) {
-		addNotification({ title: 'Failed to load nodes overview', text: String(err), type: 'error' })
+		addNotification({
+			title: t('transfer.load-nodes-error', '加载节点概览失败'),
+			text: String(err),
+			type: 'error',
+		})
 	}
 }
 
@@ -391,12 +423,12 @@ async function submit() {
 			})
 		}
 
-		addNotification({ title: 'Transfer scheduled', type: 'success' })
+		addNotification({ title: t('transfer.scheduled', '迁移已安排'), type: 'success' })
 		emit('success')
 		modal.value?.hide()
 	} catch (err: any) {
 		addNotification({
-			title: 'Error scheduling transfer',
+			title: t('transfer.schedule-error', '安排迁移失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})

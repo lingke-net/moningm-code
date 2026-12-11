@@ -1,149 +1,130 @@
 <template>
 	<div class="markdown-body">
-		<h1>Privacy Policy</h1>
-		<p><em>Last modified: November 17, 2023</em></p>
+		<h1>隐私政策</h1>
+		<p><em>最后修改日期：2023 年 11 月 17 日</em></p>
 
-		<h2>Introduction</h2>
+		<h2>简介</h2>
 		<p>
-			<a href="https://modrinth.com">Modrinth</a> is part of Rinth, Inc. ("Company", "us", "we",
-			"our"). This privacy policy explains how we collect data, process it, and your rights relative
-			to your data.
+			<a href="https://moningm.com">Moningm</a> 由 Lenjing Moningm. 运营（以下简称“公司”“我们”或“我们的”）。本隐私政策说明我们如何收集和处理数据，以及你对相关数据享有的权利。
 		</p>
 		<p>
-			This policy describes the types of information we may collect from you or that you may provide
-			when you use www.modrinth.com, api.modrinth.com, or the Modrinth App ("Service" or "Website"),
-			and our practices for collecting, using, maintaining, protecting, and disclosing that
-			information.
+			本政策说明你使用 www.modrinth.com、api.modrinth.com 或 Moningm App（以下简称“服务”或“网站”）时，我们可能收集或你可能提供的信息类型，以及我们收集、使用、保存、保护和披露这些信息的做法。
 		</p>
-		<p>This policy applies to information we collect:</p>
+		<p>本政策适用于我们通过以下方式收集的信息：</p>
 		<ul>
-			<li>On this Website.</li>
-			<li>In email, text, and other electronic messages between you and this Website.</li>
+			<li>通过本网站收集的信息；</li>
+			<li>你与本网站之间通过电子邮件、短信及其他电子消息往来时提供的信息；</li>
 			<li>
-				Through mobile and desktop applications you download from this Website, which provide
-				dedicated non-browser-based interaction between you and this Website.
+				通过你从本网站下载的移动端和桌面端应用收集的信息，这些应用可让你通过浏览器以外的方式与本网站互动；
 			</li>
 			<li>
-				When you interact with our advertising and applications on third-party websites and
-				services, if those applications or advertising include links to this policy.
+				当你与第三方网站和服务上的我们的广告或应用互动时，如果相关应用或广告包含本政策链接，则适用本政策。
 			</li>
 		</ul>
-		<p>It does not apply to information collected by:</p>
+		<p>本政策不适用于以下主体或方式收集的信息：</p>
 		<ul>
 			<li>
-				Us offline or through any other means, including on any other website operated by Rinth,
-				Inc. or any third party (including our affiliates and subsidiaries); or
+				我们在线下或通过其他方式收集的信息，包括由 Rinth, Inc. 或任何第三方（包括我们的关联公司和子公司）运营的其他网站；或
 			</li>
 			<li>
-				Any third party (including our affiliates and subsidiaries), including through any
-				application or content (including advertising) that may link to or be accessible from or on
-				the Website
+				任何第三方（包括我们的关联公司和子公司）收集的信息，包括通过可能链接至本网站或可从本网站访问的应用程序或内容（包括广告）收集的信息。
 			</li>
 		</ul>
 		<p>
-			Please read this policy carefully to understand our policies and practices regarding your
-			information and how we will treat it. If you do not agree with our policies and practices,
-			your choice is not to use our Website. By accessing or using this Website, you agree to this
-			privacy policy. This policy may change from time to time (see Changes to the Privacy Policy).
-			Your continued use of this Website after we make changes is deemed to be acceptance of those
-			changes, so please check the policy periodically for updates.
+			请仔细阅读本政策，了解我们关于你信息的规则和做法，以及我们将如何处理这些信息。如果你不同意我们的规则和做法，请勿使用本网站。访问或使用本网站即表示你已阅读本隐私政策。本政策可能不时变更（参见“隐私政策的变更”）。政策变更后你继续使用本网站，即视为接受变更内容；请定期查看本政策的更新。
 		</p>
 
-		<h2>Foreword</h2>
+		<h2>前言</h2>
 
 		<p>
-			The following document was created as required by several laws, including but not limited to:
+			本文件依据多项法律要求制定，包括但不限于：
 		</p>
 		<ul>
 			<li>
-				the California Consumer Privacy Act (CA CCPA), more information about which can be found on
+				《加利福尼亚州消费者隐私法》（CA CCPA），详情请参阅
 				<a href="https://oag.ca.gov/privacy/ccpa">oag.ca.gov</a>
 			</li>
 			<li>
-				the European Union General Data Protection Regulation (EU GDPR), more information about
-				which can be found on
+				《欧盟通用数据保护条例》（EU GDPR），详情请参阅
 				<a href="https://gdpr.eu/">gdpr.eu</a>
 			</li>
 		</ul>
 
-		<p>Rinth, Inc. is the data controller for data collected through Modrinth.</p>
+		<p>Lenjing Moningm. 是通过 Moningm 收集的数据的数据控制者。</p>
 
-		<h2>What data do we collect?</h2>
+		<h2>我们收集哪些数据？</h2>
 
-		<h3>User data</h3>
-		<p>When you create an account, we collect:</p>
+		<h3>用户数据</h3>
+		<p>创建账户时，我们会收集：</p>
 		<ul>
-			<li>Your email</li>
-			<li>Your username</li>
-			<li>Your display name</li>
-			<li>Your profile picture</li>
-			<li>Your OAuth application data (ex: GitHub or Discord ID)</li>
+			<li>你的电子邮箱；</li>
+			<li>你的用户名；</li>
+			<li>你的显示名称；</li>
+			<li>你的头像；</li>
+			<li>你的 OAuth 应用数据（例如 GitHub 或 Discord ID）。</li>
 		</ul>
 		<p>
-			This data is used to identify you and display your profile. It will be linked to your
-			projects.
+			这些数据用于识别你的身份并展示个人资料，也会与你的项目关联。
 		</p>
 
-		<h3>View data and download data</h3>
-		<p>When you view a project page or download a file from Modrinth, we collect:</p>
+		<h3>浏览和下载数据</h3>
+		<p>当你浏览项目页面或从 Moningm 下载文件时，我们会收集：</p>
 		<ul>
-			<li>Your IP address</li>
-			<li>Your user ID (if applicable)</li>
-			<li>The project viewed and/or the file downloaded</li>
-			<li>Your country</li>
-			<li>Some additional metadata about your connection (HTTP headers)</li>
+			<li>你的 IP 地址；</li>
+			<li>你的用户 ID（如适用）；</li>
+			<li>你浏览的项目和／或下载的文件；</li>
+			<li>你所在的国家或地区；</li>
+			<li>与你的连接有关的其他元数据（HTTP 标头）。</li>
 		</ul>
-		<p>This data is used to monitor automated access to our service and deliver statistics.</p>
+		<p>这些数据用于监测对服务的自动化访问并提供统计信息。</p>
 
-		<h3>Playtime data</h3>
-		<p>When you use the Modrinth App to play Modrinth projects, we collect:</p>
+		<h3>游戏时长数据</h3>
+		<p>当你使用 Moningm App 游玩 Moningm 项目时，我们会收集：</p>
 		<ul>
-			<li>Your IP address</li>
-			<li>Your user ID</li>
-			<li>The amount of time the project was played for</li>
-			<li>The project played</li>
+			<li>你的 IP 地址；</li>
+			<li>你的用户 ID；</li>
+			<li>项目游玩时长；</li>
+			<li>所游玩的项目；</li>
 			<li>
-				Some additional metadata about the projects you're playing (loaders and game versions)
+				与你所玩项目有关的其他元数据（加载器和游戏版本）。
 			</li>
 		</ul>
-		<p>This data is used to deliver statistics.</p>
+		<p>这些数据用于提供统计信息。</p>
 
-		<h3>Usage data</h3>
-		<p>When you interact with the Modrinth App or the Website, we collect through PostHog:</p>
+		<h3>使用数据</h3>
+		<p>当你与 Moningm App 或网站互动时，我们会通过 PostHog 收集：</p>
 		<ul>
-			<li>Your IP address</li>
-			<li>Your anonymized user ID</li>
-			<li>The time the interaction happened</li>
-			<li>Some additional metadata about the device you are on</li>
-			<li>Some additional metadata about each interaction</li>
+			<li>你的 IP 地址；</li>
+			<li>经过匿名化处理的用户 ID；</li>
+			<li>互动发生的时间；</li>
+			<li>与你所用设备有关的其他元数据；</li>
+			<li>与每次互动有关的其他元数据。</li>
 		</ul>
-		<p>This data is used to deliver statistics.</p>
+		<p>这些数据用于提供统计信息。</p>
 
-		<h3>Creator Monetization Program data</h3>
+		<h3>创作者激励计划数据</h3>
 		<p>
-			When you sign up for our
+			当你注册我们的
 			<nuxt-link to="/news/article/creator-monetization-beta">
-				Creator Monetization Program</nuxt-link
+				创作者激励计划</nuxt-link
 			>
-			(the "CMP"), we collect:
+			（以下简称“CMP”）时，我们会收集：
 		</p>
 		<ul>
-			<li>Your PayPal email address (if applicable)</li>
-			<li>Your Venmo username (if applicable)</li>
+			<li>你的 PayPal 电子邮箱地址（如适用）；</li>
+			<li>你的 Venmo 用户名（如适用）。</li>
 		</ul>
-		<p>This data is used to carry out the CMP. It will be linked to your transactions.</p>
+		<p>这些数据用于执行 CMP，并会与你的交易关联。</p>
 
-		<h2>Data retention</h2>
+		<h2>数据保留</h2>
 		<p>
-			View data and download data are anonymized 24 months after being recorded. All personal
-			information will be removed from those records during anonymization.<br />
-			Data is retained indefinitely. We do not delete any data unless you request it.
+			浏览和下载数据会在记录 24 个月后进行匿名化处理，处理过程中会从记录中移除所有个人信息。<br />
+			数据会无限期保留。除非你提出请求，否则我们不会删除任何数据。
 		</p>
 
-		<h2>Third-party services</h2>
+		<h2>第三方服务</h2>
 		<p>
-			We use some third-party services to make Modrinth run. Please refer to each of their privacy
-			policies for more information:
+			我们使用以下第三方服务来运行 Moningm。详情请参阅各服务的隐私政策：
 		</p>
 		<ul>
 			<li>
@@ -156,65 +137,74 @@
 			<li><a href="https://stripe.com/privacy">Stripe</a></li>
 		</ul>
 		<p>
-			Data that we specifically collect isn't shared with any other third party. We do not sell any
-			data.
+			我们不会出售数据。为运行服务并提供支付、分析和 CDN 加速等功能，我们可能会在必要范围内向上列服务提供商提供相关数据；除法律要求或你授权外，我们不会与其他第三方共享数据。
 		</p>
 
-		<h2>Data Governance</h2>
+		<h2>数据管理</h2>
 		<p>
-			Database access is limited to the minimum amount of Rinth, Inc. employees required to run the
-			service.<br />
-			Data is stored in a jurisdiction that is part of the European Economic Area (EEA), encrypted
-			both in storage and in transit.
+			数据库访问权限仅授予运行服务所需的最少数量 Lenjing Moningm. 员工。<br />
+			服务数据存储在中国大陆境内，并在存储和传输过程中加密。Lenjing.Cloud 为网站提供 CDN 加速服务。
 		</p>
 
-		<h2>Marketing and advertising</h2>
+		<h2>中国大陆地区个人信息处理补充说明</h2>
 		<p>
-			We use anonymized statistics to conduct marketing and advertising through
+			本节适用于位于中国大陆的用户（中国大陆不包括香港特别行政区、澳门特别行政区和台湾地区）。如本节与本政策其他内容不一致，就中国大陆用户而言，以本节为准；适用法律的强制性规定优先适用。
+		</p>
+		<p>
+			中国大陆地区个人信息处理者为深圳瓴克网络科技有限公司。你可通过
+			<a href="mailto:report@mail.moningm.com">report@mail.moningm.com</a>
+			联系我们，提出个人信息相关请求或询问。
+		</p>
+		<p>
+			我们会按照本政策所述目的处理你的个人信息。你有权依法行使查阅、复制、更正、补充、删除个人信息，撤回同意，要求解释个人信息处理规则等权利；符合法定条件时，你还可以请求转移个人信息或限制、拒绝处理。我们会在法律规定的期限内核实并处理你的请求。
+		</p>
+		<p>
+			服务数据存储在中国大陆境内。Lenjing.Cloud 为网站提供 CDN 加速；在请求传输过程中，相关网络信息可能经由其服务节点处理。境内存储不代表个人信息一定不会被境外访问或传输。如因业务需要向境外提供个人信息，我们将依法履行告知、取得必要同意及其他适用程序。
+		</p>
+		<p>
+			如我们处理个人敏感信息，将依法告知处理的必要性及对个人权益的影响，并在法律要求时取得单独同意。处理不满十四周岁未成年人的个人信息时，我们将依法取得其父母或其他监护人的同意，并制定专门的处理规则。
+		</p>
+		<p>
+			对中国大陆用户的个人信息，我们将在实现处理目的所必要的最短期限内保存；法律、行政法规另有规定的，依照其规定。保存期限届满或处理目的实现后，我们将依法删除或匿名化处理相关信息。
+		</p>
+
+		<h2>营销和广告</h2>
+		<p>
+			我们通过
 			<a href="https://adrinth.com/">Adrinth</a>.
+			使用匿名化统计信息开展营销和广告活动。
 		</p>
 
-		<h2>Cookies</h2>
-		<p>We use cookies to log you into your account and save your cosmetic preferences.</p>
+		<h2>Cookie</h2>
+		<p>我们使用 Cookie 帮助你登录账户并保存外观偏好设置。</p>
 		<p>
-			Cookies are text files placed on your computer to collect standard Internet information. For
-			more information, please visit
+			Cookie 是存储在你设备上的文本文件，用于收集标准互联网信息。详情请访问
 			<a href="https://allaboutcookies.org/">allaboutcookies.org</a>.
 		</p>
 		<p>
-			You can set your browser not to accept cookies, and the above website tells you how to remove
-			cookies from your browser. However, in a few cases, some of our website features may not
-			function as a result.
+			你可以将浏览器设置为拒绝 Cookie；上述网站介绍了如何从浏览器中删除 Cookie。但在某些情况下，这可能导致我们网站的部分功能无法正常使用。
 		</p>
 
-		<h2>Access, rectification, erasure, restriction, portability, and objection</h2>
-		<p>Every user is entitled to the following:</p>
+		<h2>查阅、更正、删除、限制处理、数据可携带和反对处理</h2>
+		<p>每位用户均有权：</p>
 		<ul>
 			<li>
-				<strong>The right to access</strong> – You have the right to request copies of your personal
-				data. We may charge you a small fee for this service.
+				<strong>查阅权</strong>——你有权要求获取个人数据副本。我们可能会为此服务收取少量费用。
 			</li>
 			<li>
-				<strong>The right to rectification</strong> – You have the right to request that we correct
-				any information you believe is inaccurate. You also have the right to request us to complete
-				the information you believe is incomplete.
+				<strong>更正权</strong>——你有权要求我们更正你认为不准确的信息，也有权要求我们补充你认为不完整的信息。
 			</li>
 			<li>
-				<strong>The right to erasure</strong> – You have the right to request that we erase your
-				personal data, under certain conditions.
+				<strong>删除权</strong>——在特定条件下，你有权要求我们删除个人数据。
 			</li>
 			<li>
-				<strong>The right to restrict processing</strong> – You have the right to request that we
-				restrict the processing of your personal data, under certain conditions.
+				<strong>限制处理权</strong>——在特定条件下，你有权要求我们限制处理个人数据。
 			</li>
 			<li>
-				<strong>The right to data portability</strong> – You have the right to request that we
-				transfer the data that we have collected to another organization, or directly to you, under
-				certain conditions.
+				<strong>数据可携带权</strong>——在特定条件下，你有权要求我们将收集的数据转移给其他组织，或直接提供给你。
 			</li>
 			<li>
-				<strong>The right to object to processing</strong> – You have the right to object to our
-				processing of your personal data, under certain conditions.
+				<strong>反对处理权</strong>——在特定条件下，你有权反对我们处理个人数据。
 			</li>
 		</ul>
 		<p>
@@ -280,7 +270,7 @@
 			<a href="mailto:gdpr@modrinth.com">gdpr@modrinth.com</a> or write us at:
 		</p>
 		<p>
-			Rinth, Inc.<br />
+			Lenjing Moningm.<br />
 			410 North Scottsdale Road<br />
 			Suite 1000<br />
 			Tempe, AZ 85281
@@ -314,7 +304,7 @@ const description =
 	'The Privacy Policy of Modrinth, an open source modding platform focused on Minecraft.'
 
 useSeoMeta({
-	title: 'Privacy Policy - Modrinth',
+	title: 'Privacy Policy - Moningm',
 	description,
 	ogTitle: 'Privacy Policy',
 	ogDescription: description,

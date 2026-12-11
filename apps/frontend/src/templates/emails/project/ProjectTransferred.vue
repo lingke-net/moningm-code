@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="Project ownership transferred"
 		:manual-links="[
-			{ link: 'https://modrinth.com/project/{project.id}', label: 'Project page' },
+			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
 			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
@@ -29,11 +29,11 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		<Text class="text-base">
 			The ownership of
 			<b>
-				<VLink href="https://modrinth.com/project/{project.id}" class="text-green underline">
+				<VLink href="https://moningm.com/project/{project.id}" class="text-green underline">
 					{project.name}
 				</VLink>
 			</b>
-			has been successfully transferred to the Modrinth {new_owner.type_capitalized}
+			has been successfully transferred to the Moningm {new_owner.type_capitalized}
 			<b
 				><VLink
 					href="https://modrinth.com/{new_owner.type}/{new_owner.name}"
@@ -44,7 +44,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		</Text>
 
 		<Button
-			href="https://modrinth.com/project/{project.id}"
+			href="https://moningm.com/project/{project.id}"
 			target="_blank"
 			class="text-accentContrast inline-block rounded-[12px] bg-brand pb-3 pl-4 pr-4 pt-3 text-[14px] font-bold"
 		>

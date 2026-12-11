@@ -43,7 +43,7 @@ impl ContentStore {
             Ok(()) => {}
             Err(fs4::TryLockError::WouldBlock) => {
                 bail!(ErrorKind::ContentStoreError(
-					"another Modrinth process is using this application directory"
+					"another Moningm process is using this application directory"
 						.into(),
 				));
             }

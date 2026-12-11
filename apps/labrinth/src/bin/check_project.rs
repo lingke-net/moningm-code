@@ -27,7 +27,7 @@ const API_BASE_URL: &str = "https://api.modrinth.com/v3/";
 #[derive(Parser)]
 #[command(
     version,
-    about = "Validate a project from the Modrinth API or a project dataset"
+    about = "Validate a project from the Moningm API or a project dataset"
 )]
 struct Args {
     /// The ID of the project to validate
@@ -59,7 +59,7 @@ struct Args {
 	)]
     all_nag_project_ids: bool,
 
-    /// A Modrinth token to send as bearer authentication
+    /// A Moningm token to send as bearer authentication
     #[arg(long, value_name = "TOKEN")]
     token: Option<String>,
 
@@ -379,7 +379,7 @@ fn print_description_profanity_samples(samples: &[DescriptionProfanitySample]) {
         eprintln!("\n--- Sample {} of {} ---", index + 1, samples.len());
         eprintln!("Project: {}", sample.name);
         eprintln!("ID:      {}", sample.id);
-        eprintln!("URL:     https://modrinth.com/project/{}", sample.id);
+        eprintln!("URL:     https://moningm.com/project/{}", sample.id);
         eprintln!(
             "\n{}",
             profanity::highlight_text(&sample.description, use_color)

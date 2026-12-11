@@ -73,7 +73,7 @@ const messages = defineMessages({
 	},
 	openingLauncherTitle: {
 		id: 'auth.sign-in.launcher.opening.title',
-		defaultMessage: 'Opening Modrinth App...',
+		defaultMessage: 'Opening Moningm App...',
 	},
 	openingLauncherDescription: {
 		id: 'auth.sign-in.launcher.opening.description',
@@ -81,7 +81,7 @@ const messages = defineMessages({
 	},
 	returnToLauncherButton: {
 		id: 'auth.sign-in.launcher.complete.return-button',
-		defaultMessage: 'Open Modrinth App',
+		defaultMessage: 'Open Moningm App',
 	},
 	goToWebsiteButton: {
 		id: 'auth.sign-in.launcher.complete.go-to-website',

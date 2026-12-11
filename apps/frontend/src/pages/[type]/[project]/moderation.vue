@@ -245,7 +245,7 @@ const messages = defineMessages({
 	threadPrivateDescription: {
 		id: 'project.moderation.thread.private-description',
 		defaultMessage:
-			'This is a private conversation thread with the Modrinth moderators. They may message you with issues concerning this project.',
+			'This is a private conversation thread with the Moningm moderators. They may message you with issues concerning this project.',
 	},
 	threadHelpCenterNote1: {
 		id: 'project.moderation.thread.help-center-note.1',
@@ -461,7 +461,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.under-review.body.5',
 						defaultMessage:
-							'<emphasis>We appreciate your patience while our moderators work hard to keep Modrinth safe, and look forward to helping you share your content! 💚</emphasis>',
+							'<emphasis>We appreciate your patience while our moderators work hard to keep Moningm safe, and look forward to helping you share your content! 💚</emphasis>',
 					}),
 				},
 			],

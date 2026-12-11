@@ -3,9 +3,9 @@
 	<img alt="Modrinth Docs Cover" src="../../.github/assets/docs_cover.png">
 </picture>
 
-# Modrinth Documentation
+# Moningm Documentation
 
-Welcome to the Modrinth documentation!
+Welcome to the Moningm documentation!
 
 ## Development
 

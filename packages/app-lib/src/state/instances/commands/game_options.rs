@@ -39,7 +39,7 @@ pub(crate) async fn game_options_sync_is_enabled(
 }
 
 /// Loads two version numbers: one for the shared values and one for the list of
-/// Minecraft settings Modrinth knows how to sync.
+/// Minecraft settings Moningm knows how to sync.
 ///
 /// If the code contains a newer list than the database remembers, use the newer
 /// version without writing to the database just to update this number.

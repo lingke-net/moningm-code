@@ -578,7 +578,7 @@ const messages = defineMessages({
 	adsConsentBody: {
 		id: 'app.ads-consent.body',
 		defaultMessage:
-			'Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance.',
+			'Ads make Moningm possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance.',
 	},
 	adsConsentManage: {
 		id: 'app.ads-consent.manage',
@@ -1601,7 +1601,7 @@ const updatePopupMessages = defineMessages({
 	},
 	downloadedBody: {
 		id: 'app.update-popup.body.download-complete',
-		defaultMessage: `Modrinth App v{version} has finished downloading. Reload to update now, or automatically when you close Modrinth App.`,
+		defaultMessage: `Modrinth App v{version} has finished downloading. Reload to update now, or automatically when you close Moningm App.`,
 	},
 	linuxBody: {
 		id: 'app.update-popup.body.linux',

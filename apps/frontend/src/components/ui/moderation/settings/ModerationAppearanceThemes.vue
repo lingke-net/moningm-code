@@ -11,46 +11,45 @@ const theme = useModerationAppearanceTheme()
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	import: {
-		id: 'moderation.appearance.import',
-		defaultMessage: 'Import theme',
+		id: 'moderation.appearance.zh.import',
+		defaultMessage: '导入主题',
 	},
 	export: {
-		id: 'moderation.appearance.export',
-		defaultMessage: 'Export theme',
+		id: 'moderation.appearance.zh.export',
+		defaultMessage: '导出主题',
 	},
-	json: { id: 'moderation.appearance.json', defaultMessage: 'Theme JSON' },
+	json: { id: 'moderation.appearance.zh.json', defaultMessage: '主题 JSON' },
 	importHelp: {
-		id: 'moderation.appearance.import-help',
-		defaultMessage:
-			'Paste theme JSON or choose a JSON file, then apply it to preview your appearance.',
+		id: 'moderation.appearance.zh.import-help',
+		defaultMessage: '粘贴主题 JSON 或选择 JSON 文件，然后应用以预览外观。',
 	},
 	exportHelp: {
-		id: 'moderation.appearance.export-help',
-		defaultMessage: 'Copy your appearance as JSON or download it to share or import later.',
+		id: 'moderation.appearance.zh.export-help',
+		defaultMessage: '将外观复制为 JSON 或下载，以便分享或稍后导入。',
 	},
 	file: {
-		id: 'moderation.appearance.file',
-		defaultMessage: 'Choose JSON file',
+		id: 'moderation.appearance.zh.file',
+		defaultMessage: '选择 JSON 文件',
 	},
 	download: {
-		id: 'moderation.appearance.download',
-		defaultMessage: 'Download JSON',
+		id: 'moderation.appearance.zh.download',
+		defaultMessage: '下载 JSON',
 	},
-	copy: { id: 'moderation.appearance.copy', defaultMessage: 'Copy JSON' },
-	copied: { id: 'moderation.appearance.copied', defaultMessage: 'Copied!' },
-	apply: { id: 'moderation.appearance.apply', defaultMessage: 'Apply theme' },
+	copy: { id: 'moderation.appearance.zh.copy', defaultMessage: '复制 JSON' },
+	copied: { id: 'moderation.appearance.zh.copied', defaultMessage: '已复制！' },
+	apply: { id: 'moderation.appearance.zh.apply', defaultMessage: '应用主题' },
 	invalid: {
-		id: 'moderation.appearance.invalid',
+		id: 'moderation.appearance.zh.invalid',
 		defaultMessage:
-			'Invalid theme. Use a version 1 review appearance export with all seven values, valid hex colors, opacity from 0–100, and border width from 0–8.',
+			'主题无效。请使用版本 1 的审核外观导出数据，包含全部七个值、有效的十六进制颜色、不透明度 0–100 及边框宽度 0–8。',
 	},
 	fileError: {
-		id: 'moderation.appearance.file-error',
-		defaultMessage: 'Could not read this file. Choose a JSON file smaller than 64 KB.',
+		id: 'moderation.appearance.zh.file-error',
+		defaultMessage: '无法读取此文件。请选择小于 64 KB 的 JSON 文件。',
 	},
 	copyError: {
-		id: 'moderation.appearance.copy-error',
-		defaultMessage: 'Could not copy automatically. Select and copy the JSON below.',
+		id: 'moderation.appearance.zh.copy-error',
+		defaultMessage: '无法自动复制。请选中并复制下方的 JSON。',
 	},
 })
 const root = ref<HTMLElement>()

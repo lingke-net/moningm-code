@@ -32,6 +32,7 @@ import {
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 import { computed, ref, watch } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import {
 	type SharedInstanceModerationUser,
 	sharedInstanceQueryOptions,
@@ -57,6 +58,14 @@ const emit = defineEmits<{
 	hide: []
 	instanceChange: [instanceId: string]
 }>()
+const props = withDefaults(defineProps<{ forceChinese?: boolean }>(), {
+	forceChinese: false,
+})
+const t = useAdminChinese()
+
+function uiText(id: string, chinese: string, english: string, values?: Record<string, unknown>) {
+	return props.forceChinese ? t(id, chinese, values) : english
+}
 
 const client = injectModrinthClient()
 const queryClient = useQueryClient()
@@ -66,7 +75,7 @@ const {
 	liftQuarantine,
 	banUser,
 	deleteFile,
-} = useSharedInstanceModeration()
+} = useSharedInstanceModeration(props.forceChinese)
 
 const modal = ref<InstanceType<typeof NewModal> | null>(null)
 const quarantineModal = ref<InstanceType<typeof SharedInstanceQuarantineModal> | null>(null)
@@ -79,11 +88,14 @@ const pendingDelete = ref<InspectorRow | null>(null)
 const activeTab = ref<TabsValue>('content')
 const openedTabs = ref(new Set<TabsValue>(['content']))
 const tabs: TabsTab[] = [
-	{ value: 'content', label: 'Content' },
-	{ value: 'files', label: 'Files' },
-	{ value: 'members', label: 'Members' },
-	{ value: 'instances', label: 'Other instances' },
-	{ value: 'owner', label: 'Owner info' },
+	{ value: 'content', label: uiText('shared-instances.content-tab', '内容', 'Content') },
+	{ value: 'files', label: uiText('shared-instances.files-tab', '文件', 'Files') },
+	{ value: 'members', label: uiText('shared-instances.members-tab', '成员', 'Members') },
+	{
+		value: 'instances',
+		label: uiText('shared-instances.other-instances-tab', '其他实例', 'Other instances'),
+	},
+	{ value: 'owner', label: uiText('shared-instances.owner-tab', '所有者信息', 'Owner info') },
 ]
 const isVersionTab = computed(() => activeTab.value === 'content' || activeTab.value === 'files')
 const tableScroll = ref<HTMLElement | null>(null)
@@ -111,7 +123,7 @@ const { data: ownerBlacklist } = useQuery(
 const quarantineOptions: ButtonMenuOption[] = [
 	{
 		id: 'ban-owner',
-		label: 'Ban from shared instances',
+		label: uiText('shared-instances.ban', '封禁共享实例权限', 'Ban from shared instances'),
 		icon: BanIcon,
 		tone: 'red',
 		action: promptBanOwner,
@@ -161,7 +173,38 @@ const {
 	filterOptions,
 	overrideFiles,
 	resetContentFilters,
-} = useInspectorContent(rawVersion, content)
+} = useInspectorContent(rawVersion, content, props.forceChinese)
+const localizedSortOptions = computed(() =>
+	sortOptions.map((option) => ({
+		...option,
+		label: uiText(
+			`shared-instances.sort-${option.value}`,
+			option.value === 'uploaded' ? '优先显示上传内容' : '名称',
+			option.label,
+		),
+	})),
+)
+const localizedFilterOptions = computed(() =>
+	filterOptions.value.map((option) => {
+		const chineseLabels: Record<string, string> = {
+			uploaded: '已上传',
+			mod: '模组',
+			resourcepack: '资源包',
+			shader: '光影',
+			datapack: '数据包',
+			plugin: '插件',
+			modpack: '整合包',
+		}
+		return {
+			...option,
+			label: uiText(
+				`shared-instances.filter-${option.id}`,
+				chineseLabels[option.id] ?? option.label,
+				option.label,
+			),
+		}
+	}),
+)
 
 watch(activeVersion, resetContentFilters)
 
@@ -171,7 +214,9 @@ watch(activeTab, (tab) => {
 
 const instanceSummary = computed(() => ({
 	id: instanceId.value ?? '',
-	name: details.value?.name ?? 'Shared instance',
+	name:
+		details.value?.name ??
+		uiText('shared-instances.shared-instance', '共享实例', 'Shared instance'),
 	icon_url: details.value?.icon_url,
 }))
 const isInstanceQuarantined = computed(
@@ -183,7 +228,15 @@ const versionOptions = computed<ComboboxOption<number>[]>(() =>
 		const version = summary.version === rawVersion.value?.version ? rawVersion.value : summary
 		return {
 			value: version.version,
-			label: `Version ${version.version}${reportedVersions.value.includes(version.version) ? ' · Reported' : ''}`,
+			label: uiText(
+				'shared-instances.version-label-reported',
+				'版本 {version}{reported}',
+				`Version ${version.version}${reportedVersions.value.includes(version.version) ? ' · Reported' : ''}`,
+				{
+					version: version.version,
+					reported: reportedVersions.value.includes(version.version) ? ' · 已举报' : '',
+				},
+			),
 			subLabel: version.game_version
 				? `Minecraft ${version.game_version} · ${formatSharedInstanceLoader(version)}`
 				: undefined,
@@ -213,7 +266,7 @@ function copyInspectorLink() {
 	if (!details.value) return
 	void copyText(
 		sharedInstanceInspectorUrl(details.value.owner.id, details.value.id, activeVersion.value),
-		'Inspector link copied',
+		uiText('shared-instances.link-copied', '检查器链接已复制', 'Inspector link copied'),
 	)
 }
 
@@ -265,7 +318,11 @@ defineExpose({ show, hide })
 				<span class="truncate text-2xl font-semibold text-contrast">{{
 					instanceSummary.name
 				}}</span>
-				<CopyCode v-if="instanceId" v-tooltip="'Copy instance ID'" :text="instanceId" />
+				<CopyCode
+					v-if="instanceId"
+					v-tooltip="uiText('shared-instances.copy-instance-id', '复制实例 ID', 'Copy instance ID')"
+					:text="instanceId"
+				/>
 			</div>
 		</template>
 		<template #header-actions>
@@ -287,24 +344,26 @@ defineExpose({ show, hide })
 					@click="liftQuarantine(instanceSummary)"
 				>
 					<LockOpenIcon />
-					Lift quarantine
+					{{ uiText('shared-instances.lift-quarantine', '解除隔离', 'Lift quarantine') }}
 				</Button>
 				<SplitButton
 					v-else
 					type="colored"
 					color="orange"
-					menu-label="More moderation actions"
+					:menu-label="
+						uiText('shared-instances.moderation-actions', '更多审核操作', 'More moderation actions')
+					"
 					:options="quarantineOptions"
 					:disabled="actionPending"
 					:menu-disabled="ownerBlacklist?.blacklisted !== false"
 					@click="quarantineModal?.show()"
 				>
 					<LockIcon />
-					Quarantine
+					{{ uiText('shared-instances.quarantine', '隔离', 'Quarantine') }}
 				</SplitButton>
 				<IconButton
-					v-tooltip="'Copy inspector link'"
-					label="Copy inspector link"
+					v-tooltip="uiText('shared-instances.copy-link', '复制检查器链接', 'Copy inspector link')"
+					:label="uiText('shared-instances.copy-link', '复制检查器链接', 'Copy inspector link')"
 					@click="copyInspectorLink"
 				>
 					<LinkIcon />
@@ -317,22 +376,44 @@ defineExpose({ show, hide })
 			class="flex min-h-64 items-center justify-center gap-2 p-6 text-secondary"
 		>
 			<LoaderCircleIcon class="size-6 animate-spin" />
-			Loading shared instance…
+			{{
+				uiText('shared-instances.loading-instance', '正在加载共享实例…', 'Loading shared instance…')
+			}}
 		</div>
 		<div v-else-if="detailsError" class="p-6">
 			<Admonition
 				type="critical"
-				header="Failed to load shared instance"
-				:body="getRequestErrorMessage(detailsError, 'The shared instance could not be loaded.')"
+				:header="
+					uiText(
+						'shared-instances.instance-load-error',
+						'加载共享实例失败',
+						'Failed to load shared instance',
+					)
+				"
+				:body="
+					getRequestErrorMessage(
+						detailsError,
+						uiText(
+							'shared-instances.instance-load-description',
+							'无法加载该共享实例。',
+							'The shared instance could not be loaded.',
+						),
+					)
+				"
 				show-actions-underneath
 			>
 				<template #actions>
-					<Button @click="refetchDetails()">Try again</Button>
+					<Button @click="refetchDetails()">
+						{{ uiText('shared-instances.retry', '重试', 'Try again') }}
+					</Button>
 				</template>
 			</Admonition>
 		</div>
 		<div v-else-if="details" class="flex h-[min(720px,calc(95vh-8rem))] flex-col overflow-hidden">
-			<section aria-label="Shared instance details" class="flex min-h-0 min-w-0 flex-1 flex-col">
+			<section
+				:aria-label="uiText('shared-instances.details', '共享实例详情', 'Shared instance details')"
+				class="flex min-h-0 min-w-0 flex-1 flex-col"
+			>
 				<div
 					class="flex shrink-0 flex-col gap-4 border-0 border-b border-solid border-surface-4 px-6 py-4"
 				>
@@ -346,17 +427,31 @@ defineExpose({ show, hide })
 						v-model="searchQuery"
 						:icon="SearchIcon"
 						type="search"
-						:placeholder="`Search ${rows.length} ${rows.length === 1 ? 'item' : 'items'}`"
-						:aria-label="`Search ${rows.length} ${rows.length === 1 ? 'item' : 'items'}`"
+						:placeholder="
+							uiText(
+								'shared-instances.search-items',
+								'搜索 {count} 个项目',
+								`Search ${rows.length} ${rows.length === 1 ? 'item' : 'items'}`,
+								{ count: rows.length },
+							)
+						"
+						:aria-label="
+							uiText(
+								'shared-instances.search-items',
+								'搜索 {count} 个项目',
+								`Search ${rows.length} ${rows.length === 1 ? 'item' : 'items'}`,
+								{ count: rows.length },
+							)
+						"
 						clearable
 					/>
 					<div class="flex flex-wrap items-center gap-2">
 						<div class="w-44 shrink-0">
 							<Combobox
 								v-model="sortMode"
-								:options="sortOptions"
+								:options="localizedSortOptions"
 								trigger-size="sm"
-								aria-label="Sort content"
+								:aria-label="uiText('shared-instances.sort-content', '排序内容', 'Sort content')"
 							>
 								<template #prefix>
 									<SortAscIcon class="size-4 shrink-0" />
@@ -365,13 +460,19 @@ defineExpose({ show, hide })
 						</div>
 						<template v-if="filterOptions.length > 1">
 							<div class="h-6 w-px shrink-0 bg-surface-5" />
-							<FilterPills v-model="selectedFilters" :options="filterOptions" />
+							<FilterPills v-model="selectedFilters" :options="localizedFilterOptions" />
 						</template>
 					</div>
 				</div>
 
 				<div v-if="!versionQueryEnabled && isVersionTab" class="p-8 text-center text-secondary">
-					No versions have been published.
+					{{
+						uiText(
+							'shared-instances.no-versions',
+							'尚未发布任何版本。',
+							'No versions have been published.',
+						)
+					}}
 				</div>
 				<template v-if="versionQueryEnabled">
 					<template v-if="activeTab === 'content'">
@@ -380,25 +481,47 @@ defineExpose({ show, hide })
 							class="flex flex-1 items-center justify-center gap-2 p-8 text-secondary"
 						>
 							<LoaderCircleIcon class="size-6 animate-spin" />
-							Loading content…
+							{{ uiText('shared-instances.loading-content', '正在加载内容…', 'Loading content…') }}
 						</div>
 						<div v-else-if="contentError" class="p-6">
 							<Admonition
 								type="critical"
-								header="Failed to load content"
+								:header="
+									uiText(
+										'shared-instances.content-load-error',
+										'加载内容失败',
+										'Failed to load content',
+									)
+								"
 								:body="
 									getRequestErrorMessage(
 										contentError,
-										'The content for this version could not be loaded.',
+										uiText(
+											'shared-instances.content-load-description',
+											'无法加载此版本的内容。',
+											'The content for this version could not be loaded.',
+										),
 									)
 								"
 							/>
 						</div>
 						<div v-else-if="!rows.length" class="p-8 text-center text-secondary">
-							This version has no content.
+							{{
+								uiText(
+									'shared-instances.no-content',
+									'此版本没有内容。',
+									'This version has no content.',
+								)
+							}}
 						</div>
 						<div v-else-if="!visibleRows.length" class="p-8 text-center text-secondary">
-							No content matches your search.
+							{{
+								uiText(
+									'shared-instances.no-content-results',
+									'没有符合搜索条件的内容。',
+									'No content matches your search.',
+								)
+							}}
 						</div>
 						<div v-else class="relative min-h-0 flex-1">
 							<div ref="tableScroll" class="h-full overflow-y-auto px-6 pb-6 @container">
@@ -426,6 +549,7 @@ defineExpose({ show, hide })
 						:files="overrideFiles"
 						:loading="versionPending"
 						:error="versionError"
+						:force-chinese="props.forceChinese"
 						@refresh="refetchVersion()"
 					/>
 				</template>
@@ -434,6 +558,7 @@ defineExpose({ show, hide })
 					v-show="activeTab === 'members'"
 					class="min-h-0 flex-1"
 					:members="memberRows"
+					:force-chinese="props.forceChinese"
 				/>
 				<SharedInstanceUserInstancesPanel
 					v-if="openedTabs.has('instances')"
@@ -441,6 +566,7 @@ defineExpose({ show, hide })
 					class="min-h-0 flex-1 overflow-y-auto p-6"
 					:user-id="details.owner.id"
 					:exclude-instance-id="details.id"
+					:force-chinese="props.forceChinese"
 					@inspect="inspectOtherInstance"
 				/>
 				<SharedInstanceOwnerPanel
@@ -448,24 +574,43 @@ defineExpose({ show, hide })
 					v-show="activeTab === 'owner'"
 					class="min-h-0 flex-1"
 					:owner="details.owner"
+					:force-chinese="props.forceChinese"
 				/>
 			</section>
 		</div>
 
-		<SharedInstanceQuarantineModal ref="quarantineModal" :instance="instanceSummary" />
+		<SharedInstanceQuarantineModal
+			ref="quarantineModal"
+			:instance="instanceSummary"
+			:force-chinese="props.forceChinese"
+		/>
 		<ConfirmLeaveModal
 			ref="deleteModal"
-			title="Delete file?"
-			:header="`Delete ${pendingDelete?.fileName ?? 'this file'}`"
-			body="The file is removed from this version of the shared instance. Members who install it afterwards won't receive it."
-			stay-label="Cancel"
-			leave-label="Delete file"
+			:title="uiText('shared-instances.delete-file-title', '删除文件？', 'Delete file?')"
+			:header="
+				uiText(
+					'shared-instances.delete-file',
+					'删除 {file}',
+					`Delete ${pendingDelete?.fileName ?? 'this file'}`,
+					{ file: pendingDelete?.fileName ?? '此文件' },
+				)
+			"
+			:body="
+				uiText(
+					'shared-instances.delete-file-description',
+					'该文件将从此共享实例版本中移除。之后安装此版本的成员将无法获取该文件。',
+					`The file is removed from this version of the shared instance. Members who install it afterwards won't receive it.`,
+				)
+			"
+			:stay-label="uiText('shared-instances.cancel', '取消', 'Cancel')"
+			:leave-label="uiText('shared-instances.delete-file-label', '删除文件', 'Delete file')"
 			admonition-type="critical"
 		/>
 		<SharedInstanceBanModal
 			ref="banModal"
 			:username="details?.owner.username ?? 'owner'"
 			subject="owner"
+			:force-chinese="props.forceChinese"
 		/>
 	</NewModal>
 </template>

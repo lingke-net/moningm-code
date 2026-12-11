@@ -11,7 +11,7 @@ pub struct Download {
     pub domain: String,
     pub site_path: String,
 
-    // Modrinth User ID for logged in users, default 0
+    // Moningm User ID for logged in users, default 0
     pub user_id: u64,
     // default is 0 if unknown
     pub project_id: u64,
@@ -74,9 +74,9 @@ pub struct PageView {
     pub domain: String,
     pub site_path: String,
 
-    // Modrinth User ID for logged in users
+    // Moningm User ID for logged in users
     pub user_id: u64,
-    // Modrinth Project ID (used for payouts)
+    // Moningm Project ID (used for payouts)
     pub project_id: u64,
     // whether this view will be monetized / counted for payouts
     pub monetized: bool,
@@ -94,11 +94,11 @@ pub struct Playtime {
     pub recorded: i64,
     pub seconds: u64,
 
-    // Modrinth User ID for logged in users (unused atm)
+    // Moningm User ID for logged in users (unused atm)
     pub user_id: u64,
-    // Modrinth Project ID
+    // Moningm Project ID
     pub project_id: u64,
-    // Modrinth Version ID
+    // Moningm Version ID
     pub version_id: u64,
 
     pub loader: String,

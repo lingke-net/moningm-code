@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="You've been invited to an organization"
 		:manual-links="[
-			{ link: 'https://modrinth.com/organization/{organization.id}', label: 'Organization page' },
+			{ link: 'https://moningm.com/organization/{organization.id}', label: 'Organization page' },
 			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
@@ -39,7 +39,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 			has invited you to join the organization
 			<b
 				><VLink
-					href="https://modrinth.com/organization/{organization.id}"
+					href="https://moningm.com/organization/{organization.id}"
 					class="text-green underline"
 				>
 					{organization.name}

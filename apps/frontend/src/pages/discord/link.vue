@@ -38,8 +38,8 @@ onMounted(async () => {
 <template>
 	<section class="discord-link-container universal-card">
 		<h1>{{ isLinkedCallback ? 'Modrinth account linked' : 'Linking Discord' }}</h1>
-		<p v-if="isLinkedCallback">Your Modrinth account has been linked to the Discord server.</p>
-		<p v-else-if="!error">Connecting your Modrinth account to the Discord server...</p>
+		<p v-if="isLinkedCallback">Your Moningm account has been linked to the Discord server.</p>
+		<p v-else-if="!error">Connecting your Moningm account to the Discord server...</p>
 		<p v-else>Discord linking failed. Please try again later.</p>
 	</section>
 </template>

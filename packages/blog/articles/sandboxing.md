@@ -7,13 +7,13 @@ authors: [BLF3MwX8, xSQqYYIN, bOHH0P9Z, AJfd8YH6]
 
 Hey everyone,
 
-Malicious mods have been a problem for as long as modding has been around. While we extensively review content on Modrinth, no review process is perfect, and we don't want your safety to depend solely on where you download your mods. To provide an additional layer of protection, we've introduced sandboxing in Modrinth App, which limits what mods can access on your computer.
+Malicious mods have been a problem for as long as modding has been around. While we extensively review content on Modrinth, no review process is perfect, and we don't want your safety to depend solely on where you download your mods. To provide an additional layer of protection, we've introduced sandboxing in Moningm App, which limits what mods can access on your computer.
 
-We want this protection to extend beyond Modrinth App, so we've made our [sandboxing crate available here](https://github.com/modrinth/code/tree/main/packages/modrinth-sandbox) for other launchers to experiment with. Once we're completely happy with how it works, we plan to work with a handful of launchers to help them implement it as well.
+We want this protection to extend beyond Moningm App, so we've made our [sandboxing crate available here](https://github.com/modrinth/code/tree/main/packages/modrinth-sandbox) for other launchers to experiment with. Once we're completely happy with how it works, we plan to work with a handful of launchers to help them implement it as well.
 
 ### We need your help testing
 
-Before enabling sandboxing by default, we need to find compatibility issues. If you're a creator, please enable sandboxing in Modrinth App and test your mods in-game. Make sure to test the individual features of your project and not just whether the game launches.
+Before enabling sandboxing by default, we need to find compatibility issues. If you're a creator, please enable sandboxing in Moningm App and test your mods in-game. Make sure to test the individual features of your project and not just whether the game launches.
 
 If you run into any issues, let us know in the #sandboxing channel on our [Discord](https://discord.modrinth.com). We'll work with you to either support your use case or find an alternative implementation that works within the sandbox.
 
@@ -27,7 +27,7 @@ If you run into any issues, let us know in the #sandboxing channel on our [Disco
 
 ## What is sandboxing?
 
-Sandboxing is a security feature in Modrinth App that limits what Minecraft and mods can access on your computer.
+Sandboxing is a security feature in Moningm App that limits what Minecraft and mods can access on your computer.
 
 When you run an instance, you're allowing Minecraft and any mods you've installed to run code on your computer. This means a malicious mod could access your personal files, steal your account credentials, or make unwanted changes to your system.
 
@@ -41,16 +41,16 @@ The main restriction is around which files and folders on your computer the inst
 
 ## When should I use sandboxing?
 
-Eventually, we'd like to have the sandbox enabled for all instances, regardless of whether the content is published on Modrinth or comes from somewhere else. However, it will take some time and work to ensure the majority of mods work out of the box with the sandbox enabled.
+Eventually, we'd like to have the sandbox enabled for all instances, regardless of whether the content is published on Moningm or comes from somewhere else. However, it will take some time and work to ensure the majority of mods work out of the box with the sandbox enabled.
 
 For now, the sandbox is disabled by default for all instances. We encourage you to enable it and see how it impacts the mods installed on your instance.
 
 ## Managing your sandbox settings
 
-You can configure the sandbox globally in Modrinth App's settings. This includes when the sandbox is enabled and any additional permissions you'd like your instances to have, such as access to specific files or folders on your computer.
+You can configure the sandbox globally in Moningm App's settings. This includes when the sandbox is enabled and any additional permissions you'd like your instances to have, such as access to specific files or folders on your computer.
 
 <div class="video-wrapper mb-8">
-	<video autoplay loop muted playsinline aria-label="Customizing the sandboxing settings for an instance in Modrinth App, then confirming the risks shown in the Disable the sandbox dialog.">
+	<video autoplay loop muted playsinline aria-label="Customizing the sandboxing settings for an instance in Moningm App, then confirming the risks shown in the Disable the sandbox dialog.">
 		<source src="/news/article/sandboxing/settings.webm" type="video/webm" />
 	</video>
 </div>
@@ -89,7 +89,7 @@ Sandboxed mods can still perform many operations on your Minecraft account, like
 <details>
 <summary>How do I know if sandboxing is breaking mods in my instance?</summary>
 
-The most common tell is a mod reporting that a file can't be accessed, that a file which should be accessible is missing, or that another program like Steam or Discord isn't running when it is. Mods should be designed to gracefully report any permission issues to the user, but some mods may silently break or crash instead. Depending on the nature of the error, you should contact either Modrinth support or the developer of the mod.
+The most common tell is a mod reporting that a file can't be accessed, that a file which should be accessible is missing, or that another program like Steam or Discord isn't running when it is. Mods should be designed to gracefully report any permission issues to the user, but some mods may silently break or crash instead. Depending on the nature of the error, you should contact either Moningm support or the developer of the mod.
 
 </details>
 

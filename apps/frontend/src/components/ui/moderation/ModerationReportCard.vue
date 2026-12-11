@@ -10,14 +10,14 @@
 			>
 				<div class="text-md flex flex-col flex-wrap gap-1 sm:flex-row sm:items-center">
 					<span class="flex items-center gap-1">
-						<span class="text-secondary">Reported for</span>
+						<span class="text-secondary">{{ t('reported-for', '举报原因') }}</span>
 						<span class="font-semibold text-contrast">
 							{{ formattedReportType }}
 						</span>
 					</span>
 					<div class="flex flex-wrap items-center gap-1">
-						<span class="hidden text-secondary sm:inline">by</span>
-						<span class="text-secondary sm:hidden">Reporter:</span>
+						<span class="hidden text-secondary sm:inline">{{ t('by', '举报人：') }}</span>
+						<span class="text-secondary sm:hidden">{{ t('reporter', '举报人：') }}</span>
 						<ModerationOwnerLink :owner="reporter" />
 						<CreatorStatusStats v-if="cardRequested" :id="reporter.id" kind="user" class="!mt-0" />
 					</div>
@@ -31,13 +31,13 @@
 						{{ formatRelativeTime(report.created) }}
 					</span>
 					<div class="flex items-center gap-2">
-						<CopyCode v-tooltip="'Copy report ID'" :text="report.id" />
+						<CopyCode v-tooltip="t('copy-report-id', '复制举报 ID')" :text="report.id" />
 						<CopyLinkButton
-							copy-label="Copy report link"
-							:url="`https://modrinth.com/moderation/reports/${props.report.id}`"
+							:copy-label="t('copy-report-link', '复制举报链接')"
+							:url="`https://moningm.com/moderation/reports/${props.report.id}`"
 						/>
 						<ButtonLink
-							v-tooltip="'Open in new tab'"
+							v-tooltip="t('open-in-new-tab', '在新标签页中打开')"
 							:href="`/moderation/reports/${props.report.id}`"
 							target="_blank"
 							circular
@@ -96,7 +96,10 @@
 						v-if="report.item_type === 'version' && report.version"
 						class="text-sm text-secondary"
 					>
-						{{ report.version.files.find((f) => f.primary)?.filename || 'Unknown Version' }}
+						{{
+							report.version.files.find((f) => f.primary)?.filename ||
+							t('unknown-version', '未知版本')
+						}}
 					</span>
 					<span
 						v-if="
@@ -105,7 +108,7 @@
 						"
 						class="text-sm text-secondary"
 					>
-						Version {{ report.shared_instance_version_id }}
+						{{ t('version-id', '版本') }} {{ report.shared_instance_version_id }}
 					</span>
 					<CopyCode v-if="report.item_type === 'shared-instance'" :text="report.item_id" />
 					<span
@@ -113,7 +116,7 @@
 						class="bg-orange-highlight inline-flex items-center gap-1 rounded-full border border-solid border-orange px-2.5 py-1 text-sm font-semibold text-orange"
 					>
 						<LockIcon class="size-4" />
-						Quarantined
+						{{ t('quarantined', '已隔离') }}
 					</span>
 				</template>
 				<template #subtitle>
@@ -122,7 +125,7 @@
 						v-tooltip="formatDateTime(report.user.created)"
 						class="cursor-help text-sm text-secondary"
 					>
-						Joined {{ formatRelativeTime(report.user.created) }}
+						{{ t('joined', '加入时间：{date}', { date: formatRelativeTime(report.user.created) }) }}
 					</span>
 					<template v-else-if="report.item_type === 'shared-instance' && !itemOwner">
 						<Button
@@ -133,11 +136,11 @@
 							@click="refetchSharedInstanceDetails()"
 						>
 							<ReceiptTextIcon />
-							Retry loading shared instance details
+							{{ t('retry-loading-instance-details', '重试加载共享实例详情') }}
 						</Button>
 						<span v-else class="flex items-center gap-1.5 text-sm text-secondary">
 							<LoaderCircleIcon class="size-4 animate-spin" />
-							Loading shared instance details…
+							{{ t('loading-instance-details', '正在加载共享实例详情……') }}
 						</span>
 					</template>
 				</template>
@@ -146,7 +149,7 @@
 		<CollapsibleRegion
 			v-model:collapsed="isThreadCollapsed"
 			:expand-text="expandText"
-			collapse-text="Collapse thread"
+			:collapse-text="t('collapse-thread', '收起讨论')"
 			:disabled="disableCollapsing"
 		>
 			<div class="bg-surface-2 pt-2">
@@ -166,7 +169,7 @@
 								class="flex items-center gap-2 border-0 border-t border-solid border-surface-4 px-4 py-6 text-secondary"
 							>
 								<LoaderCircleIcon class="size-5 animate-spin" />
-								Loading shared instance details…
+								{{ t('loading-instance-details', '正在加载共享实例详情……') }}
 							</div>
 							<div
 								v-else-if="sharedInstanceError"
@@ -174,11 +177,13 @@
 							>
 								<div class="flex flex-col gap-1">
 									<span class="font-semibold text-contrast">
-										Shared instance details could not be loaded
+										{{ t('load-instance-details-error', '无法加载共享实例详情') }}
 									</span>
 									<span class="text-sm text-secondary">{{ sharedInstanceError }}</span>
 								</div>
-								<Button type="outlined" @click="refetchSharedInstanceDetails()">Try again</Button>
+								<Button type="outlined" @click="refetchSharedInstanceDetails()">
+									{{ t('retry', '重试') }}
+								</Button>
 							</div>
 							<SharedInstanceReportContext
 								v-else-if="sharedInstanceDetails"
@@ -196,7 +201,7 @@
 							@click="reopenReport()"
 						>
 							<CheckCircleIcon class="size-4" />
-							Reopen report
+							{{ t('reopen-report', '重新打开举报') }}
 						</Button>
 					</template>
 					<template #additionalActions="{ hasReply }">
@@ -209,7 +214,7 @@
 								@click="closeReport(true)"
 							>
 								<CheckCircleIcon class="size-4" />
-								Reply and close
+								{{ t('reply-and-close', '回复并关闭') }}
 							</Button>
 							<Button
 								v-else
@@ -219,7 +224,7 @@
 								@click="closeReport()"
 							>
 								<CheckCircleIcon class="size-4" />
-								Close report
+								{{ t('close-report', '关闭举报') }}
 							</Button>
 						</template>
 					</template>
@@ -284,8 +289,11 @@ import ModerationOwnerLink, { type ModerationOwner } from './ModerationOwnerLink
 import SharedInstanceInspectorModal from './shared-instance-inspector/index.vue'
 import SharedInstanceReportContext from './SharedInstanceReportContext.vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
 const { addNotification } = injectNotificationManager()
 const { formatMessage } = useVIntl()
+const t = useModerationChinese()
 const client = injectModrinthClient()
 const queryClient = useQueryClient()
 const auth = useAuthState()
@@ -342,7 +350,7 @@ const sharedInstanceError = computed(() =>
 	sharedInstanceQueryError.value
 		? getRequestErrorMessage(
 				sharedInstanceQueryError.value,
-				'Failed to load shared instance details.',
+				t('load-instance-details-error', '无法加载共享实例详情。'),
 			)
 		: null,
 )
@@ -396,7 +404,7 @@ const threadWithReportBody = computed(() => {
 		author_id: props.report.reporter_user.id,
 		body: {
 			type: 'text' as const,
-			body: props.report.body || 'Report opened.',
+			body: props.report.body || t('report-opened', '已提交举报。'),
 			private: false,
 			replying_to: null,
 			associated_images: [],
@@ -418,9 +426,10 @@ const remainingMessageCount = computed(() => {
 })
 
 const expandText = computed(() => {
-	if (remainingMessageCount.value === 0) return 'Expand'
-	if (remainingMessageCount.value === 1) return 'Show 1 more message'
-	return `Show ${remainingMessageCount.value} more messages`
+	if (remainingMessageCount.value === 0) return t('expand-thread', '展开讨论')
+	return t('expand-thread-count', '展开讨论（{count} 条消息）', {
+		count: remainingMessageCount.value.toLocaleString('zh-CN'),
+	})
 })
 
 const reporter = computed<ModerationOwner>(() => ({
@@ -448,7 +457,7 @@ async function closeReport(reply = false) {
 		void refreshReportQuery()
 	} catch (err: any) {
 		addNotification({
-			title: 'Error closing report',
+			title: t('close-report-error', '关闭举报失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})
@@ -470,7 +479,7 @@ async function reopenReport() {
 		void refreshReportQuery()
 	} catch (err: any) {
 		addNotification({
-			title: 'Error reopening report',
+			title: t('reopen-report-error', '重新打开举报失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})
@@ -558,14 +567,17 @@ const reportItemAvatarUrl = computed(() => {
 })
 
 const reportItemTitle = computed(() => {
-	if (props.report.item_type === 'user') return props.report.user?.username || 'Unknown User'
+	if (props.report.item_type === 'user')
+		return props.report.user?.username || t('unknown-user', '未知用户')
 	if (props.report.item_type === 'shared-instance') {
 		return (
-			sharedInstanceDetails.value?.name || props.report.shared_instance?.name || 'Shared instance'
+			sharedInstanceDetails.value?.name ||
+			props.report.shared_instance?.name ||
+			t('shared-instance', '共享实例')
 		)
 	}
 
-	return props.report.project?.title || 'Unknown Project'
+	return props.report.project?.title || t('unknown-project', '未知项目')
 })
 
 const reportItemUrl = computed(() => {

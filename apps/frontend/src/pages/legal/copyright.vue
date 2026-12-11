@@ -1,117 +1,88 @@
 <template>
 	<div class="markdown-body">
-		<h1>Copyright Policy</h1>
-		<h2>Reporting Claims of Copyright Infringement</h2>
+		<h1>版权政策</h1>
+		<h2>报告版权侵权</h2>
 		<p>
-			We take claims of copyright infringement seriously. We will respond to notices of alleged
-			copyright infringement that comply with applicable law. If you believe any materials
-			accessible on or from this site (the <strong>"Website"</strong>) infringe your copyright, you
-			may request removal of those materials (or access to them) from the Website by submitting
-			written notification to our copyright agent designated below. In accordance with the Online
-			Copyright Infringement Liability Limitation Act of the Digital Millennium Copyright Act (17
-			U.S.C. § 512) (<strong>"DMCA"</strong>), the written notice (the
-			<strong>"DMCA Notice"</strong>) must include substantially the following:
+			我们认真对待版权侵权主张，并会处理符合适用法律要求的侵权通知。如果你认为可通过本网站（以下简称
+			<strong>“网站”</strong>）访问的材料侵犯了你的版权，可向下方指定的版权代理人提交书面通知，请求移除相关材料（或限制对其的访问）。根据《数字千年版权法案》（Digital Millennium Copyright Act）中的《在线版权侵权责任限制法》（17 U.S.C. § 512，以下简称
+			<strong>“DMCA”</strong>），书面通知（以下简称<strong>“DMCA 通知”</strong>）应实质性地包含以下内容：
 		</p>
 		<ul>
-			<li>Your physical or electronic signature.</li>
+			<li>你的亲笔签名或电子签名。</li>
 			<li>
-				Identification of the copyrighted work you believe to have been infringed or, if the claim
-				involves multiple works on the Website, a representative list of such works.
+				指出你认为遭到侵权的受版权保护作品；如主张涉及网站上的多部作品，请提供具有代表性的作品清单。
 			</li>
 			<li>
-				Identification of the material you believe to be infringing in a sufficiently precise manner
-				to allow us to locate that material.
+				以足够准确的方式指出你认为侵权的材料，以便我们定位该材料。
 			</li>
 			<li>
-				Adequate information by which we can contact you (including your name, postal address,
-				telephone number, and, if available, email address).
+				足以联系到你的信息，包括姓名、邮寄地址、电话号码，以及（如有）电子邮箱地址。
 			</li>
 			<li>
-				A statement that you have a good faith belief that use of the copyrighted material is not
-				authorized by the copyright owner, its agent, or the law.
+				声明你善意地认为，版权材料的使用未获版权所有者、其代理人授权，亦未获法律许可。
 			</li>
-			<li>A statement that the information in the written notice is accurate.</li>
+			<li>声明书面通知中的信息准确无误。</li>
 			<li>
-				A statement, under penalty of perjury, that you are authorized to act on behalf of the
-				copyright owner.
+				在伪证处罚约束下，声明你获授权代表版权所有者行事。
 			</li>
 		</ul>
-		<p>Our designated copyright agent to receive DMCA Notices is:</p>
+		<p>接收 DMCA 通知的指定版权代理人为：</p>
 		<p>
-			&emsp;DMCA Designated Agent<br />
-			&emsp;Rinth, Inc.<br />
+			&emsp;DMCA 指定代理人<br />
+			&emsp;Lenjing Moningm.<br />
 			&emsp;800 N King St<br />
 			&emsp;Suite 304 #3133<br />
 			&emsp;Wilmington, DE 19801<br />
-			&emsp;Phone: +1 (201) 431-5015<br />
+			&emsp;电话：+1 (201) 431-5015<br />
 			&emsp;<a href="mailto:dmca@modrinth.com">dmca@modrinth.com</a><br />
 		</p>
 		<p>
-			If you fail to comply with all of the requirements of Section 512(c)(3) of the DMCA, your DMCA
-			Notice may not be effective.
+			如果你的通知未满足 DMCA 第 512(c)(3) 条的全部要求，该 DMCA 通知可能不具效力。
 		</p>
 		<p>
-			Please be aware that if you knowingly materially misrepresent that material or activity on the
-			Website is infringing your copyright, you may be held liable for damages (including costs and
-			attorneys' fees) under Section 512(f) of the DMCA.
+			请注意，如果你明知而实质性地虚假陈述网站上的材料或活动侵犯了你的版权，你可能须依据 DMCA 第 512(f) 条承担损害赔偿责任（包括费用和律师费）。
 		</p>
-		<h2>Counter Notification Procedures</h2>
+		<h2>反通知程序</h2>
 		<p>
-			If you believe that material you posted on the Website was removed or access to it was
-			disabled by mistake or misidentification, you may file a counter notification with us (a
-			<strong>"Counter Notice"</strong>) by submitting written notification to our copyright agent
-			designated above. Pursuant to the DMCA, the Counter Notice must include substantially the
-			following:
+			如果你认为自己发布在网站上的材料因错误或误认而被移除或无法访问，可向上述指定版权代理人提交书面反通知（以下简称
+			<strong>“反通知”</strong>）。根据 DMCA，反通知应实质性地包含以下内容：
 		</p>
 		<ul>
-			<li>Your physical or electronic signature.</li>
+			<li>你的亲笔签名或电子签名。</li>
 			<li>
-				An identification of the material that has been removed or to which access has been disabled
-				and the location at which the material appeared before it was removed or access disabled.
+				指出已被移除或无法访问的材料，以及该材料在被移除或限制访问前所在的位置。
 			</li>
 			<li>
-				Adequate information by which we can contact you (including your name, postal address,
-				telephone number, and, if available, email address).
+				足以联系到你的信息，包括姓名、邮寄地址、电话号码，以及（如有）电子邮箱地址。
 			</li>
 			<li>
-				A statement under penalty of perjury by you that you have a good faith belief that the
-				material identified above was removed or disabled as a result of a mistake or
-				misidentification of the material to be removed or disabled.
+				在伪证处罚约束下，声明你善意地认为上述材料因错误或误认而被移除或限制访问。
 			</li>
 			<li>
-				A statement that you will consent to the jurisdiction of the Federal District Court for the
-				judicial district in which your address is located (or if you reside outside the United
-				States for any judicial district in which the Website may be found) and that you will accept
-				service from the person (or an agent of that person) who provided the Website with the
-				complaint at issue.
+				声明你同意接受你所在地址所属司法区的美国联邦地区法院管辖（如果你居住在美国境外，则同意接受网站可能所在司法区的任何联邦地区法院管辖），并同意接受向网站提交相关投诉的人士（或其代理人）送达法律文书。
 			</li>
 		</ul>
 		<p>
-			The DMCA allows us to restore the removed content if the party filing the original DMCA Notice
-			does not file a court action against you within ten business days of receiving the copy of
-			your Counter Notice.
+			如果最初提交 DMCA 通知的一方在收到你的反通知副本后的十个工作日内未对你提起诉讼，DMCA 允许我们恢复被移除的内容。
 		</p>
 		<p>
-			Please be aware that if you knowingly materially misrepresent that material or activity on the
-			Website was removed or disabled by mistake or misidentification, you may be held liable for
-			damages (including costs and attorneys' fees) under Section 512(f) of the DMCA.
+			请注意，如果你明知而实质性地虚假陈述网站上的材料或活动因错误或误认而被移除或限制访问，你可能须依据 DMCA 第 512(f) 条承担损害赔偿责任（包括费用和律师费）。
 		</p>
-		<h2>Repeat Infringers</h2>
+		<h2>屡次侵权者</h2>
 		<p>
-			It is our policy in appropriate circumstances to disable and/or terminate the accounts of
-			users who are repeat infringers.
+			在适当情况下，我们会停用和／或终止屡次侵权用户的账户。
 		</p>
 	</div>
 </template>
 
 <script setup>
 const description =
-	'The Copyright Policy of Modrinth, an open source modding platform focused on Minecraft.'
+	'Moningm 版权政策，介绍版权侵权通知与反通知程序。'
 
 useSeoMeta({
-	title: 'Copyright Policy - Modrinth',
+	title: '版权政策 - Moningm',
 	description,
-	ogTitle: 'Copyright Policy',
+	ogTitle: '版权政策',
 	ogDescription: description,
 })
 </script>

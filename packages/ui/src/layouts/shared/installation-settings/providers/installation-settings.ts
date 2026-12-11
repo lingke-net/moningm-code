@@ -61,7 +61,7 @@ export interface InstallationSettingsContext {
 	/** When false, hides change-version and reinstall buttons in linked state (default: true) */
 	showModpackVersionActions?: boolean | ComputedRef<boolean>
 
-	/** True when the linked modpack was uploaded as a local file rather than from Modrinth */
+	/** True when the linked modpack was uploaded as a local file rather than from Moningm */
 	isLocalFile?: boolean | ComputedRef<boolean>
 
 	/** True when an external source controls the linked modpack. */

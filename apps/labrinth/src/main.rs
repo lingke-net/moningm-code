@@ -378,9 +378,9 @@ async fn app(config: env::Config) -> std::io::Result<()> {
 
             "metaData": {
                 "title": "Modrinth API Documentation",
-                "description": "Reference documentation for the Modrinth API.",
+                "description": "Reference documentation for the Moningm API.",
                 "ogTitle": "Modrinth API Documentation",
-                "ogDescription": "Reference documentation for the Modrinth API."
+                "ogDescription": "Reference documentation for the Moningm API."
             },
 
             "modelsSectionLabel": "Schemas",

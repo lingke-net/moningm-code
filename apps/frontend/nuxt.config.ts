@@ -9,7 +9,7 @@ import moderationMessages, {
 	moderationMessagesDirectory,
 } from '../../packages/moderation/vite-plugin'
 
-const STAGING_API_URL = 'https://staging-api.modrinth.com/v2/'
+const STAGING_API_URL = 'https://api.moningm.com/v2/'
 const STAGING_SHARED_INSTANCES_API_URL = 'https://staging-shared-instances.modrinth.com'
 const API_CLIENT_SOURCE = fileURLToPath(
 	new URL('../../packages/api-client/src/index.ts', import.meta.url),
@@ -35,9 +35,9 @@ export default defineNuxtConfig({
 		buildAssetsDir: '/_assets/',
 		head: {
 			htmlAttrs: {
-				lang: 'en',
+				lang: 'zh-CN',
 			},
-			title: 'Modrinth',
+			title: 'Moningm',
 			link: [
 				// The type is necessary because the linter can't always compare this very nested/complex type on itself
 				...preloadedFonts.map((font): object => {
@@ -53,7 +53,7 @@ export default defineNuxtConfig({
 					rel: 'search',
 					type: 'application/opensearchdescription+xml',
 					href: '/opensearch.xml',
-					title: 'Modrinth mods',
+					title: 'Moningm mods',
 				},
 			],
 		},

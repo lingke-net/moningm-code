@@ -151,7 +151,7 @@ const messages = defineMessages({
 	discordRoleBannerBody: {
 		id: 'dashboard.discord-roles.banner.body',
 		defaultMessage:
-			"You're eligible for the {roles} {count, plural, one {role} other {roles}} on Discord. Link your Discord account through Modrinth and we'll sync {count, plural, one {it} other {them}} automatically.",
+			"You're eligible for the {roles} {count, plural, one {role} other {roles}} on Discord. Link your Discord account through Moningm and we'll sync {count, plural, one {it} other {them}} automatically.",
 	},
 	discordRoleBannerCta: {
 		id: 'dashboard.discord-roles.banner.cta',

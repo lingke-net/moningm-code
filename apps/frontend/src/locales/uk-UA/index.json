@@ -9,7 +9,7 @@
     "message": "Прийняти всі"
   },
   "ads-consent.body": {
-    "message": "Реклама підтримує існування Modrinth і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie на вебсайті, щоб персоналізувати рекламу та збирати метрики."
+    "message": "Реклама підтримує існування Moningm і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie на вебсайті, щоб персоналізувати рекламу та збирати метрики."
   },
   "ads-consent.manage": {
     "message": "Налаштувати"
@@ -18,7 +18,7 @@
     "message": "Відхилити всі"
   },
   "ads-consent.title": {
-    "message": "Ваша приватність і як реклама підтримує Modrinth"
+    "message": "Ваша приватність і як реклама підтримує Moningm"
   },
   "analytics.action.add": {
     "message": "Додати"
@@ -111,10 +111,10 @@
     "message": "Перегляд"
   },
   "analytics.chart.controls.modrinth-events": {
-    "message": "Події Modrinth"
+    "message": "Події Moningm"
   },
   "analytics.chart.controls.no-modrinth-events": {
-    "message": "На графіку немає подій Modrinth."
+    "message": "На графіку немає подій Moningm."
   },
   "analytics.chart.controls.no-project-events": {
     "message": "На графіку немає подій проєкту."
@@ -144,7 +144,7 @@
     "message": "Переглянути аналітичні деталі про монетизацію"
   },
   "analytics.chart.legend.monetization-details.description": {
-    "message": "Монетизація враховує лише перегляди й завантаження, здійснені через Modrinth. Для зарахування завантаження користувач повинний авторизуватися."
+    "message": "Монетизація враховує лише перегляди й завантаження, здійснені через Moningm. Для зарахування завантаження користувач повинний авторизуватися."
   },
   "analytics.chart.legend.monetization-details.title": {
     "message": "Деталі монетизованої аналітики"
@@ -225,10 +225,10 @@
     "message": "Оновлення"
   },
   "analytics.download-source.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "analytics.download-source.website": {
-    "message": "Сайт Modrinth"
+    "message": "Сайт Moningm"
   },
   "analytics.downloads.suffix": {
     "message": "завантажень"
@@ -414,7 +414,7 @@
     "message": "Завантаження"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Для монетизації зараховуються лише перегляди та завантаження, здійснені через Modrinth, щоб уникнути фальшувань. Завантаження через Modrinth App зараховуються, лише якщо користувач зареєстрований. Оскільки всі проєкти мають схоже відношення монетизованих завантажень, ваш прибуток не зміниться суттєво, якщо враховувати всі завантаження."
+    "message": "Для монетизації зараховуються лише перегляди та завантаження, здійснені через Moningm, щоб уникнути фальшувань. Завантаження через Moningm App зараховуються, лише якщо користувач зареєстрований. Оскільки всі проєкти мають схоже відношення монетизованих завантажень, ваш прибуток не зміниться суттєво, якщо враховувати всі завантаження."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Дізнатися більше"
@@ -453,7 +453,7 @@
     "message": "від {start} до {end}"
   },
   "analytics.table.csv.filename": {
-    "message": "Аналітика Modrinth з розкладом за: {breakdown} — {dateRange}"
+    "message": "Аналітика Moningm з розкладом за: {breakdown} — {dateRange}"
   },
   "analytics.table.csv.header.playtime-seconds": {
     "message": "Ігровий час (сек.)"
@@ -570,7 +570,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Відомо, що Modrinth App для Linux <issues-link>має проблеми</issues-link> на певних системах і налаштуваннях. Якщо Modrinth App працює нестабільно на вашій системі, радимо спробувати інші застосунки, наприклад, <prism-link>Prism Launcher</prism-link>, щоб легко встановлювати вміст з Modrinth."
+    "message": "Відомо, що Moningm App для Linux <issues-link>має проблеми</issues-link> на певних системах і налаштуваннях. Якщо Moningm App працює нестабільно на вашій системі, радимо спробувати інші застосунки, наприклад, <prism-link>Prism Launcher</prism-link>, щоб легко встановлювати вміст з Moningm."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -579,16 +579,16 @@
     "message": "Варіанти завантаження"
   },
   "app-marketing.download.terms": {
-    "message": "Завантажуючи Modrinth App, ви погоджуєтеся з <terms-link>Умовами використання</terms-link> та <privacy-link>Політикою конфіденційности</privacy-link>."
+    "message": "Завантажуючи Moningm App, ви погоджуєтеся з <terms-link>Умовами використання</terms-link> та <privacy-link>Політикою конфіденційности</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "Завантажити Modrinth App (бета)"
+    "message": "Завантажити Moningm App (бета)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
   },
   "app-marketing.features.importing.description": {
-    "message": "Імпортуйте ваші улюблені примірники з минулого запускача та почніть користуватися Modrinth App за лічені секунди!"
+    "message": "Імпортуйте ваші улюблені примірники з минулого запускача та почніть користуватися Moningm App за лічені секунди!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -612,7 +612,7 @@
     "message": "від {author}"
   },
   "app-marketing.features.mod-management.description": {
-    "message": "Modrinth значно спрощує керування вашими модами. Ви можете встановлювати, видаляти, та оновлювати моди одним натисканням."
+    "message": "Moningm значно спрощує керування вашими модами. Ви можете встановлювати, видаляти, та оновлювати моди одним натисканням."
   },
   "app-marketing.features.mod-management.installed-mods": {
     "message": "Установлені моди"
@@ -630,7 +630,7 @@
     "message": "Версія"
   },
   "app-marketing.features.open-source.description": {
-    "message": "Modrinth App є повністю відкритим. Ви можете переглянути вихідний код на нашому <github-link>GitHub</github-link>!"
+    "message": "Moningm App є повністю відкритим. Ви можете переглянути вихідний код на нашому <github-link>GitHub</github-link>!"
   },
   "app-marketing.features.open-source.title": {
     "message": "Відкритий код"
@@ -642,7 +642,7 @@
     "message": "% ЦП"
   },
   "app-marketing.features.performance.description": {
-    "message": "Modrinth App — один із найбільш оптимізованих менеджерів модів!"
+    "message": "Moningm App — один із найбільш оптимізованих менеджерів модів!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -654,7 +654,7 @@
     "message": "Google Chrome"
   },
   "app-marketing.features.performance.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 мільярд %"
@@ -672,7 +672,7 @@
     "message": "Швидкий"
   },
   "app-marketing.features.play.description": {
-    "message": "Використовуйте Modrinth App, щоб завантажувати та грати з вашими улюбленими модами та збірками."
+    "message": "Використовуйте Moningm App, щоб завантажувати та грати з вашими улюбленими модами та збірками."
   },
   "app-marketing.features.play.title": {
     "message": "Грайте з вашими улюбленими модами"
@@ -684,7 +684,7 @@
     "message": "Синхронізуйте ваші налаштування"
   },
   "app-marketing.features.sharing.description": {
-    "message": "Створюйте, діліться й грайте в які завгодно збірки, використовуючи тисячі модів та збірок, які є на Modrinth."
+    "message": "Створюйте, діліться й грайте в які завгодно збірки, використовуючи тисячі модів та збірок, які є на Moningm."
   },
   "app-marketing.features.sharing.modpack": {
     "message": "Збірка"
@@ -699,7 +699,7 @@
     "message": "Неподібний жодним запускачам,"
   },
   "app-marketing.features.website.description": {
-    "message": "Modrinth App повністю інтегрований із вебсайтом, тож ви матимете доступ до улюблених проєктів прямо із застосунку!"
+    "message": "Moningm App повністю інтегрований із вебсайтом, тож ви матимете доступ до улюблених проєктів прямо із застосунку!"
   },
   "app-marketing.features.website.title": {
     "message": "Інтеграція з сайтом"
@@ -708,19 +708,19 @@
     "message": "якими ви користувалися раніше"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Знімок екрана з Modrinth App зі збіркою Cobblemon, відкритою на сторінці «Уміст»."
+    "message": "Знімок екрана з Moningm App зі збіркою Cobblemon, відкритою на сторінці «Уміст»."
   },
   "app-marketing.hero.description": {
-    "message": "Modrinth App — це особливий запускач із відкритим кодом, що дає змогу грати з вашими улюбленими модами та швидко оновлювати їх в одному застосунку."
+    "message": "Moningm App — це особливий запускач із відкритим кодом, що дає змогу грати з вашими улюбленими модами та швидко оновлювати їх в одному застосунку."
   },
   "app-marketing.hero.download-button": {
-    "message": "Завантажити Modrinth App"
+    "message": "Завантажити Moningm App"
   },
   "app-marketing.hero.download-modrinth-app": {
-    "message": "Завантажити Modrinth App"
+    "message": "Завантажити Moningm App"
   },
   "app-marketing.hero.download-modrinth-app-for-os": {
-    "message": "Завантажити Modrinth App для {os}"
+    "message": "Завантажити Moningm App для {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Знімок екрана зі збіркою Cobblemon на головній сторінці."
@@ -780,7 +780,7 @@
     "message": "Дата народження"
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
-    "message": "Ви не задовольняєте вимоги щодо віку для створення облікового запису Modrinth."
+    "message": "Ви не задовольняєте вимоги щодо віку для створення облікового запису Moningm."
   },
   "auth.create-account.date-of-birth.placeholder": {
     "message": "Оберіть дату народження"
@@ -792,7 +792,7 @@
     "message": "Потрібна дата народження"
   },
   "auth.create-account.date-of-birth.under13-helper": {
-    "message": "Ви не можете створити обліковий запис Modrinth, якщо вам менше 13 років."
+    "message": "Ви не можете створити обліковий запис Moningm, якщо вам менше 13 років."
   },
   "auth.create-account.info-panel.source-code-link": {
     "message": "Вихідний код"
@@ -807,7 +807,7 @@
     "message": "Перевірка безпеки"
   },
   "auth.create-account.subscribe.label": {
-    "message": "Сповіщати мене електронною поштою про круті речі, над якими працює Modrinth"
+    "message": "Сповіщати мене електронною поштою про круті речі, над якими працює Moningm"
   },
   "auth.create-account.title": {
     "message": "Створення облікового запису"
@@ -891,7 +891,7 @@
     "message": "Додати обліковий запис"
   },
   "auth.sign-in.choose-account": {
-    "message": "Виберіть обліковий запис для Modrinth App"
+    "message": "Виберіть обліковий запис для Moningm App"
   },
   "auth.sign-in.choose-existing-account": {
     "message": "Використати наявний обліковий запис"
@@ -915,25 +915,25 @@
     "message": "Востаннє використано"
   },
   "auth.sign-in.launcher.callback.title": {
-    "message": "Виклик Modrinth App"
+    "message": "Виклик Moningm App"
   },
   "auth.sign-in.launcher.complete.go-to-website": {
-    "message": "Перейти на Modrinth.com"
+    "message": "Перейти на Moningm.com"
   },
   "auth.sign-in.launcher.complete.return-button": {
-    "message": "Відкрити Modrinth App"
+    "message": "Відкрити Moningm App"
   },
   "auth.sign-in.launcher.handoff-failed": {
-    "message": "Не вдалося завершити вхід у Modrinth App. Спробуйте ще раз."
+    "message": "Не вдалося завершити вхід у Moningm App. Спробуйте ще раз."
   },
   "auth.sign-in.launcher.opening.description": {
     "message": "Якщо застосунок не відкривається, натисніть на кнопку нижче."
   },
   "auth.sign-in.launcher.opening.title": {
-    "message": "Відкриваємо Modrinth App…"
+    "message": "Відкриваємо Moningm App…"
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "Увійти в Modrinth App"
+    "message": "Увійти в Moningm App"
   },
   "auth.sign-in.no-account": {
     "message": "Не маєте облікового запису?"
@@ -942,7 +942,7 @@
     "message": "Використати інший обліковий запис"
   },
   "auth.sign-in.sign-in-with": {
-    "message": "Увійти до Modrinth"
+    "message": "Увійти до Moningm"
   },
   "auth.sign-in.title": {
     "message": "Вхід"
@@ -954,7 +954,7 @@
     "message": "Продовжити з електронною поштою"
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "Створивши обліковий запис, ви погоджуєтеся з <terms-link>Умовами використання</terms-link> та <privacy-policy-link>Політикою конфіденційности</privacy-policy-link> Modrinth."
+    "message": "Створивши обліковий запис, ви погоджуєтеся з <terms-link>Умовами використання</terms-link> та <privacy-policy-link>Політикою конфіденційности</privacy-policy-link> Moningm."
   },
   "auth.sign-up.show-fewer-options": {
     "message": "Показати менше опцій"
@@ -1038,7 +1038,7 @@
     "message": "Справді бажаєте видалити цю добірку?"
   },
   "collection.description": {
-    "message": "{description} — Дивіться добірку «{name}» від {username} на Modrinth"
+    "message": "{description} — Дивіться добірку «{name}» від {username} на Moningm"
   },
   "collection.description-placeholder": {
     "message": "Це добірка з…"
@@ -1167,7 +1167,7 @@
     "message": "Відповідь у гілці"
   },
   "conversation-thread.reply-modal.help-center-note": {
-    "message": "Якщо потрібно звернутися до команди модераторів, скористайтеся <help-center-link>довідковим центром Modrinth</help-center-link> і натисніть на синю підказку знизу праворуч."
+    "message": "Якщо потрібно звернутися до команди модераторів, скористайтеся <help-center-link>довідковим центром Moningm</help-center-link> і натисніть на синю підказку знизу праворуч."
   },
   "conversation-thread.reply.addresses": {
     "message": "Ця відповідь надає наступні запитувані пояснення:"
@@ -1584,7 +1584,7 @@
     "message": "Незавершена податкова форма"
   },
   "dashboard.creator-tax-form-modal.security.description": {
-    "message": "Modrinth використовує стороннього постачальника Track1099 для безпечного збору та зберігання ваших податкових форм. <security-link>Дізнайтеся більше тут.</security-link>"
+    "message": "Moningm використовує стороннього постачальника Track1099 для безпечного збору та зберігання ваших податкових форм. <security-link>Дізнайтеся більше тут.</security-link>"
   },
   "dashboard.creator-tax-form-modal.security.header": {
     "message": "Практики безпеки"
@@ -1764,7 +1764,7 @@
     "message": "Щоб вивести весь <b>{available}</b> доступний баланс, заповніть форму нижче. Це необхідно зробити лише один раз для податкової звітности."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.body-with-limit": {
-    "message": "Ви повинні заповнити форму W-9 або W-8 для податкової звітности Modrinth, щоб ми дотримувалися податкових норм."
+    "message": "Ви повинні заповнити форму W-9 або W-8 для податкової звітности Moningm, щоб ми дотримувалися податкових норм."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.header": {
     "message": "Потрібна податкова форма"
@@ -1827,7 +1827,7 @@
     "message": "Непідтверджена електронна адреса"
   },
   "dashboard.creator-withdraw-modal.tremendous-details.unverified-email-message": {
-    "message": "Уведена вами електронна адреса для доставлення не пов’язана з вашим обліковим записом Modrinth. Modrinth не може відновити винагороди, надіслані на неправильну адресу електронної пошти."
+    "message": "Уведена вами електронна адреса для доставлення не пов’язана з вашим обліковим записом Moningm. Moningm не може відновити винагороди, надіслані на неправильну адресу електронної пошти."
   },
   "dashboard.creator-withdraw-modal.tremendous-details.usd-paypal-warning-header": {
     "message": "Доступні нижчі комісії"
@@ -2034,7 +2034,7 @@
     "message": "Імовірний дохід може змінюватися, доки не стане доступним."
   },
   "dashboard.revenue.estimated-tooltip.msg2": {
-    "message": "Натисніть, щоб дізнатися, як Modrinth керує вашим доходом."
+    "message": "Натисніть, щоб дізнатися, як Moningm керує вашим доходом."
   },
   "dashboard.revenue.estimated-with-date": {
     "message": "Приблизно {date}"
@@ -2055,7 +2055,7 @@
     "message": "Знято"
   },
   "dashboard.revenue.tos": {
-    "message": "Завантажуючи проєкт до Modrinth та знімаючи гроші зі свого рахунку, ви погоджуєтеся з нашими <terms-link>Умовами програми винагород</terms-link>. Дізнайтеся більше про <info-link>Програму винагород</info-link>."
+    "message": "Завантажуючи проєкт до Moningm та знімаючи гроші зі свого рахунку, ви погоджуєтеся з нашими <terms-link>Умовами програми винагород</terms-link>. Дізнайтеся більше про <info-link>Програму винагород</info-link>."
   },
   "dashboard.revenue.transactions.btn.download-csv": {
     "message": "Завантажити як CSV"
@@ -2259,7 +2259,7 @@
     "message": "Добірка може бути приватною."
   },
   "error.collection.404.list_item.3": {
-    "message": "Добірку можливо було видалено командою модерації Modrinth через порушення <tou-link>Умов використання</tou-link>."
+    "message": "Добірку можливо було видалено командою модерації Moningm через порушення <tou-link>Умов використання</tou-link>."
   },
   "error.collection.404.list_title": {
     "message": "Чому?"
@@ -2292,10 +2292,10 @@
     "message": "Уміст заблоковано з юридичних причин"
   },
   "error.generic.default.list_item.1": {
-    "message": "Перевірте, чи працює Modrinth на нашій <status-link>сторінці статусу</status-link>."
+    "message": "Перевірте, чи працює Moningm на нашій <status-link>сторінці статусу</status-link>."
   },
   "error.generic.default.list_item.support": {
-    "message": "Якщо проблема не зникне, повідомте команду Modrinth через наш <support-link>портал підтримки</support-link>."
+    "message": "Якщо проблема не зникне, повідомте команду Moningm через наш <support-link>портал підтримки</support-link>."
   },
   "error.generic.default.list_title": {
     "message": "Спробуйте ще раз за кілька хвилин."
@@ -2313,7 +2313,7 @@
     "message": "Власник колекції міг змінити URL-адресу або видалити її."
   },
   "error.organization.404.list_item.3": {
-    "message": "Колекція могла бути видалена командою модераторів Modrinth за порушення наших <tou-link>Умов використання</tou-link>."
+    "message": "Колекція могла бути видалена командою модераторів Moningm за порушення наших <tou-link>Умов використання</tou-link>."
   },
   "error.organization.404.list_title": {
     "message": "Чому?"
@@ -2328,7 +2328,7 @@
     "message": "Власник проєкту міг змінити URL-адресу, зробити проєкт приватним або видалити його."
   },
   "error.project.404.list_item.3": {
-    "message": "Проєкт, можливо, був видалений командою модераторів Modrinth за порушення наших <tou-link>Умов використання</tou-link>."
+    "message": "Проєкт, можливо, був видалений командою модераторів Moningm за порушення наших <tou-link>Умов використання</tou-link>."
   },
   "error.project.404.list_title": {
     "message": "Чому?"
@@ -2343,7 +2343,7 @@
     "message": "Користувач міг змінити своє ім’я або видалити обліковий запис."
   },
   "error.user.404.list_item.3": {
-    "message": "Обліковий запис користувача міг бути видалений за порушення <tou-link>Умов використання</tou-link> Modrinth."
+    "message": "Обліковий запис користувача міг бути видалений за порушення <tou-link>Умов використання</tou-link> Moningm."
   },
   "error.user.404.list_title": {
     "message": "Чому?"
@@ -2385,10 +2385,10 @@
     "message": "Коли ваш сервер перебуває під великим навантаженням, ми тимчасово надаємо йому доступ до додаткових потоків ЦП, щоб допомогти зменшити затримки й нестабільність. Це допомагає запобігти зниженню TPS нижче 20, утримуючи найплавніший досвід. Оскільки ці додаткові потоки ЦП доступні лише протягом короткого часу в періоди високого навантаження, вони можуть не показуватися у звітах Spark або інших інструментах профілювання."
   },
   "hosting-marketing.faq.cpu-kind": {
-    "message": "На яких ЦП працюють сервери Modrinth Hosting?"
+    "message": "На яких ЦП працюють сервери Moningm Hosting?"
   },
   "hosting-marketing.faq.cpu-kind.answer": {
-    "message": "Сервери Modrinth Hosting обладнані процесорами AMD Ryzen 7950X або 9950X та оперативною памʼяттю DDR5."
+    "message": "Сервери Moningm Hosting обладнані процесорами AMD Ryzen 7950X або 9950X та оперативною памʼяттю DDR5."
   },
   "hosting-marketing.faq.currency": {
     "message": "У якій валюті вказано ціни?"
@@ -2397,19 +2397,19 @@
     "message": "Усі ціни вказано в доларах США (USD)."
   },
   "hosting-marketing.faq.ddos-protection": {
-    "message": "Чи мають сервери Modrinth Hosting захист від DDoS-атак?"
+    "message": "Чи мають сервери Moningm Hosting захист від DDoS-атак?"
   },
   "hosting-marketing.faq.ddos-protection.answer": {
-    "message": "Так. Усі сервери Modrinth Hosting оснащені захистом від DDoS-атак, а в деяких локаціях пропускна здатність досягає 17 Тбіт/с."
+    "message": "Так. Усі сервери Moningm Hosting оснащені захистом від DDoS-атак, а в деяких локаціях пропускна здатність досягає 17 Тбіт/с."
   },
   "hosting-marketing.faq.heading": {
     "message": "Часті питання"
   },
   "hosting-marketing.faq.how-fast": {
-    "message": "Наскільки швидкими є сервери Modrinth Hosting?"
+    "message": "Наскільки швидкими є сервери Moningm Hosting?"
   },
   "hosting-marketing.faq.how-fast.answer.one": {
-    "message": "Сервери Modrinth Hosting працюють на надсучасному високопродуктивному обладнанні, проте важко сказати, як саме це вплине на швидкість роботи вашого сервера. На неї впливає безліч чинників, такі як моди, пакети даних або плагіни, які ви використовуєте на своєму сервері, і навіть поведінка гравців."
+    "message": "Сервери Moningm Hosting працюють на надсучасному високопродуктивному обладнанні, проте важко сказати, як саме це вплине на швидкість роботи вашого сервера. На неї впливає безліч чинників, такі як моди, пакети даних або плагіни, які ви використовуєте на своєму сервері, і навіть поведінка гравців."
   },
   "hosting-marketing.faq.how-fast.answer.two": {
     "message": "Більшість проблем із продуктивністю, як правило, є наслідком неоптимізованої збірки, мода, пакета даних або плагіна, що спричиняє затримку роботи сервера. Оскільки наші сервери є дуже потужними, ви не повинні мати особливих проблем, якщо виберете відповідний тарифний план для вмісту, який ви запускаєте на сервері."
@@ -2418,10 +2418,10 @@
     "message": "Чи можна збільшити обсяг пам’яті на сервері?"
   },
   "hosting-marketing.faq.increase-storage.answer": {
-    "message": "Так, обсяг пам’яті на вашому сервері можна збільшити без додаткових витрат. Якщо потрібно більше пам’яті, зверніться до підтримки Modrinth."
+    "message": "Так, обсяг пам’яті на вашому сервері можна збільшити без додаткових витрат. Якщо потрібно більше пам’яті, зверніться до підтримки Moningm."
   },
   "hosting-marketing.faq.location": {
-    "message": "Де розташовані сервери Modrinth Hosting? Чи зможу я вибрати регіон?"
+    "message": "Де розташовані сервери Moningm Hosting? Чи зможу я вибрати регіон?"
   },
   "hosting-marketing.faq.location.answer": {
     "message": "Ми маємо сервери в Північній Америці, Європі, Південно-Східній Азії та Австралії — ви зможете обрати під час покупки. У майбутньому з’являться й інші регіони! Якщо ви захочете змінити регіон, зверніться до підтримки."
@@ -2430,7 +2430,7 @@
     "message": "Які версії Minecraft і завантажувачі модів можна використовувати?"
   },
   "hosting-marketing.faq.versions-loaders.answer.one": {
-    "message": "Сервери Modrinth Hosting можуть працювати з будь-якою версією Minecraft: Java Edition, починаючи з версії 1.2.5, зокрема зі знімками версій."
+    "message": "Сервери Moningm Hosting можуть працювати з будь-якою версією Minecraft: Java Edition, починаючи з версії 1.2.5, зокрема зі знімками версій."
   },
   "hosting-marketing.faq.versions-loaders.answer.two": {
     "message": "Ми також підтримуємо широкий вибір завантажувачів: Fabric, Quilt, Forge і NeoForge для модів та Paper і Purpur для плагінів. Доступність залежить від того, чи підтримує завантажувач модів або плагінів вибрану версію Minecraft."
@@ -2448,10 +2448,10 @@
     "message": "Запустити свій сервер"
   },
   "hosting-marketing.hero.host-with-modrinth": {
-    "message": "Оберіть Modrinth Hosting для свого наступного сервера"
+    "message": "Оберіть Moningm Hosting для свого наступного сервера"
   },
   "hosting-marketing.hero.hosting-description": {
-    "message": "Modrinth Hosting — це найпростіший спосіб запустити власний сервер Minecraft: Java Edition. Без проблем установлюйте і грайте у свої улюблені моди й збірки, і все це на платформі Modrinth."
+    "message": "Moningm Hosting — це найпростіший спосіб запустити власний сервер Minecraft: Java Edition. Без проблем установлюйте і грайте у свої улюблені моди й збірки, і все це на платформі Moningm."
   },
   "hosting-marketing.included.advanced-networking": {
     "message": "Просунуте керування мережею"
@@ -2472,7 +2472,7 @@
     "message": "Діліться своїм сервером за допомогою власного посилання <contrast>modrinth.gg</contrast>."
   },
   "hosting-marketing.included.description": {
-    "message": "Кожен сервер оснащений набором функцій, розроблених для такого досвіду утримування сервера, який може запропонувати лише Modrinth."
+    "message": "Кожен сервер оснащений набором функцій, розроблених для такого досвіду утримування сервера, який може запропонувати лише Moningm."
   },
   "hosting-marketing.included.file-manager": {
     "message": "Простий у використанні файловий менеджер"
@@ -2487,19 +2487,19 @@
     "message": "Допомога, коли вона потрібна"
   },
   "hosting-marketing.included.help.description": {
-    "message": "Зверніться до команди Modrinth за допомогою з вашим сервером у будь-який час."
+    "message": "Зверніться до команди Moningm за допомогою з вашим сервером у будь-який час."
   },
   "hosting-marketing.included.powerful-console": {
     "message": "Потужна консоль, менеджер властивостей сервера й багато іншого"
   },
   "hosting-marketing.included.powerful-console.description": {
-    "message": "Modrinth Hosting пропонує потужні інструменти для керування вашим сервером."
+    "message": "Moningm Hosting пропонує потужні інструменти для керування вашим сервером."
   },
   "hosting-marketing.included.sftp-access": {
     "message": "Доступ із SFTP"
   },
   "hosting-marketing.included.sftp-access.description": {
-    "message": "Отримуйте прямий доступ до файлів вашого сервера з SFTP, який убудовано в Modrinth Hosting."
+    "message": "Отримуйте прямий доступ до файлів вашого сервера з SFTP, який убудовано в Moningm Hosting."
   },
   "hosting-marketing.included.with-your-server": {
     "message": "Разом із вашим сервером"
@@ -2541,19 +2541,19 @@
     "message": "Ми маємо сервери для всіх"
   },
   "hosting-marketing.why.all-on-modrinth": {
-    "message": "Керуйте всім на Modrinth"
+    "message": "Керуйте всім на Moningm"
   },
   "hosting-marketing.why.all-on-modrinth.description": {
-    "message": "Ваш сервер, моди, гравці та інше — це все на Modrinth. Немає потреби перемикатися між платформами."
+    "message": "Ваш сервер, моди, гравці та інше — це все на Moningm. Немає потреби перемикатися між платформами."
   },
   "hosting-marketing.why.consistently-fast": {
     "message": "Постійно швидкий"
   },
   "hosting-marketing.why.consistently-fast.description": {
-    "message": "Наша інфраструктура ніколи не перевантажується, тобто кожен сервер, запущений на Modrinth, завжди працює на повну потужність."
+    "message": "Наша інфраструктура ніколи не перевантажується, тобто кожен сервер, запущений на Moningm, завжди працює на повну потужність."
   },
   "hosting-marketing.why.description": {
-    "message": "Вибирайте із тисяч збірок на Modrinth або створіть свою. Запросіть друзів, коли будете готові грати."
+    "message": "Вибирайте із тисяч збірок на Moningm або створіть свою. Запросіть друзів, коли будете готові грати."
   },
   "hosting-marketing.why.heading": {
     "message": "Знайдіть збірку. Тепер це сервер."
@@ -2562,22 +2562,22 @@
     "message": "Відчуйте сучасну, надійну мережеву гру"
   },
   "hosting-marketing.why.modern-reliable-hosting.description": {
-    "message": "Сервери Modrinth Hosting працюють на <contrast>високопродуктивних процесорах AMD з оперативною пам’яттю DDR5</contrast> та на власному програмному забезпеченні, що забезпечує безперервну роботу вашого сервера."
+    "message": "Сервери Moningm Hosting працюють на <contrast>високопродуктивних процесорах AMD з оперативною пам’яттю DDR5</contrast> та на власному програмному забезпеченні, що забезпечує безперервну роботу вашого сервера."
   },
   "hosting-marketing.why.where-mods-are": {
     "message": "Грайте там, де всі ваші моди"
   },
   "hosting-marketing.why.where-mods-are.description": {
-    "message": "Modrinth Hosting органічно інтегрує процес установлення модів та збірок на ваш сервер."
+    "message": "Moningm Hosting органічно інтегрує процес установлення модів та збірок на ваш сервер."
   },
   "hosting-marketing.why.why-modrinth-hosting": {
-    "message": "Чому Modrinth Hosting?"
+    "message": "Чому Moningm Hosting?"
   },
   "hosting-marketing.why.your-favorite-mods": {
     "message": "Усі ваші улюблені моди"
   },
   "hosting-marketing.why.your-favorite-mods.description": {
-    "message": "Вибирайте між ванільною грою, Fabric, Forge, Quilt і NeoForge. Якщо щось є на Modrinth — значить воно працюватиме на вашому сервері."
+    "message": "Вибирайте між ванільною грою, Fabric, Forge, Quilt і NeoForge. Якщо щось є на Moningm — значить воно працюватиме на вашому сервері."
   },
   "hosting.plan.out-of-stock": {
     "message": "Немає в наявності"
@@ -2592,7 +2592,7 @@
     "message": "Перейти до Панелі керування"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "Отримуйте найкращий можливий досвід створення модів завдяки постійним оновленням від команди Modrinth"
+    "message": "Отримуйте найкращий можливий досвід створення модів завдяки постійним оновленням від команди Moningm"
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "Постійний розвиток"
@@ -2636,14 +2636,11 @@
   "landing.feature.follow.heading": {
     "message": "Відстежуйте проєкти, які любите"
   },
-  "landing.feature.launcher.description": {
-    "message": "Відкрите API Modrinth дає змогу запускачам реалізувати глибоку інтеграцію з Modrinth. Ви можете користуватися Modrinth у <link>нашому застосунку</link> або певних запускачах, як-от ATLauncher, MultiMC і Prism Launcher."
-  },
   "landing.feature.launcher.heading": {
     "message": "Грайте з вашим улюбленим запускачем"
   },
   "landing.feature.search.description": {
-    "message": "За допомогою швидкісного пошуку і потужних фільтрів Modrinth ви знайдете те, що вам потрібно, вже під час набору."
+    "message": "За допомогою швидкісного пошуку і потужних фільтрів Moningm ви знайдете те, що вам потрібно, вже під час набору."
   },
   "landing.feature.search.heading": {
     "message": "Знаходьте те, що бажаєте, швидко та легко"
@@ -2679,7 +2676,7 @@
     "message": "Спрощене зображення вікна Minecraft з логотипом Mojang Studios зеленого кольору."
   },
   "landing.launcher.modrinth-app-label": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2726,9 +2723,6 @@
   "layout.action.create-new": {
     "message": "Створити новий…"
   },
-  "layout.action.external-projects": {
-    "message": "Зовнішні проєкти"
-  },
   "layout.action.file-lookup": {
     "message": "Пошук файлів"
   },
@@ -2750,12 +2744,6 @@
   "layout.action.publish": {
     "message": "Опублікувати"
   },
-  "layout.action.reports": {
-    "message": "Перегляд звітів"
-  },
-  "layout.action.review-projects": {
-    "message": "Огляд проєкту"
-  },
   "layout.action.user-lookup": {
     "message": "Пошук користувача"
   },
@@ -2769,13 +2757,13 @@
     "message": "Відвідати налаштування облікового запису"
   },
   "layout.banner.add-email.description": {
-    "message": "З міркувань безпеки, Modrinth вимагає, щоб ви зареєстрували адресу електронної пошти у своєму обліковому записі."
+    "message": "З міркувань безпеки, Moningm вимагає, щоб ви зареєстрували адресу електронної пошти у своєму обліковому записі."
   },
   "layout.banner.build-fail.always-ignore": {
     "message": "Завжди ігнорувати"
   },
   "layout.banner.build-fail.description": {
-    "message": "Ця установка frontend Modrinth не змогла згенерувати стан з API. Це може бути пов’язано з перебоєм у роботі або помилкою в налаштуваннях. Перебудуйте, коли API буде доступний. Коди помилок: {errors}; Поточна URL-адреса API: {url}"
+    "message": "Ця установка frontend Moningm не змогла згенерувати стан з API. Це може бути пов’язано з перебоєм у роботі або помилкою в налаштуваннях. Перебудуйте, коли API буде доступний. Коди помилок: {errors}; Поточна URL-адреса API: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "Ігнорувати"
@@ -2784,16 +2772,16 @@
     "message": "Помилка під час створення стану з API під час побудови."
   },
   "layout.banner.preview.description": {
-    "message": "Якщо ви хотіли отримати доступ до офіційного сайту Modrinth, відвідайте {url}. Це розгортання попереднього перегляду використовується персоналом Modrinth для тестування. Воно було створено за допомогою {ref}."
+    "message": "Якщо ви хотіли отримати доступ до офіційного сайту Moningm, відвідайте {url}. Це розгортання попереднього перегляду використовується персоналом Moningm для тестування. Воно було створено за допомогою {ref}."
   },
   "layout.banner.preview.title": {
-    "message": "Це попередній перегляд розгортки вебсайту Modrinth."
+    "message": "Це попередній перегляд розгортки вебсайту Moningm."
   },
   "layout.banner.staging.description": {
-    "message": "Середовище тестування повністю відокремлене від виробничої бази даних Modrinth. Воно використовується для тестування та налагодження та може працювати на версіях backend або frontend Modrinth, що знаходяться в стадії розробки та є новішими за виробничу версію."
+    "message": "Середовище тестування повністю відокремлене від виробничої бази даних Moningm. Воно використовується для тестування та налагодження та може працювати на версіях backend або frontend Moningm, що знаходяться в стадії розробки та є новішими за виробничу версію."
   },
   "layout.banner.staging.title": {
-    "message": "Ви перебуваєте у середовищі тестування Modrinth"
+    "message": "Ви перебуваєте у середовищі тестування Moningm"
   },
   "layout.banner.subscription-payment-failed.button": {
     "message": "Оновити платіжну інформацію"
@@ -2808,7 +2796,7 @@
     "message": "Заповніть податкову форму"
   },
   "layout.banner.tax.description": {
-    "message": "Ви вже вивели більше ніж {threshold} з Modrinth цього року. Щоб дотримуватися податкових зобов’язань, ви маєте заповнити податкову форму. Ваші виведення затримані, доки ця форма не буде заповнена."
+    "message": "Ви вже вивели більше ніж {threshold} з Moningm цього року. Щоб дотримуватися податкових зобов’язань, ви маєте заповнити податкову форму. Ваші виведення затримані, доки ця форма не буде заповнена."
   },
   "layout.banner.tax.title": {
     "message": "Вимагано податкову форму"
@@ -2826,7 +2814,7 @@
     "message": "Повторно надіслати електронний лист для підтвердження"
   },
   "layout.banner.verify-email.description": {
-    "message": "З міркувань безпеки, Modrinth вимагає підтвердження адреси електронної пошти, пов’язаної з вашим обліковим записом."
+    "message": "З міркувань безпеки, Moningm вимагає підтвердження адреси електронної пошти, пов’язаної з вашим обліковим записом."
   },
   "layout.footer.about": {
     "message": "Про нас"
@@ -2883,22 +2871,22 @@
     "message": "Умови використання"
   },
   "layout.footer.modrinth-information": {
-    "message": "Інформація про Modrinth"
+    "message": "Інформація про Moningm"
   },
   "layout.footer.open-source": {
-    "message": "Modrinth має <github-link>відкритий код</github-link>."
+    "message": "Moningm має <github-link>відкритий код</github-link>."
   },
   "layout.footer.products": {
     "message": "Продукти"
   },
   "layout.footer.products.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.footer.products.plus": {
-    "message": "Modrinth+"
+    "message": "Moningm+"
   },
   "layout.footer.products.servers": {
-    "message": "Modrinth Hosting"
+    "message": "Moningm Hosting"
   },
   "layout.footer.resources": {
     "message": "Ресурси"
@@ -2940,7 +2928,7 @@
     "message": "Перемкнути меню"
   },
   "layout.meta.description": {
-    "message": "Завантажуйте моди, плагіни, шейдери, збірки, пакети даних і ресурсів на Modrinth. Досліджуйте інші та публікуйте свої проєкти на Modrinth за допомогою сучасного, простого у використанні інтерфейсу та API."
+    "message": "Завантажуйте моди, плагіни, шейдери, збірки, пакети даних і ресурсів на Moningm. Досліджуйте інші та публікуйте свої проєкти на Moningm за допомогою сучасного, простого у використанні інтерфейсу та API."
   },
   "layout.meta.og-description": {
     "message": "Відкривайте та діліться вмістом для Minecraft!"
@@ -2961,7 +2949,7 @@
     "message": "Дослідити"
   },
   "layout.nav.get-modrinth-app": {
-    "message": "Установити Modrinth App"
+    "message": "Установити Moningm App"
   },
   "layout.nav.home": {
     "message": "Головна"
@@ -2970,10 +2958,10 @@
     "message": "Створити сервер"
   },
   "layout.nav.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "Головна сторінка Modrinth"
+    "message": "Головна сторінка Moningm"
   },
   "layout.nav.my-servers": {
     "message": "Мої сервери"
@@ -3006,13 +2994,13 @@
     "message": "Не вдалося змінити обліковий запис. Спробуйте ще раз."
   },
   "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "Покращитися до Modrinth+"
+    "message": "Покращитися до Moningm+"
   },
   "layout.nav.use-signed-out": {
     "message": "Без авторизації"
   },
   "layout.publish.email-verification-required.description": {
-    "message": "Підтвердьте свою електронну пошту, перш ніж публікувати на Modrinth."
+    "message": "Підтвердьте свою електронну пошту, перш ніж публікувати на Moningm."
   },
   "layout.publish.email-verification-required.title": {
     "message": "Потрібно підтвердити електронну пошту"
@@ -3030,178 +3018,25 @@
     "message": "Підтримувати спільний вміст актуальним у міру його змін"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Завантажити Modrinth App"
+    "message": "Завантажити Moningm App"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Під керуванням"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Modrinth App відкриється автоматично…"
+    "message": "Moningm App відкриється автоматично…"
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Відкриття Modrinth App"
+    "message": "Відкриття Moningm App"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Навіщо використовувати Modrinth App"
-  },
-  "moderation.appearance.apply": {
-    "message": "Застосувати тему"
-  },
-  "moderation.appearance.copied": {
-    "message": "Скопійовано!"
-  },
-  "moderation.appearance.copy": {
-    "message": "Скопіювати JSON"
-  },
-  "moderation.appearance.copy-error": {
-    "message": "Не вдалося скопіювати автоматично. Виділіть і скопіюйте JSON нижче."
-  },
-  "moderation.appearance.download": {
-    "message": "Завантажити JSON"
-  },
-  "moderation.appearance.export": {
-    "message": "Експортувати тему"
-  },
-  "moderation.appearance.export-help": {
-    "message": "Скопіюйте власний вигляд у форматі JSON або завантажте його, щоб поділитися ним або імпортувати його пізніше."
-  },
-  "moderation.appearance.file": {
-    "message": "Виберіть файл JSON"
-  },
-  "moderation.appearance.file-error": {
-    "message": "Не вдалося прочитати цей файл. Виберіть файл JSON з розміром до 64 КБ."
-  },
-  "moderation.appearance.import": {
-    "message": "Імпортувати тему"
-  },
-  "moderation.appearance.import-help": {
-    "message": "Уставте JSON теми або виберіть файл JSON, тоді застосуйте його, щоб переглянути ваш вигляд."
-  },
-  "moderation.appearance.invalid": {
-    "message": "Недійсна тема. Використовуйте експорт версії 1, який містить всі сім значень, дійсні кольори в шістнадцятковому форматі, прозорості в межах 0–100 та товщину межі в межах 0–8."
-  },
-  "moderation.appearance.json": {
-    "message": "JSON теми"
+    "message": "Навіщо використовувати Moningm App"
   },
   "moderation.c2pa-scan.failed": {
     "message": "Не вдалося сканувати файли на наявність ШІ."
   },
   "moderation.c2pa-scan.no-ai-files": {
     "message": "Не знайдено файлів, згенерованих ШІ."
-  },
-  "moderation.exclude-technical-review": {
-    "message": "Виключити технічні розгляди"
-  },
-  "moderation.keybinds.change": {
-    "message": "{setting}: {binding}. Активуйте, щоб змінити призначення."
-  },
-  "moderation.keybinds.composer": {
-    "message": "Відповіді в гілці та особисті нотатки"
-  },
-  "moderation.keybinds.conflict-summary": {
-    "message": "{count, plural, one {# дія має однакові призначення.} few {# дії мають однакові призначення.} many {# дій мають однакові призначення.} other {# дії мають однакові призначення.}} Ці скорочення можуть перетинатися при їхньому використанні. Змініть призначення або натисніть Escape під час змінювання, щоб видалити її."
-  },
-  "moderation.keybinds.conflicts": {
-    "message": "Перетинається з: {actions}"
-  },
-  "moderation.keybinds.decisions": {
-    "message": "Огляд результатів та черги"
-  },
-  "moderation.keybinds.global": {
-    "message": "Зміна хостів та копіювання URL-адрес"
-  },
-  "moderation.keybinds.items": {
-    "message": "Перевірки та її елементи"
-  },
-  "moderation.keybinds.listen": {
-    "message": "Натисніть клавішу…"
-  },
-  "moderation.keybinds.navigation": {
-    "message": "Навігація й панелі перевірки"
-  },
-  "moderation.keybinds.no-results": {
-    "message": "За вашим запитом не знайдено призначень клавіш."
-  },
-  "moderation.keybinds.not-bound": {
-    "message": "Не призначена"
-  },
-  "moderation.keybinds.panel-toggles": {
-    "message": "Перемикання панелі"
-  },
-  "moderation.keybinds.project": {
-    "message": "Копіювання в публічних проєктах"
-  },
-  "moderation.keybinds.recording": {
-    "message": "{setting}: очікуємо на сполучення. Натисніть Escape, щоб очистити."
-  },
-  "moderation.keybinds.reset-default": {
-    "message": "Скинути"
-  },
-  "moderation.keybinds.scope-global": {
-    "message": "Можна використовувати по всьому сайті."
-  },
-  "moderation.keybinds.scope-project-page": {
-    "message": "Можна використовувати на сторінках проєкту, де ввімкнено сполучення клавіш."
-  },
-  "moderation.keybinds.scope-tech": {
-    "message": "Можна використовувати на сторінках технічного огляду."
-  },
-  "moderation.keybinds.search": {
-    "message": "Пошук призначень клавіш…"
-  },
-  "moderation.keybinds.self-conflict": {
-    "message": "іншим призначенням для цієї дії"
-  },
-  "moderation.keybinds.technical": {
-    "message": "Сторінки технічного огляду"
-  },
-  "moderation.keybinds.title": {
-    "message": "Призначення клавіш"
-  },
-  "moderation.keybinds.transfer.apply": {
-    "message": "Застосувати призначення клавіш"
-  },
-  "moderation.keybinds.transfer.copied": {
-    "message": "Скопійовано!"
-  },
-  "moderation.keybinds.transfer.copy": {
-    "message": "Скопіювати JSON"
-  },
-  "moderation.keybinds.transfer.copy-error": {
-    "message": "Не вдалося скопіювати автоматично. Виділіть і скопіюйте JSON нижче."
-  },
-  "moderation.keybinds.transfer.download": {
-    "message": "Завантажити JSON"
-  },
-  "moderation.keybinds.transfer.export": {
-    "message": "Експортувати призначення клавіш"
-  },
-  "moderation.keybinds.transfer.export-help": {
-    "message": "Скопіюйте власні призначення клавіш у форматі JSON або завантажте їх, щоб поділитися ними або імпортувати їх пізніше."
-  },
-  "moderation.keybinds.transfer.file": {
-    "message": "Виберіть файл JSON"
-  },
-  "moderation.keybinds.transfer.file-error": {
-    "message": "Не вдалося прочитати цей файл. Виберіть файл JSON з розміром до 64 КБ."
-  },
-  "moderation.keybinds.transfer.import": {
-    "message": "Імпортувати призначення клавіш"
-  },
-  "moderation.keybinds.transfer.import-help": {
-    "message": "Уставте JSON із буфера обміну або виберіть файл JSON. Він замінить ваші призначення клавіш, а пропущені дії повернуться до усталених значень."
-  },
-  "moderation.keybinds.transfer.invalid": {
-    "message": "Недійсні призначення клавіш. Використовуйте експорт версії 1, який містить відомі ідентифікатори дій, масиви визначень ключів та булеві модифікатори."
-  },
-  "moderation.keybinds.transfer.json": {
-    "message": "JSON призначень клавіш"
-  },
-  "moderation.keybinds.transfer.too-large": {
-    "message": "Ці призначення перевищують доступний розмір ваших налаштувань модерації. Зменште кількість призначень і спробуйте ще раз."
-  },
-  "moderation.moderate": {
-    "message": "Проглядати"
   },
   "moderation.page.delphi-rules": {
     "message": "Правила Delphi"
@@ -3250,63 +3085,6 @@
   },
   "moderation.project-review.withheldCount": {
     "message": "Затриманих: {count}"
-  },
-  "moderation.settings.control-label": {
-    "message": "{section}: {setting}"
-  },
-  "moderation.settings.default-value-styled": {
-    "message": "Усталене: <value></value>"
-  },
-  "moderation.settings.floating-panel-preview": {
-    "message": "Попередній перегляд"
-  },
-  "moderation.settings.floating-panel-section": {
-    "message": "Вільна панель перевірки"
-  },
-  "moderation.settings.highlight-preview": {
-    "message": "Попередній перегляд підсвітки"
-  },
-  "moderation.settings.highlight-preview.incorrect-formatting": {
-    "message": "Неправильне форматування"
-  },
-  "moderation.settings.highlight-preview.missing-information": {
-    "message": "Відсутня інформація"
-  },
-  "moderation.settings.highlight-preview.non-english": {
-    "message": "Не англійською"
-  },
-  "moderation.settings.highlights-section": {
-    "message": "Підсвітка"
-  },
-  "moderation.settings.issue-toggle-preview": {
-    "message": "Попередній перегляд"
-  },
-  "moderation.settings.issue-toggles-section": {
-    "message": "Перемикачі проблем"
-  },
-  "moderation.settings.no-results": {
-    "message": "За вашим запитом не знайдено налаштувань."
-  },
-  "moderation.settings.off": {
-    "message": "Вимкнено"
-  },
-  "moderation.settings.on": {
-    "message": "Увімкнено"
-  },
-  "moderation.settings.reset": {
-    "message": "Скинути"
-  },
-  "moderation.settings.review-panel-appearance": {
-    "message": "Переглянути вигляд панелі"
-  },
-  "moderation.settings.search": {
-    "message": "Пошук налаштувань…"
-  },
-  "moderation.settings.theme-border": {
-    "message": "Помаранчева тема (25% прозорости)"
-  },
-  "moderation.settings.theme-default": {
-    "message": "Помаранчева тема"
   },
   "modpack-scan-modal.batch.label": {
     "message": "{amount} на сторінку"
@@ -3720,7 +3498,7 @@
     "message": "Відправити на повторну перевірку"
   },
   "project-moderation-nags.resubmit-for-review-desc": {
-    "message": "Ваш проєкт {status, select, rejected {відхилено} withheld {затримано} other {{status}}} командою Modrinth. Зазвичай ви можете повторно відправити його на перевірку після виправлення зауважень персоналу."
+    "message": "Ваш проєкт {status, select, rejected {відхилено} withheld {затримано} other {{status}}} командою Moningm. Зазвичай ви можете повторно відправити його на перевірку після виправлення зауважень персоналу."
   },
   "project-moderation-nags.submission-withdrawn": {
     "message": "Вашу заявку відкликано."
@@ -3837,7 +3615,7 @@
     "message": "Пересканувати збірку"
   },
   "project.actions.servers-promo.description": {
-    "message": "Modrinth Hosting — це найпростіший спосіб грати з друзями без клопоту!"
+    "message": "Moningm Hosting — це найпростіший спосіб грати з друзями без клопоту!"
   },
   "project.actions.servers-promo.pricing": {
     "message": "Починаючи з {price}<small> / місяць</small>"
@@ -3855,10 +3633,10 @@
     "message": "Переглянути залежності типу {projectType}"
   },
   "project.ai-image-warning-modal.body.1": {
-    "message": "Використання зображень, створених ШІ, для представлення вашого проєкту заборонено. Спроби обійти виявлення можуть призвести до блокування вашого облікового запису Modrinth."
+    "message": "Використання зображень, створених ШІ, для представлення вашого проєкту заборонено. Спроби обійти виявлення можуть призвести до блокування вашого облікового запису Moningm."
   },
   "project.ai-image-warning-modal.body.2": {
-    "message": "Переглянути розділ 6 <rules>Правил щодо вмісту Modrinth</rules> для отримання додаткової інформації про нашу політику щодо генеративного ШІ."
+    "message": "Переглянути розділ 6 <rules>Правил щодо вмісту Moningm</rules> для отримання додаткової інформації про нашу політику щодо генеративного ШІ."
   },
   "project.ai-image-warning-modal.title": {
     "message": "Зображення, створені ШІ, заборонені"
@@ -3972,13 +3750,13 @@
     "message": "«{title}» не підтримує {gameVersion} для {platform}"
   },
   "project.download.install-with-app": {
-    "message": "Установити через Modrinth App"
+    "message": "Установити через Moningm App"
   },
   "project.download.manually": {
     "message": "Завантажити вручну"
   },
   "project.download.no-app": {
-    "message": "Не маєте Modrinth App?"
+    "message": "Не маєте Moningm App?"
   },
   "project.download.no-game-versions-found": {
     "message": "Не знайдено версій гри"
@@ -4023,7 +3801,7 @@
     "message": "Не вдалося завантажити файли"
   },
   "project.environment.migration-no-permission.message": {
-    "message": "Нещодавно ми оновили систему середовищ у Modrinth і тепер вам доступні нові налаштування. Ви не маєте дозволу на їх зміну, але повідомте іншим учасникам проєкту, що метадані середовища потребують підтвердження."
+    "message": "Нещодавно ми оновили систему середовищ у Moningm і тепер вам доступні нові налаштування. Ви не маєте дозволу на їх зміну, але повідомте іншим учасникам проєкту, що метадані середовища потребують підтвердження."
   },
   "project.environment.migration-no-permission.title": {
     "message": "Необхідно переглянути метадані середовища"
@@ -4032,7 +3810,7 @@
     "message": "Дізнатися більше про цю зміну"
   },
   "project.environment.migration.message": {
-    "message": "Нещодавно ми оновили систему середовищ у Modrinth і вам тепер доступні нові налаштування. Відвідайте налаштування проєкту і підтвердьте чи метадані коректні."
+    "message": "Нещодавно ми оновили систему середовищ у Moningm і вам тепер доступні нові налаштування. Відвідайте налаштування проєкту і підтвердьте чи метадані коректні."
   },
   "project.environment.migration.review-button": {
     "message": "Переглянути налаштування середовища"
@@ -4059,10 +3837,10 @@
     "message": "Ваш проєкт є приватним, тобто доступ до нього маєте лише ви та запрошені вами люди."
   },
   "project.moderation.admonition.approved.body.public": {
-    "message": "Ваш проєкт опубліковано і тепер його можна знайти на Modrinth."
+    "message": "Ваш проєкт опубліковано і тепер його можна знайти на Moningm."
   },
   "project.moderation.admonition.approved.body.unlisted": {
-    "message": "Ваш проєкт приватний. Доступ до нього можна отримати лише за прямим посиланням. Його неможливо знайти на Modrinth."
+    "message": "Ваш проєкт приватний. Доступ до нього можна отримати лише за прямим посиланням. Його неможливо знайти на Moningm."
   },
   "project.moderation.admonition.approved.body.visibility-message": {
     "message": "Ви можете змінити видимість свого проєкту в <visibility-settings-link>параметрах видимости</visibility-settings-link> проєкту."
@@ -4071,13 +3849,13 @@
     "message": "Проєкт затверджено"
   },
   "project.moderation.admonition.draft.body": {
-    "message": "Це чернетка проєкту. Її ніхто не бачить, поки ви не відправите проєкт на перевірку, і його не затвердить модерація Modrinth."
+    "message": "Це чернетка проєкту. Її ніхто не бачить, поки ви не відправите проєкт на перевірку, і його не затвердить модерація Moningm."
   },
   "project.moderation.admonition.draft.header": {
     "message": "Чернетка проєкту"
   },
   "project.moderation.admonition.draft.submit-for-review": {
-    "message": "Коли ви виконаєте всі необхідні кроки та переконаєтеся, що ваш проєкт відповідає <rules-link>правилам умісту</rules-link> Modrinth, то можете подати його на перевірку."
+    "message": "Коли ви виконаєте всі необхідні кроки та переконаєтеся, що ваш проєкт відповідає <rules-link>правилам умісту</rules-link> Moningm, то можете подати його на перевірку."
   },
   "project.moderation.admonition.rejected.address-all-concerns": {
     "message": "Виправте всі зауваження від модерації, включно з усіма проблемами, наведеними в повідомленнях нижче, перш ніж повторно відправляти цей проєкт."
@@ -4089,7 +3867,7 @@
     "message": "Повторне відправлення проєкту без виправлення всіх зауважень модерації може призвести до призупинення облікового запису."
   },
   "project.moderation.admonition.under-review.body.1": {
-    "message": "Ваш проєкт у черзі — його розгляне команда модераторів Modrinth."
+    "message": "Ваш проєкт у черзі — його розгляне команда модераторів Moningm."
   },
   "project.moderation.admonition.under-review.body.2": {
     "message": "Ваш проєкт буде проскановано, а потім перевірено модераторами, щоб переконатися, що він відповідає <rules-link>правилам умісту</rules-link> та <terms-link>умовам використання</terms-link>."
@@ -4104,7 +3882,7 @@
     "message": "Ми намагаємося перевіряти заявки протягом тижня, але деякі проєкти можуть зазнати затримок. Це не свідчить про проблему з вашою заявкою."
   },
   "project.moderation.admonition.under-review.body.5": {
-    "message": "<emphasis>Ми цінуємо ваше терпіння, поки наші модератори наполегливо працюють над безпекою Modrinth, і сподіваємося допомогти вам поділитися своєю роботою! 💚</emphasis>"
+    "message": "<emphasis>Ми цінуємо ваше терпіння, поки наші модератори наполегливо працюють над безпекою Moningm, і сподіваємося допомогти вам поділитися своєю роботою! 💚</emphasis>"
   },
   "project.moderation.admonition.under-review.header": {
     "message": "Проєкт на перевірці"
@@ -4128,10 +3906,10 @@
     "message": "Модератори вмісту не можуть надавати підтримку з більшости проблем, а персонал не отримує сповіщення про нові повідомлення в цій гілці."
   },
   "project.moderation.thread.help-center-note.2": {
-    "message": "Якщо вам потрібна допомога або маєте додаткові питання, відвідайте <help-center-link>довідковий центр Modrinth</help-center-link> і натисніть на синю підказку, щоб звернутися до служби підтримки."
+    "message": "Якщо вам потрібна допомога або маєте додаткові питання, відвідайте <help-center-link>довідковий центр Moningm</help-center-link> і натисніть на синю підказку, щоб звернутися до служби підтримки."
   },
   "project.moderation.thread.private-description": {
-    "message": "Це особиста гілка для спілкування з модераторами Modrinth. Вони можуть повідомляти вас про проблеми з цим проєктом."
+    "message": "Це особиста гілка для спілкування з модераторами Moningm. Вони можуть повідомляти вас про проблеми з цим проєктом."
   },
   "project.moderation.thread.title": {
     "message": "Повідомлення модерації"
@@ -4209,10 +3987,10 @@
     "message": "Справді бажаєте видалити цей проєкт?"
   },
   "project.settings.delete-project.description.1": {
-    "message": "Безповоротно видаляє цей проєкт з Modrinth. Команда Modrinth <emphasis>не зможе відновити</emphasis> видалені проєкти."
+    "message": "Безповоротно видаляє цей проєкт з Moningm. Команда Moningm <emphasis>не зможе відновити</emphasis> видалені проєкти."
   },
   "project.settings.delete-project.description.2": {
-    "message": "Файли, завантажені до цього проєкту, які активно використовуються в збірках на Modrinth, можуть залишатися в системі."
+    "message": "Файли, завантажені до цього проєкту, які активно використовуються в збірках на Moningm, можуть залишатися в системі."
   },
   "project.settings.delete-project.title": {
     "message": "Видалити проєкт"
@@ -4233,10 +4011,10 @@
     "message": "Необхідно ввімкнути, якщо цей проєкт містить рекламу, спонсорства чи просування інших робіт."
   },
   "project.settings.disclosures.advertising.description.2": {
-    "message": "Це не стосується ненавʼязливого просування релевантного вмісту без грошової вигоди, як-от посилання на профіль Modrinth у власному меню конфігурації, та не стосується реклами на сторінці проєкту, як-от спонсорованих банерів в описі."
+    "message": "Це не стосується ненавʼязливого просування релевантного вмісту без грошової вигоди, як-от посилання на профіль Moningm у власному меню конфігурації, та не стосується реклами на сторінці проєкту, як-от спонсорованих банерів в описі."
   },
   "project.settings.disclosures.advertising.note-placeholder": {
-    "message": "напр. Додає сервер Modrinth-SMP до вашого списку серверів автоматично."
+    "message": "напр. Додає сервер Moningm-SMP до вашого списку серверів автоматично."
   },
   "project.settings.disclosures.advertising.title": {
     "message": "Містить рекламу"
@@ -4260,7 +4038,7 @@
     "message": "Наприклад: The Chinese and Arabic translations are AI-generated."
   },
   "project.settings.disclosures.ai.still-unsure": {
-    "message": "Досі не впевнені? Перегляньте наш довідник із <faq-link>засторог і використання ШІ</faq-link> та розділу 6 <rules>Правил умісту Modrinth</rules>, щоб дізнатися більше."
+    "message": "Досі не впевнені? Перегляньте наш довідник із <faq-link>засторог і використання ШІ</faq-link> та розділу 6 <rules>Правил умісту Moningm</rules>, щоб дізнатися більше."
   },
   "project.settings.disclosures.ai.title": {
     "message": "Містить уміст, створений ШІ"
@@ -4314,7 +4092,7 @@
     "message": "Містить похідний уміст"
   },
   "project.settings.disclosures.description": {
-    "message": "Ви маєте додати всі потрібні застороги до вашого проєкту згідно з <rules>правилами вмісту Modrinth</rules>."
+    "message": "Ви маєте додати всі потрібні застороги до вашого проєкту згідно з <rules>правилами вмісту Moningm</rules>."
   },
   "project.settings.disclosures.description.2": {
     "message": "Не знаєте, як додавати застороги для вашого проєкту? Перегляньте наші <faq-link>часті питання про застороги</faq-link>."
@@ -4626,7 +4404,7 @@
     "message": "Сторінка, що містить інформацію, документацію та допомогу для проєкту."
   },
   "project.settings.monetization.description": {
-    "message": "Проєкти на Modrinth автоматично реєструються в <rewards-program-link>Програмі винагород</rewards-program-link>. Якщо ви не хочете (або не можете з юридичних причин) отримувати дохід від цього проєкту, ви можете вимкнути його тут."
+    "message": "Проєкти на Moningm автоматично реєструються в <rewards-program-link>Програмі винагород</rewards-program-link>. Якщо ви не хочете (або не можете з юридичних причин) отримувати дохід від цього проєкту, ви можете вимкнути його тут."
   },
   "project.settings.monetization.disabled-description": {
     "message": "Цей проєкт не підлягає монетизації. Якщо вважаєте це помилкою, зверніться до <contact-support-link>підтримки</contact-support-link>."
@@ -4647,7 +4425,7 @@
     "message": "{count, plural, =0 {Жодний не очікує} one {# очікує} other {# очікують}} розгляду"
   },
   "project.settings.permissions.bad-proof.description": {
-    "message": "Команда модерації Modrinth відхилила вашу інформацію про дозволи для певного зовнішнього вмісту. Перегляньте відхилені матеріали нижче, надайте переконливі докази або видаліть уміст."
+    "message": "Команда модерації Moningm відхилила вашу інформацію про дозволи для певного зовнішнього вмісту. Перегляньте відхилені матеріали нижче, надайте переконливі докази або видаліть уміст."
   },
   "project.settings.permissions.bad-proof.title": {
     "message": "Деякі докази відхилено"
@@ -4686,13 +4464,13 @@
     "message": "Розгорнути все"
   },
   "project.settings.permissions.fail.description": {
-    "message": "Ви можете не мати дозволу поширювати деякий зовнішній уміст у своєму проєкті. Щоб опублікувати його на Modrinth, видаліть цей уміст або підтвердьте, що маєте дозвіл."
+    "message": "Ви можете не мати дозволу поширювати деякий зовнішній уміст у своєму проєкті. Щоб опублікувати його на Moningm, видаліть цей уміст або підтвердьте, що маєте дозвіл."
   },
   "project.settings.permissions.fail.title": {
     "message": "Деякий уміст не можна включити"
   },
   "project.settings.permissions.info-banner.description": {
-    "message": "Якщо ви додаєте вміст, якого немає на Modrinth, вкажіть, звідки він, і підтвердьте, що маєте дозвіл поширювати його. Перегляньте <link>наше оголошення цієї нової системи</link>, щоб дізнатися більше!"
+    "message": "Якщо ви додаєте вміст, якого немає на Moningm, вкажіть, звідки він, і підтвердьте, що маєте дозвіл поширювати його. Перегляньте <link>наше оголошення цієї нової системи</link>, щоб дізнатися більше!"
   },
   "project.settings.permissions.info-banner.title": {
     "message": "Дізнайтеся про дозволи на поширення"
@@ -4707,7 +4485,7 @@
     "message": "За вашим запитом не знайдено жодного зовнішнього файлу."
   },
   "project.settings.permissions.not-allowed.description": {
-    "message": "Деякий зовнішній уміст не можна поширювати на Modrinth, оскільки він порушує наші правила. Ви повинні видалити його."
+    "message": "Деякий зовнішній уміст не можна поширювати на Moningm, оскільки він порушує наші правила. Ви повинні видалити його."
   },
   "project.settings.permissions.open-image-in-new-tab": {
     "message": "Відкрити зображення в новій вкладці"
@@ -4911,7 +4689,7 @@
     "message": "Надайте більше деталей щодо вашої скарги"
   },
   "report.for.violation": {
-    "message": "Порушення <rules-link>Правил</rules-link> або <terms-link>Умов використання</terms-link> Modrinth"
+    "message": "Порушення <rules-link>Правил</rules-link> або <terms-link>Умов використання</terms-link> Moningm"
   },
   "report.for.violation.description": {
     "message": "Прикладами можуть бути зловмисність, спам, образливість, оманливість і незаконний уміст."
@@ -4938,7 +4716,7 @@
     "message": "Ми поки що не приймаємо скарг на зображення, які створив ШІ, адже оновлюємо засоби модерації, щоб краще розглядати такі звернення."
   },
   "report.note.check-back-later.b": {
-    "message": "Ми сподіваємося почати приймати їх незабаром! Дякуємо, що допомагаєте робити Modrinth кращим і безпечнішим!"
+    "message": "Ми сподіваємося почати приймати їх незабаром! Дякуємо, що допомагаєте робити Moningm кращим і безпечнішим!"
   },
   "report.note.copyright.1": {
     "message": "Зверніть увагу, що ви не відправляєте запит на видалення згідно з DMCA, радше скаргу за повторно завантажений уміст."
@@ -4968,7 +4746,7 @@
     "message": "Який тип умісту ви оскаржуєте?"
   },
   "report.question.report-reason": {
-    "message": "Яке правило Modrinth порушує {item}?"
+    "message": "Яке правило Moningm порушує {item}?"
   },
   "report.report-content": {
     "message": "Повідомити модераторів про вміст"
@@ -5175,7 +4953,7 @@
     "message": "Редагувати скарги"
   },
   "scopes.sessionAccess.description": {
-    "message": "Доступ до сесій, створених Modrinth"
+    "message": "Доступ до сесій, створених Moningm"
   },
   "scopes.sessionAccess.label": {
     "message": "Доступ до сесій"
@@ -5274,34 +5052,7 @@
     "message": "Синхронізувати з сервером"
   },
   "servers.manage.content.title": {
-    "message": "Уміст — {serverName} — Modrinth"
-  },
-  "servers.notice.actions": {
-    "message": "Дії"
-  },
-  "servers.notice.begins": {
-    "message": "Починається"
-  },
-  "servers.notice.dismissable": {
-    "message": "Можна відхилити"
-  },
-  "servers.notice.expires": {
-    "message": "Спливає"
-  },
-  "servers.notice.id": {
-    "message": "ID"
-  },
-  "servers.notice.level": {
-    "message": "Рівень"
-  },
-  "servers.notice.undismissable": {
-    "message": "Не можна відхилити"
-  },
-  "servers.notices.create-notice": {
-    "message": "Створити примітку"
-  },
-  "servers.notices.no-notices": {
-    "message": "Немає приміток"
+    "message": "Уміст — {serverName} — Moningm"
   },
   "servers.plan.large.description": {
     "message": "Ідеально підходить для 15–25 гравців, збірок або важких модів."
@@ -5334,7 +5085,7 @@
     "message": "Переглянути оновлення"
   },
   "servers.sharing-update.web-description": {
-    "message": "Тепер ви можете безпосередньо ділитися своїм сервером із друзями. Коли вони отримають його в Modrinth App, ми створимо для них примірник, який керується вашим сервером."
+    "message": "Тепер ви можете безпосередньо ділитися своїм сервером із друзями. Коли вони отримають його в Moningm App, ми створимо для них примірник, який керується вашим сервером."
   },
   "settings.account.button.complete-setup": {
     "message": "Завершити налаштування"
@@ -5349,13 +5100,13 @@
     "message": "Створення файлу експорту…"
   },
   "settings.account.data-export.description": {
-    "message": "Запросіть копіювання всіх ваших персональних даних, які ви завантажили на Modrinth. Це може зайняти деякий час."
+    "message": "Запросіть копіювання всіх ваших персональних даних, які ви завантажили на Moningm. Це може зайняти деякий час."
   },
   "settings.account.data-export.title": {
     "message": "Експорт даних"
   },
   "settings.account.delete.confirm.description": {
-    "message": "Це **відразу видалить усі ваші дані й відстежування**, але не видалить ваші проєкти. Видалення облікового запису неможливо скасувати.<br><br>Якщо потрібна допомога з обліковим записом, зверніться до підтримки на [сервері Modrinth у Discord](https://discord.modrinth.com)."
+    "message": "Це **відразу видалить усі ваші дані й відстежування**, але не видалить ваші проєкти. Видалення облікового запису неможливо скасувати.<br><br>Якщо потрібна допомога з обліковим записом, зверніться до підтримки на [сервері Moningm у Discord](https://discord.modrinth.com)."
   },
   "settings.account.delete.confirm.proceed": {
     "message": "Видалити обліковий запис"
@@ -5643,7 +5394,7 @@
     "message": "Справді бажаєте видалити цей застосунок?"
   },
   "settings.applications.description.intro": {
-    "message": "Застосунки можна використовувати для автентифікації користувачів Modrinth у ваших продуктах. Для додаткової інформації перегляньте <docs-link>документацію API Modrinth</docs-link>."
+    "message": "Застосунки можна використовувати для автентифікації користувачів Moningm у ваших продуктах. Для додаткової інформації перегляньте <docs-link>документацію API Moningm</docs-link>."
   },
   "settings.applications.empty-state.description": {
     "message": "Ваші застосунки будуть тут."
@@ -5706,7 +5457,7 @@
     "message": "Створено {user}"
   },
   "settings.authorizations.description": {
-    "message": "Коли ви авторизуєтеся в застосунку через Modrinth, ви надаєте йому доступ до вашого облікового запису. Тут можна переглядати й керувати доступом до свого облікового запису."
+    "message": "Коли ви авторизуєтеся в застосунку через Moningm, ви надаєте йому доступ до вашого облікового запису. Тут можна переглядати й керувати доступом до свого облікового запису."
   },
   "settings.authorizations.empty-state.description": {
     "message": "Авторизовані вами застосунки будуть тут."
@@ -5718,7 +5469,7 @@
     "message": "Авторизації"
   },
   "settings.authorizations.official-tooltip": {
-    "message": "Цей застосунок створив офіційний обліковий запис Modrinth."
+    "message": "Цей застосунок створив офіційний обліковий запис Moningm."
   },
   "settings.authorizations.revoke.action": {
     "message": "Відкликати"
@@ -5730,7 +5481,7 @@
     "message": "Справді бажаєте відкликати цей застосунок?"
   },
   "settings.authorizations.unofficial-disclosure": {
-    "message": "Цей застосунок, попри свою назву, жодним чином не повʼязаний із Modrinth."
+    "message": "Цей застосунок, попри свою назву, жодним чином не повʼязаний із Moningm."
   },
   "settings.billing.charges.title": {
     "message": "Останні списання"
@@ -5748,13 +5499,13 @@
     "message": "рік"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Перегляд сторінок modrinth.com і Modrinth App без реклами"
+    "message": "Перегляд сторінок modrinth.com і Moningm App без реклами"
   },
   "settings.billing.midas.benefits.badge": {
-    "message": "Значок Modrinth+ у вашому профілі"
+    "message": "Значок Moningm+ у вашому профілі"
   },
   "settings.billing.midas.benefits.support": {
-    "message": "Безпосередня підтримка Modrinth і творців"
+    "message": "Безпосередня підтримка Moningm і творців"
   },
   "settings.billing.midas.benefits.title": {
     "message": "Переваги"
@@ -5775,7 +5526,7 @@
     "message": "Ваш платіж обробляється. Переваги будуть активовані після успішної оплати."
   },
   "settings.billing.midas.upsell": {
-    "message": "Станьте підписником Modrinth Plus!"
+    "message": "Станьте підписником Moningm Plus!"
   },
   "settings.billing.modal.cancel.action": {
     "message": "Скасувати передплату"
@@ -5832,7 +5583,7 @@
     "message": "{shared} спільних ЦП (з можливістю посилення до {bursts} ЦП)"
   },
   "settings.billing.pyro.linked-server.not-found": {
-    "message": "Не вдалося знайти сервер, прив’язаний до цієї передплати. Причин може бути кілька. Якщо ви тільки-но придбали його — це нормально: налаштування сервера може тривати до години. Коли ж ви придбали цей сервер раніше, імовірно, його було призупинено. Якщо жодна з причин не стосується вашого випадку, зверніться до підтримки Modrinth, надавши наступні відомості:"
+    "message": "Не вдалося знайти сервер, прив’язаний до цієї передплати. Причин може бути кілька. Якщо ви тільки-но придбали його — це нормально: налаштування сервера може тривати до години. Коли ж ви придбали цей сервер раніше, імовірно, його було призупинено. Якщо жодна з причин не стосується вашого випадку, зверніться до підтримки Moningm, надавши наступні відомості:"
   },
   "settings.billing.pyro.linked-server.server-id": {
     "message": "ID сервера: {id}"
@@ -5844,7 +5595,7 @@
     "message": "{gb} ГБ ОЗП"
   },
   "settings.billing.pyro.resubscribe.error.text": {
-    "message": "Під час поновлення передплати на сервер Modrinth сталася помилка."
+    "message": "Під час поновлення передплати на сервер Moningm сталася помилка."
   },
   "settings.billing.pyro.resubscribe.error.title": {
     "message": "Помилка поновлення передплати"
@@ -5871,10 +5622,10 @@
     "message": "{gb} ГБ підкачування"
   },
   "settings.billing.pyro_subscription.description": {
-    "message": "Керування вашими передплатами на Modrinth Servers."
+    "message": "Керування вашими передплатами на Moningm Servers."
   },
   "settings.billing.pyro_subscription.title": {
-    "message": "Передплата на сервери Modrinth"
+    "message": "Передплата на сервери Moningm"
   },
   "settings.billing.renews": {
     "message": "Поновлення {date}"
@@ -5889,7 +5640,7 @@
     "message": "Передплатити"
   },
   "settings.billing.subscription.description": {
-    "message": "Керування вашими передплатами Modrinth."
+    "message": "Керування вашими передплатами Moningm."
   },
   "settings.billing.subscription.title": {
     "message": "Передплати"
@@ -5907,7 +5658,7 @@
     "message": "Вимкнути режим розробника"
   },
   "settings.display.banner.developer-mode.description": {
-    "message": "<strong>Режим розробника</strong> ввімкнений. Це дасть вам змогу переглядати внутрішні ID різних елементів Modrinth, що може допомогти, якщо ви розробник, який використовує Modrinth API. Натисніть на логотип Modrinth знизу сторінки 5 разів, щоб перемкнути режим розробника."
+    "message": "<strong>Режим розробника</strong> ввімкнений. Це дасть вам змогу переглядати внутрішні ID різних елементів Moningm, що може допомогти, якщо ви розробник, який використовує Moningm API. Натисніть на логотип Moningm знизу сторінки 5 разів, щоб перемкнути режим розробника."
   },
   "settings.display.notification.developer-mode-deactivated.text": {
     "message": "Режим розробника було вимкнено"
@@ -5922,7 +5673,7 @@
     "message": "Створити токен"
   },
   "settings.pats.description": {
-    "message": "Особисті токени доступу можуть знадобитися для доступу до Modrinth API. Їх можна створити й відкликати будь-коли. Перегляньте <doc-link>документацію Modrinth API</doc-link>, щоб дізнатися більше."
+    "message": "Особисті токени доступу можуть знадобитися для доступу до Moningm API. Їх можна створити й відкликати будь-коли. Перегляньте <doc-link>документацію Moningm API</doc-link>, щоб дізнатися більше."
   },
   "settings.pats.empty-state.description": {
     "message": "Ваші токени будуть тут."
@@ -5994,7 +5745,7 @@
     "message": "Поточний сеанс"
   },
   "settings.sessions.description.1": {
-    "message": "Тут наведено всі пристрої, які виконали вхід у ваш обліковий запис Modrinth. Ви можете вийти з кожного, відкликавши його сеанс. Якщо ви не впізнаєте пристрій, вийдіть із нього та негайно змініть свій пароль від облікового запису Modrinth."
+    "message": "Тут наведено всі пристрої, які виконали вхід у ваш обліковий запис Moningm. Ви можете вийти з кожного, відкликавши його сеанс. Якщо ви не впізнаєте пристрій, вийдіть із нього та негайно змініть свій пароль від облікового запису Moningm."
   },
   "settings.sessions.description.2": {
     "message": "Розташування є приблизними, оскільки вони визначаються за IP-адресою. VPNʼи та певні провайдери можуть приховати справжнє розташування."
@@ -6012,7 +5763,7 @@
     "message": "Остання активність {ago}"
   },
   "settings.sessions.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "settings.sessions.unknown-os": {
     "message": "Невідома ОС"
@@ -6033,7 +5784,7 @@
     "message": "Прийняти запрошення"
   },
   "shared-instance.invite.inviter.unknown": {
-    "message": "Користувач Modrinth"
+    "message": "Користувач Moningm"
   },
   "shared-instance.invite.joined-count": {
     "message": "{count, plural, one {# особа вже приєдналася} few {# особи вже приєдналися} many {# осіб вже приєдналися} other {# осіб вже приєдналися}}"
@@ -6045,7 +5796,7 @@
     "message": "{name} запрошує вас до гри"
   },
   "shared-instance.invite.trust.description": {
-    "message": "Це запрошення створив інший користувач Modrinth, не сам Modrinth. Приймайте запрошення лише від тих людей, яким довіряєте."
+    "message": "Це запрошення створив інший користувач Moningm, не сам Moningm. Приймайте запрошення лише від тих людей, яким довіряєте."
   },
   "shared-instance.invite.trust.heading": {
     "message": "Ви знаєте цього користувача?"
@@ -6177,13 +5928,13 @@
     "message": "опублікував повідомлення, яке було видалено."
   },
   "thread.message.legacy-project-message": {
-    "message": "Цей проєкт було опубліковано на Modrinth до того, як зʼявилися гілки модерації, тому він може не містити всієї історії."
+    "message": "Цей проєкт було опубліковано на Moningm до того, як зʼявилися гілки модерації, тому він може не містити всієї історії."
   },
   "thread.message.moderator": {
     "message": "Модератор"
   },
   "thread.message.modrinth-team": {
-    "message": "Команда Modrinth"
+    "message": "Команда Moningm"
   },
   "thread.message.more-options": {
     "message": "Додаткові опції"
@@ -6225,7 +5976,7 @@
     "message": "відправив проєкт на перевірку."
   },
   "thread.message.system": {
-    "message": "Modrinth"
+    "message": "Moningm"
   },
   "thread.message.tech-review-completed": {
     "message": "завершив технічний огляд і позначив проєкт як <status>.</status>"
@@ -6255,7 +6006,7 @@
     "message": "відкликав проєкт із розгляду."
   },
   "ui.latest-news-row.latest-news": {
-    "message": "Останні новини від Modrinth"
+    "message": "Останні новини від Moningm"
   },
   "ui.latest-news-row.view-all": {
     "message": "Переглянути всі новини"
@@ -6267,7 +6018,7 @@
     "message": "Ви підписалися!"
   },
   "ui.newsletter-button.tooltip": {
-    "message": "Підписатися на розсилку новин Modrinth"
+    "message": "Підписатися на розсилку новин Moningm"
   },
   "ui.two-factor-code.authentication-code": {
     "message": "Шестизначний код автентифікації"
@@ -6387,10 +6138,10 @@
     "message": "Координати Maven:"
   },
   "version.section.content.dev-info.maven-description": {
-    "message": "Проєкти на Modrinth автоматично публікуються в Maven для використання з інструментами збірки JVM, як-от <gradle-link>Gradle</gradle-link>. Щоб дізнатися більше про Modrinth Maven API, <article-link>натисніть тут</article-link>."
+    "message": "Проєкти на Moningm автоматично публікуються в Maven для використання з інструментами збірки JVM, як-от <gradle-link>Gradle</gradle-link>. Щоб дізнатися більше про Moningm Maven API, <article-link>натисніть тут</article-link>."
   },
   "version.section.content.dev-info.maven-note": {
-    "message": "Примітка: За можливости використовуйте Maven-репозиторій автора, оскільки він матиме інформацію про транзитивні залежності, які Modrinth Maven API може не мати. Крім того, ви можете отримати дубльовані залежності, якщо разом використовуватимете Maven-репозиторії, повʼязані з Modrinth, та сторонні. Це тому, що груповий ідентифікатор відрізнятиметься при отриманні через Modrinth Maven API."
+    "message": "Примітка: За можливости використовуйте Maven-репозиторій автора, оскільки він матиме інформацію про транзитивні залежності, які Moningm Maven API може не мати. Крім того, ви можете отримати дубльовані залежності, якщо разом використовуватимете Maven-репозиторії, повʼязані з Moningm, та сторонні. Це тому, що груповий ідентифікатор відрізнятиметься при отриманні через Moningm Maven API."
   },
   "version.section.content.dev-info.version-id": {
     "message": "Ідентифікатор версії:"

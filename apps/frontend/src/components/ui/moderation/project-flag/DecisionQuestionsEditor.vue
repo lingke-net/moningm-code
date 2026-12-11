@@ -1,15 +1,21 @@
 <template>
-	<section class="flex flex-col gap-3" aria-label="Decision questions">
+	<section class="flex flex-col gap-3" :aria-label="t('decision-questions', '决策问题')">
 		<div class="flex flex-wrap items-center justify-between gap-2">
-			<h3 class="m-0 text-base font-semibold text-contrast">Decision questions</h3>
+			<h3 class="m-0 text-base font-semibold text-contrast">
+				{{ t('decision-questions', '决策问题') }}
+			</h3>
 			<Button :disabled="disabled" @click="addQuestion">
 				<PlusIcon />
-				Add question
+				{{ t('add-question', '添加问题') }}
 			</Button>
 		</div>
 		<p class="m-0 text-sm text-secondary">
-			Each question uses only its selected project context. Each uncached question makes an
-			independent AI call, including in the tester. Answers remain available by key in ai.decisions.
+			{{
+				t(
+					'decision-question-help',
+					'每个问题仅使用所选的项目上下文。每个未缓存的问题都会单独调用 AI，包括在测试器中。答案可通过键名在 ai.decisions 中访问。',
+				)
+			}}
 		</p>
 		<Table :columns="columns" :data="rows" row-key="index" :row-below-visible="hasError">
 			<template #cell-key="{ row }">
@@ -17,7 +23,7 @@
 					:id="`decision-questions-key-${row.index}`"
 					v-model="row.entry.key"
 					:disabled="disabled"
-					aria-label="Decision question key"
+					:aria-label="t('decision-question-key', '决策问题键')"
 					placeholder="endorses_cheating"
 					autocomplete="off"
 					:spellcheck="false"
@@ -29,13 +35,15 @@
 					:id="`decision-questions-question-${row.index}`"
 					v-model="row.entry.question"
 					:disabled="disabled"
-					aria-label="Decision question"
-					placeholder="Does this text endorse cheating in any way?"
+					:aria-label="t('decision-question', '决策问题')"
+					:placeholder="t('cheating-example', '此文本是否以任何方式宣扬作弊？')"
 					autocomplete="off"
 					@keydown.enter.prevent
 				/>
 				<fieldset class="m-0 mt-2 flex flex-col gap-2 border-0 p-0" :disabled="disabled">
-					<legend class="mb-2 text-sm font-semibold">Include context</legend>
+					<legend class="mb-2 text-sm font-semibold">
+						{{ t('include-context', '包含上下文') }}
+					</legend>
 					<Checkbox
 						v-for="field in contextFields"
 						:key="field.value"
@@ -47,13 +55,13 @@
 				</fieldset>
 			</template>
 			<template #header-actions>
-				<span class="sr-only">Remove</span>
+				<span class="sr-only">{{ t('remove', '移除') }}</span>
 			</template>
 			<template #cell-actions="{ row }">
 				<IconButton
 					:disabled="disabled"
 					:circular="false"
-					:label="`Remove question ${row.index + 1}`"
+					:label="t('remove-question', '移除第 {index} 个问题', { index: row.index + 1 })"
 					@click="entries.splice(row.index, 1)"
 				>
 					<TrashIcon />
@@ -73,26 +81,29 @@ import { PlusIcon, TrashIcon } from '@modrinth/assets'
 import { Button, Checkbox, IconButton, Input, Table, type TableColumn } from '@modrinth/ui'
 import { computed } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
+const t = useModerationChinese()
 export interface DecisionQuestionEntry extends ProjectFlagDecisionQuestion {
 	key: string
 }
 
 const contextFields: { value: ProjectFlagContextField; label: string }[] = [
-	{ value: 'title', label: 'Title' },
-	{ value: 'summary', label: 'Summary' },
-	{ value: 'description', label: 'Description' },
-	{ value: 'links', label: 'Links' },
-	{ value: 'slug', label: 'Slug' },
-	{ value: 'license', label: 'License (ID, name, URL)' },
-	{ value: 'categories', label: 'Categories' },
-	{ value: 'additional_categories', label: 'Additional categories' },
-	{ value: 'gallery_titles', label: 'Gallery titles' },
-	{ value: 'gallery_descriptions', label: 'Gallery descriptions' },
-	{ value: 'version_names', label: 'Version names' },
-	{ value: 'version_numbers', label: 'Version numbers' },
-	{ value: 'version_changelogs', label: 'Version changelogs' },
-	{ value: 'filenames', label: 'Version filenames' },
-	{ value: 'server_addresses', label: 'Server listing addresses (Java/Bedrock)' },
+	{ value: 'title', label: t('project-title', '项目标题') },
+	{ value: 'summary', label: t('project-summary', '项目简介') },
+	{ value: 'description', label: t('project-description', '项目描述') },
+	{ value: 'links', label: t('project-links', '项目链接') },
+	{ value: 'slug', label: t('project-slug', '项目标识（slug）') },
+	{ value: 'license', label: t('project-license', '许可证（ID、名称、URL）') },
+	{ value: 'categories', label: t('project-categories', '项目分类') },
+	{ value: 'additional_categories', label: t('additional-categories', '其他分类') },
+	{ value: 'gallery_titles', label: t('gallery-titles', '画廊标题') },
+	{ value: 'gallery_descriptions', label: t('gallery-descriptions', '画廊描述') },
+	{ value: 'version_names', label: t('version-names', '版本名称') },
+	{ value: 'version_numbers', label: t('version-numbers', '版本号') },
+	{ value: 'version_changelogs', label: t('version-changelogs', '版本更新日志') },
+	{ value: 'filenames', label: t('version-filenames', '版本文件名') },
+	{ value: 'server_addresses', label: t('server-addresses', '服务器列表地址（Java/基岩版）') },
 ]
 
 function addQuestion() {
@@ -117,8 +128,8 @@ const entries = defineModel<DecisionQuestionEntry[]>({ required: true })
 const props = defineProps<{ disabled?: boolean; errors: string[] }>()
 const rows = computed(() => entries.value.map((entry, index) => ({ entry, index })))
 const columns: TableColumn<'key' | 'question' | 'actions'>[] = [
-	{ key: 'key', label: 'Key', width: '35%', cellClass: 'pr-2 py-2' },
-	{ key: 'question', label: 'Question', cellClass: 'pr-2 py-2' },
+	{ key: 'key', label: t('key', '键'), width: '35%', cellClass: 'pr-2 py-2' },
+	{ key: 'question', label: t('question', '问题'), cellClass: 'pr-2 py-2' },
 	{ key: 'actions', width: '3.5rem', align: 'right' },
 ]
 

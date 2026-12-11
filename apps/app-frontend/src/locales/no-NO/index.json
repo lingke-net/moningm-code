@@ -132,7 +132,7 @@
     "message": "Godta alt"
   },
   "app.ads-consent.body": {
-    "message": "Annonser gjør Modrinth mulig og finansierer betalinger til skapere. Partnerne våre kan lagre eller få tilgang til informasjonskapsler i appen for å tilpasse annonser og måle ytelse."
+    "message": "Annonser gjør Moningm mulig og finansierer betalinger til skapere. Partnerne våre kan lagre eller få tilgang til informasjonskapsler i appen for å tilpasse annonser og måle ytelse."
   },
   "app.ads-consent.manage": {
     "message": "Administrer preferanser"
@@ -162,7 +162,7 @@
     "message": "Gjøm navnelapp"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimer Modrinth App når Minecraft starter."
+    "message": "Minimer Moningm App når Minecraft starter."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimer app"
@@ -186,7 +186,7 @@
     "message": "Skjul høyre menylinje"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Vis en sikkerhetsvarsling før innstallering av en Modrinth Pack (.mrpack) som ikke hostes på Modrinth."
+    "message": "Vis en sikkerhetsvarsling før innstallering av en Moningm Pack (.mrpack) som ikke hostes på Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Advar meg før jeg installerer ukjente modpakker"
@@ -204,7 +204,7 @@
     "message": "Hjem og innhold"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Vis Modrinth App i forgrunnen når Minecraft lukkes."
+    "message": "Vis Moningm App i forgrunnen når Minecraft lukkes."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Refokuser appen når Minecraft lukkes"

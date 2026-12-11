@@ -5,11 +5,11 @@ date: 2022-05-15
 authors: ['6plzAzU4']
 ---
 
-After over a year of development, Modrinth is happy to announce that modpack support is now in alpha testing!
+After over a year of development, Moningm is happy to announce that modpack support is now in alpha testing!
 
 What does alpha mean, exactly? Principally, it means that **modpack support is still unstable** and that not everything is perfect yet. However, we believe it to be complete enough that it can be released for general use and testing.
 
-From this point forward, Modrinth has shifted development effort from modpacks to creator payouts. This long-anticipated feature means that mod developers, modpack creators, and anyone else who uploads content to Modrinth will be eligible to get the ad revenue generated from their project pages.
+From this point forward, Moningm has shifted development effort from modpacks to creator payouts. This long-anticipated feature means that mod developers, modpack creators, and anyone else who uploads content to Moningm will be eligible to get the ad revenue generated from their project pages.
 
 ## Where can I find them?
 
@@ -19,7 +19,7 @@ Over a dozen modpacks have already been created by our early pack adopters, and 
 
 ## Wait, so how do I download them?
 
-At this point in time, the only stable way to download modpacks and use them is through [ATLauncher]. You can also install Modrinth packs if you switch to the development branch of [MultiMC]. We're hoping to be supported by more launchers in the future, including our own launcher, which is still in development. Our [documentation for playing modpacks] will always have an up-to-date listing of the most popular ways to play packs.
+At this point in time, the only stable way to download modpacks and use them is through [ATLauncher]. You can also install Moningm packs if you switch to the development branch of [MultiMC]. We're hoping to be supported by more launchers in the future, including our own launcher, which is still in development. Our [documentation for playing modpacks] will always have an up-to-date listing of the most popular ways to play packs.
 
 ## How do I create packs?
 
@@ -33,7 +33,7 @@ Yes! The [Modrinth format] uses a link-based approach, meaning that theoreticall
 
 For a while, we've been teasing Theseus, our own launcher. While lots of progress has been made on it, we haven't yet gotten it to a usable state even for alpha testing. Once we think it's usable, we will provide alpha builds -- however, for now, our main focus will be shifting to payouts, with Theseus development ramping up once that is out.
 
-Remember: Modrinth only has a small team, and we have a lot of real-life responsibilities too. If you have experience in Rust or Svelte and would like to help out in developing it, please feel free to shoot a message in the `#launcher` channel in our [Discord].
+Remember: Moningm only has a small team, and we have a lot of real-life responsibilities too. If you have experience in Rust or Svelte and would like to help out in developing it, please feel free to shoot a message in the `#launcher` channel in our [Discord].
 
 ## Conclusion
 

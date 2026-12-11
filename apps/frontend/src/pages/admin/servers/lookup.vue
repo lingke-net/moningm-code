@@ -1,11 +1,11 @@
 <template>
 	<div>
-		<h2 class="m-0 mb-4 text-2xl font-semibold">Server lookup</h2>
+		<h2 class="m-0 mb-4 text-2xl font-semibold">{{ t('servers.lookup.title', '服务器查询') }}</h2>
 		<form class="card flex flex-col gap-3" @submit.prevent="lookupServer">
 			<div class="flex flex-col gap-2">
 				<label for="server-subdomain">
 					<span class="text-lg font-semibold text-contrast">
-						Server subdomain
+						{{ t('servers.lookup.subdomain', '服务器子域名') }}
 						<span class="text-brand-red">*</span>
 					</span>
 				</label>
@@ -14,7 +14,7 @@
 					v-model="subdomainInput"
 					:icon="ServerIcon"
 					:error="submitted && !!validationError"
-					placeholder="example or example.modrinth.gg"
+					:placeholder="t('servers.lookup.placeholder', '例如 example 或 example.modrinth.gg')"
 					autocomplete="off"
 					autocapitalize="none"
 					:spellcheck="false"
@@ -27,11 +27,15 @@
 			<div>
 				<Button type="colored" color="brand" native-type="submit" :loading="isLoading">
 					<SearchIcon aria-hidden="true" />
-					Look up server
+					{{ t('servers.lookup.submit', '查询服务器') }}
 				</Button>
 			</div>
 
-			<Admonition v-if="lookupError" type="critical" header="Lookup failed">
+			<Admonition
+				v-if="lookupError"
+				type="critical"
+				:header="t('servers.lookup.failed', '查询失败')"
+			>
 				{{ lookupError }}
 			</Admonition>
 		</form>
@@ -43,7 +47,10 @@ import { ModrinthApiError } from '@modrinth/api-client'
 import { SearchIcon, ServerIcon } from '@modrinth/assets'
 import { Admonition, Button, injectModrinthClient, Input } from '@modrinth/ui'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const client = injectModrinthClient()
+const t = useAdminChinese()
 
 const subdomainInput = ref('')
 const submitted = ref(false)
@@ -58,15 +65,15 @@ const normalizedSubdomain = computed(() =>
 )
 const validationError = computed(() => {
 	if (!normalizedSubdomain.value) {
-		return 'Enter a server subdomain.'
+		return t('servers.lookup.required', '请输入服务器子域名。')
 	}
 
 	if (normalizedSubdomain.value.length > 63) {
-		return 'Subdomain must be 63 characters or fewer.'
+		return t('servers.lookup.too-long', '子域名不能超过 63 个字符。')
 	}
 
 	if (!/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(normalizedSubdomain.value)) {
-		return 'Use only letters, numbers, and hyphens, without a leading or trailing hyphen.'
+		return t('servers.lookup.invalid', '只能使用英文字母、数字和连字符，且不能以连字符开头或结尾。')
 	}
 
 	return undefined
@@ -100,9 +107,11 @@ async function lookupServer() {
 		await navigateTo(`/hosting/manage/${server.id}`)
 	} catch (error) {
 		if (error instanceof ModrinthApiError && error.statusCode === 404) {
-			lookupError.value = `No server was found for ${normalizedSubdomain.value}.modrinth.gg.`
+			lookupError.value = t('servers.lookup.not-found', '找不到服务器：{subdomain}.modrinth.gg。', {
+				subdomain: normalizedSubdomain.value,
+			})
 		} else {
-			lookupError.value = 'The server could not be looked up. Try again.'
+			lookupError.value = t('servers.lookup.error', '无法查询服务器，请重试。')
 		}
 	} finally {
 		isLoading.value = false

@@ -101,7 +101,7 @@ export const rulesAiImagesIssue = issue({
 	message: (context) => {
 		const { projectV3, selected } = context
 		const entries: string[] = []
-		const settingsUrl = `https://modrinth.com/project/${encodeURIComponent(projectV3.id)}/settings`
+		const settingsUrl = `https://moningm.com/project/${encodeURIComponent(projectV3.id)}/settings`
 		if (selected.toggleIds.includes('icon-ai-images')) {
 			const image = projectV3.icon_url
 				? `<image-viewer src="${escapeHtml(projectV3.icon_url)}" alt="" />`

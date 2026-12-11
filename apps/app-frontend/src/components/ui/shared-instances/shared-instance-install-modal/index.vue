@@ -19,12 +19,12 @@
 					<p class="m-0">
 						<IntlFormatted :message-id="messages.reportDescription">
 							<template #rules-link="{ children }">
-								<AutoLink class="text-link hover:underline" to="https://modrinth.com/legal/rules">
+								<AutoLink class="text-link hover:underline" to="https://moningm.com/legal/rules">
 									<component :is="() => children" />
 								</AutoLink>
 							</template>
 							<template #terms-link="{ children }">
-								<AutoLink class="text-link hover:underline" to="https://modrinth.com/legal/terms">
+								<AutoLink class="text-link hover:underline" to="https://moningm.com/legal/terms">
 									<component :is="() => children" />
 								</AutoLink>
 							</template>
@@ -41,7 +41,7 @@
 								<template #github-link="{ children }">
 									<AutoLink
 										class="text-link hover:underline"
-										to="https://github.com/modrinth/code/issues"
+										to="https://github.com/lingke-net/moningm-code/issues"
 									>
 										<component :is="() => children" />
 									</AutoLink>
@@ -53,7 +53,7 @@
 								<template #copyright-link="{ children }">
 									<AutoLink
 										class="text-link hover:underline"
-										to="https://modrinth.com/legal/copyright"
+										to="https://moningm.com/legal/copyright"
 									>
 										<component :is="() => children" />
 									</AutoLink>
@@ -579,7 +579,7 @@ const messages = defineMessages({
 	inviteWarning: {
 		id: 'app.modal.install-to-play.invite-warning',
 		defaultMessage:
-			'This invite was created by another Modrinth user, not Modrinth. Only accept invites from people you trust.',
+			'This invite was created by another Moningm user, not Modrinth. Only accept invites from people you trust.',
 	},
 	inviteWarningWithCreator: {
 		id: 'app.modal.install-to-play.invite-warning-with-creator',
@@ -652,7 +652,7 @@ const messages = defineMessages({
 	},
 	reviewedFiles: {
 		id: 'app.modal.install-to-play.reviewed-files',
-		defaultMessage: "Files that aren't published to Modrinth aren't reviewed.",
+		defaultMessage: "Files that aren't published to Moningm aren't reviewed.",
 	},
 	installAnyway: {
 		id: 'app.modal.install-to-play.install-anyway',

@@ -135,7 +135,7 @@
     "message": "Принять всё"
   },
   "app.ads-consent.body": {
-    "message": "Реклама обеспечивает работу Modrinth и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки."
+    "message": "Реклама обеспечивает работу Moningm и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки."
   },
   "app.ads-consent.manage": {
     "message": "Настроить"
@@ -234,7 +234,7 @@
     "message": "Применять текущие настройки везде, где вы вошли. Отключите, чтобы настроить это устройство отдельно."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Войдите в аккаунт Modrinth для синхронизации настроек."
+    "message": "Войдите в аккаунт Moningm для синхронизации настроек."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Синхронизация поведения между устройствами"
@@ -495,7 +495,7 @@
     "message": "Используйте эти настройки везде, где вы вошли в систему. Отключите эту опцию, чтобы сохранить отдельные настройки на этом устройстве."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Войдите в аккаунт Modrinth для синхронизации настроек."
+    "message": "Войдите в аккаунт Moningm для синхронизации настроек."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Синхронизировать настройки между устройствами"
@@ -537,16 +537,16 @@
     "message": "Посмотреть сборку"
   },
   "app.hosting.update-required.description": {
-    "message": "Обновитесь, чтобы использовать Modrinth Hosting через Modrinth App"
+    "message": "Обновитесь, чтобы использовать Moningm Hosting через Moningm App"
   },
   "app.hosting.update-required.download": {
     "message": "Скачать и обновить"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Восторженный Modrinth Bot"
+    "message": "Восторженный Moningm Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Обновите Modrinth App"
+    "message": "Обновите Moningm App"
   },
   "app.install.phase.downloading_content": {
     "message": "Скачивание контента"
@@ -654,7 +654,7 @@
     "message": "Изменения не отправлены"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "Вы обновили эту совместную сборку из другой установки Modrinth App. Скачайте последние изменения для продолжения управления отсюда."
+    "message": "Вы обновили эту совместную сборку из другой установки Moningm App. Скачайте последние изменения для продолжения управления отсюда."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Скачать обновление"
@@ -1521,7 +1521,7 @@
     "message": "Отправлено из другой установки"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Эти изменения были отправлены с другой установки Modrinth App. Неотправленные изменения к совместному контенту в этой установке будут заменены."
+    "message": "Эти изменения были отправлены с другой установки Moningm App. Неотправленные изменения к совместному контенту в этой установке будут заменены."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Доступно обновление"
@@ -2946,7 +2946,7 @@
     "message": "macOS"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "Реклама обеспечивает работу Modrinth и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки. Отказаться и настроить куки можно ниже."
+    "message": "Реклама обеспечивает работу Moningm и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки. Отказаться и настроить куки можно ниже."
   },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "Показывать Modrinth App в текущей активности Discord. Не влияет на Rich Presence модов. Требуется перезапуск."
@@ -2961,7 +2961,7 @@
     "message": "Включить телеметрию"
   },
   "app.settings.privacy.telemetry.installation-id.description": {
-    "message": "ID установки — случайный идентификатор для данной копии Modrinth App. Он не связан с именем, почтой или аккаунтом."
+    "message": "ID установки — случайный идентификатор для данной копии Moningm App. Он не связан с именем, почтой или аккаунтом."
   },
   "app.settings.privacy.telemetry.installation-id.title": {
     "message": "ID установки"
@@ -3009,10 +3009,10 @@
     "message": "Сбросить"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Где Modrinth App хранит сборки и прочие файлы."
+    "message": "Где Moningm App хранит сборки и прочие файлы."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "Вы не можете пользоваться Modrinth App при перемещении данных. Подождите."
+    "message": "Вы не можете пользоваться Moningm App при перемещении данных. Подождите."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "Все ваши файлы будут перемещены"
@@ -3075,7 +3075,7 @@
     "message": "Не удалось скопировать путь"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Каталог приложения будет перемещён в {path} при следующем открытии Modrinth App."
+    "message": "Каталог приложения будет перемещён в {path} при следующем открытии Moningm App."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "Каталог приложения"
@@ -3330,7 +3330,7 @@
     "message": "Настройки изменились где-то ещё"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "Настройки, добавленные модами, появятся здесь после того, как Modrinth найдёт их в одной из сборок."
+    "message": "Настройки, добавленные модами, появятся здесь после того, как Moningm найдёт их в одной из сборок."
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "Использовать одинаковые настройки игры в сборках."
@@ -3717,10 +3717,10 @@
     "message": "Перемещаем каталог приложения..."
   },
   "app.survey.body": {
-    "message": "Не хотите ответить на несколько вопросов о вашем опыте с Modrinth App?"
+    "message": "Не хотите ответить на несколько вопросов о вашем опыте с Moningm App?"
   },
   "app.survey.footer": {
-    "message": "Этот отзыв будет доставлен напрямую команде Modrinth и поможет разрабатывать будущие обновления!"
+    "message": "Этот отзыв будет доставлен напрямую команде Moningm и поможет разрабатывать будущие обновления!"
   },
   "app.survey.no-thanks": {
     "message": "Нет, спасибо"
@@ -4077,7 +4077,7 @@
     "message": "Отвязка..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "Удаляет сборку с серверов Modrinth и прекращает отправку обновлений. Локальная сборка останется нетронутой."
+    "message": "Удаляет сборку с серверов Moningm и прекращает отправку обновлений. Локальная сборка останется нетронутой."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "Будет затронута только локальная сборка. Весь контент останется на устройстве, а совместная сборка у других участников не изменится."
@@ -4542,7 +4542,7 @@
     "message": "Ошибка сети"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "Версия новее отправлена с другой установки Modrinth App. Скачайте её и повторите попытку."
+    "message": "Версия новее отправлена с другой установки Moningm App. Скачайте её и повторите попытку."
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "Не удалось отправить изменения"

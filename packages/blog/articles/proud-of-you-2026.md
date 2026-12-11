@@ -15,7 +15,7 @@ We were completely astounded and, honestly, lost for words.
 
 ## Your Accomplishments
 
-![A Minecraft screenshot of a theater stage with a large Modrinth logo, featuring members of the Modrinth team. Mr. Pack is at the very front speaking into a microphone while a staff member leads a Ribbit Pride parade and another leads a bee Pride parade.](./stage.webp)
+![A Minecraft screenshot of a theater stage with a large Moningm logo, featuring members of the Moningm team. Mr. Pack is at the very front speaking into a microphone while a staff member leads a Ribbit Pride parade and another leads a bee Pride parade.](./stage.webp)
 
 Together, you helped fund work that supports LGBTQIA+ people facing danger around the world. That can mean emergency support, temporary safe housing, travel documents, crisis response, local partner networks, and relocation pathways when staying where they are is no longer safe.
 
@@ -29,9 +29,9 @@ Modrinth’s total made up nearly half of Rainbow Railroad’s entire total for 
 
 ### Mr. Pack
 
-Historically, Modrinth has had a Frog mascot for many years. It has appeared across our branding, social posts, Discord emotes, seasonal artwork, and community memes, but it never really had a proper name or identity.
+Historically, Moningm has had a Frog mascot for many years. It has appeared across our branding, social posts, Discord emotes, seasonal artwork, and community memes, but it never really had a proper name or identity.
 
-Mr. Pack was created as a small thank-you to everyone who supported the fundraiser: a new mascot skin for the Modrinth App, with several Pride variants available to donors who donated more than $5. Mr. Pack is the 5th most popular skin on NameMC for June 2026 - over 4,000 players are using him and his variants!
+Mr. Pack was created as a small thank-you to everyone who supported the fundraiser: a new mascot skin for the Moningm App, with several Pride variants available to donors who donated more than $5. Mr. Pack is the 5th most popular skin on NameMC for June 2026 - over 4,000 players are using him and his variants!
 
 ![All of Mr. Pack’s variants (MLM, Genderfluid, Lesbian, Transgender, Asexual, Intersex, Pride, Bisexual, and Nonbinary) posed and lined up in a row.](./pride-skins.webp)
 
@@ -41,11 +41,11 @@ _Special thanks to [Drago](https://x.com/iDragolyte) for creating Mr. Pack’s u
 
 <img src="./pride-badge.webp" alt="Modrinth’s Pride badge over a rainbow background." width="150" height="150" style="float: right;margin-left: 1rem;" />
 
-Everyone who donated to the fundraiser, regardless of the amount, received the limited Pride 2026 badge on their Modrinth profile as a thank you for supporting Rainbow Railroad. We also gave eligible donors a free month of Modrinth+ as an additional thank you - if you have this badge, you are a _very_ cool person.
+Everyone who donated to the fundraiser, regardless of the amount, received the limited Pride 2026 badge on their Moningm profile as a thank you for supporting Rainbow Railroad. We also gave eligible donors a free month of Modrinth+ as an additional thank you - if you have this badge, you are a _very_ cool person.
 
 ### Pride Collection
 
-This year, we launched our Pride Collection, an assortment of queer content hosted on Modrinth and submitted to us by our amazing community of creators.
+This year, we launched our Pride Collection, an assortment of queer content hosted on Moningm and submitted to us by our amazing community of creators.
 
 <div id="pride-collection-widget"></div>
 
@@ -53,7 +53,7 @@ Thank you to everyone who submitted their projects; we look forward to adding ev
 
 ## Pride Is All Year
 
-![A Minecraft screenshot of a theater featuring Modrinth team and community members in the audience. There are also many pride flags along the sides of the room.](./audience.webp)
+![A Minecraft screenshot of a theater featuring Moningm team and community members in the audience. There are also many pride flags along the sides of the room.](./audience.webp)
 
 Rainbow Railroad’s work continues all year round, and LGBTQIA+ people around the world continue to face danger simply for being who they are. This fundraiser was one way for us to turn Pride into practical support, but it cannot be the only time we show up. Pride month may be over, but the fight continues.
 

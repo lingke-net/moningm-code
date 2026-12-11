@@ -12,7 +12,7 @@ import IntlMessageFormat from 'intl-messageformat'
 import { LRUCache } from 'lru-cache'
 
 const debug = useDebugLogger('i18n')
-const DEFAULT_LOCALE = 'en-US'
+const DEFAULT_LOCALE = 'zh-CN'
 
 const frontendLocaleModules = import.meta.glob<{ default: CrowdinMessages }>(
 	'../locales/*/index.json',

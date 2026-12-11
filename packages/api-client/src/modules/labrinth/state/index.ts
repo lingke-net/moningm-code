@@ -1,8 +1,8 @@
 import { AbstractModule } from '../../../core/abstract-module'
 import type { Labrinth } from '../types'
 
-const FEATURED_PROJECTS_COLLECTION_ID = 'YV97U1kk'
-const PRIDE_COLLECTION_ID = 'M4c3ITvd'
+const FEATURED_PROJECTS_COLLECTION_ID = 'qaP9MbFu'
+const PRIDE_COLLECTION_ID = 'qaP9MbF1'
 const HOME_PAGE_PROJECT_COUNT = 60
 const HOME_PAGE_CAROUSEL_COUNT = 40
 const HOME_PAGE_NOTIF_COUNT = 3

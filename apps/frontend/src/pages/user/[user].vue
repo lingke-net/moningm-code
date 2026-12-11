@@ -113,7 +113,7 @@ if (projectsResult.status === 'fulfilled') {
 	warmProjectCheckCaches(queryClient, projectsResult.value)
 }
 const title = computed(() =>
-	prefetchedUser ? `${prefetchedUser.username} - Modrinth` : 'User not found',
+	prefetchedUser ? `${prefetchedUser.username} - Moningm` : 'User not found',
 )
 const description = computed(() => {
 	if (!prefetchedUser) {

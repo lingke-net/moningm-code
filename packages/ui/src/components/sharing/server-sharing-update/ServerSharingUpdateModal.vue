@@ -39,7 +39,7 @@ const props = defineProps<{
 	siteUrl: string
 	videoSrc: string
 	posterSrc: string
-	/** Overrides the default description for server owners, which is written for the Modrinth App. */
+	/** Overrides the default description for server owners, which is written for the Moningm App. */
 	description?: string
 }>()
 
@@ -96,7 +96,7 @@ const messages = defineMessages({
 	purchaseDescription: {
 		id: 'servers.sharing-update.purchase-description',
 		defaultMessage:
-			'Get a server and share it directly with friends. When they accept in the Modrinth App, we’ll create an instance for them that is managed by your server.',
+			'Get a server and share it directly with friends. When they accept in the Moningm App, we’ll create an instance for them that is managed by your server.',
 	},
 	blog: {
 		id: 'servers.sharing-update.blog',

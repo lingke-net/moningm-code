@@ -1,8 +1,8 @@
 /*!
 # Theseus
 
-Theseus is a library which provides utilities for launching minecraft, creating Modrinth mod packs,
-and launching Modrinth mod packs
+Theseus is a library which provides utilities for launching minecraft, creating Moningm mod packs,
+and launching Moningm mod packs
 */
 #![warn(unused_import_braces)]
 #![deny(unused_must_use)]

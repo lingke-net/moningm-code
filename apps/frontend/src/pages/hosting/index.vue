@@ -690,12 +690,12 @@ const messages = defineMessages({
 	},
 	hostWithModrinth: {
 		id: 'hosting-marketing.hero.host-with-modrinth',
-		defaultMessage: 'Host your next server with Modrinth Hosting',
+		defaultMessage: 'Host your next server with Moningm Hosting',
 	},
 	hostingDescription: {
 		id: 'hosting-marketing.hero.hosting-description',
 		defaultMessage:
-			'Modrinth Hosting is the easiest way to host your own Minecraft: Java Edition server. Seamlessly install and play your favorite mods and modpacks, all within the Modrinth platform.',
+			'Modrinth Hosting is the easiest way to host your own Minecraft: Java Edition server. Seamlessly install and play your favorite mods and modpacks, all within the Moningm platform.',
 	},
 	startANewServer: {
 		id: 'hosting-marketing.hero.button.start-a-new-server',
@@ -711,7 +711,7 @@ const messages = defineMessages({
 	},
 	whyModrinthHosting: {
 		id: 'hosting-marketing.why.why-modrinth-hosting',
-		defaultMessage: 'Why Modrinth Hosting?',
+		defaultMessage: 'Why Moningm Hosting?',
 	},
 	whyHeading: {
 		id: 'hosting-marketing.why.heading',
@@ -720,7 +720,7 @@ const messages = defineMessages({
 	whyDescription: {
 		id: 'hosting-marketing.why.description',
 		defaultMessage:
-			"Choose from the thousands of modpacks on Modrinth or create your own. Invite your friends when you're ready to play.",
+			"Choose from the thousands of modpacks on Moningm or create your own. Invite your friends when you're ready to play.",
 	},
 	whereModsAre: {
 		id: 'hosting-marketing.why.where-mods-are',
@@ -765,7 +765,7 @@ const messages = defineMessages({
 	consistentlyFastDescription: {
 		id: 'hosting-marketing.why.consistently-fast.description',
 		defaultMessage:
-			'Our infrastructure is never overloaded, meaning each server hosted with Modrinth always runs at its full performance.',
+			'Our infrastructure is never overloaded, meaning each server hosted with Moningm always runs at its full performance.',
 	},
 	includedWithYourServer: {
 		id: 'hosting-marketing.included.with-your-server',
@@ -778,7 +778,7 @@ const messages = defineMessages({
 	includedDescription: {
 		id: 'hosting-marketing.included.description',
 		defaultMessage:
-			'Included with every server is a suite of features designed to provide a hosting experience that only Modrinth can offer.',
+			'Included with every server is a suite of features designed to provide a hosting experience that only Moningm can offer.',
 	},
 	customUrl: {
 		id: 'hosting-marketing.included.custom-url',
@@ -818,7 +818,7 @@ const messages = defineMessages({
 	},
 	helpDescription: {
 		id: 'hosting-marketing.included.help.description',
-		defaultMessage: 'Reach out to the Modrinth team for help with your server at any time.',
+		defaultMessage: 'Reach out to the Moningm team for help with your server at any time.',
 	},
 	sftpAccess: {
 		id: 'hosting-marketing.included.sftp-access',
@@ -826,7 +826,7 @@ const messages = defineMessages({
 	},
 	sftpAccessDescription: {
 		id: 'hosting-marketing.included.sftp-access.description',
-		defaultMessage: "Access your server's files directly with SFTP built into Modrinth Hosting.",
+		defaultMessage: "Access your server's files directly with SFTP built into Moningm Hosting.",
 	},
 	advancedNetworking: {
 		id: 'hosting-marketing.included.advanced-networking',
@@ -843,7 +843,7 @@ const messages = defineMessages({
 	},
 	faqCpuKind: {
 		id: 'hosting-marketing.faq.cpu-kind',
-		defaultMessage: 'What kind of CPUs do Modrinth Hosting servers run on?',
+		defaultMessage: 'What kind of CPUs do Moningm Hosting servers run on?',
 	},
 	faqCpuKindAnswer: {
 		id: 'hosting-marketing.faq.cpu-kind.answer',
@@ -861,16 +861,16 @@ const messages = defineMessages({
 	},
 	faqDDOSProtection: {
 		id: 'hosting-marketing.faq.ddos-protection',
-		defaultMessage: 'Do Modrinth Hosting servers have DDoS protection?',
+		defaultMessage: 'Do Moningm Hosting servers have DDoS protection?',
 	},
 	faqDDOSProtectionAnswer: {
 		id: 'hosting-marketing.faq.ddos-protection.answer',
 		defaultMessage:
-			'Yes. All Modrinth Hosting servers come with DDoS protection, with up to 17 Tbps capacity in some locations.',
+			'Yes. All Moningm Hosting servers come with DDoS protection, with up to 17 Tbps capacity in some locations.',
 	},
 	faqLocation: {
 		id: 'hosting-marketing.faq.location',
-		defaultMessage: 'Where are Modrinth Hosting servers located? Can I choose a region?',
+		defaultMessage: 'Where are Moningm Hosting servers located? Can I choose a region?',
 	},
 	faqLocationAnswer: {
 		id: 'hosting-marketing.faq.location.answer',
@@ -884,11 +884,11 @@ const messages = defineMessages({
 	faqIncreaseStorageAnswer: {
 		id: 'hosting-marketing.faq.increase-storage.answer',
 		defaultMessage:
-			'Yes, storage can be increased on your server at no additional cost. If you need more storage, reach out to Modrinth Support.',
+			'Yes, storage can be increased on your server at no additional cost. If you need more storage, reach out to Moningm Support.',
 	},
 	faqHowFast: {
 		id: 'hosting-marketing.faq.how-fast',
-		defaultMessage: 'How fast are Modrinth Hosting servers?',
+		defaultMessage: 'How fast are Moningm Hosting servers?',
 	},
 	faqHowFastAnswer: {
 		id: 'hosting-marketing.faq.how-fast.answer.one',

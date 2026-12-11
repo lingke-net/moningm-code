@@ -706,7 +706,7 @@ export const commonMessages = defineMessages({
 	projectRecentPlaysTooltip: {
 		id: 'project.recent-plays.tooltip',
 		defaultMessage:
-			'{count} {countPlural, plural, one {recent play} other {recent plays}} from Modrinth in the past 2 weeks',
+			'{count} {countPlural, plural, one {recent play} other {recent plays}} from Moningm in the past 2 weeks',
 	},
 })
 

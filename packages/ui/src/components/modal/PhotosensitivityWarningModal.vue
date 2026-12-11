@@ -58,7 +58,7 @@ const messages = defineMessages({
 	body1: {
 		id: 'search.photosensitivity-warning-modal.body.1',
 		defaultMessage:
-			'We cannot guarantee that all content on Modrinth has been labeled appropriately.',
+			'We cannot guarantee that all content on Moningm has been labeled appropriately.',
 	},
 	body2: {
 		id: 'search.photosensitivity-warning-modal.body.2',
@@ -67,7 +67,7 @@ const messages = defineMessages({
 	},
 	body3: {
 		id: 'search.photosensitivity-warning-modal.body.3',
-		defaultMessage: 'Using any content on Modrinth is at your own risk. Please stay safe! 💚',
+		defaultMessage: 'Using any content on Moningm is at your own risk. Please stay safe! 💚',
 	},
 	dontShowAgain: {
 		id: 'search.photosensitivity-warning-modal.dont-show-again',

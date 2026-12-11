@@ -8,11 +8,13 @@ import { ConfirmLeaveModal } from '@modrinth/ui'
 import { onBeforeUnmount, onMounted } from 'vue'
 
 import ProjectReview from '~/components/project-review/index.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import {
 	createProjectReviewPageContext,
 	provideProjectReviewPageContext,
 } from '~/providers/project-review'
 
+const t = useModerationChinese()
 const { confirmLeaveModal, project } = provideProjectReviewPageContext(
 	createProjectReviewPageContext(),
 )
@@ -24,7 +26,9 @@ definePageMeta({
 
 useHead({
 	title: () =>
-		project.value?.name ? `${project.value.name} - ${'Project Review'}` : 'Project Review',
+		project.value?.name
+			? `${project.value.name} - ${t('project-review.title', '项目审核')}`
+			: t('project-review.title', '项目审核'),
 })
 useFavicon('review')
 

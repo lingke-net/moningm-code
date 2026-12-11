@@ -162,7 +162,7 @@
     "message": "Piilota nimimerkki"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimisoi Modrinth -ohjelma, kun Minecraft käynnistyy."
+    "message": "Minimisoi Moningm -ohjelma, kun Minecraft käynnistyy."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimisoi ohjelma"
@@ -186,7 +186,7 @@
     "message": "Piilota oikea sivupaneeli"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Näytä turvallisuusvaroitus ennen Modrinth Pack (.mrpack) -tiedoston asentamista, jota ei löydy Modrinthin tietokannasta."
+    "message": "Näytä turvallisuusvaroitus ennen Moningm Pack (.mrpack) -tiedoston asentamista, jota ei löydy Modrinthin tietokannasta."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Varoita minua ennen tuntemattomien modipakettien asentamista"
@@ -219,7 +219,7 @@
     "message": "Piilotetut instanssit"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Tuo Modrinth -ohjelma etualalle, kun Minecraft sulkeutuu."
+    "message": "Tuo Moningm -ohjelma etualalle, kun Minecraft sulkeutuu."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Uudelleenkeskitä ohjelma, kun Minecraft sulkeutuu"
@@ -231,7 +231,7 @@
     "message": "Käytä näitä asetuksia kaikkialla, missä olet kirjautuneena. Laita tämä pois päältä pitääksesi erilliset asetukset tällä laitteella."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Kirjaudu Modrinth -tilillä synkronoidaksesi asetukset."
+    "message": "Kirjaudu Moningm -tilillä synkronoidaksesi asetukset."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Synkronoi asetukset laitteiden välillä"
@@ -474,7 +474,7 @@
     "message": "Käytä näitä asetuksia kaikkialla, missä olet kirjautuneena. Laita tämä pois päältä pitääksesi erilliset asetukset tällä laitteella."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Kirjaudu sisään Modrinth -tilillä synkronoidaksesi asetukset."
+    "message": "Kirjaudu sisään Moningm -tilillä synkronoidaksesi asetukset."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Synkronoi asetukset laitteiden välillä"
@@ -516,13 +516,13 @@
     "message": "Näytä instanssi"
   },
   "app.hosting.update-required.description": {
-    "message": "Modrinth -ohjelma tulee päivittää käyttääksesi Modrinth Hosting -palvelua"
+    "message": "Modrinth -ohjelma tulee päivittää käyttääksesi Moningm Hosting -palvelua"
   },
   "app.hosting.update-required.download": {
     "message": "Päivitä"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Innokas Modrinth -botti"
+    "message": "Innokas Moningm -botti"
   },
   "app.hosting.update-required.title": {
     "message": "Modrinth -ohjelman päivitys vaaditaan"
@@ -1155,7 +1155,7 @@
     "message": "Ota käyttöön"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App versio {version} on ladattu. Voit käynnistää sovelluksen uudelleen päivittääksesi heti tai antaa päivityksen asentua automaattisesti, kun suljet Modrinth Appin."
+    "message": "Modrinth App versio {version} on ladattu. Voit käynnistää sovelluksen uudelleen päivittääksesi heti tai antaa päivityksen asentua automaattisesti, kun suljet Moningm Appin."
   },
   "app.update-popup.body.linux": {
     "message": "Modrinth App versio {version} on saatavilla. Käytä paketinhallintasi ja päivitä käyttääksesi uusimpia ominaisuuksia ja korjauksia!"

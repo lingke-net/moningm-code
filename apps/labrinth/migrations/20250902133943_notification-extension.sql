@@ -119,7 +119,7 @@ VALUES (NULL, 'email', 'payment_failed', TRUE);
 
 INSERT INTO notifications_templates (channel, notification_type, subject_line, body_fetch_url, plaintext_fallback)
 VALUES (
-    'email', 'reset_password', 'Reset your Modrinth password', 'https://modrinth.com/email/reset-password',
+    'email', 'reset_password', 'Reset your Moningm password', 'https://modrinth.com/email/reset-password',
     CONCAT(
         'Hi {user.name},',
         CHR(10),
@@ -132,12 +132,12 @@ VALUES (
 
 INSERT INTO notifications_templates (channel, notification_type, subject_line, body_fetch_url, plaintext_fallback)
 VALUES (
-    'email', 'verify_email', 'Verify your Modrinth email', 'https://modrinth.com/email/verify-email',
+    'email', 'verify_email', 'Verify your Moningm email', 'https://modrinth.com/email/verify-email',
     CONCAT(
         'Hi {user.name},',
         CHR(10),
         CHR(10),
-        'Please visit the link below to verify your Modrinth email. If the button does not work, you can copy the link and paste it into your browser. This link expires in 24 hours.',
+        'Please visit the link below to verify your Moningm email. If the button does not work, you can copy the link and paste it into your browser. This link expires in 24 hours.',
         CHR(10),
         'Verify your email: {verifyemail.url}'
     )
@@ -201,7 +201,7 @@ VALUES (
 
 INSERT INTO notifications_templates (channel, notification_type, subject_line, body_fetch_url, plaintext_fallback)
 VALUES (
-    'email', 'password_changed', 'Your Modrinth password was changed', 'https://modrinth.com/email/password-changed',
+    'email', 'password_changed', 'Your Moningm password was changed', 'https://modrinth.com/email/password-changed',
     CONCAT(
         'Hi {user.name},',
         CHR(10),
@@ -215,7 +215,7 @@ VALUES (
 
 INSERT INTO notifications_templates (channel, notification_type, subject_line, body_fetch_url, plaintext_fallback)
 VALUES (
-    'email', 'password_removed', 'Your Modrinth password was removed', 'https://modrinth.com/email/password-removed',
+    'email', 'password_removed', 'Your Moningm password was removed', 'https://modrinth.com/email/password-removed',
     CONCAT(
         'Hi {user.name},',
         CHR(10),
@@ -229,12 +229,12 @@ VALUES (
 
 INSERT INTO notifications_templates (channel, notification_type, subject_line, body_fetch_url, plaintext_fallback)
 VALUES (
-    'email', 'email_changed', 'Your Modrinth email was changed', 'https://modrinth.com/email/email-changed',
+    'email', 'email_changed', 'Your Moningm email was changed', 'https://modrinth.com/email/email-changed',
     CONCAT(
         'Hi {user.name},',
         CHR(10),
         CHR(10),
-        'Your Modrinth account email has been updated to {emailchanged.new_email}.',
+        'Your Moningm account email has been updated to {emailchanged.new_email}.',
         CHR(10),
         'If you did not make this change, please contact us immediately by replying to this email or through our support portal at https://support.modrinth.com (using',
         'the green chat bubble at the bottom of the page)'

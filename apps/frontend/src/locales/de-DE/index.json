@@ -9,7 +9,7 @@
     "message": "Alle akzeptieren"
   },
   "ads-consent.body": {
-    "message": "Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies auf der Website oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen."
+    "message": "Werbung ermöglicht Moningm und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies auf der Website oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen."
   },
   "ads-consent.manage": {
     "message": "Einstellungen verwalten"
@@ -18,7 +18,7 @@
     "message": "Alle ablehnen"
   },
   "ads-consent.title": {
-    "message": "Deine Privatsphäre und wie Werbung Modrinth unterstützt"
+    "message": "Deine Privatsphäre und wie Werbung Moningm unterstützt"
   },
   "analytics.action.add": {
     "message": "Hinzufügen"
@@ -111,10 +111,10 @@
     "message": "Anzeige"
   },
   "analytics.chart.controls.modrinth-events": {
-    "message": "Modrinth-Ereignisse"
+    "message": "Moningm-Ereignisse"
   },
   "analytics.chart.controls.no-modrinth-events": {
-    "message": "Keine Modrinth-Ereignisse im Diagramm."
+    "message": "Keine Moningm-Ereignisse im Diagramm."
   },
   "analytics.chart.controls.no-project-events": {
     "message": "Keine Projektereignisse im Diagramm."
@@ -144,7 +144,7 @@
     "message": "Details zu den monetarisierten Analysedaten anzeigen"
   },
   "analytics.chart.legend.monetization-details.description": {
-    "message": "Nur Ansichten und Downloads, die über Modrinth erfolgen, werden für die Monetarisierung gezählt, für Downloads müssen Nutzer angemeldet sein."
+    "message": "Nur Ansichten und Downloads, die über Moningm erfolgen, werden für die Monetarisierung gezählt, für Downloads müssen Nutzer angemeldet sein."
   },
   "analytics.chart.legend.monetization-details.title": {
     "message": "Details zur Analyse der Monetarisierung"
@@ -228,10 +228,10 @@
     "message": "Aktualisierung"
   },
   "analytics.download-source.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "analytics.download-source.website": {
-    "message": "Modrinth Website"
+    "message": "Moningm Website"
   },
   "analytics.downloads.suffix": {
     "message": "Downloads"
@@ -417,7 +417,7 @@
     "message": "Downloads"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Nur Ansichten und Downloads, die über Modrinth erfolgen, sind monetarisierbar und müssen die Filter zur Betrugsbekämpfung bestehen. Für Downloads über die Modrinth App muss der Nutzer zudem angemeldet sein. Da alle Projekte einen ähnlichen Anteil an monetarisierten Downloads aufweisen, würden sich deine Einnahmen nicht wesentlich ändern, wenn alle Downloads gezählt würden."
+    "message": "Nur Ansichten und Downloads, die über Moningm erfolgen, sind monetarisierbar und müssen die Filter zur Betrugsbekämpfung bestehen. Für Downloads über die Moningm App muss der Nutzer zudem angemeldet sein. Da alle Projekte einen ähnlichen Anteil an monetarisierten Downloads aufweisen, würden sich deine Einnahmen nicht wesentlich ändern, wenn alle Downloads gezählt würden."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Mehr erfahren"
@@ -456,7 +456,7 @@
     "message": "{start} bis {end}"
   },
   "analytics.table.csv.filename": {
-    "message": "Modrinth Analysen Auswertung nach {breakdown} - {dateRange}"
+    "message": "Moningm Analysen Auswertung nach {breakdown} - {dateRange}"
   },
   "analytics.table.csv.header.playtime-seconds": {
     "message": "Spielzeit (Sekunden)"
@@ -573,7 +573,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Die Linuxversionen der Modrinth App haben auf bestimmten Systemen und Konfigurationen <issues-link>bekannte Probleme</issues-link>. Wenn die Modrinth App auf deinem System instabil läuft, empfehlen wir, andere Apps wie <prism-link>Prism Launcher</prism-link> auszuprobieren, um Modrinth-Inhalte einfach zu installieren."
+    "message": "Die Linuxversionen der Moningm App haben auf bestimmten Systemen und Konfigurationen <issues-link>bekannte Probleme</issues-link>. Wenn die Moningm App auf deinem System instabil läuft, empfehlen wir, andere Apps wie <prism-link>Prism Launcher</prism-link> auszuprobieren, um Moningm-Inhalte einfach zu installieren."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -582,16 +582,16 @@
     "message": "Downloadoptionen"
   },
   "app-marketing.download.terms": {
-    "message": "Mit dem Herunterladen der Modrinth App stimmst du unseren <terms-link>Nutzungsbedingungen</terms-link> und der <privacy-link>Datenschutzerklärung</privacy-link> zu."
+    "message": "Mit dem Herunterladen der Moningm App stimmst du unseren <terms-link>Nutzungsbedingungen</terms-link> und der <privacy-link>Datenschutzerklärung</privacy-link> zu."
   },
   "app-marketing.download.title": {
-    "message": "Modrinth App (Beta) herunterladen"
+    "message": "Moningm App (Beta) herunterladen"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
   },
   "app-marketing.features.importing.description": {
-    "message": "Importiere alle deine bestehenden Spielinstanzen aus dem Launcher, den du zuvor verwendet hast, und leg in Sekundenschnelle mit der Modrinth App los!"
+    "message": "Importiere alle deine bestehenden Spielinstanzen aus dem Launcher, den du zuvor verwendet hast, und leg in Sekundenschnelle mit der Moningm App los!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -615,7 +615,7 @@
     "message": "von {author}"
   },
   "app-marketing.features.mod-management.description": {
-    "message": "Mit Modrinth kannst du alle deine Mods ganz einfach an einem Ort verwalten. Mit nur einem Klick kannst du Mods installieren, deinstallieren und aktualisieren."
+    "message": "Mit Moningm kannst du alle deine Mods ganz einfach an einem Ort verwalten. Mit nur einem Klick kannst du Mods installieren, deinstallieren und aktualisieren."
   },
   "app-marketing.features.mod-management.installed-mods": {
     "message": "Installierte Mods"
@@ -633,7 +633,7 @@
     "message": "Version"
   },
   "app-marketing.features.open-source.description": {
-    "message": "Die Modrinth App ist vollständig Open Source. Den Quellcode kannst du auf unserem <github-link>GitHub</github-link> einsehen!"
+    "message": "Die Moningm App ist vollständig Open Source. Den Quellcode kannst du auf unserem <github-link>GitHub</github-link> einsehen!"
   },
   "app-marketing.features.open-source.title": {
     "message": "Open Source"
@@ -645,7 +645,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Die Modrinth App läuft besser als viele der führenden Mod-Manager!"
+    "message": "Die Moningm App läuft besser als viele der führenden Mod-Manager!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -657,7 +657,7 @@
     "message": "Google Chrome"
   },
   "app-marketing.features.performance.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 Milliarde %"
@@ -675,7 +675,7 @@
     "message": "Performant"
   },
   "app-marketing.features.play.description": {
-    "message": "Nutze die Modrinth App, um deine Lieblingsmods und Modpacks herunterzuladen und zu spielen."
+    "message": "Nutze die Moningm App, um deine Lieblingsmods und Modpacks herunterzuladen und zu spielen."
   },
   "app-marketing.features.play.title": {
     "message": "Spiele mit den Mods, die du liebst"
@@ -687,7 +687,7 @@
     "message": "Einstellungen synchronisieren"
   },
   "app-marketing.features.sharing.description": {
-    "message": "Erstelle, teile und spiele Modpacks mit Tausenden von Mods und Modpacks, die hier auf Modrinth gehostet werden."
+    "message": "Erstelle, teile und spiele Modpacks mit Tausenden von Mods und Modpacks, die hier auf Moningm gehostet werden."
   },
   "app-marketing.features.sharing.modpack": {
     "message": "Modpack"
@@ -702,7 +702,7 @@
     "message": "Anders als jeder andere Launcher"
   },
   "app-marketing.features.website.description": {
-    "message": "Die Modrinth App ist vollständig mit der Website integriert, sodass du von der App aus auf all deine Lieblingsprojekte zugreifen kannst!"
+    "message": "Die Moningm App ist vollständig mit der Website integriert, sodass du von der App aus auf all deine Lieblingsprojekte zugreifen kannst!"
   },
   "app-marketing.features.website.title": {
     "message": "Webseitenintegration"
@@ -711,19 +711,19 @@
     "message": "den du zuvor verwendet hast"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Screenshot der Modrinth App mit einer geöffneten Cobblemon-Instanz auf der 'Inhalt' Seite."
+    "message": "Screenshot der Moningm App mit einer geöffneten Cobblemon-Instanz auf der 'Inhalt' Seite."
   },
   "app-marketing.hero.description": {
-    "message": "Die Modrinth App ist ein einzigartiger Open-Source-Launcher, mit dem du deine Lieblingsmods spielen und auf dem neuesten Stand halten kannst, alles in einem praktischen kleinen Paket."
+    "message": "Die Moningm App ist ein einzigartiger Open-Source-Launcher, mit dem du deine Lieblingsmods spielen und auf dem neuesten Stand halten kannst, alles in einem praktischen kleinen Paket."
   },
   "app-marketing.hero.download-button": {
-    "message": "Modrinth App herunterladen"
+    "message": "Moningm App herunterladen"
   },
   "app-marketing.hero.download-modrinth-app": {
-    "message": "Modrinth App herunterladen"
+    "message": "Moningm App herunterladen"
   },
   "app-marketing.hero.download-modrinth-app-for-os": {
-    "message": "Modrinth App für {os} herunterladen"
+    "message": "Moningm App für {os} herunterladen"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Screenshot des Hauptmenüs der Cobblemon Instanz."
@@ -783,7 +783,7 @@
     "message": "Geburtsdatum"
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
-    "message": "Du erfüllst das Mindestalter für die Erstellung eines Kontos bei Modrinth nicht."
+    "message": "Du erfüllst das Mindestalter für die Erstellung eines Kontos bei Moningm nicht."
   },
   "auth.create-account.date-of-birth.placeholder": {
     "message": "Wähle dein Geburtsdatum"
@@ -795,7 +795,7 @@
     "message": "Geburtsdatum erforderlich"
   },
   "auth.create-account.date-of-birth.under13-helper": {
-    "message": "Du kannst kein Konto bei Modrinth erstellen, wenn du nicht mindestens 13 Jahre alt bist."
+    "message": "Du kannst kein Konto bei Moningm erstellen, wenn du nicht mindestens 13 Jahre alt bist."
   },
   "auth.create-account.info-panel.source-code-link": {
     "message": "Relevanter Quellcode"
@@ -810,7 +810,7 @@
     "message": "Sicherheitscheck"
   },
   "auth.create-account.subscribe.label": {
-    "message": "Haltet mich per E-Mail über coole Dinge auf dem Laufenden, an denen Modrinth gerade arbeitet"
+    "message": "Haltet mich per E-Mail über coole Dinge auf dem Laufenden, an denen Moningm gerade arbeitet"
   },
   "auth.create-account.title": {
     "message": "Ein Konto erstellen"
@@ -894,7 +894,7 @@
     "message": "Konto hinzufügen"
   },
   "auth.sign-in.choose-account": {
-    "message": "Wähle ein Konto für die Modrinth App"
+    "message": "Wähle ein Konto für die Moningm App"
   },
   "auth.sign-in.choose-existing-account": {
     "message": "Ein bestehendes Konto verwenden"
@@ -918,25 +918,25 @@
     "message": "Zuletzt verwendet"
   },
   "auth.sign-in.launcher.callback.title": {
-    "message": "Callback für die Anmeldung bei der Modrinth App"
+    "message": "Callback für die Anmeldung bei der Moningm App"
   },
   "auth.sign-in.launcher.complete.go-to-website": {
-    "message": "Gehe zu Modrinth.com"
+    "message": "Gehe zu Moningm.com"
   },
   "auth.sign-in.launcher.complete.return-button": {
-    "message": "Modrinth App öffnen"
+    "message": "Moningm App öffnen"
   },
   "auth.sign-in.launcher.handoff-failed": {
-    "message": "Die Anmeldung bei der Modrinth App konnte nicht abgeschlossen werden. Bitte versuche es erneut."
+    "message": "Die Anmeldung bei der Moningm App konnte nicht abgeschlossen werden. Bitte versuche es erneut."
   },
   "auth.sign-in.launcher.opening.description": {
     "message": "Falls sich die App nicht öffnet, klicke auf den Button unten, um die Anmeldung abzuschließen."
   },
   "auth.sign-in.launcher.opening.title": {
-    "message": "Modrinth App wird geöffnet..."
+    "message": "Moningm App wird geöffnet..."
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "Bei der Modrinth App anmelden"
+    "message": "Bei der Moningm App anmelden"
   },
   "auth.sign-in.no-account": {
     "message": "Du hast kein Konto?"
@@ -945,7 +945,7 @@
     "message": "Verwende ein anderes Konto"
   },
   "auth.sign-in.sign-in-with": {
-    "message": "Bei Modrinth anmelden"
+    "message": "Bei Moningm anmelden"
   },
   "auth.sign-in.title": {
     "message": "Anmelden"
@@ -957,7 +957,7 @@
     "message": "Mit E-Mail fortfahren"
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "Durch die Erstellung eines Kontos stimmst du den <terms-link>Nutzungsbedingungen</terms-link> und der <privacy-policy-link>Datenschutzerklärung</privacy-policy-link> von Modrinth zu."
+    "message": "Durch die Erstellung eines Kontos stimmst du den <terms-link>Nutzungsbedingungen</terms-link> und der <privacy-policy-link>Datenschutzerklärung</privacy-policy-link> von Moningm zu."
   },
   "auth.sign-up.show-fewer-options": {
     "message": "Zeige weniger Optionen"
@@ -1041,7 +1041,7 @@
     "message": "Möchtest du diese Kollektion wirklich löschen?"
   },
   "collection.description": {
-    "message": "{description} – Schau dir die Kollektion {name} von {username} auf Modrinth an"
+    "message": "{description} – Schau dir die Kollektion {name} von {username} auf Moningm an"
   },
   "collection.description-placeholder": {
     "message": "Das ist eine Kollektion von..."
@@ -1170,7 +1170,7 @@
     "message": "Dem Thread antworten"
   },
   "conversation-thread.reply-modal.help-center-note": {
-    "message": "Falls du das Moderationsteam kontaktieren möchtest, nutze bitte das <help-center-link>Hilfezentrum von Modrinth</help-center-link> und klicke auf die blaue Sprechblase unten rechts, um den Support zu kontaktieren."
+    "message": "Falls du das Moderationsteam kontaktieren möchtest, nutze bitte das <help-center-link>Hilfezentrum von Moningm</help-center-link> und klicke auf die blaue Sprechblase unten rechts, um den Support zu kontaktieren."
   },
   "conversation-thread.reply.addresses": {
     "message": "Diese Antwort geht auf folgende angeforderte Erklärungen ein:"
@@ -1587,7 +1587,7 @@
     "message": "Steuerformular unvollständig"
   },
   "dashboard.creator-tax-form-modal.security.description": {
-    "message": "Modrinth verwendet den Drittanbieter Track1099, um deine Steuerformulare sicher zu erfassen und zu speichern. <security-link>Hier erfährst du mehr.</security-link>"
+    "message": "Moningm verwendet den Drittanbieter Track1099, um deine Steuerformulare sicher zu erfassen und zu speichern. <security-link>Hier erfährst du mehr.</security-link>"
   },
   "dashboard.creator-tax-form-modal.security.header": {
     "message": "Sicherheitsrichtlinien"
@@ -1767,7 +1767,7 @@
     "message": "Um dein vollständiges Guthaben von <b>{available}</b> abzuheben, musst du das unten stehende Formular ausfüllen. Dies wird für die Steuererklärung benötigt und muss nur einmal ausgefüllt werden."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.body-with-limit": {
-    "message": "Du musst ein W-9- oder W-8-Formular für die Steuerunterlagen von Modrinth ausfüllen, damit wir die Steuervorschriften einhalten können."
+    "message": "Du musst ein W-9- oder W-8-Formular für die Steuerunterlagen von Moningm ausfüllen, damit wir die Steuervorschriften einhalten können."
   },
   "dashboard.creator-withdraw-modal.tax-form-required.header": {
     "message": "Steuerformular erforderlich"
@@ -1830,7 +1830,7 @@
     "message": "Unbestätigte E-Mail"
   },
   "dashboard.creator-withdraw-modal.tremendous-details.unverified-email-message": {
-    "message": "Die angegebene E-Mail-Adresse für die Lieferung ist nicht mit deinem Modrinth-Konto verknüpft. Modrinth kann keine Belohnungen wiederherstellen, die an eine falsche E-Mail-Adresse gesendet wurden."
+    "message": "Die angegebene E-Mail-Adresse für die Lieferung ist nicht mit deinem Moningm-Konto verknüpft. Moningm kann keine Belohnungen wiederherstellen, die an eine falsche E-Mail-Adresse gesendet wurden."
   },
   "dashboard.creator-withdraw-modal.tremendous-details.usd-paypal-warning-header": {
     "message": "Niedrigere Gebühren verfügbar"
@@ -1854,7 +1854,7 @@
     "message": "Du hast dein Auszahlungslimit von <b>{withdrawLimit}</b> aufgebraucht. Du musst ein Steuerformular ausfüllen, um mehr abzuheben."
   },
   "dashboard.discord-roles.banner.body": {
-    "message": "Du bist für {roles} qualifiziert. Verknüpfe dein Discord-Konto über Modrinth, dann synchronisieren wir diese automatisch."
+    "message": "Du bist für {roles} qualifiziert. Verknüpfe dein Discord-Konto über Moningm, dann synchronisieren wir diese automatisch."
   },
   "dashboard.discord-roles.banner.cta": {
     "message": "Discord verbinden"
@@ -2037,7 +2037,7 @@
     "message": "Geschätzte Einnahmen können sich ändern, bis sie verfügbar sind."
   },
   "dashboard.revenue.estimated-tooltip.msg2": {
-    "message": "Klicke, um zu erfahren, wie Modrinth deine Einnahmen verwaltet."
+    "message": "Klicke, um zu erfahren, wie Moningm deine Einnahmen verwaltet."
   },
   "dashboard.revenue.estimated-with-date": {
     "message": "Geschätzt {date}"
@@ -2058,7 +2058,7 @@
     "message": "Ausgezahlt"
   },
   "dashboard.revenue.tos": {
-    "message": "Durch das Hochladen von Projekten auf Modrinth und das Auszahlen von Geld von deinem Konto stimmst du unseren <terms-link>Bedingungen für das Belohnungsprogramm</terms-link> zu. Erfahre mehr über das <info-link>Belohnungsprogramm</info-link>."
+    "message": "Durch das Hochladen von Projekten auf Moningm und das Auszahlen von Geld von deinem Konto stimmst du unseren <terms-link>Bedingungen für das Belohnungsprogramm</terms-link> zu. Erfahre mehr über das <info-link>Belohnungsprogramm</info-link>."
   },
   "dashboard.revenue.transactions.btn.download-csv": {
     "message": "Als CSV herunterladen"
@@ -2247,7 +2247,7 @@
     "message": "Inhalte für die Installation nach dem Zurücksetzen auswählen"
   },
   "discover.seo.description": {
-    "message": "Durchsuche und entdecke auf Modrinth Tausende von {projectType} für Minecraft mit sofortigen, präzisen Suchergebnissen. Mit unseren Filtern findest du schnell die besten {projectType} für Minecraft."
+    "message": "Durchsuche und entdecke auf Moningm Tausende von {projectType} für Minecraft mit sofortigen, präzisen Suchergebnissen. Mit unseren Filtern findest du schnell die besten {projectType} für Minecraft."
   },
   "discover.seo.title": {
     "message": "Durchsuche {projectType}"
@@ -2262,7 +2262,7 @@
     "message": "Die Kollektion ist eventuell privat."
   },
   "error.collection.404.list_item.3": {
-    "message": "Die Kollektion wurde eventuell vom Moderationsteam von Modrinth wegen Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
+    "message": "Die Kollektion wurde eventuell vom Moderationsteam von Moningm wegen Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
   },
   "error.collection.404.list_title": {
     "message": "Warum?"
@@ -2295,10 +2295,10 @@
     "message": "Inhalt aus rechtlichen Gründen nicht verfügbar"
   },
   "error.generic.default.list_item.1": {
-    "message": "Schaue auf unserer <status-link>Statusseite</status-link> nach, ob Modrinth offline ist."
+    "message": "Schaue auf unserer <status-link>Statusseite</status-link> nach, ob Moningm offline ist."
   },
   "error.generic.default.list_item.support": {
-    "message": "Falls dies weiterhin auftritt, kannst du das Modrinth-Team über unser <support-link>Support-Portal</support-link> informieren."
+    "message": "Falls dies weiterhin auftritt, kannst du das Moningm-Team über unser <support-link>Support-Portal</support-link> informieren."
   },
   "error.generic.default.list_title": {
     "message": "Bitte versuch es in ein paar Minuten erneut."
@@ -2316,7 +2316,7 @@
     "message": "Der Besitzer der Organisation hat eventuell die URL geändert oder sie gelöscht."
   },
   "error.organization.404.list_item.3": {
-    "message": "Die Organisation wurde eventuell vom Moderationsteam von Modrinth wegen Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
+    "message": "Die Organisation wurde eventuell vom Moderationsteam von Moningm wegen Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
   },
   "error.organization.404.list_title": {
     "message": "Warum?"
@@ -2331,7 +2331,7 @@
     "message": "Der Besitzer des Projekts hat eventuell die URL geändert, das Projekt auf privat gestellt oder es gelöscht."
   },
   "error.project.404.list_item.3": {
-    "message": "Das Projekt wurde möglicherweise vom Modrinth-Moderationsteam wegen eines Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
+    "message": "Das Projekt wurde möglicherweise vom Moningm-Moderationsteam wegen eines Verstoßes gegen unsere <tou-link>Nutzungsbedingungen</tou-link> entfernt."
   },
   "error.project.404.list_title": {
     "message": "Warum?"
@@ -2346,7 +2346,7 @@
     "message": "Der Benutzer hat eventuell seinen Benutzernamen geändert oder sein Konto gelöscht."
   },
   "error.user.404.list_item.3": {
-    "message": "Das Benutzerkonto wurde möglicherweise wegen Verstoßes gegen Modrinths <tou-link>Nutzungsbedingungen</tou-link> entfernt."
+    "message": "Das Benutzerkonto wurde möglicherweise wegen Verstoßes gegen Moningms <tou-link>Nutzungsbedingungen</tou-link> entfernt."
   },
   "error.user.404.list_title": {
     "message": "Warum?"
@@ -2388,10 +2388,10 @@
     "message": "Wenn dein Server stark ausgelastet ist, geben wir ihm vorübergehend Zugriff auf zusätzliche CPU-Threads, um Lagspikes und Instabilität zu verringern. So wird verhindert, dass die TPS unter 20 fällt, und ein möglichst reibungsloses Erlebnis gewährleistet. Da diese zusätzlichen CPU-Threads nur kurzzeitig während Zeiten hoher Auslastung verfügbar sind, werden sie möglicherweise nicht in Spark-Berichten oder anderen Profiling-Tools angezeigt."
   },
   "hosting-marketing.faq.cpu-kind": {
-    "message": "Auf welchen CPUs laufen die Server von Modrinth Hosting?"
+    "message": "Auf welchen CPUs laufen die Server von Moningm Hosting?"
   },
   "hosting-marketing.faq.cpu-kind.answer": {
-    "message": "Die Server von Modrinth Hosting werden von AMD Ryzen 7950X, 9950X oder gleichwertigen CPUs betrieben, kombiniert mit DDR5-Speicher."
+    "message": "Die Server von Moningm Hosting werden von AMD Ryzen 7950X, 9950X oder gleichwertigen CPUs betrieben, kombiniert mit DDR5-Speicher."
   },
   "hosting-marketing.faq.currency": {
     "message": "In welcher Währung sind die Preise angegeben?"
@@ -2400,19 +2400,19 @@
     "message": "Alle Preise sind in US-Dollar (USD) angegeben."
   },
   "hosting-marketing.faq.ddos-protection": {
-    "message": "Haben die Server von Modrinth Hosting einen DDoS-Schutz?"
+    "message": "Haben die Server von Moningm Hosting einen DDoS-Schutz?"
   },
   "hosting-marketing.faq.ddos-protection.answer": {
-    "message": "Ja. Alle Server von Modrinth Hosting sind mit DDoS-Schutz ausgestattet, an einigen Standorten mit einer Kapazität von bis zu 17 Tbit/s."
+    "message": "Ja. Alle Server von Moningm Hosting sind mit DDoS-Schutz ausgestattet, an einigen Standorten mit einer Kapazität von bis zu 17 Tbit/s."
   },
   "hosting-marketing.faq.heading": {
     "message": "Häufig gestellte Fragen"
   },
   "hosting-marketing.faq.how-fast": {
-    "message": "Wie schnell sind die Server von Modrinth Hosting?"
+    "message": "Wie schnell sind die Server von Moningm Hosting?"
   },
   "hosting-marketing.faq.how-fast.answer.one": {
-    "message": "Server von Modrinth Hosting werden auf sehr moderner, leistungsstarker Hardware gehostet, doch es ist schwer zu sagen, wie sich dies genau auf die Geschwindigkeit deines Servers auswirkt, da es so viele Faktoren gibt, die diese beeinflussen, wie beispielsweise die Mods, Datenpakete oder Plugins, die du auf deinem Server ausführst, und sogar das Verhalten der Nutzer."
+    "message": "Server von Moningm Hosting werden auf sehr moderner, leistungsstarker Hardware gehostet, doch es ist schwer zu sagen, wie sich dies genau auf die Geschwindigkeit deines Servers auswirkt, da es so viele Faktoren gibt, die diese beeinflussen, wie beispielsweise die Mods, Datenpakete oder Plugins, die du auf deinem Server ausführst, und sogar das Verhalten der Nutzer."
   },
   "hosting-marketing.faq.how-fast.answer.two": {
     "message": "Die meisten Leistungsprobleme entstehen in der Regel durch ein nicht optimiertes Modpack, Mod, Datenpaket oder Plugin, das zu Lag auf dem Server führt. Da unsere Server sehr leistungsstark sind, solltest du keine großen Probleme haben, solange du einen geeigneten Plan für die Inhalte wählst, die du auf dem Server ausführst."
@@ -2421,10 +2421,10 @@
     "message": "Kann ich den Speicherplatz meines Servers erhöhen?"
   },
   "hosting-marketing.faq.increase-storage.answer": {
-    "message": "Ja, der Speicherplatz auf deinem Server kann ohne zusätzliche Kosten erweitert werden. Wenn du mehr Speicherplatz benötigst, wende dich bitte an den Modrinth-Support."
+    "message": "Ja, der Speicherplatz auf deinem Server kann ohne zusätzliche Kosten erweitert werden. Wenn du mehr Speicherplatz benötigst, wende dich bitte an den Moningm-Support."
   },
   "hosting-marketing.faq.location": {
-    "message": "Wo befinden sich Server von Modrinth Hosting? Kann ich eine Region auswählen?"
+    "message": "Wo befinden sich Server von Moningm Hosting? Kann ich eine Region auswählen?"
   },
   "hosting-marketing.faq.location.answer": {
     "message": "Derzeit sind Server in Nordamerika, Europa, Südostasien und Australien verfügbar, die du beim Kauf auswählen kannst. Weitere Regionen werden in Zukunft dazukommen! Falls du deine Region wechseln möchtest, wende dich bitte an den Support."
@@ -2433,7 +2433,7 @@
     "message": "Welche Minecraft-Versionen und Loader können verwendet werden?"
   },
   "hosting-marketing.faq.versions-loaders.answer.one": {
-    "message": "Server von Modrinth Hosting können jede Version von Minecraft: Java Edition bis zurück zur Version 1.2.5 ausführen, einschließlich Snapshot-Versionen."
+    "message": "Server von Moningm Hosting können jede Version von Minecraft: Java Edition bis zurück zur Version 1.2.5 ausführen, einschließlich Snapshot-Versionen."
   },
   "hosting-marketing.faq.versions-loaders.answer.two": {
     "message": "Wir unterstützen außerdem eine Vielzahl von Mod- und Plugin-Loadern, darunter Fabric, Quilt, Forge und NeoForge für Mods sowie Paper und Purpur für Plugins. Die Verfügbarkeit hängt davon ab, ob der Mod- oder Plugin-Loader die ausgewählte Minecraft-Version unterstützt."
@@ -2451,10 +2451,10 @@
     "message": "Starte deinen Server"
   },
   "hosting-marketing.hero.host-with-modrinth": {
-    "message": "Hoste deinen nächsten Server mit Modrinth Hosting"
+    "message": "Hoste deinen nächsten Server mit Moningm Hosting"
   },
   "hosting-marketing.hero.hosting-description": {
-    "message": "Modrinth Hosting ist der einfachste Weg, deinen eigenen Minecraft: Java Edition-Server zu hosten. Installiere und spiele deine Lieblings-Mods und Modpacks nahtlos innerhalb der Modrinth-Plattform."
+    "message": "Moningm Hosting ist der einfachste Weg, deinen eigenen Minecraft: Java Edition-Server zu hosten. Installiere und spiele deine Lieblings-Mods und Modpacks nahtlos innerhalb der Moningm-Plattform."
   },
   "hosting-marketing.included.advanced-networking": {
     "message": "Fortgeschrittenes Netzwerkmanagement"
@@ -2475,7 +2475,7 @@
     "message": "Teile deinen Server mit einer benutzerdefinierten <contrast>modrinth.gg</contrast>-URL."
   },
   "hosting-marketing.included.description": {
-    "message": "Jeder Server verfügt über eine Vielzahl von Funktionen, die ein Hosting-Erlebnis ermöglichen, wie es nur Modrinth bieten kann."
+    "message": "Jeder Server verfügt über eine Vielzahl von Funktionen, die ein Hosting-Erlebnis ermöglichen, wie es nur Moningm bieten kann."
   },
   "hosting-marketing.included.file-manager": {
     "message": "Einfach zu bedienender Dateimanager"
@@ -2490,19 +2490,19 @@
     "message": "Hilfe, wenn du sie brauchst"
   },
   "hosting-marketing.included.help.description": {
-    "message": "Wende dich jederzeit an das Modrinth-Team, falls du Hilfe mit deinem Server benötigst."
+    "message": "Wende dich jederzeit an das Moningm-Team, falls du Hilfe mit deinem Server benötigst."
   },
   "hosting-marketing.included.powerful-console": {
     "message": "Eine leistungsstarke Konsole, ein Servereigenschaften-Manager und vieles mehr"
   },
   "hosting-marketing.included.powerful-console.description": {
-    "message": "Modrinth Hosting bietet leistungsstarke Tools zur Verwaltung deines Servers."
+    "message": "Moningm Hosting bietet leistungsstarke Tools zur Verwaltung deines Servers."
   },
   "hosting-marketing.included.sftp-access": {
     "message": "Zugriff über SFTP"
   },
   "hosting-marketing.included.sftp-access.description": {
-    "message": "Greife mit dem in Modrinth Hosting integrierten SFTP direkt auf die Dateien deines Servers zu."
+    "message": "Greife mit dem in Moningm Hosting integrierten SFTP direkt auf die Dateien deines Servers zu."
   },
   "hosting-marketing.included.with-your-server": {
     "message": "Bei deinem Server enthalten"
@@ -2544,19 +2544,19 @@
     "message": "Für jeden gibt es einen Server"
   },
   "hosting-marketing.why.all-on-modrinth": {
-    "message": "Verwalte alles auf Modrinth"
+    "message": "Verwalte alles auf Moningm"
   },
   "hosting-marketing.why.all-on-modrinth.description": {
-    "message": "Dein Server, deine Mods, deine Spieler und vieles mehr befinden sich alle auf Modrinth. Du musst nicht zwischen verschiedenen Plattformen wechseln."
+    "message": "Dein Server, deine Mods, deine Spieler und vieles mehr befinden sich alle auf Moningm. Du musst nicht zwischen verschiedenen Plattformen wechseln."
   },
   "hosting-marketing.why.consistently-fast": {
     "message": "Konstant schnell"
   },
   "hosting-marketing.why.consistently-fast.description": {
-    "message": "Unsere Infrastruktur ist niemals überlastet, was bedeutet, dass jeder bei Modrinth gehostete Server stets mit voller Leistung läuft."
+    "message": "Unsere Infrastruktur ist niemals überlastet, was bedeutet, dass jeder bei Moningm gehostete Server stets mit voller Leistung läuft."
   },
   "hosting-marketing.why.description": {
-    "message": "Wähle aus Tausenden von Modpacks auf Modrinth oder erstelle dein eigenes. Lade deine Freunde ein, wenn du bereit bist zu spielen."
+    "message": "Wähle aus Tausenden von Modpacks auf Moningm oder erstelle dein eigenes. Lade deine Freunde ein, wenn du bereit bist zu spielen."
   },
   "hosting-marketing.why.heading": {
     "message": "Finde ein Modpack. Jetzt ist es ein Server."
@@ -2565,22 +2565,22 @@
     "message": "Entdecke modernes, zuverlässiges Hosting"
   },
   "hosting-marketing.why.modern-reliable-hosting.description": {
-    "message": "Server von Modrinth Hosting werden auf <contrast>leistungsstarken AMD-CPUs mit DDR5-Arbeitsspeicher</contrast> gehostet und laufen mit speziell entwickelter Software, um einen reibungslosen Betrieb deines Servers zu ermöglichen."
+    "message": "Server von Moningm Hosting werden auf <contrast>leistungsstarken AMD-CPUs mit DDR5-Arbeitsspeicher</contrast> gehostet und laufen mit speziell entwickelter Software, um einen reibungslosen Betrieb deines Servers zu ermöglichen."
   },
   "hosting-marketing.why.where-mods-are": {
     "message": "Spiele da, wo deine Mods sind"
   },
   "hosting-marketing.why.where-mods-are.description": {
-    "message": "Modrinth Hosting integriert die Installation von Mods und Modpacks nahtlos in deinen Server."
+    "message": "Moningm Hosting integriert die Installation von Mods und Modpacks nahtlos in deinen Server."
   },
   "hosting-marketing.why.why-modrinth-hosting": {
-    "message": "Warum Modrinth Hosting?"
+    "message": "Warum Moningm Hosting?"
   },
   "hosting-marketing.why.your-favorite-mods": {
     "message": "Alle deine Lieblingsmods"
   },
   "hosting-marketing.why.your-favorite-mods.description": {
-    "message": "Wähle zwischen Vanilla, Fabric, Forge, Quilt und NeoForge. Was auf Modrinth ist, kann auf deinem Server laufen."
+    "message": "Wähle zwischen Vanilla, Fabric, Forge, Quilt und NeoForge. Was auf Moningm ist, kann auf deinem Server laufen."
   },
   "hosting.plan.out-of-stock": {
     "message": "Nicht verfügbar"
@@ -2595,7 +2595,7 @@
     "message": "Gehe zum Dashboard"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "Erlebe das bestmögliche Modding-Erlebnis mit ständigen Updates vom Modrinth-Team"
+    "message": "Erlebe das bestmögliche Modding-Erlebnis mit ständigen Updates vom Moningm-Team"
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "Ständig im Wandel"
@@ -2639,14 +2639,11 @@
   "landing.feature.follow.heading": {
     "message": "Folge Projekten, die du magst"
   },
-  "landing.feature.launcher.description": {
-    "message": "Die Open-Source-API von Modrinth ermöglicht Launchern eine tiefe Integration mit Modrinth. Du kannst Modrinth über <link>unsere eigene App</link> sowie einige der beliebtesten Launcher wie ATLauncher, MultiMC und Prism Launcher nutzen."
-  },
   "landing.feature.launcher.heading": {
     "message": "Spiele mit deinem Lieblings-Launcher"
   },
   "landing.feature.search.description": {
-    "message": "Die blitzschnelle Suche von Modrinth und die leistungsstarken Filter ermöglichen es dir, genau das zu finden, was du suchst, schon während du tippst."
+    "message": "Die blitzschnelle Suche von Moningm und die leistungsstarken Filter ermöglichen es dir, genau das zu finden, was du suchst, schon während du tippst."
   },
   "landing.feature.search.heading": {
     "message": "Finde schnell und einfach, was du suchst"
@@ -2679,10 +2676,10 @@
     "message": "ATLauncher"
   },
   "landing.launcher.graphic-alt": {
-    "message": "Eine vereinfachte Darstellung eines Minecraft-Fensters mit dem Mojang Studios Logo in Modrinth-Grün."
+    "message": "Eine vereinfachte Darstellung eines Minecraft-Fensters mit dem Mojang Studios Logo in Moningm-Grün."
   },
   "landing.launcher.modrinth-app-label": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2729,9 +2726,6 @@
   "layout.action.create-new": {
     "message": "Erstellen..."
   },
-  "layout.action.external-projects": {
-    "message": "Externe Projekte"
-  },
   "layout.action.file-lookup": {
     "message": "Dateisuche"
   },
@@ -2753,12 +2747,6 @@
   "layout.action.publish": {
     "message": "Veröffentlichen"
   },
-  "layout.action.reports": {
-    "message": "Meldungen einsehen"
-  },
-  "layout.action.review-projects": {
-    "message": "Projektüberprüfung"
-  },
   "layout.action.user-lookup": {
     "message": "Benutzersuche"
   },
@@ -2772,13 +2760,13 @@
     "message": "Kontoeinstellungen besuchen"
   },
   "layout.banner.add-email.description": {
-    "message": "Aus Sicherheitsgründen verlangt Modrinth, dass du eine E-Mail-Adresse für dein Konto registrierst."
+    "message": "Aus Sicherheitsgründen verlangt Moningm, dass du eine E-Mail-Adresse für dein Konto registrierst."
   },
   "layout.banner.build-fail.always-ignore": {
     "message": "Immer ignorieren"
   },
   "layout.banner.build-fail.description": {
-    "message": "Dieses Deployment des Modrinth-Frontends konnte keinen Status aus der API generieren. Dies kann an einer Störung oder einem Fehler in der Konfiguration liegen. Erneut erstellen, wenn die API verfügbar ist. Fehlercodes: {errors}; Aktuelle API-URL lautet: {url}"
+    "message": "Dieses Deployment des Moningm-Frontends konnte keinen Status aus der API generieren. Dies kann an einer Störung oder einem Fehler in der Konfiguration liegen. Erneut erstellen, wenn die API verfügbar ist. Fehlercodes: {errors}; Aktuelle API-URL lautet: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "Ignorieren"
@@ -2787,16 +2775,16 @@
     "message": "Fehler beim Generieren des Status aus der API beim Erstellen."
   },
   "layout.banner.preview.description": {
-    "message": "Falls du die offizielle Modrinth-Website aufrufen wolltest, besuche {url}. Diese Vorschauversion wird von Modrinth-Mitarbeitern zu Testzwecken genutzt. Sie wurde mit {ref} erstellt."
+    "message": "Falls du die offizielle Moningm-Website aufrufen wolltest, besuche {url}. Diese Vorschauversion wird von Moningm-Mitarbeitern zu Testzwecken genutzt. Sie wurde mit {ref} erstellt."
   },
   "layout.banner.preview.title": {
-    "message": "Dies ist eine Vorschauversion der Modrinth-Website."
+    "message": "Dies ist eine Vorschauversion der Moningm-Website."
   },
   "layout.banner.staging.description": {
-    "message": "Die Staging-Umgebung ist vollständig von der Modrinth Produktionsdatenbank getrennt. Sie wird zu Test- und Debugging-Zwecken verwendet und kann Entwicklungsversionen des Modrinth Backends oder -Frontends ausführen, die neuer sind als die Produktionsinstanz."
+    "message": "Die Staging-Umgebung ist vollständig von der Moningm Produktionsdatenbank getrennt. Sie wird zu Test- und Debugging-Zwecken verwendet und kann Entwicklungsversionen des Moningm Backends oder -Frontends ausführen, die neuer sind als die Produktionsinstanz."
   },
   "layout.banner.staging.title": {
-    "message": "Du schaust dir die Modrinth Staging-Umgebung an"
+    "message": "Du schaust dir die Moningm Staging-Umgebung an"
   },
   "layout.banner.subscription-payment-failed.button": {
     "message": "Zahlungsinformationen aktualisieren"
@@ -2811,7 +2799,7 @@
     "message": "Steuerformular ausfüllen"
   },
   "layout.banner.tax.description": {
-    "message": "Du hast dieses Jahr bereits über {threshold} von Modrinth abgehoben. Um die Steuervorschriften einzuhalten, musst du ein Steuerformular ausfüllen. Deine Auszahlungen werden bis zur Einreichung dieses Formulars pausiert."
+    "message": "Du hast dieses Jahr bereits über {threshold} von Moningm abgehoben. Um die Steuervorschriften einzuhalten, musst du ein Steuerformular ausfüllen. Deine Auszahlungen werden bis zur Einreichung dieses Formulars pausiert."
   },
   "layout.banner.tax.title": {
     "message": "Steuerformular erforderlich"
@@ -2829,7 +2817,7 @@
     "message": "Bestätigungs-E-Mail erneut senden"
   },
   "layout.banner.verify-email.description": {
-    "message": "Aus Sicherheitsgründen erfordert Modrinth, dass du die mit deinem Konto verknüpfte E-Mail-Adresse bestätigst."
+    "message": "Aus Sicherheitsgründen erfordert Moningm, dass du die mit deinem Konto verknüpfte E-Mail-Adresse bestätigst."
   },
   "layout.footer.about": {
     "message": "Über"
@@ -2886,22 +2874,22 @@
     "message": "Nutzungsbedingungen"
   },
   "layout.footer.modrinth-information": {
-    "message": "Informationen zu Modrinth"
+    "message": "Informationen zu Moningm"
   },
   "layout.footer.open-source": {
-    "message": "Modrinth ist <github-link>Open Source</github-link>."
+    "message": "Moningm ist <github-link>Open Source</github-link>."
   },
   "layout.footer.products": {
     "message": "Produkte"
   },
   "layout.footer.products.app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.footer.products.plus": {
-    "message": "Modrinth+"
+    "message": "Moningm+"
   },
   "layout.footer.products.servers": {
-    "message": "Modrinth Hosting"
+    "message": "Moningm Hosting"
   },
   "layout.footer.resources": {
     "message": "Ressourcen"
@@ -2943,7 +2931,7 @@
     "message": "Menü umschalten"
   },
   "layout.meta.description": {
-    "message": "Lade Minecraft Mods, Plugins, Datenpakete, Shader, Ressourcenpakete und Modpacks auf Modrinth herunter. Entdecke und veröffentliche Projekte auf Modrinth dank einer modernen, benutzerfreundlichen Oberfläche und API."
+    "message": "Lade Minecraft Mods, Plugins, Datenpakete, Shader, Ressourcenpakete und Modpacks auf Moningm herunter. Entdecke und veröffentliche Projekte auf Moningm dank einer modernen, benutzerfreundlichen Oberfläche und API."
   },
   "layout.meta.og-description": {
     "message": "Entdecke und veröffentliche Minecraft-Inhalte!"
@@ -2964,7 +2952,7 @@
     "message": "Entdecken"
   },
   "layout.nav.get-modrinth-app": {
-    "message": "Modrinth App herunterladen"
+    "message": "Moningm App herunterladen"
   },
   "layout.nav.home": {
     "message": "Startseite"
@@ -2973,10 +2961,10 @@
     "message": "Server hosten"
   },
   "layout.nav.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "Modrinth Startseite"
+    "message": "Moningm Startseite"
   },
   "layout.nav.my-servers": {
     "message": "Meine Server"
@@ -3009,13 +2997,13 @@
     "message": "Konto konnte nicht gewechselt werden. Bitte versuche es erneut."
   },
   "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "Auf Modrinth+ upgraden"
+    "message": "Auf Moningm+ upgraden"
   },
   "layout.nav.use-signed-out": {
     "message": "Abgemeldet verwenden"
   },
   "layout.publish.email-verification-required.description": {
-    "message": "Du musst deine E-Mail-Adresse bestätigen, bevor du auf Modrinth veröffentlichen kannst."
+    "message": "Du musst deine E-Mail-Adresse bestätigen, bevor du auf Moningm veröffentlichen kannst."
   },
   "layout.publish.email-verification-required.title": {
     "message": "E-Mail-Bestätigung erforderlich"
@@ -3033,178 +3021,25 @@
     "message": "Geteilte Inhalte auf dem neuesten Stand halten, wenn sie geändert werden"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Modrinth App herunterladen"
+    "message": "Moningm App herunterladen"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Verwaltet von"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Die Modrinth App wird sich automatisch öffnen..."
+    "message": "Die Moningm App wird sich automatisch öffnen..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Modrinth App wird geöffnet"
+    "message": "Moningm App wird geöffnet"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Warum die Modrinth App nutzen"
-  },
-  "moderation.appearance.apply": {
-    "message": "Farbschema anwenden"
-  },
-  "moderation.appearance.copied": {
-    "message": "Kopiert!"
-  },
-  "moderation.appearance.copy": {
-    "message": "JSON kopieren"
-  },
-  "moderation.appearance.copy-error": {
-    "message": "Konnte nicht automatisch kopiert werden. Markiere das JSON unten und kopiere es."
-  },
-  "moderation.appearance.download": {
-    "message": "JSON herunterladen"
-  },
-  "moderation.appearance.export": {
-    "message": "Farbschema exportieren"
-  },
-  "moderation.appearance.export-help": {
-    "message": "Kopiere dein Erscheinungsbild als JSON oder lade es herunter, um es zu teilen oder später zu importieren."
-  },
-  "moderation.appearance.file": {
-    "message": "JSON-Datei auswählen"
-  },
-  "moderation.appearance.file-error": {
-    "message": "Diese Datei konnte nicht gelesen werden. Wähle eine JSON-Datei, die kleiner als 64 KB ist."
-  },
-  "moderation.appearance.import": {
-    "message": "Farbschema importieren"
-  },
-  "moderation.appearance.import-help": {
-    "message": "Füge das JSON eines Farbschemas ein oder wähle eine JSON-Datei aus und wende es an, um eine Vorschau deines Erscheinungsbilds zu sehen."
-  },
-  "moderation.appearance.invalid": {
-    "message": "Ungültiges Farbschema. Verwende einen Export des Erscheinungsbilds der Überprüfung in Version 1 mit allen sieben Werten, gültigen Hex-Farben, einer Deckkraft von 0–100 und einer Randbreite von 0–8."
-  },
-  "moderation.appearance.json": {
-    "message": "JSON des Farbschemas"
+    "message": "Warum die Moningm App nutzen"
   },
   "moderation.c2pa-scan.failed": {
     "message": "Fehler beim Scannen nach KI-generierten Dateien."
   },
   "moderation.c2pa-scan.no-ai-files": {
     "message": "Keine KI-generierten Dateien gefunden."
-  },
-  "moderation.exclude-technical-review": {
-    "message": "TR ausschließen"
-  },
-  "moderation.keybinds.change": {
-    "message": "{setting}: {binding}. Aktivieren, um die Belegung zu ändern."
-  },
-  "moderation.keybinds.composer": {
-    "message": "Antworten im Thread und private Notizen"
-  },
-  "moderation.keybinds.conflict-summary": {
-    "message": "{count, plural, one {# Aktion hat sich überschneidende Tastenbelegungen.} other {# Aktionen haben sich überschneidende Tastenbelegungen.}} Diese Tastenkürzel können sich gegenseitig stören, wenn sie gleichzeitig verfügbar sind. Ändere eine Belegung oder drücke während der Aufnahme Esc, um sie zu entfernen."
-  },
-  "moderation.keybinds.conflicts": {
-    "message": "Überschneidet sich mit: {actions}"
-  },
-  "moderation.keybinds.decisions": {
-    "message": "Überprüfungsergebnisse und Warteschlange"
-  },
-  "moderation.keybinds.global": {
-    "message": "Hosts wechseln und URLs kopieren"
-  },
-  "moderation.keybinds.items": {
-    "message": "Elemente und Prüfschritte der Überprüfung"
-  },
-  "moderation.keybinds.listen": {
-    "message": "Drücke eine Taste…"
-  },
-  "moderation.keybinds.navigation": {
-    "message": "Navigation und Panels der Überprüfung"
-  },
-  "moderation.keybinds.no-results": {
-    "message": "Keine Tastenbelegungen entsprechen deiner Suche."
-  },
-  "moderation.keybinds.not-bound": {
-    "message": "Nicht belegt"
-  },
-  "moderation.keybinds.panel-toggles": {
-    "message": "Panel-Schalter"
-  },
-  "moderation.keybinds.project": {
-    "message": "Von öffentlichen Projektseiten kopieren"
-  },
-  "moderation.keybinds.recording": {
-    "message": "{setting}: Warte auf ein Tastenkürzel. Drücke Esc, um diese Belegung zu löschen."
-  },
-  "moderation.keybinds.reset-default": {
-    "message": "Auf Standard zurücksetzen"
-  },
-  "moderation.keybinds.scope-global": {
-    "message": "Kann überall auf der Website verwendet werden."
-  },
-  "moderation.keybinds.scope-project-page": {
-    "message": "Wird auf Projektseiten verwendet, wenn die Tastenkürzel für Projektseiten aktiviert sind."
-  },
-  "moderation.keybinds.scope-tech": {
-    "message": "Wird auf den Seiten der technischen Überprüfung verwendet."
-  },
-  "moderation.keybinds.search": {
-    "message": "Tastenbelegungen durchsuchen…"
-  },
-  "moderation.keybinds.self-conflict": {
-    "message": "eine andere Tastenbelegung für diese Aktion"
-  },
-  "moderation.keybinds.technical": {
-    "message": "Seiten der technischen Überprüfung"
-  },
-  "moderation.keybinds.title": {
-    "message": "Tastenbelegungen"
-  },
-  "moderation.keybinds.transfer.apply": {
-    "message": "Tastenbelegungen anwenden"
-  },
-  "moderation.keybinds.transfer.copied": {
-    "message": "Kopiert!"
-  },
-  "moderation.keybinds.transfer.copy": {
-    "message": "JSON kopieren"
-  },
-  "moderation.keybinds.transfer.copy-error": {
-    "message": "Konnte nicht automatisch kopiert werden. Markiere das JSON unten und kopiere es."
-  },
-  "moderation.keybinds.transfer.download": {
-    "message": "JSON herunterladen"
-  },
-  "moderation.keybinds.transfer.export": {
-    "message": "Tastenbelegungen exportieren"
-  },
-  "moderation.keybinds.transfer.export-help": {
-    "message": "Kopiere deine eigenen Tastenbelegungen als JSON oder lade sie herunter, um sie zu teilen oder später zu importieren."
-  },
-  "moderation.keybinds.transfer.file": {
-    "message": "JSON-Datei auswählen"
-  },
-  "moderation.keybinds.transfer.file-error": {
-    "message": "Diese Datei konnte nicht gelesen werden. Wähle eine JSON-Datei, die kleiner als 64 KB ist."
-  },
-  "moderation.keybinds.transfer.import": {
-    "message": "Tastenbelegungen importieren"
-  },
-  "moderation.keybinds.transfer.import-help": {
-    "message": "Füge das JSON deiner Tastenbelegungen ein oder wähle eine JSON-Datei aus. Beim Anwenden werden deine Tastenbelegungen ersetzt; nicht enthaltene Aktionen werden auf den Standard zurückgesetzt."
-  },
-  "moderation.keybinds.transfer.invalid": {
-    "message": "Ungültige Tastenbelegungen. Verwende einen Export der Tastenbelegungen der Überprüfung in Version 1 mit bekannten Aktions-IDs, Listen von Tastendefinitionen und booleschen Werten für Modifikatortasten."
-  },
-  "moderation.keybinds.transfer.json": {
-    "message": "JSON der Tastenbelegungen"
-  },
-  "moderation.keybinds.transfer.too-large": {
-    "message": "Diese Tastenbelegungen überschreiten den verfügbaren Platz in deinen gespeicherten Moderationseinstellungen. Verringere die Anzahl eigener Belegungen und versuche es erneut."
-  },
-  "moderation.moderate": {
-    "message": "Moderieren"
   },
   "moderation.page.delphi-rules": {
     "message": "Delphi-Regeln"
@@ -3253,63 +3088,6 @@
   },
   "moderation.project-review.withheldCount": {
     "message": "{count} zurückgehalten"
-  },
-  "moderation.settings.control-label": {
-    "message": "{section}: {setting}"
-  },
-  "moderation.settings.default-value-styled": {
-    "message": "Standard: <value></value>"
-  },
-  "moderation.settings.floating-panel-preview": {
-    "message": "Vorschau des schwebenden Panels"
-  },
-  "moderation.settings.floating-panel-section": {
-    "message": "Schwebendes Überprüfungspanel"
-  },
-  "moderation.settings.highlight-preview": {
-    "message": "Vorschau der Hervorhebungen in der Überprüfung"
-  },
-  "moderation.settings.highlight-preview.incorrect-formatting": {
-    "message": "Falsche Formatierung"
-  },
-  "moderation.settings.highlight-preview.missing-information": {
-    "message": "Fehlende Informationen"
-  },
-  "moderation.settings.highlight-preview.non-english": {
-    "message": "Nicht auf Englisch"
-  },
-  "moderation.settings.highlights-section": {
-    "message": "Hervorhebungen"
-  },
-  "moderation.settings.issue-toggle-preview": {
-    "message": "Vorschau der Problem-Schalter"
-  },
-  "moderation.settings.issue-toggles-section": {
-    "message": "Problem-Schalter"
-  },
-  "moderation.settings.no-results": {
-    "message": "Keine Einstellungen stimmen mit deiner Suche überein."
-  },
-  "moderation.settings.off": {
-    "message": "Aus"
-  },
-  "moderation.settings.on": {
-    "message": "An"
-  },
-  "moderation.settings.reset": {
-    "message": "Auf Standard zurücksetzen"
-  },
-  "moderation.settings.review-panel-appearance": {
-    "message": "Erscheinungsbild des Überprüfungspanels"
-  },
-  "moderation.settings.search": {
-    "message": "Einstellungen durchsuchen…"
-  },
-  "moderation.settings.theme-border": {
-    "message": "Orange des Farbschemas (25 % Deckkraft)"
-  },
-  "moderation.settings.theme-default": {
-    "message": "Orange des Farbschemas"
   },
   "modpack-scan-modal.batch.label": {
     "message": "{amount} pro Stapel"
@@ -3723,7 +3501,7 @@
     "message": "Erneut zur Überprüfung einreichen"
   },
   "project-moderation-nags.resubmit-for-review-desc": {
-    "message": "Dein Projekt wurde vom Modrinth-Team {status, select, rejected {abgelehnt} withheld {zurückgehalten} other {{status}}}. In der Regel hast du die Möglichkeit, es nach Umsetzung der Anmerkungen erneut einzureichen."
+    "message": "Dein Projekt wurde vom Moningm-Team {status, select, rejected {abgelehnt} withheld {zurückgehalten} other {{status}}}. In der Regel hast du die Möglichkeit, es nach Umsetzung der Anmerkungen erneut einzureichen."
   },
   "project-moderation-nags.submission-withdrawn": {
     "message": "Deine Einreichung wurde zurückgezogen."
@@ -3840,7 +3618,7 @@
     "message": "Modpack erneut scannen"
   },
   "project.actions.servers-promo.description": {
-    "message": "Modrinth Hosting ist der einfachste Weg, ohne Aufwand mit deinen Freunden zu spielen!"
+    "message": "Moningm Hosting ist der einfachste Weg, ohne Aufwand mit deinen Freunden zu spielen!"
   },
   "project.actions.servers-promo.pricing": {
     "message": "Ab {price}<small> / Monat</small>"
@@ -3858,10 +3636,10 @@
     "message": "Abhängige {projectType} ansehen"
   },
   "project.ai-image-warning-modal.body.1": {
-    "message": "Die Verwendung von KI-generierten Bildern zur Darstellung deines Projekts ist nicht erlaubt. Versuche, die Erkennung zu umgehen, können zur Sperrung deines Modrinth-Kontos führen."
+    "message": "Die Verwendung von KI-generierten Bildern zur Darstellung deines Projekts ist nicht erlaubt. Versuche, die Erkennung zu umgehen, können zur Sperrung deines Moningm-Kontos führen."
   },
   "project.ai-image-warning-modal.body.2": {
-    "message": "Siehe Abschnitt 6 der <rules>Inhaltsrichtlinien von Modrinth</rules> für weitere Informationen zu unseren Richtlinien bezüglich generativer KI."
+    "message": "Siehe Abschnitt 6 der <rules>Inhaltsrichtlinien von Moningm</rules> für weitere Informationen zu unseren Richtlinien bezüglich generativer KI."
   },
   "project.ai-image-warning-modal.title": {
     "message": "KI-generierte Bilder sind nicht erlaubt"
@@ -3975,13 +3753,13 @@
     "message": "{title} unterstützt {gameVersion} für {platform} nicht"
   },
   "project.download.install-with-app": {
-    "message": "Mit Modrinth App installieren"
+    "message": "Mit Moningm App installieren"
   },
   "project.download.manually": {
     "message": "Manuell herunterladen"
   },
   "project.download.no-app": {
-    "message": "Du hast die Modrinth App nicht?"
+    "message": "Du hast die Moningm App nicht?"
   },
   "project.download.no-game-versions-found": {
     "message": "Keine Spielversionen gefunden"
@@ -4026,7 +3804,7 @@
     "message": "Dateien konnten nicht heruntergeladen werden"
   },
   "project.environment.migration-no-permission.message": {
-    "message": "Wir haben kürzlich das Umgebungssystem auf Modrinth überarbeitet und neue Optionen sind nun verfügbar. Du hast keine Berechtigung, diese Einstellungen zu ändern, aber informiere bitte ein anderes Projektmitglied, dass die Umgebungsmetadaten überprüft werden müssen."
+    "message": "Wir haben kürzlich das Umgebungssystem auf Moningm überarbeitet und neue Optionen sind nun verfügbar. Du hast keine Berechtigung, diese Einstellungen zu ändern, aber informiere bitte ein anderes Projektmitglied, dass die Umgebungsmetadaten überprüft werden müssen."
   },
   "project.environment.migration-no-permission.title": {
     "message": "Umgebungsmetadaten müssen überprüft werden"
@@ -4035,7 +3813,7 @@
     "message": "Erfahre mehr über diese Änderung"
   },
   "project.environment.migration.message": {
-    "message": "Wir haben kürzlich das Umgebungssystem auf Modrinth überarbeitet und neue Optionen sind nun verfügbar. Bitte überprüfe, ob die Metadaten korrekt sind."
+    "message": "Wir haben kürzlich das Umgebungssystem auf Moningm überarbeitet und neue Optionen sind nun verfügbar. Bitte überprüfe, ob die Metadaten korrekt sind."
   },
   "project.environment.migration.review-button": {
     "message": "Umgebungseinstellungen überprüfen"
@@ -4062,10 +3840,10 @@
     "message": "Dein Projekt ist privat, was bedeutet, dass nur du und von dir eingeladene Personen darauf zugreifen können."
   },
   "project.moderation.admonition.approved.body.public": {
-    "message": "Dein Projekt ist veröffentlicht und auf Modrinth auffindbar."
+    "message": "Dein Projekt ist veröffentlicht und auf Moningm auffindbar."
   },
   "project.moderation.admonition.approved.body.unlisted": {
-    "message": "Dein Projekt ist nicht gelistet, was bedeutet, dass es nur über einen direkten Link aufgerufen werden kann und auf Modrinth nicht auffindbar ist."
+    "message": "Dein Projekt ist nicht gelistet, was bedeutet, dass es nur über einen direkten Link aufgerufen werden kann und auf Moningm nicht auffindbar ist."
   },
   "project.moderation.admonition.approved.body.visibility-message": {
     "message": "Du kannst die Sichtbarkeit deines Projekts in den <visibility-settings-link>Sichtbarkeitseinstellungen</visibility-settings-link> deines Projekts ändern."
@@ -4074,13 +3852,13 @@
     "message": "Projekt angenommen"
   },
   "project.moderation.admonition.draft.body": {
-    "message": "Dies ist ein Projektentwurf, der für andere erst sichtbar wird, wenn er zur Überprüfung eingereicht und vom Moderationsteam von Modrinth genehmigt wurde."
+    "message": "Dies ist ein Projektentwurf, der für andere erst sichtbar wird, wenn er zur Überprüfung eingereicht und vom Moderationsteam von Moningm genehmigt wurde."
   },
   "project.moderation.admonition.draft.header": {
     "message": "Projektentwurf"
   },
   "project.moderation.admonition.draft.submit-for-review": {
-    "message": "Sobald du alle erforderlichen Schritte abgeschlossen und sichergestellt hast, dass dein Projekt den <rules-link>Inhaltsrichtlinien</rules-link> von Modrinth entspricht, kannst du dein Projekt zur Überprüfung einreichen."
+    "message": "Sobald du alle erforderlichen Schritte abgeschlossen und sichergestellt hast, dass dein Projekt den <rules-link>Inhaltsrichtlinien</rules-link> von Moningm entspricht, kannst du dein Projekt zur Überprüfung einreichen."
   },
   "project.moderation.admonition.rejected.address-all-concerns": {
     "message": "Bitte berücksichtige alle Moderationsbedenken, einschließlich aller in den folgenden Nachrichten aufgeführten Punkte, bevor du dieses Projekt erneut einreichst."
@@ -4092,10 +3870,10 @@
     "message": "Wiederholtes Einreichen deines Projekts, ohne zuvor alle Bedenken der Moderatoren zu berücksichtigen, kann zur Sperrung deines Kontos führen."
   },
   "project.moderation.admonition.under-review.body.1": {
-    "message": "Dein Projekt ist in der Warteschlange, um von Modrinths Moderationsteam überprüft zu werden."
+    "message": "Dein Projekt ist in der Warteschlange, um von Moningms Moderationsteam überprüft zu werden."
   },
   "project.moderation.admonition.under-review.body.2": {
-    "message": "Dein Projekt wird gescannt und anschließend von menschlichen Moderatoren geprüft, um sicherzustellen, dass es den <rules-link>Inhaltsrichtlinien</rules-link> und <terms-link>Nutzungsbedingungen</terms-link> von Modrinth entspricht."
+    "message": "Dein Projekt wird gescannt und anschließend von menschlichen Moderatoren geprüft, um sicherzustellen, dass es den <rules-link>Inhaltsrichtlinien</rules-link> und <terms-link>Nutzungsbedingungen</terms-link> von Moningm entspricht."
   },
   "project.moderation.admonition.under-review.body.3": {
     "message": "Du kannst dein Projekt weiterhin bearbeiten, dies hat keinen Einfluss auf deinen Platz in der Warteschlange."
@@ -4107,7 +3885,7 @@
     "message": "Wir bemühen uns, Einreichungen innerhalb einer Woche zu überprüfen, bei einigen Projekten kann es jedoch zu Verzögerungen kommen. Dies bedeutet nicht, dass mit deiner Einreichung etwas nicht in Ordnung ist."
   },
   "project.moderation.admonition.under-review.body.5": {
-    "message": "<emphasis>Wir danken dir für deine Geduld, während unsere Moderatoren daran arbeiten, Modrinth sicher zu halten, und freuen uns darauf, dir dabei zu helfen, deine Inhalte zu teilen! 💚</emphasis>"
+    "message": "<emphasis>Wir danken dir für deine Geduld, während unsere Moderatoren daran arbeiten, Moningm sicher zu halten, und freuen uns darauf, dir dabei zu helfen, deine Inhalte zu teilen! 💚</emphasis>"
   },
   "project.moderation.admonition.under-review.header": {
     "message": "Projekt wird überprüft"
@@ -4131,10 +3909,10 @@
     "message": "Inhaltsmoderatoren können bei den meisten Problemen keine Unterstützung leisten, außerdem werden Mitarbeiter durch Nachrichten in diesem Thread nicht benachrichtigt."
   },
   "project.moderation.thread.help-center-note.2": {
-    "message": "Falls du Hilfe benötigst oder weitere Fragen hast, besuche bitte das <help-center-link>Hilfezentrum von Modrinth</help-center-link> und klicke auf die blaue Sprechblase, um den Support zu kontaktieren."
+    "message": "Falls du Hilfe benötigst oder weitere Fragen hast, besuche bitte das <help-center-link>Hilfezentrum von Moningm</help-center-link> und klicke auf die blaue Sprechblase, um den Support zu kontaktieren."
   },
   "project.moderation.thread.private-description": {
-    "message": "Dies ist eine private Konversation mit den Moderatoren von Modrinth. Diese können dir Nachrichten zu Problemen bezüglich dieses Projekts senden."
+    "message": "Dies ist eine private Konversation mit den Moderatoren von Moningm. Diese können dir Nachrichten zu Problemen bezüglich dieses Projekts senden."
   },
   "project.moderation.thread.title": {
     "message": "Moderationsnachrichten"
@@ -4212,10 +3990,10 @@
     "message": "Möchtest du dieses Projekt wirklich löschen?"
   },
   "project.settings.delete-project.description.1": {
-    "message": "Löscht dieses Projekt unwiderruflich von Modrinth. Gelöschte Projekte <emphasis>können weder von den Mitarbeitern noch vom Support von Modrinth wiederhergestellt werden</emphasis>."
+    "message": "Löscht dieses Projekt unwiderruflich von Moningm. Gelöschte Projekte <emphasis>können weder von den Mitarbeitern noch vom Support von Moningm wiederhergestellt werden</emphasis>."
   },
   "project.settings.delete-project.description.2": {
-    "message": "Dateien, die in dieses Projekt hochgeladen wurden und aktiv in auf Modrinth gehosteten Modpacks verwendet werden, bleiben möglicherweise weiterhin bestehen."
+    "message": "Dateien, die in dieses Projekt hochgeladen wurden und aktiv in auf Moningm gehosteten Modpacks verwendet werden, bleiben möglicherweise weiterhin bestehen."
   },
   "project.settings.delete-project.title": {
     "message": "Projekt löschen"
@@ -4236,10 +4014,10 @@
     "message": "Muss aktiviert werden, wenn dieses Projekt Werbung, Sponsoring oder Werbeaktionen anderer Werke enthält."
   },
   "project.settings.disclosures.advertising.description.2": {
-    "message": "Dies bezieht sich nicht auf unaufdringliche Werbung relevanter Inhalte ohne direkten Geldwert (z. B. ein Link zu einem Modrinth-Profil in eigenen Konfigurationsmenüs) und bezieht sich nicht auf Werbungen auf der Projektseite wie gesponserte Banner in der Beschreibung."
+    "message": "Dies bezieht sich nicht auf unaufdringliche Werbung relevanter Inhalte ohne direkten Geldwert (z. B. ein Link zu einem Moningm-Profil in eigenen Konfigurationsmenüs) und bezieht sich nicht auf Werbungen auf der Projektseite wie gesponserte Banner in der Beschreibung."
   },
   "project.settings.disclosures.advertising.note-placeholder": {
-    "message": "z.B. Fügt den SMP-Server von Modrinth automatisch zu deiner Serverliste hinzu."
+    "message": "z.B. Fügt den SMP-Server von Moningm automatisch zu deiner Serverliste hinzu."
   },
   "project.settings.disclosures.advertising.title": {
     "message": "Enthält Werbung"
@@ -4263,7 +4041,7 @@
     "message": "z. B. Die chinesische und arabische Übersetzung wurden mit KI generiert."
   },
   "project.settings.disclosures.ai.still-unsure": {
-    "message": "Noch unsicher? Weitere Informationen findest du in unserem Leitfaden zu <faq-link>Angaben und Nutzung von KI</faq-link> sowie in Abschnitt 6 der <rules>Inhaltsrichtlinien von Modrinth</rules>."
+    "message": "Noch unsicher? Weitere Informationen findest du in unserem Leitfaden zu <faq-link>Angaben und Nutzung von KI</faq-link> sowie in Abschnitt 6 der <rules>Inhaltsrichtlinien von Moningm</rules>."
   },
   "project.settings.disclosures.ai.title": {
     "message": "Enthält KI-generierte Inhalte"
@@ -4317,7 +4095,7 @@
     "message": "Enthält abgeleitete Inhalte"
   },
   "project.settings.disclosures.description": {
-    "message": "Du musst deinem Projekt alle erforderlichen Angaben zum Inhalt hinzufügen, die den <rules>Inhaltsrichtlinien von Modrinth</rules> entsprechen."
+    "message": "Du musst deinem Projekt alle erforderlichen Angaben zum Inhalt hinzufügen, die den <rules>Inhaltsrichtlinien von Moningm</rules> entsprechen."
   },
   "project.settings.disclosures.description.2": {
     "message": "Unsicher, wie du die Angaben zum Inhalt in deinem Projekt umsetzen sollst? Schau dir unsere <faq-link>FAQ zu Angaben zum Inhalt</faq-link> an."
@@ -4629,7 +4407,7 @@
     "message": "Eine Seite mit Informationen, Dokumentation und Hilfe zum Projekt."
   },
   "project.settings.monetization.description": {
-    "message": "Projekte auf Modrinth nehmen automatisch am <rewards-program-link>Belohnungsprogramm</rewards-program-link> teil. Falls du mit diesem Projekt keine Einnahmen erzielen möchtest (oder aus rechtlichen Gründen nicht darfst), kannst du dies hier deaktivieren."
+    "message": "Projekte auf Moningm nehmen automatisch am <rewards-program-link>Belohnungsprogramm</rewards-program-link> teil. Falls du mit diesem Projekt keine Einnahmen erzielen möchtest (oder aus rechtlichen Gründen nicht darfst), kannst du dies hier deaktivieren."
   },
   "project.settings.monetization.disabled-description": {
     "message": "Dieses Projekt ist nicht zur Monetarisierung berechtigt. Falls du der Meinung bist, dass es sich hierbei um einen Fehler handelt, <contact-support-link>wende dich bitte an den Support</contact-support-link>."
@@ -4650,7 +4428,7 @@
     "message": "{count, plural, =0 {Keine zur Überprüfung ausstehend} other {# zur Überprüfung ausstehend}}"
   },
   "project.settings.permissions.bad-proof.description": {
-    "message": "Das Moderationsteam von Modrinth hat die von dir für einige externe Inhalte vorgelegten Nachweise der Berechtigung abgelehnt. Bitte überprüfe die unten aufgeführten abgelehnten Einträge und lege zulässige Nachweise vor oder entferne die Inhalte."
+    "message": "Das Moderationsteam von Moningm hat die von dir für einige externe Inhalte vorgelegten Nachweise der Berechtigung abgelehnt. Bitte überprüfe die unten aufgeführten abgelehnten Einträge und lege zulässige Nachweise vor oder entferne die Inhalte."
   },
   "project.settings.permissions.bad-proof.title": {
     "message": "Einige Nachweise wurden abgelehnt"
@@ -4689,13 +4467,13 @@
     "message": "Alle ausklappen"
   },
   "project.settings.permissions.fail.description": {
-    "message": "Möglicherweise verfügst du nicht über die erforderliche Genehmigung zur Weitergabe einiger externer Inhalte in deinem Projekt. Um dein Projekt auf Modrinth zu veröffentlichen, entferne bitte diese Inhalte oder lege einen Nachweis vor, dass du über die erforderliche Genehmigung zur Nutzung verfügst."
+    "message": "Möglicherweise verfügst du nicht über die erforderliche Genehmigung zur Weitergabe einiger externer Inhalte in deinem Projekt. Um dein Projekt auf Moningm zu veröffentlichen, entferne bitte diese Inhalte oder lege einen Nachweis vor, dass du über die erforderliche Genehmigung zur Nutzung verfügst."
   },
   "project.settings.permissions.fail.title": {
     "message": "Bestimmte Inhalte können nicht enthalten sein"
   },
   "project.settings.permissions.info-banner.description": {
-    "message": "Wenn du Inhalte einbindest, welche nicht auf Modrinth gehostet werden, musst du uns deren Quelle mitteilen und bestätigen, dass du die Berechtigung zur Verbreitung der Dateien hast. Schau dir <link>unsere Ankündigung zu diesem neuen System</link> an, um mehr zu erfahren!"
+    "message": "Wenn du Inhalte einbindest, welche nicht auf Moningm gehostet werden, musst du uns deren Quelle mitteilen und bestätigen, dass du die Berechtigung zur Verbreitung der Dateien hast. Schau dir <link>unsere Ankündigung zu diesem neuen System</link> an, um mehr zu erfahren!"
   },
   "project.settings.permissions.info-banner.title": {
     "message": "Erfahre mehr über die Rechte zur Verbreitung"
@@ -4710,7 +4488,7 @@
     "message": "Keine externen Dateien entsprechen deiner Suche."
   },
   "project.settings.permissions.not-allowed.description": {
-    "message": "Einige der enthaltenen externen Inhalte dürfen auf Modrinth nicht verbreitet werden, da sie gegen unsere Inhaltsrichtlinien verstoßen und daher entfernt werden müssen."
+    "message": "Einige der enthaltenen externen Inhalte dürfen auf Moningm nicht verbreitet werden, da sie gegen unsere Inhaltsrichtlinien verstoßen und daher entfernt werden müssen."
   },
   "project.settings.permissions.open-image-in-new-tab": {
     "message": "Bild in neuem Tab öffnen"
@@ -4920,7 +4698,7 @@
     "message": "Konnte {item} nicht finden"
   },
   "report.for.violation": {
-    "message": "Verstoß gegen Modrinths <rules-link>Regeln</rules-link> oder <terms-link>Nutzungsbedingungen</terms-link>"
+    "message": "Verstoß gegen Moningms <rules-link>Regeln</rules-link> oder <terms-link>Nutzungsbedingungen</terms-link>"
   },
   "report.for.violation.description": {
     "message": "Beispiele hierfür sind bösartige, Spam-, beleidigende, irreführende, täuschende und illegale Inhalte."
@@ -4947,7 +4725,7 @@
     "message": "Meldungen zu KI-generierten Bildern nehmen wir noch nicht entgegen, da wir gerade unsere Moderationswerkzeuge überarbeiten, um Meldungen besser bearbeiten zu können."
   },
   "report.note.check-back-later.b": {
-    "message": "Wir hoffen, sie bald entgegennehmen zu können! Danke für deine Geduld und deine Hilfe dabei, Modrinth sicherer und besser zu machen!"
+    "message": "Wir hoffen, sie bald entgegennehmen zu können! Danke für deine Geduld und deine Hilfe dabei, Moningm sicherer und besser zu machen!"
   },
   "report.note.copyright.1": {
     "message": "Bitte beachte, dass du *keinen* DMCA-Löschantrag einreichst, sondern nur eine Meldung zu erneut hochgeladenen Inhalten."
@@ -4977,7 +4755,7 @@
     "message": "Welche Art an Inhalt möchtest du melden?"
   },
   "report.question.report-reason": {
-    "message": "Gegen welche von Modrinths Regeln verstößt dieses {item}?"
+    "message": "Gegen welche von Moningms Regeln verstößt dieses {item}?"
   },
   "report.report-content": {
     "message": "Inhalt den Moderatoren melden"
@@ -5184,7 +4962,7 @@
     "message": "Meldungen schreiben"
   },
   "scopes.sessionAccess.description": {
-    "message": "Auf von Modrinth erstellte Sitzungen zugreifen"
+    "message": "Auf von Moningm erstellte Sitzungen zugreifen"
   },
   "scopes.sessionAccess.label": {
     "message": "Zugriff auf Sitzungen"
@@ -5283,34 +5061,7 @@
     "message": "Mit Server synchronisieren"
   },
   "servers.manage.content.title": {
-    "message": "Inhalt - {serverName} - Modrinth"
-  },
-  "servers.notice.actions": {
-    "message": "Aktionen"
-  },
-  "servers.notice.begins": {
-    "message": "Beginn"
-  },
-  "servers.notice.dismissable": {
-    "message": "Ausblendbar"
-  },
-  "servers.notice.expires": {
-    "message": "Läuft ab"
-  },
-  "servers.notice.id": {
-    "message": "ID"
-  },
-  "servers.notice.level": {
-    "message": "Level"
-  },
-  "servers.notice.undismissable": {
-    "message": "Nicht ausblendbar"
-  },
-  "servers.notices.create-notice": {
-    "message": "Mitteilung erstellen"
-  },
-  "servers.notices.no-notices": {
-    "message": "Keine Mitteilungen"
+    "message": "Inhalt - {serverName} - Moningm"
   },
   "servers.plan.large.description": {
     "message": "Ideal für 15–25 Spieler, Modpacks oder intensives Modding."
@@ -5343,7 +5094,7 @@
     "message": "Update anzeigen"
   },
   "servers.sharing-update.web-description": {
-    "message": "Du kannst deinen Server jetzt direkt mit Freunden teilen. Wenn sie in der Modrinth App annehmen, erstellen wir für sie eine Instanz, die von deinem Server verwaltet wird."
+    "message": "Du kannst deinen Server jetzt direkt mit Freunden teilen. Wenn sie in der Moningm App annehmen, erstellen wir für sie eine Instanz, die von deinem Server verwaltet wird."
   },
   "settings.account.button.complete-setup": {
     "message": "Einrichtung abschließen"
@@ -5358,13 +5109,13 @@
     "message": "Export wird generiert..."
   },
   "settings.account.data-export.description": {
-    "message": "Fordere eine Kopie aller deiner personenbezogenen Daten an, die du bei Modrinth hochgeladen hast. Dies kann einige Minuten dauern."
+    "message": "Fordere eine Kopie aller deiner personenbezogenen Daten an, die du bei Moningm hochgeladen hast. Dies kann einige Minuten dauern."
   },
   "settings.account.data-export.title": {
     "message": "Datenexport"
   },
   "settings.account.delete.confirm.description": {
-    "message": "Dadurch werden **sofort alle deine Benutzerdaten und gefolgten Projekte gelöscht**. Deine Projekte werden dabei nicht gelöscht. Die Löschung deines Kontos kann nicht rückgängig gemacht werden.<br><br>Falls du Hilfe mit deinem Konto benötigst, wende dich bitte an den Support auf dem [Modrinth Discord](https://discord.modrinth.com)."
+    "message": "Dadurch werden **sofort alle deine Benutzerdaten und gefolgten Projekte gelöscht**. Deine Projekte werden dabei nicht gelöscht. Die Löschung deines Kontos kann nicht rückgängig gemacht werden.<br><br>Falls du Hilfe mit deinem Konto benötigst, wende dich bitte an den Support auf dem [Moningm Discord](https://discord.modrinth.com)."
   },
   "settings.account.delete.confirm.proceed": {
     "message": "Dieses Konto löschen"
@@ -5652,7 +5403,7 @@
     "message": "Möchtest du diese Anwendung wirklich löschen?"
   },
   "settings.applications.description.intro": {
-    "message": "Anwendungen können verwendet werden, um Modrinth-Benutzer mit deinen Produkten zu authentifizieren. Weitere Informationen findest du in der <docs-link>API-Dokumentation von Modrinth</docs-link>."
+    "message": "Anwendungen können verwendet werden, um Moningm-Benutzer mit deinen Produkten zu authentifizieren. Weitere Informationen findest du in der <docs-link>API-Dokumentation von Moningm</docs-link>."
   },
   "settings.applications.empty-state.description": {
     "message": "Hier werden Anwendungen angezeigt, die du erstellst."
@@ -5715,7 +5466,7 @@
     "message": "Erstellt von {user}"
   },
   "settings.authorizations.description": {
-    "message": "Wenn du eine Anwendung mit deinem Modrinth-Konto autorisierst, gewährst du dieser Zugriff auf dein Konto. Du kannst den Zugriff auf dein Konto hier jederzeit verwalten und überprüfen."
+    "message": "Wenn du eine Anwendung mit deinem Moningm-Konto autorisierst, gewährst du dieser Zugriff auf dein Konto. Du kannst den Zugriff auf dein Konto hier jederzeit verwalten und überprüfen."
   },
   "settings.authorizations.empty-state.description": {
     "message": "Von dir autorisierte Anwendungen werden hier angezeigt."
@@ -5727,7 +5478,7 @@
     "message": "Autorisierungen"
   },
   "settings.authorizations.official-tooltip": {
-    "message": "Diese App wurde von einem offiziellen Modrinth Konto erstellt."
+    "message": "Diese App wurde von einem offiziellen Moningm Konto erstellt."
   },
   "settings.authorizations.revoke.action": {
     "message": "Widerrufen"
@@ -5739,7 +5490,7 @@
     "message": "Möchtest du diese Anwendung wirklich widerrufen?"
   },
   "settings.authorizations.unofficial-disclosure": {
-    "message": "Diese App steht in keiner Verbindung zu Modrinth, trotz ihres Namens."
+    "message": "Diese App steht in keiner Verbindung zu Moningm, trotz ihres Namens."
   },
   "settings.billing.charges.title": {
     "message": "Vergangene Abbuchungen"
@@ -5757,13 +5508,13 @@
     "message": "Jahr"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Werbefreies Surfen auf modrinth.com und in der Modrinth App"
+    "message": "Werbefreies Surfen auf modrinth.com und in der Moningm App"
   },
   "settings.billing.midas.benefits.badge": {
-    "message": "Modrinth+ Abzeichen in deinem Profil"
+    "message": "Moningm+ Abzeichen in deinem Profil"
   },
   "settings.billing.midas.benefits.support": {
-    "message": "Unterstütze Modrinth und Ersteller direkt"
+    "message": "Unterstütze Moningm und Ersteller direkt"
   },
   "settings.billing.midas.benefits.title": {
     "message": "Vorteile"
@@ -5784,7 +5535,7 @@
     "message": "Deine Zahlung wird bearbeitet. Vorteile werden aktiviert, sobald die Zahlung abgeschlossen ist."
   },
   "settings.billing.midas.upsell": {
-    "message": "Werde ein Abonnent von Modrinth Plus!"
+    "message": "Werde ein Abonnent von Moningm Plus!"
   },
   "settings.billing.modal.cancel.action": {
     "message": "Abonnement kündigen"
@@ -5841,7 +5592,7 @@
     "message": "{shared} geteilte CPUs (Spitzenlasten von bis zu {bursts} CPUs)"
   },
   "settings.billing.pyro.linked-server.not-found": {
-    "message": "Für dieses Abonnement konnte kein verknüpfter Server gefunden werden. Dafür gibt es mehrere mögliche Gründe. Falls du deinen Server gerade erst gekauft hast, ist dies normal. Es kann bis zu einer Stunde dauern, bis dein Server bereitgestellt ist. Falls du diesen Server hingegen bereits vor einiger Zeit gekauft hast, wurde er wahrscheinlich seitdem gesperrt. Sollte dies nicht deinen Erwartungen entsprechen, wende dich bitte mit den folgenden Informationen an den Modrinth-Support:"
+    "message": "Für dieses Abonnement konnte kein verknüpfter Server gefunden werden. Dafür gibt es mehrere mögliche Gründe. Falls du deinen Server gerade erst gekauft hast, ist dies normal. Es kann bis zu einer Stunde dauern, bis dein Server bereitgestellt ist. Falls du diesen Server hingegen bereits vor einiger Zeit gekauft hast, wurde er wahrscheinlich seitdem gesperrt. Sollte dies nicht deinen Erwartungen entsprechen, wende dich bitte mit den folgenden Informationen an den Moningm-Support:"
   },
   "settings.billing.pyro.linked-server.server-id": {
     "message": "Server-ID: {id}"
@@ -5853,7 +5604,7 @@
     "message": "{gb} GB RAM"
   },
   "settings.billing.pyro.resubscribe.error.text": {
-    "message": "Beim erneuten Abonnieren deines Modrinth-Servers ist ein Fehler aufgetreten."
+    "message": "Beim erneuten Abonnieren deines Moningm-Servers ist ein Fehler aufgetreten."
   },
   "settings.billing.pyro.resubscribe.error.title": {
     "message": "Fehler beim erneuten Abonnieren"
@@ -5880,10 +5631,10 @@
     "message": "{gb} GB Swap"
   },
   "settings.billing.pyro_subscription.description": {
-    "message": "Verwalte deine Modrinth Server-Abonnements."
+    "message": "Verwalte deine Moningm Server-Abonnements."
   },
   "settings.billing.pyro_subscription.title": {
-    "message": "Modrinth Server-Abonnements"
+    "message": "Moningm Server-Abonnements"
   },
   "settings.billing.renews": {
     "message": "Wird erneuert am {date}"
@@ -5898,7 +5649,7 @@
     "message": "Abonnieren"
   },
   "settings.billing.subscription.description": {
-    "message": "Verwalte deine Modrinth-Abonnements."
+    "message": "Verwalte deine Moningm-Abonnements."
   },
   "settings.billing.subscription.title": {
     "message": "Abonnements"
@@ -5916,7 +5667,7 @@
     "message": "Entwicklermodus deaktivieren"
   },
   "settings.display.banner.developer-mode.description": {
-    "message": "Der <strong>Entwicklermodus</strong> ist aktiviert. Damit kannst du die internen IDs verschiedener Elemente in Modrinth anzeigen, was für Entwickler, welche die Modrinth-API verwenden, hilfreich sein kann. Klick fünfmal auf das Modrinth-Logo unten auf der Seite, um den Entwicklermodus umzuschalten."
+    "message": "Der <strong>Entwicklermodus</strong> ist aktiviert. Damit kannst du die internen IDs verschiedener Elemente in Moningm anzeigen, was für Entwickler, welche die Moningm-API verwenden, hilfreich sein kann. Klick fünfmal auf das Moningm-Logo unten auf der Seite, um den Entwicklermodus umzuschalten."
   },
   "settings.display.notification.developer-mode-deactivated.text": {
     "message": "Entwicklermodus wurde deaktiviert"
@@ -5931,7 +5682,7 @@
     "message": "PAT erstellen"
   },
   "settings.pats.description": {
-    "message": "Mit PATs kannst du auf die API von Modrinth zugreifen. Sie können jederzeit erstellt und widerrufen werden. Weitere Informationen findest du in der <doc-link>Dokumentation zur Modrinth-API</doc-link>."
+    "message": "Mit PATs kannst du auf die API von Moningm zugreifen. Sie können jederzeit erstellt und widerrufen werden. Weitere Informationen findest du in der <doc-link>Dokumentation zur Moningm-API</doc-link>."
   },
   "settings.pats.empty-state.description": {
     "message": "Hier werden Token angezeigt, die du erstellst."
@@ -6003,7 +5754,7 @@
     "message": "Aktuelle Sitzung"
   },
   "settings.sessions.description.1": {
-    "message": "Das sind alle Geräte, die derzeit mit deinem Modrinth-Konto angemeldet sind. Du kannst jedes Gerät einzeln abmelden, indem du seine Sitzung widerrufst. Wenn du ein Gerät nicht erkennst, melde es ab und ändere sofort das Passwort deines Modrinth-Kontos."
+    "message": "Das sind alle Geräte, die derzeit mit deinem Moningm-Konto angemeldet sind. Du kannst jedes Gerät einzeln abmelden, indem du seine Sitzung widerrufst. Wenn du ein Gerät nicht erkennst, melde es ab und ändere sofort das Passwort deines Moningm-Kontos."
   },
   "settings.sessions.description.2": {
     "message": "Die angezeigten Standorte können ungenau sein, da sie auf der IP-Adresse basieren. VPNs und manche Internetanbieter können den tatsächlichen Standort verschleiern."
@@ -6021,7 +5772,7 @@
     "message": "Zuletzt aufgerufen {ago}"
   },
   "settings.sessions.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "Moningm App"
   },
   "settings.sessions.unknown-os": {
     "message": "Unbekanntes Betriebssystem"
@@ -6042,7 +5793,7 @@
     "message": "Einladung akzeptieren"
   },
   "shared-instance.invite.inviter.unknown": {
-    "message": "Ein Modrinth-Benutzer"
+    "message": "Ein Moningm-Benutzer"
   },
   "shared-instance.invite.joined-count": {
     "message": "{count, plural, one {# Person ist} other {# Personen sind}} bereits beigetreten"
@@ -6054,7 +5805,7 @@
     "message": "{name} hat dich zum Spielen eingeladen"
   },
   "shared-instance.invite.trust.description": {
-    "message": "Diese Einladung wurde von einem anderen Modrinth-Benutzer erstellt, nicht von Modrinth. Nimm nur Einladungen von Personen an, denen du vertraust."
+    "message": "Diese Einladung wurde von einem anderen Moningm-Benutzer erstellt, nicht von Moningm. Nimm nur Einladungen von Personen an, denen du vertraust."
   },
   "shared-instance.invite.trust.heading": {
     "message": "Kennst du diesen Benutzer?"
@@ -6186,13 +5937,13 @@
     "message": "hat eine Nachricht gesendet, die gelöscht wurde."
   },
   "thread.message.legacy-project-message": {
-    "message": "Dieses Projekt wurde auf Modrinth veröffentlicht, bevor es Moderationsthreads gab. Möglicherweise fehlt ein Teil des Moderationsverlaufs."
+    "message": "Dieses Projekt wurde auf Moningm veröffentlicht, bevor es Moderationsthreads gab. Möglicherweise fehlt ein Teil des Moderationsverlaufs."
   },
   "thread.message.moderator": {
     "message": "Moderator"
   },
   "thread.message.modrinth-team": {
-    "message": "Modrinth-Team"
+    "message": "Moningm-Team"
   },
   "thread.message.more-options": {
     "message": "Weitere Optionen"
@@ -6234,7 +5985,7 @@
     "message": "hat das Projekt zur Überprüfung eingereicht."
   },
   "thread.message.system": {
-    "message": "Modrinth"
+    "message": "Moningm"
   },
   "thread.message.tech-review-completed": {
     "message": "hat die technische Überprüfung abgeschlossen und das Projekt als <status>.</status> markiert"
@@ -6264,7 +6015,7 @@
     "message": "hat das Projekt aus der Überprüfung zurückgezogen."
   },
   "ui.latest-news-row.latest-news": {
-    "message": "Aktuelle Neuigkeiten von Modrinth"
+    "message": "Aktuelle Neuigkeiten von Moningm"
   },
   "ui.latest-news-row.view-all": {
     "message": "Alle Neuigkeiten ansehen"
@@ -6276,7 +6027,7 @@
     "message": "Abonniert!"
   },
   "ui.newsletter-button.tooltip": {
-    "message": "Abonniere den Modrinth-Newsletter"
+    "message": "Abonniere den Moningm-Newsletter"
   },
   "ui.two-factor-code.authentication-code": {
     "message": "Sechsstelliger Authentifizierungscode"
@@ -6396,10 +6147,10 @@
     "message": "Maven-Koordinaten:"
   },
   "version.section.content.dev-info.maven-description": {
-    "message": "Projekte auf Modrinth sind automatisch über ein Maven-Repository für die Verwendung mit JVM-Build-Tools wie <gradle-link>Gradle</gradle-link> verfügbar. Um mehr über die Maven-API von Modrinth zu erfahren, <article-link>klicke hier</article-link>."
+    "message": "Projekte auf Moningm sind automatisch über ein Maven-Repository für die Verwendung mit JVM-Build-Tools wie <gradle-link>Gradle</gradle-link> verfügbar. Um mehr über die Maven-API von Moningm zu erfahren, <article-link>klicke hier</article-link>."
   },
   "version.section.content.dev-info.maven-note": {
-    "message": "Hinweis: Falls verfügbar, solltest du stattdessen das Maven-Repository des Entwicklers verwenden, da dieses Informationen zu transitiven Abhängigkeiten enthält, die in der Maven-API von Modrinth fehlen. Außerdem kann es zu doppelten Abhängigkeiten kommen, wenn du für deine Abhängigkeiten sowohl Modrinth- als auch andere Maven-Repositorys verwendest, da die Gruppen-ID bei der Bereitstellung über die Maven-API von Modrinth abweicht."
+    "message": "Hinweis: Falls verfügbar, solltest du stattdessen das Maven-Repository des Entwicklers verwenden, da dieses Informationen zu transitiven Abhängigkeiten enthält, die in der Maven-API von Moningm fehlen. Außerdem kann es zu doppelten Abhängigkeiten kommen, wenn du für deine Abhängigkeiten sowohl Moningm- als auch andere Maven-Repositorys verwendest, da die Gruppen-ID bei der Bereitstellung über die Maven-API von Moningm abweicht."
   },
   "version.section.content.dev-info.version-id": {
     "message": "Versions-ID:"

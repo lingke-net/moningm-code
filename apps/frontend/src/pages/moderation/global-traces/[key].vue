@@ -3,19 +3,19 @@
 		<div>
 			<ButtonLink to="/moderation/global-traces">
 				<ArrowLeftIcon aria-hidden="true" />
-				Back to global traces
+				{{ t('global-trace.back', '返回全局追踪列表') }}
 			</ButtonLink>
 		</div>
 
 		<EmptyState
 			v-if="isLoading && !trace"
 			type="no-search-result"
-			heading="Loading global detail trace..."
+			:heading="t('global-trace.loading', '正在加载全局详情追踪……')"
 		/>
 		<EmptyState
 			v-else-if="loadError"
 			type="no-search-result"
-			heading="Failed to load global detail trace"
+			:heading="t('global-trace.load-error', '无法加载全局详情追踪')"
 		/>
 		<article v-else-if="trace" class="universal-card flex flex-col gap-3">
 			<div class="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
@@ -23,7 +23,7 @@
 					<div class="flex min-w-0 flex-wrap items-center gap-2">
 						<HashIcon class="shrink-0 text-secondary" aria-hidden="true" />
 						<h2 class="m-0 min-w-0 text-lg font-semibold text-contrast">
-							Trace
+							{{ t('global-trace.trace', '追踪') }}
 							<span class="break-all font-mono text-base">{{ trace.detail_key }}</span>
 						</h2>
 						<span
@@ -31,25 +31,27 @@
 							class="rounded-full border border-solid px-2.5 py-1 text-sm font-medium capitalize"
 							:class="getSeverityBadgeColor(latestLocalTrace.severity)"
 						>
-							{{ latestLocalTrace.severity }}
+							{{ severityLabel(latestLocalTrace.severity) }}
 						</span>
 					</div>
 					<div v-if="latestLocalTrace" class="mt-1 flex flex-wrap gap-x-3 text-sm">
 						<p class="m-0 break-all text-secondary">
-							<span class="font-semibold text-contrast">Issue</span>
+							<span class="font-semibold text-contrast">{{
+								t('global-trace.issue', '问题类型')
+							}}</span>
 							{{ latestLocalTrace.issue_type }}
 						</p>
 						<p class="m-0 break-all text-secondary">
-							<span class="font-semibold text-contrast">Path</span>
+							<span class="font-semibold text-contrast">{{ t('global-trace.path', '路径') }}</span>
 							<IssueDetailPath :segments="[latestLocalTrace.file_path]" />
 						</p>
 					</div>
 				</div>
 				<div class="flex shrink-0 flex-nowrap items-center gap-2">
-					<Badge :type="trace.verdict" />
+					<Badge :type="verdictLabel(trace.verdict)" :color="verdictColor(trace.verdict)" />
 					<Button type="colored" color="red" :disabled="isRemoving" @click="removeGlobalTrace">
 						<TrashIcon aria-hidden="true" />
-						Remove
+						{{ t('global-trace.remove', '移除') }}
 					</Button>
 				</div>
 			</div>
@@ -58,8 +60,14 @@
 				class="flex flex-wrap items-center justify-between gap-3 border-0 border-t border-solid border-divider pt-3"
 			>
 				<p class="m-0 text-sm text-secondary">
-					{{ pageStart }}-{{ pageEnd }} of {{ trace.local_trace_count }} local traces
-					<span v-if="isLoading"> · Loading page...</span>
+					{{
+						t('global-trace.local-range', '{start}–{end} / {total} 条本地追踪', {
+							start: pageStart.toLocaleString('zh-CN'),
+							end: pageEnd.toLocaleString('zh-CN'),
+							total: trace.local_trace_count.toLocaleString('zh-CN'),
+						})
+					}}
+					<span v-if="isLoading"> · {{ t('global-trace.loading-page', '正在加载页面……') }}</span>
 				</p>
 				<Pagination
 					v-if="trace.local_trace_count > localTracePageSize"
@@ -76,13 +84,21 @@
 					:trace="localTrace"
 				/>
 			</div>
-			<EmptyState v-else type="no-search-result" heading="No local traces match this key" />
+			<EmptyState
+				v-else
+				type="no-search-result"
+				:heading="t('global-trace.no-local-match', '没有与此键匹配的本地追踪')"
+			/>
 
 			<div v-if="trace.local_trace_count > localTracePageSize" class="mt-1 flex justify-end">
 				<Pagination :page="currentPage" :count="pageCount" @switch-page="switchPage" />
 			</div>
 		</article>
-		<EmptyState v-else type="no-search-result" heading="Global detail trace not found" />
+		<EmptyState
+			v-else
+			type="no-search-result"
+			:heading="t('global-trace.not-found', '未找到全局详情追踪')"
+		/>
 	</div>
 </template>
 
@@ -101,7 +117,9 @@ import {
 
 import GlobalDetailLocalTraceCard from '~/components/ui/moderation/GlobalDetailLocalTraceCard.vue'
 import IssueDetailPath from '~/components/ui/moderation/IssueDetailPath.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 
+const t = useModerationChinese()
 const client = injectModrinthClient()
 const { addNotification } = injectNotificationManager()
 const route = useRoute()
@@ -112,7 +130,9 @@ const detailKey = computed(() => {
 	return Array.isArray(key) ? key.join('/') : String(key)
 })
 
-useHead({ title: () => `Global trace - ${detailKey.value} - Modrinth` })
+useHead({
+	title: () => `${t('global-trace.title', '全局追踪')} - ${detailKey.value} - Moningm`,
+})
 
 const localTracePageSize = 20
 const isLoading = ref(false)
@@ -149,6 +169,40 @@ function getSeverityBadgeColor(severity: Labrinth.TechReview.Internal.DelphiSeve
 		case 'low':
 		default:
 			return 'border-blue/60 bg-highlight-blue text-blue'
+	}
+}
+
+function severityLabel(severity: Labrinth.TechReview.Internal.DelphiSeverity) {
+	const labels: Record<Labrinth.TechReview.Internal.DelphiSeverity, string> = {
+		hidden: t('global-trace.severity-hidden', '隐藏'),
+		low: t('global-trace.severity-low', '低'),
+		medium: t('global-trace.severity-medium', '中'),
+		high: t('global-trace.severity-high', '高'),
+		severe: t('global-trace.severity-severe', '严重'),
+		malware: t('global-trace.severity-malware', '恶意软件'),
+	}
+	return labels[severity]
+}
+
+function verdictLabel(verdict: Labrinth.TechReview.Internal.DelphiReportIssueStatus) {
+	switch (verdict) {
+		case 'safe':
+			return t('global-trace.safe-verdict', '安全')
+		case 'unsafe':
+			return t('global-trace.unsafe-verdict', '不安全')
+		case 'pending':
+			return t('global-trace.pending-verdict', '待处理')
+	}
+}
+
+function verdictColor(verdict: Labrinth.TechReview.Internal.DelphiReportIssueStatus) {
+	switch (verdict) {
+		case 'safe':
+			return 'green'
+		case 'unsafe':
+			return 'red'
+		case 'pending':
+			return 'orange'
 	}
 }
 
@@ -206,8 +260,8 @@ async function removeGlobalTrace() {
 
 		addNotification({
 			type: 'success',
-			title: 'Global trace removed',
-			text: 'The global verdict for this trace key has been removed.',
+			title: t('global-trace.removed', '已移除全局追踪判定'),
+			text: t('global-trace.removed-description', '此追踪键的全局判定已移除。'),
 		})
 
 		await router.push('/moderation/global-traces')
@@ -215,8 +269,8 @@ async function removeGlobalTrace() {
 		console.error('Failed to remove global detail trace', error)
 		addNotification({
 			type: 'error',
-			title: 'Failed to remove global trace',
-			text: 'An error occurred while removing the global trace verdict.',
+			title: t('global-trace.remove-error', '移除全局追踪失败'),
+			text: t('global-trace.remove-error-description', '移除全局追踪判定时发生错误。'),
 		})
 	} finally {
 		isRemoving.value = false

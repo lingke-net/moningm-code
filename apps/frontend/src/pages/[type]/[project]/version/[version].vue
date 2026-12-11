@@ -292,7 +292,7 @@
 									label: formatMessage(commonMessages.copyPermalinkButton),
 									action: () =>
 										copyToClipboard(
-											`https://modrinth.com/project/${project.id}/version/${version!.id}`,
+											`https://moningm.com/project/${project.id}/version/${version!.id}`,
 										),
 									shown: flags.developerMode,
 								},
@@ -1141,11 +1141,11 @@ const messages = defineMessages({
 	mavenDescription: {
 		id: 'version.section.content.dev-info.maven-description',
 		defaultMessage:
-			'Projects on Modrinth are automatically available through a Maven repository for use with JVM build tools such as <gradle-link>Gradle</gradle-link>. To learn more about the Modrinth Maven API, <article-link>click here</article-link>.',
+			'Projects on Moningm are automatically available through a Maven repository for use with JVM build tools such as <gradle-link>Gradle</gradle-link>. To learn more about the Moningm Maven API, <article-link>click here</article-link>.',
 	},
 	mavenNote: {
 		id: 'version.section.content.dev-info.maven-note',
-		defaultMessage: `Note: When available, you should use the creator's maven repo instead as it will have transitive dependency information that the Modrinth Maven API does not. You may also end up with duplicate dependencies if you use a mix of Modrinth and non-Modrinth Maven repositories for your dependencies, because the group identifier will be different when served through the Modrinth Maven API.`,
+		defaultMessage: `Note: When available, you should use the creator's maven repo instead as it will have transitive dependency information that the Moningm Maven API does not. You may also end up with duplicate dependencies if you use a mix of Moningm and non-Modrinth Maven repositories for your dependencies, because the group identifier will be different when served through the Moningm Maven API.`,
 	},
 	mavenCoordinates: {
 		id: 'version.section.content.dev-info.maven-coordinates',

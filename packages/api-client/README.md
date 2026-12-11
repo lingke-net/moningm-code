@@ -10,7 +10,7 @@
 
 Platform-agnostic TypeScript client for Modrinth's API across Node.js, browsers, Nuxt, and Tauri.
 
-**⚠️ We use this internally to power modrinth.com, Modrinth App, and Modrinth Hosting frontends. It may break without any notice, but you are welcome to use it.**
+**⚠️ We use this internally to power modrinth.com, Moningm App, and Moningm Hosting frontends. It may break without any notice, but you are welcome to use it.**
 
 ## Installation
 
@@ -104,13 +104,13 @@ import type { Labrinth } from '@modrinth/api-client'
 const project: Labrinth.Projects.v3.Project = await client.labrinth.projects_v3.get('sodium')
 ```
 
-## Modrinth Hosting API Modules
+## Moningm Hosting API Modules
 
-- These modules are internal to Modrinth and are only supported inside the Modrinth Hosting panel in Modrinth App and on modrinth.com. They should not be expected to work in third-party clients today. We are discussing how to safely expose access to your own server through these APIs in the future.
+- These modules are internal to Moningm and are only supported inside the Moningm Hosting panel in Moningm App and on modrinth.com. They should not be expected to work in third-party clients today. We are discussing how to safely expose access to your own server through these APIs in the future.
 
 ## Base URLs
 
-By default, the client uses Modrinth production services:
+By default, the client uses Moningm production services:
 
 - `labrinthBaseUrl`: `https://api.modrinth.com`
 
@@ -165,7 +165,7 @@ Uploads use `XMLHttpRequest` for progress tracking and are only available in bro
 
 ## Third-Party API Typings
 
-- This package also includes some third-party API modules and typings used by Modrinth internals. They are not part of the stable public API surface and should be used at your own risk.
+- This package also includes some third-party API modules and typings used by Moningm internals. They are not part of the stable public API surface and should be used at your own risk.
 
 ## Development
 

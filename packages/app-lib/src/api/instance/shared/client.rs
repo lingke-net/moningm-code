@@ -840,7 +840,7 @@ where
             method = method.as_str(),
             path,
             status = status.as_u16(),
-            "Shared instances API returned unauthorized while Modrinth auth is unavailable"
+            "Shared instances API returned unauthorized while Moningm auth is unavailable"
         );
         bail!(crate::ErrorKind::NotLoggedIn);
     }

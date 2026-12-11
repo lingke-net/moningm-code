@@ -434,7 +434,7 @@ const messages = defineMessages({
 	},
 	hostingAccessDescription: {
 		id: 'settings.social.hosting-access.description',
-		defaultMessage: 'Control who can invite you to manage a Modrinth Hosting server.',
+		defaultMessage: 'Control who can invite you to manage a Moningm Hosting server.',
 	},
 	everyone: {
 		id: 'settings.social.interaction-source.everyone',
@@ -482,7 +482,7 @@ const messages = defineMessages({
 	},
 	hostingRestriction: {
 		id: 'settings.social.blocked-users.restriction.hosting',
-		defaultMessage: 'Invite you to manage a Modrinth Hosting server',
+		defaultMessage: 'Invite you to manage a Moningm Hosting server',
 	},
 	userColumn: {
 		id: 'settings.social.blocked-users.column.user',
@@ -515,7 +515,7 @@ const messages = defineMessages({
 	signInRequiredDescription: {
 		id: 'settings.social.sign-in-required.description',
 		defaultMessage:
-			'You can control who can interact with you, and manage blocked users with a Modrinth Account',
+			'You can control who can interact with you, and manage blocked users with a Moningm Account',
 	},
 	loadError: {
 		id: 'settings.social.blocked-users.load-error',

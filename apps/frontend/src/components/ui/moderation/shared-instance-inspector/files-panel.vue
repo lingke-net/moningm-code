@@ -11,6 +11,7 @@ import {
 } from '@modrinth/ui'
 import { computed, ref, toRef, watch } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import { useSharedInstanceModeration } from '~/composables/shared-instance-moderation'
 
 type ExternalFile = SharedInstances.Instances.v1.ExternalFile
@@ -21,14 +22,20 @@ const props = defineProps<{
 	files: ExternalFile[]
 	loading: boolean
 	error: Error | null
+	forceChinese?: boolean
 }>()
+const t = useAdminChinese()
+
+function uiText(id: string, chinese: string, english: string, values?: Record<string, unknown>) {
+	return props.forceChinese ? t(id, chinese, values) : english
+}
 
 const emit = defineEmits<{
 	refresh: []
 }>()
 
 const { addNotification } = injectNotificationManager()
-const { pending, deleteFiles } = useSharedInstanceModeration()
+const { pending, deleteFiles } = useSharedInstanceModeration(props.forceChinese)
 
 const scroller = ref<HTMLElement | null>(null)
 const confirmDeleteModal = ref<InstanceType<typeof ConfirmLeaveModal> | null>(null)
@@ -113,10 +120,26 @@ async function deleteItems(selected: FileItem[]) {
 
 async function readFileAsBlob(path: string) {
 	const url = filesByPath.value.get(normalizePath(path))?.url
-	if (!url) throw new Error(`No download URL for ${path}`)
+	if (!url)
+		throw new Error(
+			uiText(
+				'shared-instances.file-no-download-url',
+				'文件 {name} 没有下载链接。',
+				`No download URL for ${path}`,
+				{ name: path },
+			),
+		)
 
 	const response = await fetch(url)
-	if (!response.ok) throw new Error(`Failed to download ${path}: ${response.status}`)
+	if (!response.ok)
+		throw new Error(
+			uiText(
+				'shared-instances.file-download-error',
+				'下载 {path} 失败：{status}',
+				`Failed to download ${path}: ${response.status}`,
+				{ path, status: response.status },
+			),
+		)
 	return response.blob()
 }
 
@@ -129,8 +152,17 @@ async function downloadFile(path: string, fileName: string) {
 	if (!url) {
 		addNotification({
 			type: 'error',
-			title: 'Failed to download file',
-			text: `${fileName} has no download URL.`,
+			title: uiText(
+				'shared-instances.download-file-error-title',
+				'下载文件失败',
+				'Failed to download file',
+			),
+			text: uiText(
+				'shared-instances.file-no-download-url',
+				'文件 {name} 没有下载链接。',
+				`${fileName} has no download URL.`,
+				{ name: fileName },
+			),
 		})
 		return
 	}
@@ -166,7 +198,11 @@ provideFileManager({
 	downloadFile,
 	refresh: () => emit('refresh'),
 	isBusy: pending,
-	busyTooltip: computed(() => (pending.value ? 'Deleting files…' : undefined)),
+	busyTooltip: computed(() =>
+		pending.value
+			? uiText('shared-instances.deleting-files', '正在删除文件…', 'Deleting files…')
+			: undefined,
+	),
 	browseOnly: true,
 	hideTimestamps: true,
 })
@@ -183,16 +219,29 @@ watch([currentPath, editingFile], () => {
 			class="flex items-center justify-center gap-2 p-8 text-secondary"
 		>
 			<LoaderCircleIcon class="size-6 animate-spin" />
-			Loading files…
+			{{ uiText('shared-instances.loading-files', '正在加载文件…', 'Loading files…') }}
 		</div>
 		<FilePageLayout inline-action-bar />
 		<ConfirmLeaveModal
 			ref="confirmDeleteModal"
-			title="Delete files?"
-			:header="`Delete ${pendingDeleteCount} ${pendingDeleteCount === 1 ? 'file' : 'files'}`"
-			body="The selected files are removed from this version of the shared instance. Members who install it afterwards won't receive them."
-			stay-label="Cancel"
-			leave-label="Delete files"
+			:title="uiText('shared-instances.delete-files-title', '删除文件？', 'Delete files?')"
+			:header="
+				uiText(
+					'shared-instances.delete-files',
+					'删除 {count} 个文件',
+					`Delete ${pendingDeleteCount} ${pendingDeleteCount === 1 ? 'file' : 'files'}`,
+					{ count: pendingDeleteCount },
+				)
+			"
+			:body="
+				uiText(
+					'shared-instances.delete-files-description',
+					'所选文件将从此共享实例版本中移除。之后安装此版本的成员将无法获取这些文件。',
+					`The selected files are removed from this version of the shared instance. Members who install it afterwards won't receive them.`,
+				)
+			"
+			:stay-label="uiText('shared-instances.cancel', '取消', 'Cancel')"
+			:leave-label="uiText('shared-instances.delete-files-label', '删除文件', 'Delete files')"
 			admonition-type="critical"
 		/>
 	</div>

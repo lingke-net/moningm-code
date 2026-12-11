@@ -3,8 +3,10 @@ import { CopyIcon, LibraryIcon, PlayIcon, SearchIcon } from '@modrinth/assets'
 import { Button, IconButton, Input, NewModal } from '@modrinth/ui'
 import { computed, onMounted, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import docs from '~/templates/docs'
 
+const t = useAdminChinese()
 const allTemplates = Object.keys(docs).sort()
 const query = ref('')
 const filtered = computed(() =>
@@ -89,7 +91,7 @@ async function openPreview(id: string, event?: MouseEvent) {
 		variableValues.value = Object.fromEntries(variables.map((value) => [value, '']))
 		previewModal.value?.show()
 	} catch (error) {
-		previewError.value = 'Failed to load document preview.'
+		previewError.value = t('docs.preview-load-error', '文档预览加载失败。')
 		console.error(error)
 		previewModal.value?.show()
 	} finally {
@@ -121,7 +123,7 @@ onMounted(() => {
 <template>
 	<div>
 		<div class="mb-4 flex items-center justify-between gap-4">
-			<h2 class="m-0 text-2xl font-semibold">Document templates</h2>
+			<h2 class="m-0 text-2xl font-semibold">{{ t('docs.title', '文档模板') }}</h2>
 			<div class="flex items-center gap-2">
 				<Input
 					id="doc-search"
@@ -129,24 +131,26 @@ onMounted(() => {
 					:icon="SearchIcon"
 					type="text"
 					autocomplete="off"
-					placeholder="Search templates..."
+					:placeholder="t('docs.search', '搜索模板…')"
 					clearable
 				/>
 				<Button type="colored" color="brand" :disabled="filtered.length === 0" @click="openAll">
 					<LibraryIcon class="h-4 w-4" aria-hidden="true" />
-					Open all ({{ filtered.length }})
+					{{ t('docs.open-all', '全部打开（{count}）', { count: filtered.length }) }}
 				</Button>
 			</div>
 		</div>
 		<NewModal
 			ref="previewModal"
-			header="Preview document"
+			:header="t('docs.preview-title', '预览文档')"
 			width="min(92vw, 1000px)"
 			:max-content-height="'88vh'"
 			scrollable
 		>
 			<div class="flex flex-col gap-4">
-				<p class="label__title text-base">Template: {{ previewTemplate }}</p>
+				<p class="label__title text-base">
+					{{ t('docs.template', '模板：{name}', { name: previewTemplate ?? '' }) }}
+				</p>
 
 				<div
 					v-if="previewError"
@@ -155,7 +159,9 @@ onMounted(() => {
 					{{ previewError }}
 				</div>
 
-				<div v-if="previewLoading" class="my-4 text-sm text-secondary">Loading preview...</div>
+				<div v-if="previewLoading" class="my-4 text-sm text-secondary">
+					{{ t('docs.loading', '正在加载预览…') }}
+				</div>
 				<div v-else>
 					<div v-if="previewVariables.length" class="mt-2 grid gap-3 md:grid-cols-2">
 						<label
@@ -169,16 +175,16 @@ onMounted(() => {
 								:id="`preview-${variable}`"
 								v-model="variableValues[variable]"
 								type="text"
-								:placeholder="`Enter ${variable}`"
+								:placeholder="t('docs.enter-variable', '输入 {variable}', { variable })"
 							/>
 						</label>
 					</div>
 					<p v-else class="mt-2 text-xs text-secondary">
-						No template variables were detected; preview shown using default values.
+						{{ t('docs.no-variables', '未检测到模板变量，当前预览使用默认值。') }}
 					</p>
 
 					<div class="mt-4">
-						<div class="label__title mb-2">Rendered template</div>
+						<div class="label__title mb-2">{{ t('docs.rendered-template', '渲染后的模板') }}</div>
 						<iframe
 							v-if="!previewError"
 							:srcdoc="renderedPreview"
@@ -189,12 +195,12 @@ onMounted(() => {
 							v-else
 							class="rounded border border-divider bg-white px-4 py-3 text-sm text-secondary"
 						>
-							Could not render template preview.
+							{{ t('docs.render-error', '无法渲染模板预览。') }}
 						</div>
 					</div>
 
 					<div class="input-group mt-4">
-						<Button type="quiet" @click="closePreview">Close</Button>
+						<Button type="quiet" @click="closePreview">{{ t('docs.close', '关闭') }}</Button>
 					</div>
 				</div>
 			</div>
@@ -204,7 +210,7 @@ onMounted(() => {
 				v-if="filtered.length === 0"
 				class="border-0 border-b border-solid border-surface-4 pb-4"
 			>
-				No templates match your search.
+				{{ t('docs.no-results', '没有符合搜索条件的模板。') }}
 			</div>
 
 			<ul v-else class="m-0 mt-4 grid gap-3 p-0 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -225,10 +231,15 @@ onMounted(() => {
 					<div class="mt-auto flex gap-2">
 						<Button type="colored" color="brand" @click="openPreview(id, $event)">
 							<PlayIcon aria-hidden="true" />
-							Preview
+							{{ t('docs.preview', '预览') }}
 						</Button>
 
-						<IconButton type="outlined" label="Copy" title="Copy preview URL" @click="copy(id)">
+						<IconButton
+							type="outlined"
+							:label="t('docs.copy', '复制')"
+							:title="t('docs.copy-url', '复制预览链接')"
+							@click="copy(id)"
+						>
 							<CopyIcon aria-hidden="true" />
 						</IconButton>
 					</div>
@@ -236,13 +247,13 @@ onMounted(() => {
 			</ul>
 
 			<p class="mt-4">
-				All templates come from
+				{{ t('docs.source-intro', '所有模板均来自') }}
 				<code class="rounded bg-code-bg px-1 py-0.5 text-sm text-code-text"
 					>src/templates/docs/index.ts</code
-				>. Popouts render via
+				>{{ t('docs.popout-intro', '。弹出窗口通过') }}
 				<code class="rounded bg-code-bg px-1 py-0.5 text-sm text-code-text"
 					>/_internal/templates/doc/[template]</code
-				>.
+				>{{ t('docs.popout-end', '进行渲染。') }}
 			</p>
 		</div>
 	</div>

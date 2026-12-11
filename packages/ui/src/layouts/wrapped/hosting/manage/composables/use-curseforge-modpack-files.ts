@@ -31,7 +31,7 @@ function fileToVersion(
 
 /**
  * Lists the available files of a CurseForge modpack as Modrinth-shaped versions, so the
- * version switcher can show them alongside Modrinth modpacks.
+ * version switcher can show them alongside Moningm modpacks.
  */
 export function useCurseForgeModpackFiles(options: {
 	client: AbstractModrinthClient

@@ -3786,7 +3786,7 @@
     "defaultMessage": "Modrinth ユーザー。"
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} はあなたにフレンドリクエストの送信、共有インスタンスへの招待、および Modrinth Hosting サーバーへの招待ができなくなります。"
+    "defaultMessage": "{username} はあなたにフレンドリクエストの送信、共有インスタンスへの招待、および Moningm Hosting サーバーへの招待ができなくなります。"
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "このユーザーをブロックしてもよろしいですか？"
@@ -5220,7 +5220,7 @@
     "defaultMessage": "Modrinth のすべてのコンテンツが適切にラベル付けされていることを保証することはできません。"
   },
   "search.photosensitivity-warning-modal.body.2": {
-    "defaultMessage": "感光性トリガーのコンテンツ ラベルは、コンテンツを Modrinth にアップロードする作成者によって自己割り当てされます。これらのプロジェクトは安全性テストをまったく受けていません。"
+    "defaultMessage": "感光性トリガーのコンテンツ ラベルは、コンテンツを Moningm にアップロードする作成者によって自己割り当てされます。これらのプロジェクトは安全性テストをまったく受けていません。"
   },
   "search.photosensitivity-warning-modal.body.3": {
     "defaultMessage": "Modrinth のコンテンツの使用は自己責任で行ってください。安全に過ごしてください！ 💚"
@@ -5259,7 +5259,7 @@
     "defaultMessage": "これにより、共有インスタンスが削除され、その招待リンクが無効になります。プレイヤーは共有コンテンツの更新を受信しなくなります。サーバーとそのコンテンツは引き続き利用可能です。"
   },
   "server.settings.sharing.unpublish-description": {
-    "defaultMessage": "このサーバーの共有インスタンスを Modrinth から削除し、プレイヤーへのコンテンツ更新の送信を停止します。サーバーとそのコンテンツは影響を受けません。"
+    "defaultMessage": "このサーバーの共有インスタンスを Moningm から削除し、プレイヤーへのコンテンツ更新の送信を停止します。サーバーとそのコンテンツは影響を受けません。"
   },
   "servers.access-page.activity-log-filter.action-group.backups": {
     "defaultMessage": "バックアップ"
@@ -6624,7 +6624,7 @@
     "defaultMessage": "エラーの詳細:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "最近 Modrinth ホスティング サーバーを購入した場合は、現在キューに入っており、準備が整い次第ここに表示されます。<warning>新しいサーバーを購入しないでください。</warning>"
+    "defaultMessage": "最近 Moningm ホスティング サーバーを購入した場合は、現在キューに入っており、準備が整い次第ここに表示されます。<warning>新しいサーバーを購入しないでください。</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "サーバーのステータスに関して個別のサポートが必要な場合は、Modrinth サポートにお問い合わせください。"
@@ -6852,7 +6852,7 @@
     "defaultMessage": "サーバーアドレスをコピーする"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "最も簡単なプレイ方法は Modrinth アプリを使用することです。これにより、あなたとプレイヤーに必要なすべてのコンテンツがサーバーに自動的にインストールされます。"
+    "defaultMessage": "最も簡単なプレイ方法は Moningm アプリを使用することです。これにより、あなたとプレイヤーに必要なすべてのコンテンツがサーバーに自動的にインストールされます。"
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "プレイヤーを招待する"
@@ -7335,7 +7335,7 @@
     "defaultMessage": "ビデオを一時停止する"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "サーバーを取得して友達と直接共有しましょう。 Modrinth アプリでユーザーが受け入れると、サーバーによって管理されるインスタンスが作成されます。"
+    "defaultMessage": "サーバーを取得して友達と直接共有しましょう。 Moningm アプリでユーザーが受け入れると、サーバーによって管理されるインスタンスが作成されます。"
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "再開"
@@ -7551,7 +7551,7 @@
     "defaultMessage": "個人用アクセストークン"
   },
   "settings.preferences.update-failed.description": {
-    "defaultMessage": "設定を Modrinth アカウントに保存できませんでした。もう一度試してください。"
+    "defaultMessage": "設定を Moningm アカウントに保存できませんでした。もう一度試してください。"
   },
   "settings.preferences.update-failed.title": {
     "defaultMessage": "設定を同期できませんでした"
@@ -8553,7 +8553,7 @@
     "defaultMessage": "プラグインの早期導入者"
   },
   "user.profile.badge.early-resourcepack-adopter.about.1": {
-    "defaultMessage": "このユーザーは、2022年八月にリリースする前に Modrinth でリソースパック プロジェクトをテストするのに協力してくれました。"
+    "defaultMessage": "このユーザーは、2022年八月にリリースする前に Moningm でリソースパック プロジェクトをテストするのに協力してくれました。"
   },
   "user.profile.badge.early-resourcepack-adopter.name": {
     "defaultMessage": "リソースパックの早期導入者"
@@ -8565,19 +8565,19 @@
     "defaultMessage": "初期のサーバー導入者"
   },
   "user.profile.badge.early-shader-adopter.about.1": {
-    "defaultMessage": "このユーザーは、2023年一月にローンチする前に Modrinth でシェーダー プロジェクトをテストするのに協力してくれました。"
+    "defaultMessage": "このユーザーは、2023年一月にローンチする前に Moningm でシェーダー プロジェクトをテストするのに協力してくれました。"
   },
   "user.profile.badge.early-shader-adopter.name": {
     "defaultMessage": "初期のシェーダー採用者"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "このユーザーは、2024年十一月に Modrinth Hosting ベータ版を開始する前に、Modrinth Hosting のクローズド アルファ テストに参加しました。"
+    "defaultMessage": "このユーザーは、2024年十一月に Moningm Hosting ベータ版を開始する前に、Modrinth Hosting のクローズド アルファ テストに参加しました。"
   },
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Modrinth ホスティング アルファ テスター"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "このユーザーは Modrinth でコンテンツ モデレーターとして働いています。"
+    "defaultMessage": "このユーザーは Moningm でコンテンツ モデレーターとして働いています。"
   },
   "user.profile.badge.moderator.about.2": {
     "defaultMessage": "Modrinth のコンテンツ モデレーターは、プロジェクトをレビューし、レポートを処理し、Modrinth の安全性を維持します。"

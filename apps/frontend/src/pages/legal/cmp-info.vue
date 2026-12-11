@@ -1,106 +1,84 @@
 <template>
 	<div class="markdown-body">
-		<h1>Rewards Program Information</h1>
-		<p><em>Last modified: Feb 20, 2025</em></p>
+		<h1>创作者激励计划说明</h1>
+		<p><em>最后修改日期：2025 年 2 月 20 日</em></p>
 		<p>
-			This page was created for transparency for how the rewards program works on Modrinth. Feel
-			free to join our Discord or email
-			<a href="mailto:support@modrinth.com">support@modrinth.com</a> if you have any questions!
+			本页面旨在说明 Moningm 激励计划的运作方式，提升计划透明度。如有疑问，欢迎加入我们的 Discord 社区或发送邮件至
+			<a href="mailto:support@modrinth.com">support@modrinth.com</a>。
 		</p>
 		<p>
-			This document is provided for informational purposes only and does not constitute a legal
-			agreement. Modrinth makes no representations or warranties as to the accuracy, completeness,
-			or reliability of the information contained herein.
+			本文仅供参考，不构成法律协议。Moningm 不对本文所含信息的准确性、完整性或可靠性作出任何陈述或保证。
 		</p>
-		<h2>Rewards Distribution</h2>
+		<h2>激励分配方式</h2>
 		<p>
-			We collect ad revenue on our website and app through our ad network
-			<a href="https://adrinth.com">Adrinth</a>, which is powered by
-			<a href="https://aditude.io">Aditude</a>. We then distribute this ad revenue to creators.
+			我们通过广告网络
+			<a href="https://adrinth.com">Adrinth</a>（由
+			<a href="https://aditude.io">Aditude</a>提供支持）收取网站和应用上的广告收入，随后将广告收入分配给创作者。
 		</p>
 		<p>
-			The advertising revenue of the entire website and app is split 75% to creators and 25% to
-			Modrinth.
+			整个网站和应用的广告收入中，75% 分配给创作者，25% 归 Moningm。
 		</p>
 		<p>
-			The creator allotment to the pool is decided by how many page views and in-app downloads your
-			project receives (user profiles are not used in this calculation). Each page view and in-app
-			download counts as a "point". Then, the money is distributed based on each author's point
-			earnings daily.
+			创作者可分配的收入根据项目获得的页面浏览量和应用内下载量计算（用户个人资料不纳入计算）。每次页面浏览和应用内下载均计为“积分”，之后按每位作者每天获得的积分分配收入。
 		</p>
-		<p>For example, consider this test scenario (all numbers are fake):</p>
+		<p>例如，以下为一个假设场景（所有数字均为虚构）：</p>
 		<ul>
-			<li>The site earns $100 on a day.</li>
-			<li>User A has the projects: NoobCraft and Minesweeper</li>
-			<li>NoobCraft receives 10 page views and 30 in-app downloads (40 points)</li>
-			<li>Minesweeper receives 100 page views and 10 in-app downloads (110 points)</li>
+			<li>网站某一天的收入为 100 美元。</li>
+			<li>用户 A 拥有以下项目：NoobCraft 和 Minesweeper。</li>
+			<li>NoobCraft 获得 10 次页面浏览和 30 次应用内下载（共 40 积分）。</li>
+			<li>Minesweeper 获得 100 次页面浏览和 10 次应用内下载（共 110 积分）。</li>
 			<li>
-				User B and C both co-own these projects: Bloxcraft and Craftnite. They split their payouts
-				40/60.
+				用户 B 和 C 共同拥有 Bloxcraft 和 Craftnite 两个项目，收益按 40/60 分配。
 			</li>
-			<li>Bloxcraft receives 50 page views and 20 in-app downloads (70 points)</li>
-			<li>Craftnite receives 10 page views and 0 in-app downloads (10 points)</li>
+			<li>Bloxcraft 获得 50 次页面浏览和 20 次应用内下载（共 70 积分）。</li>
+			<li>Craftnite 获得 10 次页面浏览和 0 次应用内下载（共 10 积分）。</li>
 		</ul>
-		<p>In this scenario, the earnings for each creator and Modrinth would be as follows:</p>
+		<p>在此场景中，每位创作者和 Moningm 的收入如下：</p>
 		<ul>
-			<li>Modrinth: $25 (25% of $100, the site's earnings for the day)</li>
+			<li>Moningm：25 美元（网站当日 100 美元收入的 25%）。</li>
 			<li>User A: $48.91 ($75 * (10 + 30 + 100 + 10)/230)</li>
-			<li>User B: $10.43 (0.4 * $75 * (50 + 20 + 10 + 0)/230)</li>
-			<li>User C: $15.65 (0.6 * $75 * (50 + 20 + 10 + 0)/230)</li>
-			<li>Note: 230 is the sum of all page views and in-app downloads from above</li>
+			<li>用户 B：10.43 美元（0.4 * 75 美元 * (50 + 20 + 10 + 0)/230）。</li>
+			<li>用户 C：15.65 美元（0.6 * 75 美元 * (50 + 20 + 10 + 0)/230）。</li>
+			<li>注：230 为上文所有页面浏览量和应用内下载量之和。</li>
 		</ul>
 		<p>
-			Page views are counted when a legitimate browser views a project page. In-app downloads when a
-			user logged into the launcher downloads a project. Project downloads alongside modpack
-			downloads are counted equally. In each category, Modrinth actively removes botted downloads
-			and page views at our own discretion. If users are caught botting, they will be permanently
-			banned from using Modrinth's services.
+			当真实浏览器访问项目页面时，计为一次页面浏览；当已登录启动器的用户下载项目时，计为一次应用内下载。作为整合包的一部分下载项目，与单独下载项目的计数方式相同。Moningm 可自行决定识别并移除各类别中的作弊下载量和页面浏览量。若发现用户通过作弊刷量，该用户将被永久禁止使用 Moningm 服务。
 		</p>
 		<p>
-			You can view your page views and project downloads in your
-			<a href="https://modrinth.com/dashboard/analytics">analytics dashboard</a>.
+			你可以在
+			<a href="https://moningm.com/dashboard/analytics">数据分析控制面板</a>中查看页面浏览量和项目下载量。
 		</p>
-		<h2>Frequently Asked Questions</h2>
+		<h2>常见问题</h2>
 		<p>
-			This section covers some common concerns people have about our monetization program. If you
-			have more, feel free to join our Discord or contact support.
+			本节回答有关创作者变现计划的一些常见问题。如有其他问题，欢迎加入我们的 Discord 社区或联系支持团队。
 		</p>
-		<h3>Do you have to enroll in the monetization program to get money?</h3>
+		<h3>必须加入变现计划才能获得收入吗？</h3>
 		<p>
-			No. All creators who upload to Modrinth automatically will receive funds as according to the
-			above algorithm. However, if you would like to withdraw money from your account, you must
-			enroll by adding your payment information.
+			不需要。所有向 Moningm 上传项目的创作者都会自动按照上述算法获得收入。不过，如需从账户提取资金，你必须填写付款信息并加入计划。
 		</p>
-		<h3>What methods can I use withdraw money from my account? Are there any fees?</h3>
+		<h3>我可以通过哪些方式提取账户资金？是否收取费用？</h3>
 		<p>
-			Right now, you can use PayPal or Venmo to withdraw money from your Modrinth account. Gift card
-			withdrawal is also available. We are working on more methods to withdraw money from your
-			account. There are fees to withdraw money from your Modrinth account—see the revenue page in
-			your dashboard for more information.
+			目前，你可以通过 PayPal 或 Venmo 提取 Moningm 账户资金，也可以选择礼品卡。我们正在探索更多提现方式。提现可能会产生费用，详情请查看控制面板中的收入页面。
 		</p>
-		<h3 id="pending">What does "pending" revenue mean in my dashboard?</h3>
+		<h3 id="pending">控制面板中的“待结算”收入是什么意思？</h3>
 		<p>
-			Modrinth receives ad revenue from our ad providers on a NET 60 day basis. Due to this, not all
-			revenue is immediately available to withdraw. We pay creators as soon as we receive the money
-			from our ad providers, which is 60 days after the last day of each month.
+			Moningm 按净 60 天账期从广告服务商处收取广告收入，因此并非所有收入都能立即提现。我们会在收到广告服务商款项后向创作者付款；通常该款项在每月最后一天后的 60 天到账。
 		</p>
 
 		<p>
-			To understand when revenue becomes available, you can use this calculator to estimate when
-			revenue earned on a specific date will be available for withdrawal. Please be advised that all
-			dates within this calculator are represented at 00:00 UTC.
+			你可以使用此计算器估算特定日期赚取的收入何时可以提现。请注意，计算器中的日期均按 UTC 00:00 计算。
 		</p>
 
 		<table>
 			<thead>
 				<tr>
-					<th>Timeline</th>
-					<th>Date</th>
+					<th>时间节点</th>
+					<th>日期</th>
 				</tr>
 			</thead>
 			<tbody>
 				<tr>
-					<td>Revenue earned on</td>
+					<td>收入赚取日期</td>
 					<td>
 						<DatePicker
 							id="revenue-date-picker"
@@ -109,44 +87,41 @@
 							position="above"
 						/>
 						<noscript
-							>(JavaScript must be enabled for the date picker to function, example date:
-							2024-07-15)
+							>（日期选择器需要启用 JavaScript，例如：2024-07-15）
 						</noscript>
 					</td>
 				</tr>
 				<tr>
-					<td>End of the month</td>
+					<td>当月最后一天</td>
 					<td>{{ formatDate(endOfMonthDate.toDate()) }}</td>
 				</tr>
 				<tr>
-					<td>NET 60 policy applied</td>
-					<td>+ 60 days</td>
+					<td>按净 60 天账期计算</td>
+					<td>+ 60 天</td>
 				</tr>
 				<tr class="final-result">
-					<td>Available for withdrawal</td>
+					<td>可提现日期</td>
 					<td>{{ formatDate(withdrawalDate.toDate()) }}</td>
 				</tr>
 			</tbody>
 		</table>
 
-		<h3>How do I know Modrinth is being transparent about revenue?</h3>
+		<h3>如何了解 Moningm 的收入分配是否透明？</h3>
 		<p>
-			We aim to be as transparent as possible with creator revenue. All of our code is open source,
-			including our
-			<a href="https://github.com/modrinth/code/blob/main/apps/labrinth/src/queue/payouts">
-				revenue distribution system</a
-			>. We also have an
-			<a href="https://api.modrinth.com/v3/payout/platform_revenue">API route</a>
-			to query the exact daily advertising revenue for the site - so far, creators on Modrinth have
-			earned a total of <strong>{{ formatMoney(platformRevenue) }}</strong> in ad revenue.
+			我们致力于尽可能公开创作者收入的计算方式。我们的代码均为开源，其中包括
+			<a href="https://github.com/lingke-net/moningm-code/blob/main/apps/labrinth/src/queue/payouts">
+				收入分配系统</a
+			>。我们还提供
+			<a href="https://api.modrinth.com/v3/payout/platform_revenue">API 接口</a>，可查询网站每日广告收入的准确金额。截至目前，Moningm 创作者累计获得广告收入
+			<strong>{{ formatMoney(platformRevenue) }}</strong>。
 		</p>
 		<table>
 			<thead>
 				<tr>
-					<th>Date</th>
-					<th>Revenue</th>
-					<th>Creator Revenue (75%)</th>
-					<th>Modrinth's Cut (25%)</th>
+					<th>日期</th>
+					<th>收入</th>
+					<th>创作者收入（75%）</th>
+					<th>Moningm 分成（25%）</th>
 				</tr>
 			</thead>
 			<tbody>
@@ -159,9 +134,8 @@
 			</tbody>
 		</table>
 		<small
-			>Modrinth's total ad revenue in the previous 5 days, for the entire dataset, use the
-			aforementioned
-			<a href="https://api.modrinth.com/v3/payout/platform_revenue">API route</a>.</small
+			>如需查询整个数据集过去 5 天的 Moningm 广告总收入，请使用上述
+			<a href="https://api.modrinth.com/v3/payout/platform_revenue">API 接口</a>。</small
 		>
 	</div>
 </template>
@@ -181,12 +155,12 @@ const formatDate = useFormatDateTime({
 })
 
 const description =
-	'Information about the Rewards Program of Modrinth, an open source modding platform focused on Minecraft.'
+	'Moningm 创作者激励计划的分配规则、收入计算示例和常见问题。'
 
 useSeoMeta({
-	title: 'Rewards Program Information - Modrinth',
+	title: '创作者激励计划说明 - Moningm',
 	description,
-	ogTitle: 'Rewards Program Information',
+	ogTitle: '创作者激励计划说明',
 	ogDescription: description,
 })
 

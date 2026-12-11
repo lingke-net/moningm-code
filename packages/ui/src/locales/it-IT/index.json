@@ -108,7 +108,7 @@
     "defaultMessage": "Tassa"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Riabbonati a Modrinth Hosting"
+    "defaultMessage": "Riabbonati a Moningm Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Applica le impostazioni salvate"
@@ -627,7 +627,7 @@
     "defaultMessage": "Rimossi (disabilitati): {count}"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "I file non provenienti da Modrinth non sono revisionati."
+    "defaultMessage": "I file non provenienti da Moningm non sono revisionati."
   },
   "content.diff-modal.sandbox-and-install": {
     "defaultMessage": "Incapsula e installa"
@@ -1419,7 +1419,7 @@
     "defaultMessage": "Se si scopre che hai mentito o manipolato le immagini caricate, il progetto e l'account potrebbero venire chiusi."
   },
   "external-files.permissions-card.editor.proof-warning.title": {
-    "defaultMessage": "Lo staff di Modrinth verificherà le prove fornite"
+    "defaultMessage": "Lo staff di Moningm verificherà le prove fornite"
   },
   "external-files.permissions-card.editor.save": {
     "defaultMessage": "Salva"
@@ -1512,7 +1512,7 @@
     "defaultMessage": "Attribuito automaticamente"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Abbiamo già visto questo file prima e abbiamo preparato delle attribuzioni per te. Se qualcosa non combacia, contatta l'assistenza di Modrinth dal Centro assistenza"
+    "defaultMessage": "Abbiamo già visto questo file prima e abbiamo preparato delle attribuzioni per te. Se qualcosa non combacia, contatta l'assistenza di Moningm dal Centro assistenza"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Licenza"
@@ -3567,16 +3567,16 @@
     "defaultMessage": "Tieni i file aggiornati coi server"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Scarica Modrinth App"
+    "defaultMessage": "Scarica Moningm App"
   },
   "modal.open-in-app.opening-automatically": {
     "defaultMessage": "Modrinth App si aprirà automaticamente..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Apertura di Modrinth App"
+    "defaultMessage": "Apertura di Moningm App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Perché usare Modrinth App"
+    "defaultMessage": "Perché usare Moningm App"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Riduci"
@@ -3786,7 +3786,7 @@
     "defaultMessage": "Utente di Modrinth."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} non potrà inviarti richieste di amicizia, invitarti alle istanze condivise o invitarti ai server Modrinth Hosting."
+    "defaultMessage": "{username} non potrà inviarti richieste di amicizia, invitarti alle istanze condivise o invitarti ai server Moningm Hosting."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Vuoi davvero bloccare quest'utente?"
@@ -3972,7 +3972,7 @@
     "defaultMessage": "Limitato"
   },
   "profile.official-account": {
-    "defaultMessage": "Account Modrinth ufficiale"
+    "defaultMessage": "Account Moningm ufficiale"
   },
   "profile.official-account.bio": {
     "defaultMessage": "L'account ufficiale di Modrinth. Ricevi assistenza presso <support-link></support-link> o tramite mail presso <email></email>"
@@ -4497,7 +4497,7 @@
     "defaultMessage": "{count} {countPlural, plural, one {avvio recente} other {avvii recenti}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {avvio recente} other {avvii recenti}} da Modrinth nelle ultime 2 settimane"
+    "defaultMessage": "{count} {countPlural, plural, one {avvio recente} other {avvii recenti}} da Moningm nelle ultime 2 settimane"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Questo progetto usa un pacchetto di mod personalizzato"
@@ -4842,7 +4842,7 @@
     "defaultMessage": "Il tuo progetto supporta più ambienti"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Abbiamo appena rivisto il sistema di ambienti su Modrinth e ora sono disponibili nuove opzioni. Assicurati che l'opzione corretta sia selezionata qua sotto e poi clicca \"Verifica\"!"
+    "defaultMessage": "Abbiamo appena rivisto il sistema di ambienti su Moningm e ora sono disponibili nuove opzioni. Assicurati che l'opzione corretta sia selezionata qua sotto e poi clicca \"Verifica\"!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Rivedi le opzioni sotto"
@@ -5217,13 +5217,13 @@
     "defaultMessage": "Loader"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "Non possiamo garantire che tutti i contenuti su Modrinth siano stati etichettati adeguatamente."
+    "defaultMessage": "Non possiamo garantire che tutti i contenuti su Moningm siano stati etichettati adeguatamente."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Le etichette sulla fotosensibilità sono impostate dai creatori stessi. Questi progetti non sono stati sottoposti ad alcun test di sicurezza."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "L'utilizzo di qualsiasi contenuto su Modrinth è a tuo rischio. Resta al sicuro! 💚"
+    "defaultMessage": "L'utilizzo di qualsiasi contenuto su Moningm è a tuo rischio. Resta al sicuro! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Non mostrare più"
@@ -5259,7 +5259,7 @@
     "defaultMessage": "Ciò eliminerà l'istanza condivisa e disabiliterà i link d'invito. I giocatori non riceveranno più gli aggiornamenti sui contenuti condivisi. Il server e i contenuti rimarranno disponibili."
   },
   "server.settings.sharing.unpublish-description": {
-    "defaultMessage": "Rimuovi l'istanza condivisa per il server da Modrinth e interrompe l'invio degli aggiornamenti dei contenuti ai giocatori. Il server e i suoi contenuti non saranno toccati."
+    "defaultMessage": "Rimuovi l'istanza condivisa per il server da Moningm e interrompe l'invio degli aggiornamenti dei contenuti ai giocatori. Il server e i suoi contenuti non saranno toccati."
   },
   "servers.access-page.activity-log-filter.action-group.backups": {
     "defaultMessage": "Backup"
@@ -6477,7 +6477,7 @@
     "defaultMessage": "Nuovo server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Crea un server, con o senza mod, e invita chi vuoi tramite la Modrinth App."
+    "defaultMessage": "Crea un server, con o senza mod, e invita chi vuoi tramite la Moningm App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Scegli le tue mod preferite, al resto ci pensiamo noi."
@@ -6486,7 +6486,7 @@
     "defaultMessage": "Installa mod con un clic"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Invita chi vuoi a giocare tramite un clic grazie a Modrinth App."
+    "defaultMessage": "Invita chi vuoi a giocare tramite un clic grazie a Moningm App."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Gioca con chiunque"
@@ -6549,7 +6549,7 @@
     "defaultMessage": "L'abbonamento verrà annullato il <date>{formattedDate}</date>. "
   },
   "servers.listing.notice.suspended": {
-    "defaultMessage": "Il server è stato sospeso. Contatta l'assistenza di Modrinth per maggiori informazioni."
+    "defaultMessage": "Il server è stato sospeso. Contatta l'assistenza di Moningm per maggiori informazioni."
   },
   "servers.listing.notice.upgrading": {
     "defaultMessage": "Stiamo migliorando l'hardware del tuo server; dovrebbe tornare in linea a momenti."
@@ -6624,7 +6624,7 @@
     "defaultMessage": "Dettagli sull'errore:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "Se hai acquistato il tuo server Modrinth Hosting di recente, attendi e apparirà qui appena è pronto. <warning>Non acquistarne un altro nell'attesa.</warning>"
+    "defaultMessage": "Se hai acquistato il tuo server Moningm Hosting di recente, attendi e apparirà qui appena è pronto. <warning>Non acquistarne un altro nell'attesa.</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "Se hai bisogno di maggiore supporto riguardo allo stato del tuo server, contatta l'assistenza di Modrinth."
@@ -6852,7 +6852,7 @@
     "defaultMessage": "Copia indirizzo"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Il modo più semplice per giocare è tramite la Modrinth App, che installa automaticamente tutti i contenuti necessari per te e gli altri giocatori del server."
+    "defaultMessage": "Il modo più semplice per giocare è tramite la Moningm App, che installa automaticamente tutti i contenuti necessari per te e gli altri giocatori del server."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Invita qualcuno"
@@ -6861,7 +6861,7 @@
     "defaultMessage": "Entra nel server"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Gioca tramite la Modrinth App"
+    "defaultMessage": "Gioca tramite la Moningm App"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Installa i contenuti necessari usando il launcher di tua scelta, poi inserisci l'indirizzo del server per entrare."
@@ -6981,7 +6981,7 @@
     "defaultMessage": "Avviare il server invierà le modifiche a tutti i giocatori invitati. Gli verrà chiesto di aggiornare l'istanza prima di entrare."
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "L'acquisto su Modrinth Hosting è avvenuto con successo."
+    "defaultMessage": "L'acquisto su Moningm Hosting è avvenuto con successo."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Acquisto riuscito"
@@ -7083,7 +7083,7 @@
     "defaultMessage": "Dove vorresti che il tuo server sia situato?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Regione non in elenco? <link>Facci sapere dove vorresti che espandessimo Modrinth Hosting!</link>"
+    "defaultMessage": "Regione non in elenco? <link>Facci sapere dove vorresti che espandessimo Moningm Hosting!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "Singapore"
@@ -7281,7 +7281,7 @@
     "defaultMessage": "Configura il mondo"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "Invita chi vuoi sul tuo server con un link e lasciali entrare in un clic tramite la Modrinth App."
+    "defaultMessage": "Invita chi vuoi sul tuo server con un link e lasciali entrare in un clic tramite la Moningm App."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "Invita chi vuoi"
@@ -7335,7 +7335,7 @@
     "defaultMessage": "Pausa"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Ottieni un server e condividilo con chi vuoi. Quando accetteranno nella Modrinth App, creeremo un'istanza per loro autogestita dal server."
+    "defaultMessage": "Ottieni un server e condividilo con chi vuoi. Quando accetteranno nella Moningm App, creeremo un'istanza per loro autogestita dal server."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Riprendi"
@@ -7449,7 +7449,7 @@
     "defaultMessage": "Rendering avanzato"
   },
   "settings.display.sidebar.external-links-new-tab.description": {
-    "defaultMessage": "I link esterni a Modrinth si apriranno in una nuova scheda. A prescindere da questa impostazione, i link nello stesso dominio e nelle descrizioni in Markdown si apriranno nella stessa scheda, mentre i link pubblicitari e nelle pagine di modifica in una nuova."
+    "defaultMessage": "I link esterni a Moningm si apriranno in una nuova scheda. A prescindere da questa impostazione, i link nello stesso dominio e nelle descrizioni in Markdown si apriranno nella stessa scheda, mentre i link pubblicitari e nelle pagine di modifica in una nuova."
   },
   "settings.display.sidebar.external-links-new-tab.title": {
     "defaultMessage": "Apri link esterni in nuova scheda"
@@ -7470,7 +7470,7 @@
     "defaultMessage": "Scuro"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Scegli il tema che Modrinth App userà."
+    "defaultMessage": "Scegli il tema che Moningm App userà."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Chiaro"
@@ -7494,7 +7494,7 @@
     "defaultMessage": "Usa questo tema su tutti i tuoi dispositivi. Disattivala per mantenerlo separato su questo dispositivo."
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Accedi a Modrinth per sincronizzare il tema"
+    "defaultMessage": "Accedi a Moningm per sincronizzare il tema"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Automatico"
@@ -7515,7 +7515,7 @@
     "defaultMessage": "Risultati di ricerca"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Circa {percentage}% di Modrinth App è disponibile in questa lingua."
+    "defaultMessage": "Circa {percentage}% di Moningm App è disponibile in questa lingua."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% supportata"
@@ -7581,10 +7581,10 @@
     "defaultMessage": "Si è verificato un errore nel salvataggio del profilo. Riprova più tardi."
   },
   "settings.profile.sign-in-required.description": {
-    "defaultMessage": "Accedi con un account Modrinth per personalizzare il tuo profilo pubblico."
+    "defaultMessage": "Accedi con un account Moningm per personalizzare il tuo profilo pubblico."
   },
   "settings.profile.sign-in-required.title": {
-    "defaultMessage": "Account Modrinth richiesto"
+    "defaultMessage": "Account Moningm richiesto"
   },
   "settings.profile.username.change": {
     "defaultMessage": "Cambia nome utente"
@@ -7617,7 +7617,7 @@
     "defaultMessage": "Inviarti richieste di amicizia"
   },
   "settings.social.blocked-users.restriction.hosting": {
-    "defaultMessage": "Invitarti a gestire un server Modrinth Hosting"
+    "defaultMessage": "Invitarti a gestire un server Moningm Hosting"
   },
   "settings.social.blocked-users.restriction.shared-instances": {
     "defaultMessage": "Invitarti alle istanze condivise"
@@ -7647,7 +7647,7 @@
     "defaultMessage": "Richieste di amicizia"
   },
   "settings.social.hosting-access.description": {
-    "defaultMessage": "Gestisci chi può invitarti a gestire un server Modrinth Hosting."
+    "defaultMessage": "Gestisci chi può invitarti a gestire un server Moningm Hosting."
   },
   "settings.social.hosting-access.title": {
     "defaultMessage": "Inviti di accesso a Hosting"
@@ -7683,7 +7683,7 @@
     "defaultMessage": "Puoi controllare chi può interagire con te e gestire gli utenti bloccati con un account Modrinth"
   },
   "settings.social.sign-in-required.title": {
-    "defaultMessage": "Account Modrinth richiesto"
+    "defaultMessage": "Account Moningm richiesto"
   },
   "settings.social.title": {
     "defaultMessage": "Interazioni"
@@ -8388,7 +8388,7 @@
     "defaultMessage": "File sconosciuti"
   },
   "unknown-file-warning-modal.reviewed-files": {
-    "defaultMessage": "I file non provenienti da Modrinth non sono revisionati."
+    "defaultMessage": "I file non provenienti da Moningm non sono revisionati."
   },
   "unknown-file-warning-modal.sandbox-and-install": {
     "defaultMessage": "Incapsula e installa"
@@ -8547,58 +8547,58 @@
     "defaultMessage": "{download_sum} Download"
   },
   "user.profile.badge.early-datapack-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di dati su Modrinth prima del loro rilascio a gennaio 2023."
+    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di dati su Moningm prima del loro rilascio a gennaio 2023."
   },
   "user.profile.badge.early-datapack-adopter.name": {
     "defaultMessage": "Precursore dei Pacchetti di Dati"
   },
   "user.profile.badge.early-modpack-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di mod su Modrinth prima del loro rilascio a maggio 2022."
+    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di mod su Moningm prima del loro rilascio a maggio 2022."
   },
   "user.profile.badge.early-modpack-adopter.name": {
     "defaultMessage": "Precursore dei Pacchetti di Mod"
   },
   "user.profile.badge.early-plugin-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare i plugin su Modrinth prima del loro rilascio ad agosto 2022."
+    "defaultMessage": "L'utente ha contribuito a testare i plugin su Moningm prima del loro rilascio ad agosto 2022."
   },
   "user.profile.badge.early-plugin-adopter.name": {
     "defaultMessage": "Precursore dei Plugin"
   },
   "user.profile.badge.early-resourcepack-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di risorse su Modrinth prima del loro rilascio ad agosto 2022."
+    "defaultMessage": "L'utente ha contribuito a testare i pacchetti di risorse su Moningm prima del loro rilascio ad agosto 2022."
   },
   "user.profile.badge.early-resourcepack-adopter.name": {
     "defaultMessage": "Precursore dei Pacchetti di Risorse"
   },
   "user.profile.badge.early-server-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare i server su Modrinth prima del loro rilascio a marzo 2026."
+    "defaultMessage": "L'utente ha contribuito a testare i server su Moningm prima del loro rilascio a marzo 2026."
   },
   "user.profile.badge.early-server-adopter.name": {
     "defaultMessage": "Precursore dei Server"
   },
   "user.profile.badge.early-shader-adopter.about.1": {
-    "defaultMessage": "L'utente ha contribuito a testare le shader su Modrinth prima del loro rilascio a gennaio 2023."
+    "defaultMessage": "L'utente ha contribuito a testare le shader su Moningm prima del loro rilascio a gennaio 2023."
   },
   "user.profile.badge.early-shader-adopter.name": {
     "defaultMessage": "Precursore delle Shader"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "L'utente ha partecipato al test alpha chiuso di Modrinth Hosting prima del rilascio della beta a novembre 2024."
+    "defaultMessage": "L'utente ha partecipato al test alpha chiuso di Moningm Hosting prima del rilascio della beta a novembre 2024."
   },
   "user.profile.badge.hosting-alpha.name": {
-    "defaultMessage": "Alpha Tester di Modrinth Hosting"
+    "defaultMessage": "Alpha Tester di Moningm Hosting"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "L'utente lavora per Modrinth come moderatore dei contenuti."
+    "defaultMessage": "L'utente lavora per Moningm come moderatore dei contenuti."
   },
   "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "I moderatori dei contenuti revisionano i progetti, gestiscono le segnalazioni e aiutano a mantenere Modrinth sicuro."
+    "defaultMessage": "I moderatori dei contenuti revisionano i progetti, gestiscono le segnalazioni e aiutano a mantenere Moningm sicuro."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Moderatore dei contenuti"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "L'utente sta facendo di tutto per sostenere Modrinth e i creatori sulla piattaforma."
+    "defaultMessage": "L'utente sta facendo di tutto per sostenere Moningm e i creatori sulla piattaforma."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Clicca per scoprire come puoi diventare anche tu un membro."

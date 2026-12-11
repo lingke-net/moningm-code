@@ -2,27 +2,38 @@
 	<TransferModal ref="transferModal" @success="refreshHistory" />
 	<ConfirmModal
 		ref="cancelModal"
-		:title="`Cancel transfer batch #${cancellingBatchId}?`"
-		description="This will cancel all transfers in this batch. This action cannot be undone."
+		:title="
+			t('servers.transfers.cancel-confirm-title', '取消转移批次 #{id}？', {
+				id: cancellingBatchId ?? '',
+			})
+		"
+		:description="
+			t(
+				'servers.transfers.cancel-confirm-description',
+				'此操作将取消该批次中的所有转移，且无法撤销。',
+			)
+		"
 		:proceed-icon="XCircleIcon"
-		proceed-label="Cancel transfer"
+		:proceed-label="t('servers.transfers.cancel', '取消迁移')"
 		@proceed="confirmCancel"
 	/>
 	<div>
 		<div class="mb-4 flex items-center justify-between gap-4">
-			<h2 class="m-0 text-2xl font-semibold">Server transfers</h2>
+			<h2 class="m-0 text-2xl font-semibold">{{ t('servers.transfers.title', '服务器迁移') }}</h2>
 			<Button type="colored" color="brand" @click="openTransferModal">
 				<PlusIcon />
-				New transfer
+				{{ t('servers.transfers.new', '新建迁移') }}
 			</Button>
 		</div>
 		<div>
-			<div v-if="loading" class="py-8 text-center text-secondary">Loading transfers...</div>
+			<div v-if="loading" class="py-8 text-center text-secondary">
+				{{ t('servers.transfers.loading', '正在加载迁移记录…') }}
+			</div>
 			<div v-else-if="error" class="py-8 text-center text-red">
 				{{ error }}
 			</div>
 			<div v-else-if="!batches || batches.length === 0" class="py-8 text-center text-secondary">
-				No transfer batches found.
+				{{ t('servers.transfers.empty', '没有找到迁移批次。') }}
 			</div>
 			<div v-else class="flex flex-col gap-3">
 				<div
@@ -43,9 +54,15 @@
 								/>
 								<div v-else class="h-8 w-8 rounded-full bg-button-bg" />
 								<div class="flex flex-col">
-									<span class="font-semibold text-contrast"> Batch #{{ batch.id }} </span>
+									<span class="font-semibold text-contrast">
+										{{ t('servers.transfers.batch', '批次 #{id}', { id: batch.id }) }}
+									</span>
 									<span class="text-sm text-secondary">
-										by {{ getUserById(batch.created_by)?.username || batch.created_by }}
+										{{
+											t('servers.transfers.created-by', '发起人：{name}', {
+												name: getUserById(batch.created_by)?.username || batch.created_by,
+											})
+										}}
 									</span>
 								</div>
 							</div>
@@ -61,7 +78,7 @@
 									</TagItem>
 								</div>
 								<span class="text-sm text-secondary">
-									{{ batch.log_count }} transfer{{ batch.log_count === 1 ? '' : 's' }}
+									{{ t('servers.transfers.count', '{count} 项迁移', { count: batch.log_count }) }}
 								</span>
 								<Button
 									v-if="canCancel(batch)"
@@ -71,29 +88,45 @@
 									@click="showCancelModal(batch.id)"
 								>
 									<XCircleIcon />
-									Cancel
+									{{ t('servers.transfers.cancel', '取消迁移') }}
 								</Button>
 							</div>
 						</div>
 						<div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-secondary">
 							<span v-tooltip="formatDateTime(batch.created_at)">
-								Created {{ formatRelativeTime(batch.created_at) }}
+								{{
+									t('servers.transfers.created', '创建于 {time}', {
+										time: formatRelativeTime(batch.created_at),
+									})
+								}}
 							</span>
 							<span>•</span>
 							<span v-tooltip="formatDateTime(batch.scheduled_at)">
-								Scheduled {{ formatRelativeTime(batch.scheduled_at) }}
+								{{
+									t('servers.transfers.scheduled', '计划于 {time}', {
+										time: formatRelativeTime(batch.scheduled_at),
+									})
+								}}
 							</span>
 							<template v-if="batch.provision_options?.region">
 								<span>•</span>
-								<span>Region: {{ batch.provision_options.region }}</span>
+								<span>{{
+									t('servers.transfers.region', '区域：{region}', {
+										region: batch.provision_options.region,
+									})
+								}}</span>
 							</template>
 							<template v-if="batch.provision_options?.node_tags?.length">
 								<span>•</span>
-								<span>Tags: {{ batch.provision_options.node_tags.join(', ') }}</span>
+								<span>{{
+									t('servers.transfers.tags', '标签：{tags}', {
+										tags: batch.provision_options.node_tags.join('、'),
+									})
+								}}</span>
 							</template>
 						</div>
 						<div v-if="batch.reason" class="text-sm">
-							<span class="text-secondary">Reason:</span>
+							<span class="text-secondary">{{ t('servers.transfers.reason', '原因：') }}</span>
 							<span class="ml-1 text-contrast">{{ truncateReason(batch.reason) }}</span>
 						</div>
 					</div>
@@ -126,9 +159,11 @@ import dayjs from 'dayjs'
 import { computed, ref } from 'vue'
 
 import TransferModal from '~/components/ui/admin/TransferModal.vue'
+import { useAdminChinese } from '~/composables/admin-chinese'
 
 const { addNotification } = injectNotificationManager()
 const client = injectModrinthClient()
+const t = useAdminChinese()
 const formatRelativeTime = useRelativeTime()
 const formatDateTime = useFormatDateTime({
 	timeStyle: 'short',
@@ -206,11 +241,11 @@ function getStatusLabel(batch: TransferBatch): string {
 	const status = getStatus(batch)
 	switch (status) {
 		case 'cancelled':
-			return 'Cancelled'
+			return t('servers.transfers.status.cancelled', '已取消')
 		case 'scheduled':
-			return 'Scheduled'
+			return t('servers.transfers.status.scheduled', '已排期')
 		case 'pending':
-			return 'Pending'
+			return t('servers.transfers.status.pending', '等待中')
 	}
 }
 
@@ -267,15 +302,17 @@ async function confirmCancel() {
 			batch_ids: [cancellingBatchId.value],
 		})
 		addNotification({
-			title: 'Transfer cancelled',
-			text: `Batch #${cancellingBatchId.value} has been cancelled.`,
+			title: t('servers.transfers.cancelled', '迁移已取消'),
+			text: t('servers.transfers.cancelled-description', '批次 #{id} 已取消。', {
+				id: cancellingBatchId.value,
+			}),
 			type: 'success',
 		})
 		cancellingBatchId.value = null
 		await refreshHistory()
 	} catch (err: any) {
 		addNotification({
-			title: 'Error cancelling transfer',
+			title: t('servers.transfers.cancel-error', '取消迁移失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})

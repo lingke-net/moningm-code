@@ -1,33 +1,41 @@
 <template>
 	<NewModal ref="refundModal">
 		<template #title>
-			<span class="text-lg font-extrabold text-contrast">Refund charge</span>
+			<span class="text-lg font-extrabold text-contrast">{{
+				t('billing.refund-title', '退款')
+			}}</span>
 		</template>
 		<div class="flex flex-col gap-3">
 			<div class="flex flex-col gap-2">
 				<label for="visibility" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Refund type
+						{{ t('billing.refund-type', '退款类型') }}
 						<span class="text-brand-red">*</span>
 					</span>
-					<span> The type of refund to issue. </span>
+					<span>{{ t('billing.refund-type-description', '选择退款方式。') }}</span>
 				</label>
 				<DropdownSelect
 					id="refund-type"
 					v-model="refundType"
 					:options="refundTypes"
-					name="Refund type"
+					:display-name="(value) => refundTypeLabels[value] ?? value"
+					:name="t('billing.refund-type', '退款类型')"
 				/>
 			</div>
 			<div v-if="refundType === 'partial'" class="flex flex-col gap-2">
 				<label for="amount" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Amount
+						{{ t('billing.amount', '金额') }}
 						<span class="text-brand-red">*</span>
 					</span>
 					<span>
-						Enter the amount in cents of USD. For example for $2, enter 200. (net
-						{{ selectedCharge.net }})
+						{{
+							t(
+								'billing.amount-description',
+								'金额以美元美分计，例如退款 2 美元请输入 200。（净额：{net}）',
+								{ net: selectedCharge?.net ?? '' },
+							)
+						}}
 					</span>
 				</label>
 				<Input id="amount" v-model="refundAmount" type="number" autocomplete="off" />
@@ -35,44 +43,51 @@
 			<div class="flex flex-col gap-2">
 				<label for="unprovision" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Unprovision
+						{{ t('billing.unprovision', '取消服务') }}
 						<span class="text-brand-red">*</span>
 					</span>
-					<span> Whether or not the subscription should be unprovisioned on refund. </span>
+					<span>{{ t('billing.unprovision-description', '退款时是否同时取消该订阅。') }}</span>
 				</label>
 				<Toggle id="unprovision" v-model="unprovision" />
 			</div>
 			<div class="flex gap-2">
 				<Button type="colored" color="brand" :disabled="refunding" @click="refundCharge">
 					<CheckIcon aria-hidden="true" />
-					Refund charge
+					{{ t('billing.refund', '退款') }}
 				</Button>
 				<Button @click="refundModal.hide()">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('billing.cancel', '取消') }}
 				</Button>
 			</div>
 		</div>
 	</NewModal>
 	<NewModal ref="modifyModal">
 		<template #title>
-			<span class="text-lg font-extrabold text-contrast">Modify charge</span>
+			<span class="text-lg font-extrabold text-contrast">{{
+				t('billing.modify-title', '修改扣款')
+			}}</span>
 		</template>
 		<div class="flex flex-col gap-3">
 			<div class="flex flex-col gap-2">
 				<label for="cancel" class="flex flex-col gap-1">
 					<span class="text-lg font-semibold text-contrast">
-						Cancel server
+						{{ t('billing.cancel-server', '取消服务器') }}
 						<span class="text-brand-red">*</span>
 					</span>
 					<span>
-						Whether or not the subscription should be cancelled. Submitting this as "true" will
-						cancel the subscription, while submitting it as "false" will
 						{{
-							selectedCharge.status === 'open'
-								? 'keep it as-is'
-								: 'force another charge attempt to be made'
-						}}.
+							t(
+								'billing.cancel-server-description',
+								'是否取消该订阅？选择“是”将取消订阅；选择“否”将{action}。',
+								{
+									action:
+										selectedCharge?.status === 'open'
+											? t('billing.keep-current', '保持当前状态')
+											: t('billing.retry-charge', '重新尝试扣款'),
+								},
+							)
+						}}
 					</span>
 				</label>
 				<Toggle id="cancel" v-model="cancel" />
@@ -80,42 +95,48 @@
 			<div class="flex gap-2">
 				<Button type="colored" color="brand" :disabled="modifying" @click="modifyCharge">
 					<CheckIcon aria-hidden="true" />
-					Modify charge
+					{{ t('billing.modify-charge', '修改扣款') }}
 				</Button>
 				<Button @click="modifyModal.hide()">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('billing.cancel', '取消') }}
 				</Button>
 			</div>
 		</div>
 	</NewModal>
 	<NewModal ref="creditModal">
 		<template #title>
-			<span class="text-lg font-extrabold text-contrast">Credit subscription</span>
+			<span class="text-lg font-extrabold text-contrast">{{
+				t('billing.credit-subscription', '订阅延期')
+			}}</span>
 		</template>
 		<div class="flex flex-col gap-3">
 			<div class="flex flex-col gap-2">
 				<label for="days" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast">Days to credit</span>
-					<span>Enter the number of days to add to the next due date.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.days-to-credit', '延期天数')
+					}}</span>
+					<span>{{ t('billing.days-to-credit-description', '输入要加到下次到期日的天数。') }}</span>
 				</label>
 				<Input id="days" v-model="creditDays" type="number" :min="1" autocomplete="off" />
 			</div>
 			<div class="flex flex-col gap-2">
 				<label for="sendEmail" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast">Send email to user</span>
-					<span>Notify the user about the credited days.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.send-email-to-user', '向用户发送邮件')
+					}}</span>
+					<span>{{ t('billing.send-email-description', '通过邮件告知用户延期天数。') }}</span>
 				</label>
 				<Toggle id="sendEmail" v-model="creditSendEmail" />
 			</div>
 			<div class="flex gap-2">
 				<Button type="colored" color="brand" :disabled="crediting" @click="applyCredit">
 					<CheckIcon aria-hidden="true" />
-					Apply credit
+					{{ t('billing.apply-credit', '应用延期') }}
 				</Button>
 				<Button @click="creditModal.hide()">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('billing.cancel', '取消') }}
 				</Button>
 			</div>
 		</div>
@@ -124,7 +145,11 @@
 		<div class="mb-4 flex items-center justify-between gap-4">
 			<div class="flex items-center gap-2">
 				<Avatar :src="user?.avatar_url" :alt="user?.username" size="32px" circle />
-				<h2 class="m-0 text-2xl font-semibold">{{ user?.username }}'s subscriptions</h2>
+				<h2 class="m-0 text-2xl font-semibold">
+					{{
+						t('billing.user-subscriptions', '{username} 的订阅', { username: user?.username ?? '' })
+					}}
+				</h2>
 			</div>
 			<div class="flex items-center gap-2">
 				<ButtonLink
@@ -132,11 +157,11 @@
 					:to="{ path: '/settings/billing/charges', query: { user_id: user.id } }"
 				>
 					<ReceiptIcon aria-hidden="true" />
-					View user billing
+					{{ t('billing.view-user-billing', '查看用户账单') }}
 				</ButtonLink>
 				<ButtonLink :to="`/user/${user?.id}`">
 					<UserIcon aria-hidden="true" />
-					User profile
+					{{ t('billing.user-profile', '用户资料') }}
 					<ExternalIcon class="h-4 w-4" />
 				</ButtonLink>
 			</div>
@@ -154,12 +179,13 @@
 								<ModrinthServersIcon class="h-7 w-min" />
 							</template>
 							<template v-else-if="subscription.metadata?.type === 'medal'">
-								<span>Medal Trial Server</span>
+								<span>{{ t('billing.medal-trial-server', 'Medal 试用服务器') }}</span>
 							</template>
-							<template v-else> Unknown product </template>
+							<template v-else>{{ t('billing.unknown-product', '未知产品') }}</template>
 						</span>
 						<div class="mb-4 mt-2 flex w-full items-center gap-1 text-sm text-secondary">
-							{{ capitalizeString(subscription.interval) }} ⋅ {{ subscription.status }} ⋅
+							{{ displayBillingValue(subscription.interval) }} ⋅
+							{{ displayBillingValue(subscription.status) }} ⋅
 							{{ formatDateTime(subscription.created) }} ({{
 								formatRelativeTime(subscription.created)
 							}})
@@ -175,11 +201,12 @@
 							target="_blank"
 							class="w-fit"
 						>
-							<ServerIcon /> Server panel <ExternalIcon class="h-4 w-4" />
+							<ServerIcon /> {{ t('billing.server-panel', '服务器面板') }}
+							<ExternalIcon class="h-4 w-4" />
 						</ButtonLink>
 						<Button @click="showCreditModal(subscription)">
 							<CurrencyIcon />
-							Credit
+							{{ t('billing.credit', '延期') }}
 						</Button>
 					</div>
 				</div>
@@ -200,7 +227,7 @@
 		</div>
 	</div>
 </template>
-<script setup>
+<script setup lang="ts">
 import { getApiErrorMessage } from '@modrinth/api-client'
 import {
 	CheckIcon,
@@ -233,9 +260,11 @@ import dayjs from 'dayjs'
 
 import ModrinthServersIcon from '~/components/brand/ModrinthServersIcon.vue'
 import AdminBillingChargeCard from '~/components/ui/admin/AdminBillingChargeCard.vue'
+import { useAdminChinese } from '~/composables/admin-chinese'
 
 const { addNotification } = injectNotificationManager()
 const { labrinth } = injectModrinthClient()
+const t = useAdminChinese()
 const auth = await useAuth()
 const formatDateTime = useFormatDateTime({
 	timeStyle: 'short',
@@ -245,6 +274,11 @@ const formatDateTime = useFormatDateTime({
 const formatRelativeTime = useRelativeTime()
 
 const userId = useRouteId('user')
+const refundTypeLabels: Record<string, string> = {
+	full: '全额退款',
+	partial: '部分退款',
+	none: '不退款',
+}
 
 const {
 	data: user,
@@ -262,7 +296,7 @@ watch(userError, (error) => {
 		showError({
 			fatal: true,
 			statusCode: error.statusCode ?? error.status ?? 404,
-			message: 'User not found',
+			message: t('billing.user-not-found', '找不到该用户。'),
 		})
 	}
 })
@@ -344,15 +378,15 @@ async function applyCredit() {
 			message: DEFAULT_CREDIT_EMAIL_MESSAGE,
 		})
 		addNotification({
-			title: 'Credit applied',
-			text: 'The subscription due date has been updated.',
+			title: t('billing.credit-applied', '订阅延期已生效'),
+			text: t('billing.credit-applied-description', '订阅的到期日期已更新。'),
 			type: 'success',
 		})
 		await refreshCharges()
 		creditModal.value.hide()
 	} catch (err) {
 		addNotification({
-			title: 'Error applying credit',
+			title: t('billing.credit-error', '应用延期失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})
@@ -376,7 +410,7 @@ async function refundCharge() {
 		refundModal.value.hide()
 	} catch (err) {
 		addNotification({
-			title: 'Error refunding',
+			title: t('billing.refund-error', '退款失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})
@@ -391,18 +425,35 @@ async function modifyCharge() {
 			cancelled: cancel.value,
 		})
 		addNotification({
-			title: 'Modifications made',
-			text: 'If the server is currently cancelled, it may take up to 10 minutes for another charge attempt to be made.',
+			title: t('billing.modification-complete', '更改已完成'),
+			text: t(
+				'billing.modification-complete-description',
+				'如果服务器当前已取消，系统可能需要最多 10 分钟才会再次尝试扣款。',
+			),
 			type: 'success',
 		})
 		await refreshCharges()
 	} catch (err) {
 		addNotification({
-			title: 'Error while sending request',
+			title: t('billing.request-error', '发送请求失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})
 	}
 	modifying.value = false
+}
+
+function displayBillingValue(value) {
+	const labels = {
+		weekly: '每周',
+		monthly: '每月',
+		yearly: '每年',
+		active: '有效',
+		cancelled: '已取消',
+		canceled: '已取消',
+		past_due: '已逾期',
+		trialing: '试用中',
+	}
+	return labels[value] ?? capitalizeString(value)
 }
 </script>

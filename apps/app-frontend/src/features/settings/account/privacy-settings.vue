@@ -27,7 +27,7 @@ const messages = defineMessages({
 	adsConsentIntro: {
 		id: 'app.settings.privacy.ads-consent.intro',
 		defaultMessage:
-			'Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance. You can opt out or manage your preferences below.',
+			'Ads make Moningm possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance. You can opt out or manage your preferences below.',
 	},
 	adsConsentManage: {
 		id: 'app.ads-consent.manage',
@@ -44,7 +44,7 @@ const messages = defineMessages({
 	telemetryDescription: {
 		id: 'app.settings.privacy.telemetry.description',
 		defaultMessage:
-			"Modrinth collects analytics and usage data, such as which features are used, to help us improve the app. This data isn't linked to your name, email, or Modrinth account. By disabling this option, you opt out and your data will no longer be collected.",
+			"Modrinth collects analytics and usage data, such as which features are used, to help us improve the app. This data isn't linked to your name, email, or Moningm account. By disabling this option, you opt out and your data will no longer be collected.",
 	},
 	installationIdTitle: {
 		id: 'app.settings.privacy.telemetry.installation-id.title',
@@ -53,7 +53,7 @@ const messages = defineMessages({
 	installationIdDescription: {
 		id: 'app.settings.privacy.telemetry.installation-id.description',
 		defaultMessage:
-			"The installation ID is a randomly generated identifier for this copy of the Modrinth app. It isn't linked to your name, email, or account.",
+			"The installation ID is a randomly generated identifier for this copy of the Moningm app. It isn't linked to your name, email, or account.",
 	},
 	resetInstallationId: {
 		id: 'app.settings.privacy.telemetry.reset-installation-id',
@@ -70,7 +70,7 @@ const messages = defineMessages({
 	discordRichPresenceDescription: {
 		id: 'app.settings.privacy.discord-rich-presence.description',
 		defaultMessage:
-			'Show Modrinth App as your current activity on Discord. This does not affect Rich Presence added to instances by mods. Requires an app restart.',
+			'Show Moningm App as your current activity on Discord. This does not affect Rich Presence added to instances by mods. Requires an app restart.',
 	},
 })
 

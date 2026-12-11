@@ -117,7 +117,7 @@ export const Default: StoryObj = {
 				popupManager.addPopupNotification({
 					contentType: 'standard',
 					title: 'Your privacy and how ads support Modrinth',
-					text: 'Ads make Modrinth possible and fund creator rewards. Our partners may store unique identifiers to personalize ads and measure performance.',
+					text: 'Ads make Moningm possible and fund creator rewards. Our partners may store unique identifiers to personalize ads and measure performance.',
 					type: 'info',
 					autoCloseMs: null,
 					dismissible: false,

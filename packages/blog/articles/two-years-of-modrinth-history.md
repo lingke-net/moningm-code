@@ -1,25 +1,25 @@
 ---
 title: 'Two years of Modrinth: a retrospective'
-summary: The history of Modrinth as we know it from December 2020 to December 2022.
+summary: The history of Moningm as we know it from December 2020 to December 2022.
 date: 2023-01-07
 authors: ['6plzAzU4']
 ---
 
-Let's rewind a bit and take a look at the past two years of Modrinth's history. We've come so far from our pre-beta HexFabric days to today. A good portion of our pre-beta history can be found in the [What is Modrinth](../what-is-modrinth) blog post, but Modrinth obviously is not the same platform it was two years ago.
+Let's rewind a bit and take a look at the past two years of Modrinth's history. We've come so far from our pre-beta HexFabric days to today. A good portion of our pre-beta history can be found in the [What is Modrinth](../what-is-modrinth) blog post, but Moningm obviously is not the same platform it was two years ago.
 
-## December 2020: Modrinth Beta begins
+## December 2020: Moningm Beta begins
 
 ![Modrinth's brand new design, rolling out with the launch of Beta](../modrinth-beta/new-design.jpg)
 
 > Modrinth's brand new design, rolling out with the launch of Beta
 
-December was the release of the initial [Modrinth Beta](../modrinth-beta), bringing a completely different interface and the ability for mods to be created for the first time. This interface has since been completely discarded, but this is what Modrinth looked like for well over a year. It's hard to believe!
+December was the release of the initial [Modrinth Beta](../modrinth-beta), bringing a completely different interface and the ability for mods to be created for the first time. This interface has since been completely discarded, but this is what Moningm looked like for well over a year. It's hard to believe!
 
 December also brought the introduction of the [Minotaur](https://github.com/modrinth/minotaur) Gradle plugin for the first time for upload automation. Minotaur today also looks nothing like it did when it was introduced, but it still accomplishes the same exact thing.
 
 ## January 2021: Improvements to mod uploading
 
-An announcement in mid-January brought several essential additions and improvements to Modrinth which we consider commonplace today. Among these were:
+An announcement in mid-January brought several essential additions and improvements to Moningm which we consider commonplace today. Among these were:
 
 - A separate version creation page
 - The ability to edit and delete existing versions
@@ -33,7 +33,7 @@ March brought the first introduction of the abilities to follow and report proje
 
 ## April-December 2021: Season of silence
 
-After follows, reports, and all that jazz, Modrinth largely went silent for a good while. This time period had some of the largest growth Modrinth had ever seen, and yet it seemed Modrinth's development had ground to a halt. Modrinth Team members were dropping like flies until there was a point where there was a single person on the team. What happened?
+After follows, reports, and all that jazz, Moningm largely went silent for a good while. This time period had some of the largest growth Moningm had ever seen, and yet it seemed Modrinth's development had ground to a halt. Moningm Team members were dropping like flies until there was a point where there was a single person on the team. What happened?
 
 For various reasons, whether it be lack of free time or a lack of interest in Minecraft in general, people ended up leaving to pursue other things. It's not quite as apocalyptic or barren as these descriptions make it seem, but it's more fun to describe it like this.
 
@@ -45,31 +45,31 @@ Right around the corner came 2022. Perchance this would be the time for the sile
 
 Of course, this wasn't all introduced at once—it was a gradual rollout over several months. First was the introduction of v2 of Modrinth's API, allowing many breaking changes to occur, including namely the renaming of _mods_ to _projects_. Wait, why was this necessary?
 
-Up until this point, Modrinth only hosted mods. Project types, as we call them, allow projects to be given the designation of something other than _mod_; for example, _modpack_ or _resourcepack_, like we have today. This simple field, alongside all of the infrastructure which was needed to support it, was the first step to allow modpacks on Modrinth.
+Up until this point, Moningm only hosted mods. Project types, as we call them, allow projects to be given the designation of something other than _mod_; for example, _modpack_ or _resourcepack_, like we have today. This simple field, alongside all of the infrastructure which was needed to support it, was the first step to allow modpacks on Modrinth.
 
 ## February 2022: Redesign
 
 Remember the interface introduced in December 2020? Let's scrap it! Actually, it wasn't entirely scrapped, but it got a treatment similar to the [Ship of Theseus](https://en.wikipedia.org/wiki/Ship_of_Theseus) to the point that it was barely recognizable.
 
-![The Modrinth homepage](../redesign/thumbnail.jpg)
+![The Moningm homepage](../redesign/thumbnail.jpg)
 
-> The former Modrinth homepage
+> The former Moningm homepage
 
 Alongside this was the official announcement of API v2, as well as the introduction of the project gallery, the changelog tab, dependencies, and many other things. [Here's the blog post announcement for the redesign](../redesign)!
 
-February also brought the introduction of several new Modrinth Team members to the fold, including Prospector and triphora, both of whom are still on the team, alongside Hutzdog and venashial, who we thank for helping us through much of 2022.
+February also brought the introduction of several new Moningm Team members to the fold, including Prospector and triphora, both of whom are still on the team, alongside Hutzdog and venashial, who we thank for helping us through much of 2022.
 
 ## March-April 2022: Small changes and preparation for modpacks
 
 A couple weeks after the redesign we pushed out some changes which included improvements to several tabs on project pages and many bug fixes. [The blog post from that can be found here](../knossos-v2.1.0).
 
-The next couple months were spent preparing for the release of modpacks. This is the first introduction of our "early adopters" program, still in use today, allowing a feedback loop of authors and other community members to create the best product that we can. Without early adopters, many of the features on Modrinth which you've come to love, including modpacks, plugins, resource packs, would be less than ideal.
+The next couple months were spent preparing for the release of modpacks. This is the first introduction of our "early adopters" program, still in use today, allowing a feedback loop of authors and other community members to create the best product that we can. Without early adopters, many of the features on Moningm which you've come to love, including modpacks, plugins, resource packs, would be less than ideal.
 
 ## May 2022: Modpacks in alpha
 
 In May, we finally did the big release of modpacks on Modrinth. Well, in alpha, anyway—but that was less of a marker of instability and more a marker of being incomplete without the launcher. [The modpack alpha release blog post can be found here](../modpacks-alpha).
 
-When we first announced modpacks, the initial format had been set in stone for a couple years, and it had been decided that CurseForge links would be allowed within them. This got turned on its head due to an email sent to us by Overwolf. More information on that can be found on the [Changes to Modrinth Modpacks blog post](../modpack-changes).
+When we first announced modpacks, the initial format had been set in stone for a couple years, and it had been decided that CurseForge links would be allowed within them. This got turned on its head due to an email sent to us by Overwolf. More information on that can be found on the [Changes to Moningm Modpacks blog post](../modpack-changes).
 
 ![Progryck](../modpack-changes/thumbnail.jpg)
 

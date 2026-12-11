@@ -21,8 +21,8 @@
 			role="alert"
 			class="flex h-80 flex-col items-center justify-center gap-3 bg-bg-raised"
 		>
-			<p class="m-0 text-red">The Rhai editor could not be loaded.</p>
-			<Button @click="loadEditor">Try again</Button>
+			<p class="m-0 text-red">{{ t('rhai-editor-load-error', '无法加载 Rhai 编辑器。') }}</p>
+			<Button @click="loadEditor">{{ t('retry', '重试') }}</Button>
 		</div>
 		<div
 			v-else
@@ -30,7 +30,7 @@
 			class="flex h-80 items-center justify-center gap-2 bg-bg-raised text-secondary"
 		>
 			<LoaderCircleIcon class="animate-spin" />
-			Loading Rhai editor…
+			{{ t('loading-rhai-editor', '正在加载 Rhai 编辑器……') }}
 		</div>
 	</div>
 </template>
@@ -41,6 +41,9 @@ import { Button } from '@modrinth/ui'
 import type { Ace } from 'ace-builds'
 import { type Component, computed, onMounted, ref, shallowRef } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
+const t = useModerationChinese()
 const model = defineModel<string>({ required: true })
 const props = defineProps<{
 	id: string
@@ -77,7 +80,7 @@ function onEditorInit(editor: Ace.Editor) {
 	editor.session.setUseWrapMode(true)
 	const input = editor.textInput.getElement()
 	input.id = props.id
-	input.setAttribute('aria-label', 'Rhai expression')
+	input.setAttribute('aria-label', t('rhai-expression', 'Rhai 表达式'))
 }
 
 onMounted(loadEditor)

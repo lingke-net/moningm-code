@@ -9,7 +9,7 @@ definePageMeta({
 })
 
 useHead({
-	title: 'Hosting - Modrinth',
+	title: 'Hosting - Moningm',
 })
 
 const config = useRuntimeConfig()

@@ -226,12 +226,12 @@ const messages = defineMessages({
 	},
 	signInHeading: {
 		id: 'modal.modrinth-account-required.sign-in-heading',
-		defaultMessage: 'Sign in to a Modrinth account',
+		defaultMessage: 'Sign in to a Moningm account',
 	},
 	description: {
 		id: 'modal.modrinth-account-required.description',
 		defaultMessage:
-			"You'll need to sign into your Modrinth account before you can use this feature.",
+			"You'll need to sign into your Moningm account before you can use this feature.",
 	},
 	createAccountButton: {
 		id: 'modal.modrinth-account-required.create-account-button',

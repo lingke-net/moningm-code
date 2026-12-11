@@ -83,7 +83,7 @@ const props = defineProps<{ siteUrl: string }>()
 const messages = defineMessages({
 	welcomeTitle: {
 		id: 'servers.setup.onboarding.welcome.title',
-		defaultMessage: 'Welcome to Modrinth Hosting',
+		defaultMessage: 'Welcome to Moningm Hosting',
 	},
 	welcomeDescription: {
 		id: 'servers.setup.onboarding.welcome.description',
@@ -122,7 +122,7 @@ const messages = defineMessages({
 	inviteFriendsDescription: {
 		id: 'servers.setup.onboarding.step.invite-friends.description',
 		defaultMessage:
-			'Invite friends to your server with a link and let them join in one click from the Modrinth App.',
+			'Invite friends to your server with a link and let them join in one click from the Moningm App.',
 	},
 })
 

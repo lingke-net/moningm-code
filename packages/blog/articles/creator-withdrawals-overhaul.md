@@ -44,7 +44,7 @@ A big goal for this release was to make payouts as clear as possible for creator
 
 > Green shows available revenue, blue and purple show estimated revenue from the last two completed months, and grey shows the current month revenue that's still being processed.
 
-We've also cleaned up the transaction history. You'll now see your most recent transactions directly on the revenue page, along with any deposits from Modrinth into your account.
+We've also cleaned up the transaction history. You'll now see your most recent transactions directly on the revenue page, along with any deposits from Moningm into your account.
 
 ## New Withdraw Methods
 
@@ -107,7 +107,7 @@ Creator withdrawals will now be limited to $600.00 USD per calendar year as of 2
 
 ![A snippet of the tax form stage of the new withdraw modal.](./tax-compliance.png)
 
-Completing this form helps Modrinth stay compliant and will automatically unlock withdrawals again once submitted. For non-US users, these details are not automatically sent to the US government! They are for our own records in the case of an audit and we need to prove where we're sending money to.
+Completing this form helps Moningm stay compliant and will automatically unlock withdrawals again once submitted. For non-US users, these details are not automatically sent to the US government! They are for our own records in the case of an audit and we need to prove where we're sending money to.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Modrinth App
+title: Moningm App
 description: Guide for contributing to Modrinth's desktop app
 sidebar:
   order: 3

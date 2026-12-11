@@ -165,7 +165,7 @@
     "message": "İsim etiketini gizle"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minecraft başladığında Modrinth uygulamasını küçült."
+    "message": "Minecraft başladığında Moningm uygulamasını küçült."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Uygulamayı küçült"
@@ -189,7 +189,7 @@
     "message": "Sağ kenar çubuğunu gizle"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Modrinth'te yayınlanmayan bir Modrinth Pack (.mrpack) kurulmadan önce bir güvenlik uyarısı göster."
+    "message": "Modrinth'te yayınlanmayan bir Moningm Pack (.mrpack) kurulmadan önce bir güvenlik uyarısı göster."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Bilinmeyen mod paketlerini indirmeden önce beni uyar"
@@ -207,7 +207,7 @@
     "message": "Ana sayfa ve içerik"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "Bu cihazda kitaplığınızdan gizlediğiniz örnekler. Gizlenen örnekler Modrinth hesabınızla senkronize edilmez."
+    "message": "Bu cihazda kitaplığınızdan gizlediğiniz örnekler. Gizlenen örnekler Moningm hesabınızla senkronize edilmez."
   },
   "app.behavior-settings.hidden-instances.empty": {
     "message": "Henüz herhangi bir oturum gizlemedin."
@@ -222,7 +222,7 @@
     "message": "Gizli oturumlar"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Minecraft'tan çıkıldığında Modrinth App'i ön plana getirir."
+    "message": "Minecraft'tan çıkıldığında Moningm App'i ön plana getirir."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Minecraft kapandığında uygulamaya yeniden odaklan"
@@ -495,7 +495,7 @@
     "message": "Bu özellik ayarlarını oturumunuzun açık olduğu her yerde kullanın. Bu cihazda farklı ayarlar tutmak için bu özelliği kapatın."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Ayarları eşitlemek için bir Modrinth Hesabı'yla oturum açın."
+    "message": "Ayarları eşitlemek için bir Moningm Hesabı'yla oturum açın."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Cihazlar arası özellikleri eşitle"
@@ -537,13 +537,13 @@
     "message": "Kurulumu göster"
   },
   "app.hosting.update-required.description": {
-    "message": "Modrinth Hosting'i Modrinth App'ten kullanmak için güncellemeniz gerekiyor"
+    "message": "Modrinth Hosting'i Moningm App'ten kullanmak için güncellemeniz gerekiyor"
   },
   "app.hosting.update-required.download": {
     "message": "Güncellemeyi indir"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Heyecanlı Modrinth Botu"
+    "message": "Heyecanlı Moningm Botu"
   },
   "app.hosting.update-required.title": {
     "message": "Modrinth App güncellemesi gerekli"
@@ -654,7 +654,7 @@
     "message": "Değişiklikler henüz paylaşılmadı"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "Başka bir Modrinth App üzerinden bu oturuma güncelleme yükledin. Buradan yönetmeye devam etmek için son değişiklikleri indir."
+    "message": "Başka bir Moningm App üzerinden bu oturuma güncelleme yükledin. Buradan yönetmeye devam etmek için son değişiklikleri indir."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Güncellemeyi indir"
@@ -912,7 +912,7 @@
     "message": "paylaşımlı örnek hakkında güncellemeler almak için."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "Yanlış Modrinth hesabını kullanıyorsunuz"
+    "message": "Yanlış Moningm hesabını kullanıyorsunuz"
   },
   "app.instance.shortcut.created": {
     "message": "Kısayol oluşturuldu"
@@ -1407,7 +1407,7 @@
     "message": "Kütüphane"
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-body": {
-    "message": "{unpublishCount, plural, one {Sahibi olarak paylaştığın # oturum Modrinth sunucularından silinecek ve onu kullanan insanlar} other {Sahibi olarak paylaştığın # oturum Modrinth sunucularından silinecek ve onu kullanan insanlar}} güncelleme almayı bırakacak. {leaveCount, plural, one {Paylaşılan diğer oturuma erişimini kaybedeceksin ve tekrar katılmak için yeni bir davete ihtiyacın olacak.} other {Paylaşılan diğer # oturuma erişimini kaybedeceksin ve tekrar katılmak için yeni bir davete ihtiyacın olacak.}} Tamamı kütüphanenden kaldırılacak."
+    "message": "{unpublishCount, plural, one {Sahibi olarak paylaştığın # oturum Moningm sunucularından silinecek ve onu kullanan insanlar} other {Sahibi olarak paylaştığın # oturum Moningm sunucularından silinecek ve onu kullanan insanlar}} güncelleme almayı bırakacak. {leaveCount, plural, one {Paylaşılan diğer oturuma erişimini kaybedeceksin ve tekrar katılmak için yeni bir davete ihtiyacın olacak.} other {Paylaşılan diğer # oturuma erişimini kaybedeceksin ve tekrar katılmak için yeni bir davete ihtiyacın olacak.}} Tamamı kütüphanenden kaldırılacak."
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-header": {
     "message": "Unpublishing and leaving shared instances"
@@ -1416,7 +1416,7 @@
     "message": "Paylaşılan kurulumun paylaşımını kaldır {count} ve bunlardan ayrıl"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {Bu paylaşılan oturumu Modrinth sunucularından silecek. Modrinth App'te kullanan insanlar güncelleme almayı bırakacak ve senin kütüphanenden kaldırılacak.} other {Bu paylaşılan oturumları Modrinth sunucularından silecek. Modrinth App'te kullanan insanlar güncelleme almayı bırakacak ve senin kütüphanenden kaldırılacak.}}"
+    "message": "{count, plural, one {Bu paylaşılan oturumu Moningm sunucularından silecek. Moningm App'te kullanan insanlar güncelleme almayı bırakacak ve senin kütüphanenden kaldırılacak.} other {Bu paylaşılan oturumları Moningm sunucularından silecek. Moningm App'te kullanan insanlar güncelleme almayı bırakacak ve senin kütüphanenden kaldırılacak.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Paylaşılan oturum paylaşımdan kaldırılıyor} other {Paylaşılan # oturum paylaşımdan kaldırılıyor}}"
@@ -1452,10 +1452,10 @@
     "message": "Yükle"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "Bu davetiye Modrinth tarafından değil, başka bir Modrinth kullanıcısı tarafından oluşturulmuştur. Sadece güvendiğiniz kişilerden gelen davetleri kabul edin."
+    "message": "Bu davetiye Moningm tarafından değil, başka bir Moningm kullanıcısı tarafından oluşturulmuştur. Sadece güvendiğiniz kişilerden gelen davetleri kabul edin."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
-    "message": "Bu davet Modrinth aksine, <creator>{username}</creator> tarafından oluşturuldu. Yalnızca güvendiğiniz kişilerden gelen davetleri kabul edin."
+    "message": "Bu davet Moningm aksine, <creator>{username}</creator> tarafından oluşturuldu. Yalnızca güvendiğiniz kişilerden gelen davetleri kabul edin."
   },
   "app.modal.install-to-play.managed-content.modpack-header": {
     "message": "Modpack içeriği"
@@ -1533,7 +1533,7 @@
     "message": "Diğer oturumdan yüklendi"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Bu değişiklikler başka bir Modrinth App oturumundan yüklendi. Bu oturumdaki yüklenmemiş değişikliklerin üzerine yazılacak."
+    "message": "Bu değişiklikler başka bir Moningm App oturumundan yüklendi. Bu oturumdaki yüklenmemiş değişikliklerin üzerine yazılacak."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Güncelleme mevcut"
@@ -2961,19 +2961,19 @@
     "message": "Reklamlar, Modrinth'i mümkün kılıyor ve içerik üreticilerine yapılan ödemeleri finanse ediyor. Partnerlerimiz, reklamları kişiselleştirmek ve performansı ölçmek amacıyla uygulama içinde çerez depolayabilir veya bunlara erişebilir. Aşağıdan tercihinizi yönetebilir veya vazgeçebilirsiniz."
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Şu anki Discord aktiviteniz olarak, Modrinth App'i gösterin. Bu, örneğe modlar tarafından eklenen Rich Presence'ı etkilemez. Uygulamayı yeniden başlatmayı gerektirir."
+    "message": "Şu anki Discord aktiviteniz olarak, Moningm App'i gösterin. Bu, örneğe modlar tarafından eklenen Rich Presence'ı etkilemez. Uygulamayı yeniden başlatmayı gerektirir."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth, uygulama gelişimine destek olması için hangi özelliklerin kullanıldığı gibi analiz ve kullanım verileri toplar. Bu veriler isminize, e-posta adresinize ya da Modrinth hesabınıza bağlı değildir. Bu ayarı kapatarak veri paylaşımından ayrılırsınız ve verileriniz artık toplanmaz."
+    "message": "Modrinth, uygulama gelişimine destek olması için hangi özelliklerin kullanıldığı gibi analiz ve kullanım verileri toplar. Bu veriler isminize, e-posta adresinize ya da Moningm hesabınıza bağlı değildir. Bu ayarı kapatarak veri paylaşımından ayrılırsınız ve verileriniz artık toplanmaz."
   },
   "app.settings.privacy.telemetry.enable.title": {
     "message": "Telemetriyi etkinleştir"
   },
   "app.settings.privacy.telemetry.installation-id.description": {
-    "message": "Kurulum ID'si, Modrinth uygulamasının bu kopyası için rastgele oluşturulmuş bir kimliktir. İsminize, e-posta adresinize ya da hesabınıza bağlı değildir."
+    "message": "Kurulum ID'si, Moningm uygulamasının bu kopyası için rastgele oluşturulmuş bir kimliktir. İsminize, e-posta adresinize ya da hesabınıza bağlı değildir."
   },
   "app.settings.privacy.telemetry.installation-id.title": {
     "message": "Kurulum Kimliği"
@@ -3330,7 +3330,7 @@
     "message": "Modrinth App deneyiminiz hakkında birkaç soruyu cevaplamak ister misiniz?"
   },
   "app.survey.footer": {
-    "message": "Bu geri bildirim doğrudan Modrinth ekibine gidecek ve gelecek güncellemeleri şekillendirecek!"
+    "message": "Bu geri bildirim doğrudan Moningm ekibine gidecek ve gelecek güncellemeleri şekillendirecek!"
   },
   "app.survey.no-thanks": {
     "message": "Hayır teşekkürler"
@@ -3339,10 +3339,10 @@
     "message": "Ankete katıl"
   },
   "app.survey.title": {
-    "message": "Merhaba Modrinth kullanıcısı!"
+    "message": "Merhaba Moningm kullanıcısı!"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} indirildi. Güncellemek için yeniden başlatın veya Modrinth App’i kapattığınızda otomatik olarak güncellenecektir."
+    "message": "Modrinth App v{version} indirildi. Güncellemek için yeniden başlatın veya Moningm App’i kapattığınızda otomatik olarak güncellenecektir."
   },
   "app.update-popup.body.linux": {
     "message": "Modrinth App v{version} yayımlandı. En yeni özellikler ve hata düzeltmeleri için paket yöneticin üzerinden güncelle!"
@@ -3465,7 +3465,7 @@
     "message": "Modrinth kullanıcı adını girin..."
   },
   "friends.add-friend.username.title": {
-    "message": "Arkadaşının Modrinth kullanıcı adı nedir?"
+    "message": "Arkadaşının Moningm kullanıcı adı nedir?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Arkadaş ekleyerek</link> ne oynadıklarını gör!"
@@ -3537,7 +3537,7 @@
     "message": "Paylaşımlı örneğin bağlantısını kaldır"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Bu paylaşımlı örneği Modrinth'in sunucularından kaldırır. Modrinth App'i kullanan kişiler güncelleme almayı bırakır fakat yerel örneğiniz ve içeriği bu cihazda kalacak."
+    "message": "Bu paylaşımlı örneği Modrinth'in sunucularından kaldırır. Moningm App'i kullanan kişiler güncelleme almayı bırakır fakat yerel örneğiniz ve içeriği bu cihazda kalacak."
   },
   "instance.action.create-shortcut": {
     "message": "Kısayol oluştur"
@@ -4020,7 +4020,7 @@
     "message": "Bir hesap oluştur"
   },
   "modal.modrinth-account-required.description": {
-    "message": "Bu özelliği kullanmadan önce Modrinth hesabınıza giriş yapmanız gerekmektedir."
+    "message": "Bu özelliği kullanmadan önce Moningm hesabınıza giriş yapmanız gerekmektedir."
   },
   "modal.modrinth-account-required.header": {
     "message": "Hesap gerekli"
@@ -4032,7 +4032,7 @@
     "message": "Modrinth'e giriş yap"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "Bir Modrinth hesabına giriş yap"
+    "message": "Bir Moningm hesabına giriş yap"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "Giriş yapılıyor"

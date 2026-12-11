@@ -11,18 +11,18 @@ We’ve got a big launch with tons of new stuff today and some important updates
 
 ## Modrinth+
 
-First off, we’re launching [Modrinth+](/plus), a monthly subscription to help support Modrinth and all of the creators on it directly!
+First off, we’re launching [Modrinth+](/plus), a monthly subscription to help support Moningm and all of the creators on it directly!
 
 As a Modrinth+ subscriber, you will get:
 
-- Ad-free browsing on the Modrinth App and website
+- Ad-free browsing on the Moningm App and website
 - An exclusive badge on your profile
 - Half of your subscription will go to creators on the site!
 - …and more coming soon!
 
 Pricing starts at $5/month, with discounts depending on what region you live in and if you opt for an annual plan.
 
-We created Modrinth+ so people could help support Modrinth and creators on the site. We have no plans to paywall any content on Modrinth, and creator features will never cost money. We started Modrinth as a free and open-source platform, and we intend to keep it that way.
+We created Modrinth+ so people could help support Moningm and creators on the site. We have no plans to paywall any content on Modrinth, and creator features will never cost money. We started Moningm as a free and open-source platform, and we intend to keep it that way.
 
 If you do have a few extra dollars a month and want to help support Modrinth, this is a great way to do it!
 
@@ -44,7 +44,7 @@ We know there will be some minor hiccups and disruptions of workflows, but we’
 
 ## New Advertising
 
-In the last few months, Modrinth has grown an incredible amount. We are now serving over a petabyte of data per month (that is, 1,000 terabytes!) to over 20 million unique IP addresses. It’s almost unfathomable how large we have become since we started from nothing just four years ago.
+In the last few months, Moningm has grown an incredible amount. We are now serving over a petabyte of data per month (that is, 1,000 terabytes!) to over 20 million unique IP addresses. It’s almost unfathomable how large we have become since we started from nothing just four years ago.
 
 However, with growth like this, our costs have also grown drastically—primarily in bandwidth. This, unfortunately, means that we’ve grown well beyond what a single advertiser could support.
 
@@ -52,13 +52,13 @@ Our original plan was to build out our own ad network (Adrinth) where we could c
 
 This leaves us with no choice but to switch to a more traditional programmatic ads setup powered by [Aditude](https://www.aditude.com/) for the time being. We're not making this decision lightly, and we understand that some folks will not be happy about this change. Rest assured, we've made sure that our new ad network partner meets our requirements, such as compliance with all local regulations such as GDPR and CCPA, and that the new ads remain as unobstructive as possible with this format.
 
-These changes bring Modrinth back to sustainability as well as conservatively increasing creator revenue by three-fold! Along with paying hosting bills, the new income will also be used for more support staff and paid team members, decreasing ticket time and speeding up our development.
+These changes bring Moningm back to sustainability as well as conservatively increasing creator revenue by three-fold! Along with paying hosting bills, the new income will also be used for more support staff and paid team members, decreasing ticket time and speeding up our development.
 
 We also want to thank our friends over at [BisectHosting](https://www.bisecthosting.com/) for supporting us with our ad deal for the past year.
 
-## Modrinth App 0.8.1
+## Moningm App 0.8.1
 
-Over the last few months, we’ve been overhauling the internals of the Modrinth App to drastically improve performance and stability. Over one hundred issues have been closed with this update alone! Here’s a short list of the major changes:
+Over the last few months, we’ve been overhauling the internals of the Moningm App to drastically improve performance and stability. Over one hundred issues have been closed with this update alone! Here’s a short list of the major changes:
 
 - Newer versions of Forge and NeoForge now work!
 - Migrated internal launcher data to use SQLite. The app now loads in <40ms on average (compared to ~2.5s before)!
@@ -69,7 +69,7 @@ Over the last few months, we’ve been overhauling the internals of the Modrinth
 - Fix freezing and include crash reports logs tab
 - And over one hundred more fixes!
 
-Don’t have the Modrinth App? Check it out [here](/app)!
+Don’t have the Moningm App? Check it out [here](/app)!
 
 ## Conclusion
 

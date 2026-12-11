@@ -25,14 +25,14 @@ VALUES
 			'That means thousands of players have found something useful, fun, or worth coming back to because of what you made.',
 			CHR(10),
 			CHR(10),
-			'We''re opening up a Creator Club role in the Modrinth Discord for creators like you. Link your Discord account through Modrinth and we''ll sync it automatically.',
+			'We''re opening up a Creator Club role in the Moningm Discord for creators like you. Link your Discord account through Moningm and we''ll sync it automatically.',
 			CHR(10),
 			CHR(10),
 			'Join the Creator Club: {discord.link_url}',
 			CHR(10),
 			CHR(10),
-			'Thanks for making Modrinth what it is,',
+			'Thanks for making Moningm what it is,',
 			CHR(10),
-			'The Modrinth Team'
+			'The Moningm Team'
 		)
 	);

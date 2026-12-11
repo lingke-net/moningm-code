@@ -1,24 +1,30 @@
 <template>
 	<NewModal ref="modal">
 		<template #title>
-			<span class="text-lg font-extrabold text-contrast">Batch credit</span>
+			<span class="text-lg font-extrabold text-contrast">{{
+				t('billing.batch-credit', '批量延期')
+			}}</span>
 		</template>
 		<div class="flex w-[500px] max-w-[90vw] flex-col gap-6">
 			<div class="flex flex-col gap-2">
 				<label class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Type </span>
-					<span>Select target to credit.</span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.credit-target-type', '目标类型')
+					}}</span>
+					<span>{{ t('billing.credit-target-type-description', '选择要延期的服务器范围。') }}</span>
 				</label>
 				<Combobox
 					v-model="mode"
 					:options="modeOptions"
-					placeholder="Select type"
+					:placeholder="t('billing.select-type', '选择类型')"
 					class="max-w-[8rem]"
 				/>
 			</div>
 			<div class="flex flex-col gap-2">
 				<label for="days" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Days to credit </span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.days-to-credit', '延期天数')
+					}}</span>
 				</label>
 				<Input
 					id="days"
@@ -33,7 +39,9 @@
 			<div v-if="mode === 'nodes'" class="flex flex-col gap-3">
 				<div class="flex flex-col gap-2">
 					<label for="node-input" class="flex flex-col gap-1">
-						<span class="text-lg font-semibold text-contrast"> Node hostnames </span>
+						<span class="text-lg font-semibold text-contrast">{{
+							t('billing.node-hostnames', '节点主机名')
+						}}</span>
 					</label>
 					<div class="flex items-center gap-2">
 						<Input id="node-input" v-model="nodeInput" wrapper-class="w-32" autocomplete="off" />
@@ -44,7 +52,7 @@
 							@click="addNode"
 						>
 							<PlusIcon />
-							Add
+							{{ t('billing.add', '添加') }}
 						</Button>
 					</div>
 					<div v-if="selectedNodes.length" class="mt-1 flex flex-wrap gap-2">
@@ -59,13 +67,17 @@
 			<div v-else class="flex flex-col gap-3">
 				<div class="flex flex-col gap-2">
 					<label for="region-select" class="flex flex-col gap-1">
-						<span class="text-lg font-semibold text-contrast"> Region </span>
-						<span>This will credit all active servers in the region.</span>
+						<span class="text-lg font-semibold text-contrast">{{
+							t('billing.region', '区域')
+						}}</span>
+						<span>{{
+							t('billing.region-credit-description', '此操作将为该区域内所有运行中的服务器延期。')
+						}}</span>
 					</label>
 					<Combobox
 						v-model="selectedRegion"
 						:options="regions"
-						placeholder="Select region"
+						:placeholder="t('billing.select-region', '选择区域')"
 						class="max-w-[24rem]"
 					/>
 				</div>
@@ -73,17 +85,25 @@
 
 			<div class="between flex items-center gap-4">
 				<label for="send-email-batch" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Send email </span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.send-email', '发送邮件')
+					}}</span>
 				</label>
 				<Toggle id="send-email-batch" v-model="sendEmail" />
 			</div>
 
 			<div v-if="sendEmail" class="flex flex-col gap-2">
 				<label for="message-batch" class="flex flex-col gap-1">
-					<span class="text-lg font-semibold text-contrast"> Customize Email </span>
+					<span class="text-lg font-semibold text-contrast">{{
+						t('billing.customize-email', '自定义邮件')
+					}}</span>
 					<span>
-						Unless a particularly bad or out of the ordinary event happened, keep this to the
-						default
+						{{
+							t(
+								'billing.customize-email-description',
+								'除非发生了严重或特殊情况，否则请保留默认内容。',
+							)
+						}}
 					</span>
 				</label>
 				<div
@@ -105,11 +125,11 @@
 			<div class="flex gap-2">
 				<Button type="colored" color="brand" :disabled="applyDisabled" @click="apply">
 					<CheckIcon aria-hidden="true" />
-					Apply credits
+					{{ t('billing.apply-credits', '应用延期') }}
 				</Button>
 				<Button @click="modal?.hide?.()">
 					<XIcon aria-hidden="true" />
-					Cancel
+					{{ t('billing.cancel', '取消') }}
 				</Button>
 			</div>
 		</div>
@@ -134,9 +154,11 @@ import { DEFAULT_CREDIT_EMAIL_MESSAGE } from '@modrinth/utils/utils.ts'
 import { computed, ref } from 'vue'
 
 import { useBaseFetch } from '#imports'
+import { useAdminChinese } from '~/composables/admin-chinese'
 
 const { addNotification } = injectNotificationManager()
 const client = injectModrinthClient()
+const t = useAdminChinese()
 
 const modal = ref<InstanceType<typeof NewModal>>()
 
@@ -145,8 +167,8 @@ const sendEmail = ref(true)
 const message = ref('')
 
 const modeOptions = [
-	{ value: 'nodes', label: 'Nodes' },
-	{ value: 'region', label: 'Region' },
+	{ value: 'nodes', label: '节点' },
+	{ value: 'region', label: '区域' },
 ]
 const mode = ref<string>('nodes')
 
@@ -173,8 +195,8 @@ function addNode() {
 	if (!v) return
 	if (!nodeHostnames.value.includes(v)) {
 		addNotification({
-			title: 'Unknown node',
-			text: "This hostname doesn't exist",
+			title: t('billing.unknown-node', '未知节点'),
+			text: t('billing.unknown-node-description', '该主机名不存在。'),
 			type: 'error',
 		})
 		return
@@ -204,7 +226,11 @@ async function ensureOverview() {
 		nodeHostnames.value = data.node_hostnames
 		if (!selectedRegion.value && regions.value.length) selectedRegion.value = regions.value[0].value
 	} catch (err) {
-		addNotification({ title: 'Failed to load nodes overview', text: String(err), type: 'error' })
+		addNotification({
+			title: t('billing.nodes-overview-error', '加载节点概览失败'),
+			text: String(err),
+			type: 'error',
+		})
 	}
 }
 
@@ -229,14 +255,14 @@ async function apply() {
 			body: JSON.stringify(body),
 			internal: true,
 		})
-		addNotification({ title: 'Credits applied', type: 'success' })
+		addNotification({ title: t('billing.credits-applied', '延期已生效'), type: 'success' })
 		modal.value?.hide()
 		selectedNodes.value = []
 		nodeInput.value = ''
 		message.value = ''
 	} catch (err: any) {
 		addNotification({
-			title: 'Error applying credits',
+			title: t('billing.credits-error', '应用延期失败'),
 			text: getApiErrorMessage(err),
 			type: 'error',
 		})

@@ -3,9 +3,9 @@
 	<img alt="Modrinth App Cover" src="../../.github/assets/app_cover.png">
 </picture>
 
-## Modrinth App
+## Moningm App
 
-The Modrinth App is a desktop application for managing your Minecraft mods. It is built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
+The Moningm App is a desktop application for managing your Minecraft mods. It is built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
 
 If you're not a developer and you've stumbled upon this repository, you can download the latest release of the app from the [Modrinth website](https://modrinth.com/app).
 

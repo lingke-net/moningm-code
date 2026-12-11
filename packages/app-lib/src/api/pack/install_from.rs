@@ -115,7 +115,7 @@ pub struct CreatePackInstance {
     pub icon: Option<PathBuf>,          // the icon for the instance
     pub icon_url: Option<String>, // the URL icon for an instance during import
     pub link: Option<InstanceLink>,
-    pub unknown_file: bool, // true when the mrpack archive isn't found on Modrinth via hash lookup
+    pub unknown_file: bool, // true when the mrpack archive isn't found on Moningm via hash lookup
     pub external_files_in_modpack: Vec<String>,
     pub skip_install_profile: Option<bool>,
     pub no_watch: Option<bool>,
@@ -261,7 +261,7 @@ pub async fn get_instance_from_pack(
                     Ok(files) => !files.is_empty(),
                     Err(err) => {
                         tracing::warn!(
-                            "Failed to check Modrinth file hash for {}: {}",
+                            "Failed to check Moningm file hash for {}: {}",
                             path.display(),
                             err
                         );

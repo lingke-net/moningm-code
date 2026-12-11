@@ -1,4 +1,4 @@
-name: Modrinth App release
+name: Moningm App release
 on:
   workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ['Modrinth App build']
@@ -12,7 +12,7 @@ permissions: {}
 
 jobs:
   release:
-    name: Release Modrinth App
+    name: Release Moningm App
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
@@ -53,7 +53,7 @@ jobs:
           fi
           echo "Verified ${VERSION_TAG} is a tag pointing at ${HEAD_SHA}"
 
-      - name: Download Modrinth App artifacts
+      - name: Download Moningm App artifacts
         uses: dawidd6/action-download-artifact@a92c7ae74cf1df8810783758581e485ac3aaa309 # v28
         with:
           workflow: theseus-build.yml

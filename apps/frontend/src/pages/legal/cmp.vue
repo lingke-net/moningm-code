@@ -1,86 +1,60 @@
 <template>
 	<div class="markdown-body">
-		<h1>Rewards Program Terms</h1>
+		<h1>创作者激励计划条款</h1>
 		<p>
-			These REWARDS PROGRAM TERMS ("Terms") constitute a legally binding agreement between you (or
-			the entity you represent) ("you") and Rinth, Inc. ("Rinth") concerning your participation in
-			the Modrinth Rewards Program (the "Rewards Program").
+			本《创作者激励计划条款》（以下简称“本条款”）构成你（或你所代表的实体，以下简称“你”）与 Lenjing Moningm.（以下简称“Rinth”）之间关于你参与 Moningm 创作者激励计划（以下简称“激励计划”）的具有法律约束力的协议。
 		</p>
 		<p>
-			The Rewards Program provides developers and content creators an opportunity to monetize the
-			projects ("Projects") that they upload to the Modrinth website.
+			激励计划为开发者和内容创作者提供机会，使其能够通过上传至 Moningm 网站的项目（以下简称“项目”）获得收益。
 		</p>
 		<p>
-			These Terms are in addition to and do not in any manner limit the applicability of the
-			<nuxt-link to="/legal/terms">Terms of Use</nuxt-link>, the
-			<nuxt-link to="/legal/rules">Content Rules</nuxt-link>, or the
-			<nuxt-link to="/legal/privacy">Privacy Policy</nuxt-link>.
+			本条款是
+			<nuxt-link to="/legal/terms">《使用条款》</nuxt-link>、
+			<nuxt-link to="/legal/rules">《内容规范》</nuxt-link>和
+			<nuxt-link to="/legal/privacy">《隐私政策》</nuxt-link>的补充，不以任何方式限制上述文件的适用。
 		</p>
 
-		<h2>Economics</h2>
+		<h2>收益分配</h2>
 		<p>
-			Rinth shall pay to you the percentage set forth
-			<nuxt-link to="/legal/cmp-info">here</nuxt-link> of net revenue collected by Rinth
-			attributable to ad impressions displayed on modrinth.com and the Modrinth App excluding
-			transaction fees ("Revenue Share"). Rinth shall make Revenue Share payments to you when you
-			withdraw funds from Rinth's dashboard. Rinth shall include with each such payment either
-			access to a dashboard or other reasonable reporting detailing the calculation thereof.
+			Rinth 将按
+			<nuxt-link to="/legal/cmp-info">此处所列比例</nuxt-link>向你支付 Rinth 所收取、可归因于 modrinth.com 和 Moningm App 上广告展示的净收入（不含交易手续费）的一定比例（以下简称“收入分成”）。你从 Rinth 的控制面板提取资金时，Rinth 将向你支付收入分成。每笔款项均会附有控制面板访问权限或其他合理报告，以说明其计算方式。
 		</p>
 
-		<h2>Relationship</h2>
+		<h2>双方关系</h2>
 		<p>
-			Your relationship with Rinth relating to the Rewards Program is that of an independent
-			contractor. In participating in the Rewards Program, you will not be deemed an employee of
-			Rinth, you are not eligible for any Rinth employee benefits, and you are solely responsible
-			for determining and paying any taxes applicable to amounts paid to you by Rinth hereunder. You
-			agree to indemnify and hold harmless Rinth from and against any claim that Rinth is
-			responsible for payment of any such taxes.
+			就激励计划而言，你与 Rinth 的关系为独立承包关系。参与激励计划并不意味着你是 Rinth 的雇员，你无权享受 Rinth 的任何雇员福利，并须自行确定和缴纳 Rinth 根据本条款向你支付款项所适用的税款。对于任何主张 Rinth 应负责缴纳上述税款的索赔，你同意赔偿 Rinth 并使其免受损害。
 		</p>
 
-		<h2>Disclaimer Regarding Rewards Program</h2>
+		<h2>激励计划免责声明</h2>
 		<p>
-			YOUR PARTICIPATION IN THE REWARDS PROGRAM IS AT YOUR OWN RISK. THE REWARDS PROGRAM IS PROVIDED
-			ON AN "AS IS" AND "AS AVAILABLE" BASIS. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW,
-			RINTH EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER EXPRESSED OR IMPLIED, INCLUDING,
-			BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
-			PURPOSE AND NON-INFRINGEMENT. RINTH MAKES NO WARRANTY THAT (I) THE REWARDS PROGRAM WILL MEET
-			YOUR REQUIREMENTS, (II) THE REWARDS PROGRAM WILL GENERATE ANY MINIMUM REVENUE, AND/OR (III)
-			THE REWARDS PROGRAM WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE.
+			你须自行承担参与激励计划的风险。激励计划按“现状”和“可提供”状态提供。在适用法律允许的最大范围内，RINTH 明确不作任何明示或默示保证，包括但不限于适销性、特定用途适用性和不侵权的默示保证。RINTH 不保证：(I) 激励计划会满足你的要求；(II) 激励计划会产生任何最低收入；和／或 (III) 激励计划将不间断、及时、安全或无错误。
 		</p>
 
-		<h2>Limitation of Liability</h2>
+		<h2>责任限制</h2>
 		<p>
-			YOU ACKNOWLEDGE AND AGREE THAT, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, (A) RINTH
-			WILL NOT BE LIABLE TO YOU FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY
-			DAMAGES, WHICH YOU MAY INCUR, EVEN IF RINTH HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
-			DAMAGES, ARISING OUT OF OR IN CONNECTION WITH THE REWARDS PROGRAM OR THESE TERMS AND (B) RINTH
-			WILL NOT BE LIABLE TO YOU FOR MORE THAN THE AMOUNT YOU RECEIVED IN CONNECTION WITH THE REWARDS
-			PROGRAM IN THE SIX MONTHS PRIOR TO THE TIME YOUR CAUSE OF ACTION AROSE.
+			你确认并同意，在适用法律允许的最大范围内：(A) 对于因激励计划或本条款引起或与之相关、且你可能遭受的任何间接、附带、特殊、后果性或惩罚性损害，即使 RINTH 已被告知可能发生此类损害，RINTH 亦不承担责任；以及 (B) 对于任何索赔，RINTH 承担的责任不超过该索赔事由发生前六个月内你因激励计划实际收到的金额。
 		</p>
 
-		<h2>Governing Law</h2>
+		<h2>适用法律</h2>
 		<p>
-			These Terms shall be governed by and construed in accordance with the internal laws of the
-			State of Delaware.
+			本条款受美国特拉华州内部法律管辖，并依其解释。
 		</p>
 
-		<h2>Termination</h2>
+		<h2>终止</h2>
 		<p>
-			Rinth reserves the right, in our sole discretion and without notice or liability, to terminate
-			these Terms or modify or cease to offer the Rewards Program at any time, to any person, for
-			any reason or no reason.
+			Rinth 保留自行决定在任何时候、针对任何人、出于任何或不出于任何理由，无需通知或承担责任而终止本条款、修改或停止提供激励计划的权利。
 		</p>
 	</div>
 </template>
 
 <script setup>
 const description =
-	'The Rewards Program Terms of Modrinth, an open source modding platform focused on Minecraft.'
+	'Moningm 创作者激励计划条款。'
 
 useSeoMeta({
-	title: 'Rewards Program Terms - Modrinth',
+	title: '创作者激励计划条款 - Moningm',
 	description,
-	ogTitle: 'Rewards Program Terms',
+	ogTitle: '创作者激励计划条款',
 	ogDescription: description,
 })
 </script>

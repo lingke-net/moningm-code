@@ -4,6 +4,7 @@
 			v-if="quarantineTarget"
 			ref="quarantineModal"
 			:instance="quarantineTarget"
+			:force-chinese="props.forceChinese"
 		/>
 
 		<div
@@ -11,20 +12,31 @@
 			class="flex min-h-48 items-center justify-center gap-2 rounded-2xl border border-solid border-surface-4 bg-surface-3 text-secondary"
 		>
 			<LoaderCircleIcon class="size-6 animate-spin" />
-			Loading shared instances…
+			{{ uiText('shared-instances.loading', '正在加载共享实例…', 'Loading shared instances…') }}
 		</div>
 
 		<Admonition
 			v-else-if="error"
 			type="critical"
-			header="Failed to load shared instances"
-			:body="getRequestErrorMessage(error, 'The shared instances service could not be reached.')"
+			:header="
+				uiText('shared-instances.load-error', '加载共享实例失败', 'Failed to load shared instances')
+			"
+			:body="
+				getRequestErrorMessage(
+					error,
+					uiText(
+						'shared-instances.load-description',
+						'无法连接共享实例服务。',
+						'The shared instances service could not be reached.',
+					),
+				)
+			"
 			show-actions-underneath
 		>
 			<template #actions>
 				<Button :disabled="isFetching" @click="refetch()">
 					<LoaderCircleIcon v-if="isFetching" class="animate-spin" />
-					Try again
+					{{ uiText('shared-instances.retry', '重试', 'Try again') }}
 				</Button>
 			</template>
 		</Admonition>
@@ -33,8 +45,21 @@
 			<Admonition
 				v-if="sharedInstances?.unavailableCount"
 				type="warning"
-				header="Some shared instances are unavailable"
-				:body="`${sharedInstances.unavailableCount} ${sharedInstances.unavailableCount === 1 ? 'instance could' : 'instances could'} not be loaded.`"
+				:header="
+					uiText(
+						'shared-instances.some-unavailable',
+						'部分共享实例不可用',
+						'Some shared instances are unavailable',
+					)
+				"
+				:body="
+					uiText(
+						'shared-instances.unavailable-count',
+						'{count} 个共享实例无法加载。',
+						`${sharedInstances.unavailableCount} ${sharedInstances.unavailableCount === 1 ? 'instance could' : 'instances could'} not be loaded.`,
+						{ count: sharedInstances.unavailableCount },
+					)
+				"
 			/>
 
 			<div class="flex flex-wrap items-center justify-between gap-3">
@@ -43,7 +68,13 @@
 					:options="filterOptions"
 					@update:model-value="(filters) => (selectedFilters = filters.slice(-1))"
 				>
-					<template #all>All {{ rows.length }}</template>
+					<template #all>
+						{{
+							uiText('shared-instances.all-count', '全部 {count}', `All ${rows.length}`, {
+								count: rows.length,
+							})
+						}}
+					</template>
 				</FilterPills>
 				<span
 					v-if="blacklist"
@@ -63,11 +94,30 @@
 			>
 				<BoxesIcon class="size-10 text-secondary" />
 				<h2 class="m-0 text-lg font-semibold text-contrast">
-					{{ excludeInstanceId ? 'No other shared instances' : 'No shared instances' }}
+					{{
+						excludeInstanceId
+							? uiText(
+									'shared-instances.no-other-instances',
+									'没有其他共享实例',
+									'No other shared instances',
+								)
+							: uiText('shared-instances.no-instances', '没有共享实例', 'No shared instances')
+					}}
 				</h2>
 				<p class="m-0 text-secondary">
-					This user does not own or belong to any
-					{{ excludeInstanceId ? 'other ' : '' }}shared instances.
+					{{
+						excludeInstanceId
+							? uiText(
+									'shared-instances.no-other-instances-description',
+									'该用户没有拥有或加入其他共享实例。',
+									'This user does not own or belong to any other shared instances.',
+								)
+							: uiText(
+									'shared-instances.no-instances-description',
+									'该用户尚未拥有或加入任何共享实例。',
+									'This user does not own or belong to any shared instances.',
+								)
+					}}
 				</p>
 			</div>
 
@@ -104,9 +154,16 @@
 							`Minecraft ${row.latestVersion.game_version} · ${formatSharedInstanceLoader(row.latestVersion)}`
 						"
 					>
-						Version {{ row.latestVersion.version }}
+						{{
+							uiText(
+								'shared-instances.version-label',
+								'版本 {version}',
+								`Version ${row.latestVersion.version}`,
+								{ version: row.latestVersion.version },
+							)
+						}}
 					</span>
-					<span v-else>Unavailable</span>
+					<span v-else>{{ uiText('shared-instances.unavailable', '不可用', 'Unavailable') }}</span>
 				</template>
 				<template #cell-members="{ row }">
 					{{ row.memberCount }}
@@ -118,7 +175,7 @@
 					>
 						{{ formatRelativeTime(row.membership.last_played) }}
 					</span>
-					<span v-else>Never</span>
+					<span v-else>{{ uiText('shared-instances.never', '从未', 'Never') }}</span>
 				</template>
 				<template #cell-status="{ row }">
 					<div class="flex flex-wrap items-center gap-1.5">
@@ -127,7 +184,7 @@
 							class="bg-orange-highlight inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold text-orange"
 						>
 							<LockIcon class="size-3.5" />
-							Quarantined
+							{{ uiText('shared-instances.quarantined', '已隔离', 'Quarantined') }}
 						</span>
 						<NuxtLink
 							v-if="row.openReports.length"
@@ -136,23 +193,35 @@
 							class="border-blue/60 inline-flex items-center whitespace-nowrap rounded-full border border-solid bg-highlight-blue px-2 py-0.5 text-xs font-semibold text-blue hover:underline"
 						>
 							{{
-								row.openReports.length === 1
-									? 'Open report'
-									: `${row.openReports.length} open reports`
+								uiText(
+									'shared-instances.open-report-count',
+									'{count} 条待处理举报',
+									`${row.openReports.length} open report${row.openReports.length === 1 ? '' : 's'}`,
+									{ count: row.openReports.length },
+								)
 							}}
 						</NuxtLink>
-						<span v-if="!row.quarantine && !row.openReports.length">Active</span>
+						<span v-if="!row.quarantine && !row.openReports.length">
+							{{ uiText('shared-instances.active', '正常', 'Active') }}
+						</span>
 					</div>
 				</template>
 				<template #cell-actions="{ row }">
 					<div class="flex justify-end gap-1">
 						<Button @click="inspect(row)">
 							<EyeIcon />
-							Inspect
+							{{ uiText('shared-instances.inspect', '查看详情', 'Inspect') }}
 						</Button>
 						<TeleportOverflowMenu
 							type="quiet"
-							:label="`More options for ${row.name}`"
+							:label="
+								uiText(
+									'shared-instances.more-options',
+									'{name} 的更多选项',
+									`More options for ${row.name}`,
+									{ name: row.name },
+								)
+							"
 							:options="rowOptions(row)"
 						>
 							<MoreVerticalIcon />
@@ -191,6 +260,7 @@ import {
 import { useQuery } from '@tanstack/vue-query'
 import { computed, nextTick, onServerPrefetch, ref } from 'vue'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
 import {
 	sharedInstanceQueryOptions,
 	type UserSharedInstance,
@@ -211,7 +281,13 @@ type FilterId = 'reported' | 'quarantined' | 'member'
 const props = defineProps<{
 	userId: string
 	excludeInstanceId?: string
+	forceChinese?: boolean
 }>()
+const t = useAdminChinese()
+
+function uiText(id: string, chinese: string, english: string, values?: Record<string, unknown>) {
+	return props.forceChinese ? t(id, chinese, values) : english
+}
 
 const emit = defineEmits<{
 	inspect: [instanceId: string, reportedVersions: number[]]
@@ -219,7 +295,7 @@ const emit = defineEmits<{
 
 const client = injectModrinthClient()
 const copyText = useCopyText()
-const { liftQuarantine } = useSharedInstanceModeration()
+const { liftQuarantine } = useSharedInstanceModeration(props.forceChinese)
 const formatRelativeTime = useRelativeTime({ style: 'narrow' })
 const formatDateTime = useFormatDateTime({ dateStyle: 'medium', timeStyle: 'short' })
 
@@ -229,13 +305,22 @@ const quarantineTarget = ref<{ id: string; name: string; icon_url: string | null
 const selectedFilters = ref<string[]>([])
 
 const columns: TableColumn<ColumnKey>[] = [
-	{ key: 'instance', label: 'Instance' },
-	{ key: 'role', label: 'Role', width: '6rem' },
-	{ key: 'version', label: 'Version', width: '7rem' },
-	{ key: 'members', label: 'Members', width: '6rem' },
-	{ key: 'lastPlayed', label: 'Last played', width: '8rem' },
-	{ key: 'status', label: 'Status', width: '10rem' },
-	{ key: 'actions', label: 'Actions', width: '10rem', align: 'right' },
+	{ key: 'instance', label: uiText('shared-instances.instance', '实例', 'Instance') },
+	{ key: 'role', label: uiText('shared-instances.role', '身份', 'Role'), width: '6rem' },
+	{ key: 'version', label: uiText('shared-instances.version', '版本', 'Version'), width: '7rem' },
+	{ key: 'members', label: uiText('shared-instances.members', '成员', 'Members'), width: '6rem' },
+	{
+		key: 'lastPlayed',
+		label: uiText('shared-instances.last-played', '最近游玩', 'Last played'),
+		width: '8rem',
+	},
+	{ key: 'status', label: uiText('shared-instances.status', '状态', 'Status'), width: '10rem' },
+	{
+		key: 'actions',
+		label: uiText('shared-instances.actions', '操作', 'Actions'),
+		width: '10rem',
+		align: 'right',
+	},
 ]
 
 const {
@@ -280,10 +365,20 @@ const { data: bannedBy } = useQuery(
 	})),
 )
 const banStatusText = computed(() => {
-	if (!blacklist.value?.blacklisted) return 'Account allowed to use shared instances'
+	if (!blacklist.value?.blacklisted)
+		return uiText(
+			'shared-instances.allowed',
+			'该账号可以使用共享实例',
+			'Account allowed to use shared instances',
+		)
 	return bannedBy.value
-		? `Banned from shared instances by ${bannedBy.value.username}`
-		: 'Banned from shared instances'
+		? uiText(
+				'shared-instances.banned-by',
+				'已被 {username} 封禁共享实例权限',
+				`Banned from shared instances by ${bannedBy.value.username}`,
+				{ username: bannedBy.value.username },
+			)
+		: uiText('shared-instances.banned', '共享实例权限已封禁', 'Banned from shared instances')
 })
 
 const rows = computed<InstanceRow[]>(() => {
@@ -308,14 +403,22 @@ const filterMatchers: Record<FilterId, (row: InstanceRow) => boolean> = {
 const filterOptions = computed(() =>
 	(
 		[
-			['reported', 'Reported'],
-			['quarantined', 'Quarantined'],
-			['member', 'Member of'],
+			['reported', '已举报', 'Reported'],
+			['quarantined', '已隔离', 'Quarantined'],
+			['member', '所属成员', 'Member of'],
 		] as const
-	).map(([id, label]) => ({
-		id,
-		label: `${label} ${rows.value.filter(filterMatchers[id]).length}`,
-	})),
+	).map(([id, chineseLabel, englishLabel]) => {
+		const count = rows.value.filter(filterMatchers[id]).length
+		return {
+			id,
+			label: props.forceChinese
+				? t('shared-instances.filter-count', '{label}（{count}）', {
+						label: chineseLabel,
+						count,
+					})
+				: `${englishLabel} ${count}`,
+		}
+	}),
 )
 
 const visibleRows = computed(() => {
@@ -326,8 +429,10 @@ const visibleRows = computed(() => {
 onServerPrefetch(suspense)
 
 function roleLabel(row: InstanceRow) {
-	if (!row.membership) return 'Unknown'
-	return row.membership.join_type === 'owner' ? 'Owner' : 'Member'
+	if (!row.membership) return uiText('shared-instances.unknown', '未知', 'Unknown')
+	return row.membership.join_type === 'owner'
+		? uiText('shared-instances.owner', '所有者', 'Owner')
+		: uiText('shared-instances.member', '成员', 'Member')
 }
 
 function inspect(row: InstanceRow) {
@@ -348,14 +453,14 @@ function rowOptions(row: InstanceRow): ButtonMenuOption[] {
 	return [
 		{
 			id: 'lift-quarantine',
-			label: 'Lift quarantine',
+			label: uiText('shared-instances.lift-quarantine', '解除隔离', 'Lift quarantine'),
 			icon: LockOpenIcon,
 			shown: row.quarantineScope === 'instance',
 			action: () => liftQuarantine(row),
 		},
 		{
 			id: 'quarantine',
-			label: 'Quarantine',
+			label: uiText('shared-instances.quarantine', '隔离', 'Quarantine'),
 			icon: LockIcon,
 			tone: 'orange',
 			shown: row.quarantineScope === null,
@@ -363,10 +468,13 @@ function rowOptions(row: InstanceRow): ButtonMenuOption[] {
 		},
 		{
 			id: 'copy-link',
-			label: 'Copy inspector link',
+			label: uiText('shared-instances.copy-link', '复制检查器链接', 'Copy inspector link'),
 			icon: LinkIcon,
 			action: () =>
-				copyText(sharedInstanceInspectorUrl(props.userId, row.id), 'Inspector link copied'),
+				copyText(
+					sharedInstanceInspectorUrl(props.userId, row.id),
+					uiText('shared-instances.link-copied', '检查器链接已复制', 'Inspector link copied'),
+				),
 		},
 	]
 }

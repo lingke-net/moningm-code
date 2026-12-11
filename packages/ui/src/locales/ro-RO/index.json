@@ -480,7 +480,7 @@
     "defaultMessage": "{count} a fost eliminat (dezactivat)"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "Fișierele care nu sunt publicate în Modrinth nu sunt revizuite."
+    "defaultMessage": "Fișierele care nu sunt publicate în Moningm nu sunt revizuite."
   },
   "content.diff-modal.unknown-content-body": {
     "defaultMessage": "Niște conținut in serverul tău nu poate fi analizat și poate fi afectat de această schimbare."
@@ -1710,7 +1710,7 @@
     "defaultMessage": "Descărcați aplicația Modrinth"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Aplicația Modrinth se va deschide automat..."
+    "defaultMessage": "Aplicația Moningm se va deschide automat..."
   },
   "modal.open-in-app.title": {
     "defaultMessage": "Deschiderea aplicației Modrinth"
@@ -2169,7 +2169,7 @@
     "defaultMessage": "{count} {countPlural, plural, one {recent jucat} other {recent jucate}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {recent jucat} other {recent jucate}} de la Modrinth în ultimele 2 săptămâni"
+    "defaultMessage": "{count} {countPlural, plural, one {recent jucat} other {recent jucate}} de la Moningm în ultimele 2 săptămâni"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Acest proiect folosește un pachet de resurse personalizat"
@@ -2334,7 +2334,7 @@
     "defaultMessage": "Proiectul tău are mai multe environment-uri"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Tocmai am revizuit sistemul Environments pe Modrinth și acum sunt disponibile noi opțiuni. Asigurați-vă că ați selectat opțiunea corectă mai jos și apoi faceți clic pe „Verificați” când ați terminat!"
+    "defaultMessage": "Tocmai am revizuit sistemul Environments pe Moningm și acum sunt disponibile noi opțiuni. Asigurați-vă că ați selectat opțiunea corectă mai jos și apoi faceți clic pe „Verificați” când ați terminat!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Vă rugăm să examinați opțiunile de mai jos"
@@ -3036,7 +3036,7 @@
     "defaultMessage": "Unde ți-ar plăcea ca serverul să fie localizat?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Regiunea nu este listată? <link>Spuneți-ne unde doriți să vedeți în continuare Modrinth Hosting!</link>"
+    "defaultMessage": "Regiunea nu este listată? <link>Spuneți-ne unde doriți să vedeți în continuare Moningm Hosting!</link>"
   },
   "settings.account.title": {
     "defaultMessage": "Cont și securitate"

@@ -255,11 +255,11 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	downloadModrinthApp: {
 		id: 'app-marketing.hero.download-modrinth-app',
-		defaultMessage: 'Download Modrinth App',
+		defaultMessage: 'Download Moningm App',
 	},
 	downloadModrinthAppForOs: {
 		id: 'app-marketing.hero.download-modrinth-app-for-os',
-		defaultMessage: 'Download Modrinth App for {os}',
+		defaultMessage: 'Download Moningm App for {os}',
 	},
 	description: {
 		id: 'app-marketing.hero.description',
@@ -268,7 +268,7 @@ const messages = defineMessages({
 	},
 	downloadModrinthAppButton: {
 		id: 'app-marketing.hero.download-button',
-		defaultMessage: 'Download Modrinth App',
+		defaultMessage: 'Download Moningm App',
 	},
 	moreDownloadOptions: {
 		id: 'app-marketing.hero.more-download-options',
@@ -321,7 +321,7 @@ const messages = defineMessages({
 	},
 	playWithFavoriteModsDescription: {
 		id: 'app-marketing.features.play.description',
-		defaultMessage: 'Use Modrinth App to download and play with your favorite mods and modpacks.',
+		defaultMessage: 'Use Moningm App to download and play with your favorite mods and modpacks.',
 	},
 	shareModpacks: {
 		id: 'app-marketing.features.sharing.title',
@@ -404,7 +404,7 @@ const messages = defineMessages({
 	profileImportingDescription: {
 		id: 'app-marketing.features.importing.description',
 		defaultMessage:
-			'Import all your existing game instances from the launcher you were using before, and get started with Modrinth App in seconds!',
+			'Import all your existing game instances from the launcher you were using before, and get started with Moningm App in seconds!',
 	},
 	openSource: {
 		id: 'app-marketing.features.open-source.title',
@@ -437,7 +437,7 @@ const messages = defineMessages({
 	},
 	downloadModrinthAppBeta: {
 		id: 'app-marketing.download.title',
-		defaultMessage: 'Download Modrinth App (Beta)',
+		defaultMessage: 'Download Moningm App (Beta)',
 	},
 	downloadDescription: {
 		id: 'app-marketing.download.description',
@@ -503,16 +503,16 @@ const messages = defineMessages({
 	downloadTerms: {
 		id: 'app-marketing.download.terms',
 		defaultMessage:
-			'By downloading Modrinth App, you agree to our <terms-link>Terms</terms-link> and <privacy-link>Privacy Policy</privacy-link>.',
+			'By downloading Moningm App, you agree to our <terms-link>Terms</terms-link> and <privacy-link>Privacy Policy</privacy-link>.',
 	},
 	linuxDisclaimer: {
 		id: 'app-marketing.download.linux-disclaimer',
 		defaultMessage:
-			'The Linux versions of Modrinth App are <issues-link>known to have issues</issues-link> on certain systems and configurations. If Modrinth App is unstable on your system, we encourage you to try other apps like <prism-link>Prism Launcher</prism-link> to easily install Modrinth content.',
+			'The Linux versions of Moningm App are <issues-link>known to have issues</issues-link> on certain systems and configurations. If Moningm App is unstable on your system, we encourage you to try other apps like <prism-link>Prism Launcher</prism-link> to easily install Moningm content.',
 	},
 	appScreenshotAlt: {
 		id: 'app-marketing.hero.app-screenshot-alt',
-		defaultMessage: `Screenshot of Modrinth App with a Cobblemon instance opened to the 'Content' page.`,
+		defaultMessage: `Screenshot of Moningm App with a Cobblemon instance opened to the 'Content' page.`,
 	},
 	minecraftScreenshotAlt: {
 		id: 'app-marketing.hero.minecraft-screenshot-alt',
@@ -528,7 +528,7 @@ const messages = defineMessages({
 	},
 })
 
-const title = 'Download Modrinth App!'
+const title = 'Download Moningm App!'
 const description =
 	'Modrinth App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.'
 
@@ -875,7 +875,7 @@ useSeoMeta({
 					<div class="description">
 						<IntlFormatted :message-id="messages.openSourceDescription">
 							<template #github-link="{ children }">
-								<a href="https://github.com/modrinth/code" rel="noopener" target="_blank">
+								<a href="https://github.com/lingke-net/moningm-code" rel="noopener" target="_blank">
 									<component :is="() => children" />
 								</a>
 							</template>
@@ -1182,7 +1182,7 @@ useSeoMeta({
 					<template #issues-link="{ children }">
 						<a
 							class="underline hover:brightness-[--hover-brightness]"
-							href="https://github.com/modrinth/code/issues/3057"
+							href="https://github.com/lingke-net/moningm-code/issues/3057"
 							target="_blank"
 						>
 							<component :is="() => children" />

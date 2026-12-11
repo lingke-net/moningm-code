@@ -1,233 +1,188 @@
 <template>
 	<div class="markdown-body">
-		<h1>Content Rules</h1>
-		<p><em>Last modified: August 13, 2026</em></p>
+		<h1>内容规范</h1>
+		<p><em>最后修改日期：2026 年 8 月 13 日</em></p>
 
 		<p>
-			These Content Rules are to be considered part of our
-			<nuxt-link to="/legal/terms">Terms of Use</nuxt-link> and apply to any and all User
-			Contributions, Gaming Content, and use of Interactive Services (collectively, "Content").
+			本内容规范是
+			<nuxt-link to="/legal/terms">《使用条款》</nuxt-link>的一部分，适用于所有用户贡献、游戏内容及互动服务的使用（统称“内容”）。
 		</p>
 
 		<p>
-			If you find any violations of these Rules on our website, you should make us aware. You may
-			use the Report button on any project, version, or user page, or you may email us at
-			<a href="mailto:support@modrinth.com">support@modrinth.com</a>.
+			如果你发现网站上存在违反本规范的内容，请告知我们。你可以通过项目、版本或用户页面上的“举报”按钮提交举报，也可以发送邮件至
+			<a href="mailto:support@modrinth.com">support@modrinth.com</a>。
 		</p>
 
-		<h2 id="prohibited-content">1. Prohibited Content</h2>
+		<h2 id="prohibited-content">1. 禁止发布的内容</h2>
 
 		<p>
-			Content must in their entirety comply with all applicable federal, state, local, and
-			international laws and regulations. Without limiting the foregoing, Content must not:
+			内容必须整体遵守所有适用的联邦、州、地方及国际法律法规。除上述要求外，内容不得：
 		</p>
 		<ol>
 			<li>
-				Contain any material which is defamatory, obscene, indecent, abusive, offensive, harassing,
-				violent, hateful, inflammatory, harmful, damaging, disruptive, contradictory, or otherwise
-				objectionable.
+				包含诽谤、淫秽、不雅、辱骂、冒犯、骚扰、暴力、仇恨、煽动、有害、破坏、扰乱、相互矛盾或其他令人反感的材料。
 			</li>
 			<li>
-				Promote sexually explicit or pornographic material, violence, or discrimination based on
-				race, sex, gender, religion, nationality, disability, sexual orientation, or age.
+				宣扬露骨性内容或色情材料、暴力，或基于种族、性别、宗教、国籍、残障、性取向或年龄的歧视。
 			</li>
 			<li>
-				Infringe any patent, trademark, trade secret, copyright, or other intellectual property or
-				other rights of any other person.
+				侵犯他人的专利、商标、商业秘密、版权或其他知识产权或权利。
 			</li>
 			<li>
-				Violate the legal rights (including the rights of publicity and privacy) of others or
-				contain any material that could give rise to any civil or criminal liability under
-				applicable laws or regulations or that otherwise may be in conflict with our
-				<nuxt-link to="/legal/terms">Terms of Use</nuxt-link> or
-				<nuxt-link to="/legal/privacy">Privacy Policy</nuxt-link>.
+				侵犯他人的合法权利（包括公开权和隐私权），或包含可能依据适用法律法规引发民事或刑事责任的材料，或以其他方式违反我们的
+				<nuxt-link to="/legal/terms">《使用条款》</nuxt-link>或
+				<nuxt-link to="/legal/privacy">《隐私政策》</nuxt-link>。
 			</li>
 			<li>
-				Promote any illegal activity, or advocate, promote or assist any unlawful act, including
-				real-life drugs or illicit substances.
+				宣扬任何非法活动，或倡导、宣传或协助任何违法行为，包括现实中的毒品或违禁物质。
 			</li>
 			<li>
-				Cause annoyance, inconvenience, or needless anxiety or be likely to upset, embarrass, alarm,
-				annoy, harm, or deceive any other person.
+				造成他人烦扰、不便或不必要的焦虑，或可能使他人不安、难堪、恐慌、恼怒、受到伤害或受骗。
 			</li>
-			<li>Make or share intentionally wrong or misleading claims.</li>
+			<li>故意编造或传播错误或误导性陈述。</li>
 			<li>
-				Impersonate any person, or misrepresent your identity or affiliation with any person or
-				organization.
+				冒充任何人，或虚假陈述你的身份，或你与任何个人或组织的关系。
 			</li>
 			<li>
-				Give the impression that they emanate from or are endorsed by us or any other person or
-				entity, if this is not the case.
+				在事实并非如此时，使人误以为内容由我们或其他个人或实体发布或认可。
 			</li>
-			<li>Contain an excessive amount of profane language.</li>
+			<li>包含过多粗俗或亵渎性语言。</li>
 			<li>
-				Be designed to upload any data to a remote server (i.e. one that the user does not directly
-				choose to connect to in-game) without clear disclosure.
+				在未明确披露的情况下，将数据上传至远程服务器（即用户未在游戏中主动选择连接的服务器）。
 			</li>
 			<li>
-				Bypass restrictions placed by Mojang to prevent users from joining certain in-game servers.
+				绕过 Mojang 为阻止用户加入特定游戏内服务器而设置的限制。
 			</li>
 		</ol>
 
-		<h2 id="clear-and-honest-function">2. Clear and Honest Function</h2>
+		<h2 id="clear-and-honest-function">2. 清晰、真实地说明功能</h2>
 
 		<p>
-			Projects, a form of Content, must make a clear and honest attempt to describe their purpose in
-			designated areas on the project page. Necessary information must not be obscured in any way or
-			use confusing language or technical jargon when it is unnecessary.
+			项目作为内容的一种，必须在项目页面的指定区域清晰、真实地说明其用途。不得以任何方式隐瞒必要信息，也不得在没有必要时使用令人困惑的语言或技术术语。
 		</p>
 		<p>
-			Important information like content disclosures must always be described accurately and
-			appropriately.
+			内容披露等重要信息必须始终准确、恰当地说明。
 		</p>
 
-		<h3 id="general-expectations">2.1. General Expectations</h3>
+		<h3 id="general-expectations">2.1. 基本要求</h3>
 
 		<p>
-			From a project description, users should be able to understand what the project does and how
-			to use it. Projects must attempt to describe the following three things within their
-			description:
+			用户应能通过项目简介了解项目的功能及使用方法。项目简介应尽可能说明以下三点：
 		</p>
 		<ol type="a">
-			<li>what the project specifically does or adds</li>
-			<li>why someone should want to download the project</li>
-			<li>any other critical information the user must know before downloading</li>
+			<li>项目具体实现或新增了什么功能</li>
+			<li>用户为什么可能想要下载该项目</li>
+			<li>用户在下载前必须了解的其他重要信息</li>
 		</ol>
 
-		<h3 id="accessibility">2.2. Accessibility</h3>
+		<h3 id="accessibility">2.2. 可访问性</h3>
 
 		<p>
-			Project descriptions must be accessible so that they can be read through a variety of mediums.
-			All descriptions must have a plain-text version, though images, videos, and other content can
-			take priority if desired. Headers must not be used for body text.
+			项目简介必须便于通过各种媒介阅读。所有简介都必须提供纯文本版本，但可以根据需要优先展示图片、视频和其他内容。不得将标题格式用于正文。
 		</p>
 
 		<p>
-			Project descriptions must have an English-language translation unless they are exclusively
-			meant for use in a specific language, such as translation packs. Descriptions may provide
-			translations into other languages if desired.
+			除专门用于特定语言的项目（例如翻译包）外，项目简介必须提供英文译文。也可以根据需要提供其他语言的译文。
 		</p>
 
-		<h2 id="cheats-and-hacks">3. Cheats and Hacks</h2>
+		<h2 id="cheats-and-hacks">3. 作弊与黑客工具</h2>
 
 		<p>
-			Projects cannot contain or download "cheats", which we define as a client-side modification
-			that:
+			项目不得包含或下载“作弊工具”。我们将“作弊工具”定义为符合以下任一情形的客户端修改：
 		</p>
 		<ol>
-			<li>is advertised as a "cheat", "hack", or "hacked client"</li>
+			<li>被宣传为“作弊”“外挂”或“黑客客户端”；</li>
 			<li>
-				gives an unfair advantage in a multiplayer setting over other players that do not have a
-				comparable modification and does not provide a server-side opt-out
+				在多人游戏中，相较于未安装类似修改的其他玩家提供不公平优势，且未提供服务器端禁用选项；
 			</li>
 			<li>
-				contains any of the following functions without requiring a server-side opt-in:
+				包含以下任一功能，且无需服务器端明确启用：
 				<ol type="a">
-					<li>X-ray or the ability to see through opaque blocks</li>
-					<li>aim bot or aim assist</li>
-					<li>flight, speed, or other movement modifications</li>
-					<li>automatic or assisted PvP combat</li>
+					<li>透视或看穿不透明方块的能力；</li>
+					<li>自动瞄准或瞄准辅助；</li>
+					<li>飞行、加速或其他移动修改；</li>
+					<li>自动或辅助玩家对战（PvP）；</li>
 					<li>
-						active client-side hiding of third party modifications that have server-side opt-outs
+						在客户端主动隐藏可由服务器端禁用的第三方修改；
 					</li>
-					<li>item duplication</li>
+					<li>物品复制。</li>
 				</ol>
 			</li>
 		</ol>
 
-		<h2 id="copyright-and-legality-of-content">4. Copyright and Reuploads</h2>
+		<h2 id="copyright-and-legality-of-content">4. 版权与重新上传</h2>
 
 		<p>
-			You must own or have the necessary licenses, rights, consents, and permissions to store,
-			share, and distribute the Content that is uploaded under your Modrinth account.
+			你必须拥有或取得必要的许可、权利、同意和授权，才能存储、分享和分发通过你的 Moningm 账户上传的内容。
 		</p>
 
 		<p>
-			Content may not be directly reuploaded from another source without explicit permission from
-			the original author. If explicit permission has been granted, or it is a license-abiding
-			"fork", this restriction does not apply. We define "forks" as modified copies of a project
-			which have diverged substantially from the original project.
+			未经原作者明确许可，不得直接从其他来源重新上传内容。如果已获得明确许可，或重新上传的内容属于符合许可要求的“分支”，则不受此限制。我们将“分支”定义为相较于原项目已有重大差异的修改版本。
 		</p>
 
 		<p>
-			When uploading content you have the necessary permissions to distribute but did not author
-			yourself, you must make a meaningful effort to credit each original source properly.
+			如果你上传的内容并非由你创作，但你拥有分发该内容所需的许可，则必须尽力恰当地注明每个原始来源。
 		</p>
 
-		<h2 id="miscellaneous">5. Miscellaneous</h2>
+		<h2 id="miscellaneous">5. 其他事项</h2>
 
 		<p>
-			There are certain other small aspects to creating projects that all authors should attempt to
-			abide by. These will not be enforced as strictly, but abiding by all will result fewer
-			potential issues during project review, and a better project with more potential reach.
+			作者还应尽量遵守以下项目创建方面的要求。我们不会严格执行这些要求，但遵守要求有助于减少项目审核中的潜在问题，并提升项目质量和传播范围。
 		</p>
 		<ol>
 			<li>
-				All metadata, including license, environment information, tags, content disclosures, etc.
-				are filled out correctly and are consistent with information found elsewhere.
+				正确填写所有元数据，包括许可证、环境信息、标签和内容披露等，并确保与其他地方的信息一致。
 			</li>
 			<li>
-				Project titles are only the name of the project, without any other unnecessary filler data.
+				项目标题仅填写项目名称，不添加其他不必要的信息。
 			</li>
 			<li>
-				Project summaries contain a small summary of the project without any formatting and without
-				repeating the project title.
+				项目摘要应简要概述项目，不使用格式标记，也不重复项目标题。
 			</li>
-			<li>All external links lead to public resources that are relevant.</li>
+			<li>所有外部链接均应指向相关的公开资源。</li>
 			<li>
-				Gallery images are relevant to the project and do not give a false impression of the
-				project's contents.
+				图库图片应与项目相关，且不得使用户对项目内容产生错误印象。
 			</li>
-			<li>All dependencies must be specified in the Dependencies section of each version.</li>
+			<li>必须在每个版本的“依赖项”部分列出所有依赖项。</li>
 			<li>
-				"Additional files" are only used for special designated purposes, such as source JAR files.
-				In other words, separate versions and/or projects are used where appropriate instead of
-				additional files.
+				“附加文件”仅用于特定用途，例如源代码 JAR 文件。换言之，适当情况下应创建单独的版本和／或项目，而不是使用附加文件。
 			</li>
 			<li>
-				Files uploaded to a project should be directly related to the content of the initial project
-				page or a direct linear upgrade. Files with different functionality should not be uploaded
-				as new versions within a single project; instead, they should be published as separate
-				projects.
+				上传至项目的文件应与项目主页所述内容直接相关，或属于该项目的直接迭代升级。功能不同的文件不应作为同一项目的新版本上传，而应作为独立项目发布。
 			</li>
 			<li>
-				All applicable content disclosures are filled out accurately and maintained with up-to-date
-				information.
+				准确填写所有适用的内容披露，并及时更新相关信息。
 			</li>
 		</ol>
 
-		<h2 id="generative-ai">6. Usage of Generative "AI"</h2>
+		<h2 id="generative-ai">6. 生成式“人工智能”的使用</h2>
 
 		<p>
-			Projects must be forthright and honest about the usage of generative AI in their production,
-			publication, and within the project itself. Projects cannot be entirely or primarily comprised
-			of content created or derived from generative AI output.
+			项目必须如实说明在制作、发布及项目本身中对生成式人工智能的使用情况。项目不得全部或主要由生成式人工智能生成或衍生的内容构成。
 		</p>
 
-		<h3 id="disclosure-of-ai-generated-content">6.1. Disclosure of AI generated content</h3>
+		<h3 id="disclosure-of-ai-generated-content">6.1. 披露人工智能生成内容</h3>
 
-		<p>You must apply the appropriate “Contains AI-generated content” content disclosure when:</p>
+		<p>出现以下任一情况时，你必须选择相应的“包含人工智能生成内容”披露标签：</p>
 		<ol type="a">
-			<li>a substantial portion of the project's code is a product of AI output.</li>
+			<li>项目的大部分代码由人工智能生成；</li>
 			<li>
-				the project includes any assets that are primarily or entirely a product of AI output.
+				项目包含主要或完全由人工智能生成的素材；
 			</li>
-			<li>the project's design or functionality relies on the use of generative AI.</li>
+			<li>项目的设计或功能依赖生成式人工智能；</li>
 			<li>
-				any element of the project's page such as description or publishing relies on generative AI.
+				项目页面的任何元素（例如简介或发布内容）依赖生成式人工智能。
 			</li>
 		</ol>
 
-		<h3 id="prohibited-usage-of-ai">6.2. Prohibited AI generated content</h3>
+		<h3 id="prohibited-usage-of-ai">6.2. 禁止的人工智能生成内容</h3>
 
 		<ol type="a">
 			<li>
-				No images uploaded to a gallery, icon, description, or any other part of a project page may
-				be created or derived from generative AI output. Any such images may be removed.
+				不得在图库、图标、简介或项目页面的其他任何部分上传由生成式人工智能生成或衍生的图片。此类图片可能会被移除。
 			</li>
 			<li>
-				Projects may not be published publicly if the contents are primarily or entirely a product
-				of AI output.
+				如果项目内容主要或全部由人工智能生成，则不得公开发布。
 			</li>
 		</ol>
 	</div>
@@ -235,12 +190,12 @@
 
 <script setup>
 const description =
-	'The Content Rules of Modrinth, an open source modding platform focused on Minecraft.'
+	'Moningm 内容规范，说明平台内容发布和项目管理要求。'
 
 useSeoMeta({
-	title: 'Content Rules - Modrinth',
+	title: '内容规范 - Moningm',
 	description,
-	ogTitle: 'Content Rules',
+	ogTitle: '内容规范',
 	ogDescription: description,
 })
 </script>

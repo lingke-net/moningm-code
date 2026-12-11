@@ -148,7 +148,7 @@ pub(super) async fn execute(
                 "value": net_usd.to_string()
             },
             "receiver": address,
-            "note": "Payment from Modrinth creator monetization program",
+            "note": "Payment from Moningm creator monetization program",
             "recipient_type": wallet_type,
             "recipient_wallet": wallet,
             "sender_item_id": crate::models::ids::PayoutId::from(payout_id),

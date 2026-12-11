@@ -57,7 +57,7 @@ const messages = defineMessages({
 	body1: {
 		id: 'project.ai-image-warning-modal.body.1',
 		defaultMessage:
-			'Using AI-generated images to represent your project is not allowed. Attempting to work around detection may lead to your Modrinth account being suspended.',
+			'Using AI-generated images to represent your project is not allowed. Attempting to work around detection may lead to your Moningm account being suspended.',
 	},
 	body2: {
 		id: 'project.ai-image-warning-modal.body.2',

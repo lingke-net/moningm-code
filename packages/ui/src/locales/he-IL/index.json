@@ -1092,7 +1092,7 @@
     "defaultMessage": "קישור לעבודה"
   },
   "external-files.permissions-card.editor.modrinth-link-to-work": {
-    "defaultMessage": "נראה שזהו קישור של Modrinth. אם תוכן זה זמין ב-Modrinth, סביר להניח שהחבילה שלך יוצאה באופן שגוי. אם הורדת אותה מאתר אחר, נסה להוריד את גרסת Modrinth במקום זאת; לפעמים הקבצים אינם זהים."
+    "defaultMessage": "נראה שזהו קישור של Modrinth. אם תוכן זה זמין ב-Modrinth, סביר להניח שהחבילה שלך יוצאה באופן שגוי. אם הורדת אותה מאתר אחר, נסה להוריד את גרסת Moningm במקום זאת; לפעמים הקבצים אינם זהים."
   },
   "external-files.permissions-card.editor.notes-label": {
     "defaultMessage": "הערות"
@@ -1176,7 +1176,7 @@
     "defaultMessage": "פרויקט מקורי"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "ראינו את הקובץ הזה בעבר והכנו עבורך ייחוס. אם משהו נראה לא בסדר, אנא צור קשר עם תמיכת Modrinth דרך מרכז העזרה"
+    "defaultMessage": "ראינו את הקובץ הזה בעבר והכנו עבורך ייחוס. אם משהו נראה לא בסדר, אנא צור קשר עם תמיכת Moningm דרך מרכז העזרה"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "רישיון"
@@ -2469,7 +2469,7 @@
     "defaultMessage": "Visa"
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} לא יוכל לשלוח לך בקשות חברות, להזמין אותך למופעים משותפים או להזמין אותך לשרתי Modrinth Hosting."
+    "defaultMessage": "{username} לא יוכל לשלוח לך בקשות חברות, להזמין אותך למופעים משותפים או להזמין אותך לשרתי Moningm Hosting."
   },
   "profile.button.block": {
     "defaultMessage": "חסום"
@@ -3615,7 +3615,7 @@
     "defaultMessage": "המערכות שלנו מתריעות אוטומטית לצוות שלנו כאשר יש בעיה. אנחנו כבר עובדים על החזרתם לאינטרנט."
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "If you recently purchased your Modrinth Hosting server, it is currently in a queue and will appear here as soon as it's ready. <warning>Do not attempt to purchase a new server.</warning>"
+    "defaultMessage": "If you recently purchased your Moningm Hosting server, it is currently in a queue and will appear here as soon as it's ready. <warning>Do not attempt to purchase a new server.</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "אם אתם זקוקים לתמיכה אישית בנוגע למצב השרת שלכם, אנא צרו קשר עם תמיכת Modrinth."
@@ -3648,10 +3648,10 @@
     "defaultMessage": "תקופת הניסיון שלך בשרת Medal הסתיימה והשרת שלך הושעה. אנא שדרג כדי להמשיך להשתמש בשרת."
   },
   "servers.medal-listing.notice.suspended": {
-    "defaultMessage": "השרת שלך הושעה. אנא עדכן את פרטי החיוב שלך או צור קשר עם תמיכת Modrinth לקבלת מידע נוסף."
+    "defaultMessage": "השרת שלך הושעה. אנא עדכן את פרטי החיוב שלך או צור קשר עם תמיכת Moningm לקבלת מידע נוסף."
   },
   "servers.medal-listing.notice.suspended-with-reason": {
-    "defaultMessage": "השרת שלך הושעה: {reason}. אנא עדכן את פרטי החיוב שלך או צור קשר עם תמיכת Modrinth לקבלת מידע נוסף."
+    "defaultMessage": "השרת שלך הושעה: {reason}. אנא עדכן את פרטי החיוב שלך או צור קשר עם תמיכת Moningm לקבלת מידע נוסף."
   },
   "servers.medal-listing.upgrade-button": {
     "defaultMessage": "עדכן"
@@ -3828,7 +3828,7 @@
     "defaultMessage": "באיזה מיקום תרצה שהשרת שלך יימצא?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "אזור לא מופיע ברשימה? <link>ספר לנו היכן תרצה לראות את Modrinth Hosting בפעם הבאה!</link>"
+    "defaultMessage": "אזור לא מופיע ברשימה? <link>ספר לנו היכן תרצה לראות את Moningm Hosting בפעם הבאה!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "סינגפור"
@@ -3966,7 +3966,7 @@
     "defaultMessage": "תוצאות החיפוש"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "כ-{percentage}% מאפליקציית Modrinth זמינה בשפה זו."
+    "defaultMessage": "כ-{percentage}% מאפליקציית Moningm זמינה בשפה זו."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "נתמכים {percentage}%"
@@ -4554,7 +4554,7 @@
     "defaultMessage": "משתמש זה עזר לנו לבדוק פרויקטים של Shader ב-Modrinth לפני שהשקנו אותם בינואר 2023."
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "משתמש זה השתתף במבחן אלפא סגור של Modrinth Hosting לפני שהשקנו את גרסת הבטא של Modrinth Hosting בנובמבר 2024."
+    "defaultMessage": "משתמש זה השתתף במבחן אלפא סגור של Moningm Hosting לפני שהשקנו את גרסת הבטא של Moningm Hosting בנובמבר 2024."
   },
   "user.profile.badge.moderator.about.2": {
     "defaultMessage": "מנהלי תוכן במודרינת' סוקרים פרויקטים, מטפלים בדוחות ועוזרים לשמור על בטיחותה."

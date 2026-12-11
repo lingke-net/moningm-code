@@ -3,8 +3,10 @@ import { injectModrinthClient } from '@modrinth/ui'
 import { useQuery } from '@tanstack/vue-query'
 
 import ModerationReportCard from '~/components/ui/moderation/ModerationReportCard.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { enrichReportBatch } from '~/helpers/moderation.ts'
 
+const t = useModerationChinese()
 const client = injectModrinthClient()
 const reportId = String(useRouteId('report'))
 
@@ -19,7 +21,7 @@ const { data: report } = useQuery({
 			console.error('Error fetching report:', error)
 			throw createError({
 				statusCode: 404,
-				statusMessage: 'Report not found',
+				statusMessage: t('report-not-found', '未找到举报记录'),
 			})
 		}
 	},

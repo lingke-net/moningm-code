@@ -5,13 +5,13 @@
 				<div class="flex shrink-0 flex-wrap items-center gap-2 pb-2.5">
 					<Tabs v-model:value="activeReviewTab" wrap :tabs="rightPanelTabs" />
 					<div class="ml-auto flex items-center gap-1">
-						<Tooltip v-if="!pending && project" text="Reset issues">
+						<Tooltip v-if="!pending && project" :text="t('reset-issues', '重置问题')">
 							<Button
 								type="quiet"
 								size="sm"
 								icon-only
 								:disabled="resetting"
-								aria-label="Reset issues"
+								:aria-label="t('reset-issues', '重置问题')"
 								@click="resetIssuesModal?.show()"
 							>
 								<RotateCounterClockwiseIcon aria-hidden="true" />
@@ -29,25 +29,34 @@
 		</DefineReviewConversation>
 		<NewModal
 			ref="resetIssuesModal"
-			header="Reset all issues"
+			:header="t('reset-all-issues', '重置所有问题')"
 			max-width="800px"
 			danger
 			:initial-focus="() => resetCancelButton?.element ?? null"
 		>
 			<div class="flex max-w-[35rem] flex-col gap-4">
 				<p class="m-0">
-					This will discard your issue changes and move all previous issues back to Re-rev. issues.
+					{{
+						t(
+							'reset-issues-description',
+							'此操作会放弃你对问题所做的更改，并将所有历史问题移回重新审核问题。',
+						)
+					}}
 				</p>
 				<p class="m-0">
-					Revert all customizations restores default issue messages while keeping custom issue
-					messages and all issue toggles and selections.
+					{{
+						t(
+							'revert-customizations-description',
+							'恢复所有自定义设置会还原默认的问题消息，同时保留自定义问题消息以及所有问题开关和选项。',
+						)
+					}}
 				</p>
 			</div>
 			<template #actions>
 				<div class="flex flex-wrap justify-end gap-2">
 					<Button ref="resetCancelButton" @click="resetIssuesModal?.hide()">
 						<XIcon />
-						Cancel
+						{{ t('cancel', '取消') }}
 					</Button>
 					<Button
 						type="colored"
@@ -55,7 +64,7 @@
 						:disabled="pending || resetting"
 						@click="revertCustomizations"
 					>
-						Revert all customizations
+						{{ t('revert-customizations', '恢复所有自定义设置') }}
 					</Button>
 					<Button
 						type="colored"
@@ -64,7 +73,7 @@
 						@click="resetAllIssues"
 					>
 						<TrashIcon />
-						Reset issues
+						{{ t('reset-issues', '重置问题') }}
 					</Button>
 				</div>
 			</template>
@@ -107,7 +116,7 @@
 			<template #slicer><Slicer :key="projectId" /></template>
 		</ProjectReviewLayout>
 		<template #fallback>
-			<p class="m-0 p-4 text-secondary" role="status">Loading...</p>
+			<p class="m-0 p-4 text-secondary" role="status">{{ t('loading', '加载中……') }}</p>
 		</template>
 	</ClientOnly>
 </template>
@@ -125,6 +134,7 @@ import {
 	useModerationKeybinds,
 	useModerationSettings,
 } from '~/composables/moderation'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { isStaff } from '~/helpers/users.js'
 import { injectProjectReviewPageContext } from '~/providers/project-review'
 import { previousReviewLinkUrls } from '~/providers/project-review/project-links'
@@ -170,6 +180,7 @@ import Versions from './versions/index.vue'
 
 const [DefineReviewConversation, ReviewConversation] = createReusableTemplate()
 
+const t = useModerationChinese()
 const shortcuts = provideReviewShortcuts(createReviewShortcuts())
 function useShortcut(...args: Parameters<typeof shortcuts.register>) {
 	onScopeDispose(shortcuts.register(...args))
@@ -372,14 +383,18 @@ const rightPanelTabs = computed(() => [
 		? [
 				{
 					value: 're-review',
-					label: `Re-review (${previousIssues.remainingReReviewIssues.value.length})`,
+					label: t('re-review-tab', '重新审核（{count}）', {
+						count: previousIssues.remainingReReviewIssues.value.length.toLocaleString('zh-CN'),
+					}),
 				},
 			]
 		: []),
-	{ value: 'thread', label: 'Thread' },
+	{ value: 'thread', label: t('thread-tab', '讨论') },
 	{
 		value: 'issues',
-		label: `Issues (${issueCount.value})`,
+		label: t('issues-tab', '问题（{count}）', {
+			count: issueCount.value.toLocaleString('zh-CN'),
+		}),
 	},
 ])
 

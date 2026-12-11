@@ -603,11 +603,11 @@ const messages = defineMessages({
 	},
 	bioFallbackUser: {
 		id: 'profile.bio.fallback.user',
-		defaultMessage: 'A Modrinth user.',
+		defaultMessage: 'A Moningm user.',
 	},
 	bioFallbackCreator: {
 		id: 'profile.bio.fallback.creator',
-		defaultMessage: 'A Modrinth creator.',
+		defaultMessage: 'A Moningm creator.',
 	},
 	collectionLabel: {
 		id: 'profile.label.collection',
@@ -689,7 +689,7 @@ const messages = defineMessages({
 	blockUserAdmonitionBody: {
 		id: 'profile.block-user.admonition-body',
 		defaultMessage:
-			'{username} will not be able to send you friend requests, invite you to shared instances or invite you to Modrinth Hosting servers.',
+			'{username} will not be able to send you friend requests, invite you to shared instances or invite you to Moningm Hosting servers.',
 	},
 	blockUserSuccessTitle: {
 		id: 'profile.block-user.success-title',

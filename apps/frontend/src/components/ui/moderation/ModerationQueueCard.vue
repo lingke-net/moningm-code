@@ -39,7 +39,7 @@
 						<div
 							class="flex items-center gap-2 rounded-full border border-solid border-surface-5 bg-surface-4 px-2.5 py-1"
 						>
-							<span class="text-sm text-secondary">Requesting</span>
+							<span class="text-sm text-secondary">{{ t('request-status', '申请状态') }}</span>
 							<Badge
 								:type="
 									queueEntry.project.visibility === 'public'
@@ -51,7 +51,7 @@
 						</div>
 						<div
 							v-if="showExternalDependencies"
-							v-tooltip="'External dependencies'"
+							v-tooltip="t('external-dependencies', '外部依赖')"
 							class="flex items-center gap-1 rounded-full border border-solid border-surface-5 bg-surface-4 px-2.5 py-1"
 						>
 							<FileIcon aria-hidden="true" class="size-4 text-secondary" />
@@ -88,7 +88,9 @@
 			<div class="flex items-center gap-3">
 				<div class="flex flex-col items-end">
 					<span
-						v-tooltip="`Since ${formatDateTimeFull(queuedDate.toDate())}`"
+						v-tooltip="
+							t('queued-since', '自 {date}', { date: formatDateTimeFull(queuedDate.toDate()) })
+						"
 						class="text-base text-secondary"
 						:class="{
 							'text-red': daysInQueue > 4,
@@ -99,22 +101,29 @@
 					</span>
 					<span
 						v-if="initialQueuedDate"
-						v-tooltip="`First submitted ${formatDateTimeFull(initialQueuedDate.toDate())}`"
+						v-tooltip="
+							t('first-submitted-at', '首次提交时间：{date}', {
+								date: formatDateTimeFull(initialQueuedDate.toDate()),
+							})
+						"
 						class="text-sm text-secondary"
 					>
-						First submitted
-						{{ formatRelativeTime(initialQueuedDate.toISOString()) }}
+						{{
+							t('first-submitted', '首次提交 {date}', {
+								date: formatRelativeTime(initialQueuedDate.toISOString()),
+							})
+						}}
 					</span>
 				</div>
 
 				<div class="flex items-center gap-2">
-					<CopyCode v-tooltip="'Copy project ID'" :text="queueEntry.project.id" />
+					<CopyCode v-tooltip="t('copy-project-id', '复制项目 ID')" :text="queueEntry.project.id" />
 					<CopyLinkButton
-						v-tooltip="'Copy project link'"
-						:url="`https://modrinth.com/project/${queueEntry.project.id}`"
+						v-tooltip="t('copy-project-link', '复制项目链接')"
+						:url="`https://moningm.com/project/${queueEntry.project.id}`"
 					/>
 					<ButtonLink
-						v-tooltip="'Open moderation thread'"
+						v-tooltip="t('open-moderation-thread', '打开审核讨论')"
 						:href="`/project/${queueEntry.project.id}/moderation`"
 						target="_blank"
 						circular
@@ -123,10 +132,10 @@
 						<ExternalIcon />
 					</ButtonLink>
 					<IconButton
-						v-tooltip="'Begin review'"
+						v-tooltip="t('begin-review', '开始审核')"
 						type="colored"
 						color="orange"
-						:label="'Begin review'"
+						:label="t('begin-review', '开始审核')"
 						@click="openProjectForReview"
 					>
 						<ScaleIcon />
@@ -156,8 +165,10 @@ import dayjs from 'dayjs'
 import { computed, ref, shallowRef, useTemplateRef } from 'vue'
 
 import CreatorStatusStats from '~/components/CreatorStatusStats.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import type { ModerationProject } from '~/helpers/moderation'
 
+const t = useModerationChinese()
 const formatRelativeTime = useRelativeTime()
 const formatDateTimeFull = useFormatDateTime({
 	weekday: 'short',
@@ -226,12 +237,12 @@ const formattedDate = computed(() => {
 		props.queueEntry.project.queued ||
 		props.queueEntry.project.published ||
 		props.queueEntry.project.updated
-	if (!date) return 'Unknown'
+	if (!date) return t('unknown-date', '未知')
 
 	try {
 		return formatRelativeTime(dayjs(date).toISOString())
 	} catch {
-		return 'Unknown'
+		return t('unknown-date', '未知')
 	}
 })
 

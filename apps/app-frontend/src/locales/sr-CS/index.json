@@ -135,7 +135,7 @@
     "message": "Prihvati sve"
   },
   "app.ads-consent.body": {
-    "message": "Reklame omogućavaju da Modrinth radi i finansiraju isplate kreatorima. Naši partneri mogu da čuvaju i koriste kolačiće u aplikaciji da bi personalizovali reklame i merili performanse."
+    "message": "Reklame omogućavaju da Moningm radi i finansiraju isplate kreatorima. Naši partneri mogu da čuvaju i koriste kolačiće u aplikaciji da bi personalizovali reklame i merili performanse."
   },
   "app.ads-consent.manage": {
     "message": "Upravljaj podešavanjima"
@@ -165,7 +165,7 @@
     "message": "Sakrij ime"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Smanji Modrinth App kada se Minecraft pokrene."
+    "message": "Smanji Moningm App kada se Minecraft pokrene."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Smanji aplikaciju"
@@ -189,7 +189,7 @@
     "message": "Sakrij desnu bočnu traku"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Prikaži sigurnosno upozorenje pre instaliranja Modrinth Pack-a (.mrpack) koji nije hostovan na Modrinth-u."
+    "message": "Prikaži sigurnosno upozorenje pre instaliranja Moningm Pack-a (.mrpack) koji nije hostovan na Modrinth-u."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Upozoti me prije instalacije nepoznatih modpackova"
@@ -207,7 +207,7 @@
     "message": "Početna i sadržaj"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "Instance koje ste sakrili sa Vaše biblioteke na ovom računaru. Sakrivene instance se ne sinhronizuju sa Vašim Modrinth nalogom."
+    "message": "Instance koje ste sakrili sa Vaše biblioteke na ovom računaru. Sakrivene instance se ne sinhronizuju sa Vašim Moningm nalogom."
   },
   "app.browse.add-servers-to-instance": {
     "message": "Dodavanje servera na instancu"
@@ -945,7 +945,7 @@
     "message": "Opozovi objavljivanje i napusti {count} deljenih instanci"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {Ovim će deljena instanca biti izbrisana sa Modrinthovih servera. Korisnici koji je koriste u aplikaciji Modrinth prestaće da dobijaju ažuriranja, a instanca će biti uklonjena iz tvoje biblioteke.} few {Ovim će deljene instance biti izbrisane sa Modrinthovih servera. Korisnici koji ih koriste u aplikaciji Modrinth prestaće da dobijaju ažuriranja, a instance će biti uklonjene iz tvoje biblioteke.} other {Ovim će deljene instance biti izbrisane sa Modrinthovih servera. Korisnici koji ih koriste u aplikaciji Modrinth prestaće da dobijaju ažuriranja, a instance će biti uklonjene iz tvoje biblioteke.}}"
+    "message": "{count, plural, one {Ovim će deljena instanca biti izbrisana sa Modrinthovih servera. Korisnici koji je koriste u aplikaciji Moningm prestaće da dobijaju ažuriranja, a instanca će biti uklonjena iz tvoje biblioteke.} few {Ovim će deljene instance biti izbrisane sa Modrinthovih servera. Korisnici koji ih koriste u aplikaciji Moningm prestaće da dobijaju ažuriranja, a instance će biti uklonjene iz tvoje biblioteke.} other {Ovim će deljene instance biti izbrisane sa Modrinthovih servera. Korisnici koji ih koriste u aplikaciji Moningm prestaće da dobijaju ažuriranja, a instance će biti uklonjene iz tvoje biblioteke.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Povlačenje deljene instance iz objave} few {Povlačenje # deljene instance iz objave} other {Povlačenje # deljenih instanci iz objave}}"
@@ -1143,7 +1143,7 @@
     "message": "Modrinth Ponos"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "Dobio si ove skinove za donaciju za prikupljanje sredstava Modrinth Ponos tokom Meseca ponosa."
+    "message": "Dobio si ove skinove za donaciju za prikupljanje sredstava Moningm Ponos tokom Meseca ponosa."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -1167,10 +1167,10 @@
     "message": "Selektor skina"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Preuzimanje Modrinth aplikacije v{version} je završeno. Ponovo učitaj da bi ažurirao sada ili automatski kada zatvoriš Modrinth aplikaciju."
+    "message": "Preuzimanje Moningm aplikacije v{version} je završeno. Ponovo učitaj da bi ažurirao sada ili automatski kada zatvoriš Moningm aplikaciju."
   },
   "app.update-popup.body.linux": {
-    "message": "Dostupna je Modrinth aplikacija v{version}. Koristi menadžer paketa da bi ažurirao za najnovije funkcije i ispravke!"
+    "message": "Dostupna je Moningm aplikacija v{version}. Koristi menadžer paketa da bi ažurirao za najnovije funkcije i ispravke!"
   },
   "app.update-popup.body.metered": {
     "message": "Modrinth aplikacija v{version} je sada dostupna! Pošto si na mreži sa ograničenjem interneta, nismo je automatski preuzeli."
@@ -1272,7 +1272,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Prijavi se na Modrinth račun</link> da bi dodao prijatelje i vidio šta igraju!"
+    "message": "<link>Prijavi se na Moningm račun</link> da bi dodao prijatelje i vidio šta igraju!"
   },
   "hosting.play.not-ready": {
     "message": "Ova instanca nije dostupna za pokretanje. Proveri njen status instalacije u svojoj biblioteci."

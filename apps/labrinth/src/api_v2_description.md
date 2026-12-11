@@ -4,7 +4,7 @@
 ## Authentication
 
 This API has two options for authentication: personal access tokens and [OAuth2](https://en.wikipedia.org/wiki/OAuth).
-All tokens are tied to a Modrinth user and use the `Authorization` header of the request.
+All tokens are tied to a Moningm user and use the `Authorization` header of the request.
 
 Example:
 
@@ -67,7 +67,7 @@ Higher rate limits are granted only in very rare cases. If you believe your use 
 
 ## User Agents
 
-To access the Modrinth API, you **must** use provide a uniquely-identifying `User-Agent` header.
+To access the Moningm API, you **must** use provide a uniquely-identifying `User-Agent` header.
 Providing a user agent that only identifies your HTTP client library (such as "okhttp/4.9.3") increases the likelihood that we will block your traffic.
 It is recommended, but not required, to include contact information in your user agent.
 This allows us to contact you if we would like a change in your application's behavior without having to block your traffic.
@@ -84,7 +84,7 @@ In the event of a breaking API change, the API version in the URL path is bumped
 
 ### Migrations
 
-Inside the following spoiler, you will be able to find all changes between versions of the Modrinth API, accompanied by tips and a guide to migrate applications to newer versions.
+Inside the following spoiler, you will be able to find all changes between versions of the Moningm API, accompanied by tips and a guide to migrate applications to newer versions.
 
 <details><summary>API v1 to API v2</summary>
 
@@ -97,7 +97,7 @@ These bullet points cover most changes in the v2 API, but please note that field
 - New search fields: `project_type`, `gallery`
   - The gallery field is an array of URLs to images that are part of the project's gallery
 - The gallery is a new feature which allows the user to upload images showcasing their mod to the CDN which will be displayed on their mod page
-- Internal change: Any project file uploaded to Modrinth is now validated to make sure it's a valid Minecraft mod, Modpack, etc.
+- Internal change: Any project file uploaded to Moningm is now validated to make sure it's a valid Minecraft mod, Modpack, etc.
   - For example, a Forge 1.17 mod with a JAR not containing a mods.toml will not be allowed to be uploaded to Modrinth
 - In project creation, projects may not upload a mod with no versions to review, however they can be saved as a draft
   - Similarly, for version creation, a version may not be uploaded without any files

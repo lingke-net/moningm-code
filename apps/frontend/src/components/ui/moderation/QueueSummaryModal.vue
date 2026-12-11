@@ -4,8 +4,10 @@ import { AutoLink, Button, injectModrinthClient, NewModal } from '@modrinth/ui'
 import { ref, useTemplateRef } from 'vue'
 
 import { useGeneratedState } from '~/composables/generated'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { getProjectTypeForUrlShorthand } from '~/helpers/projects.js'
 
+const t = useModerationChinese()
 const props = defineProps<{
 	completedIds: string[]
 	skippedIds: string[]
@@ -67,10 +69,12 @@ defineExpose({ show, hide })
 </script>
 
 <template>
-	<NewModal ref="modalRef" header="Queue completed">
+	<NewModal ref="modalRef" :header="t('queue-completed', '队列审核完成')">
 		<div class="flex flex-col gap-4">
 			<div v-if="completedEntries.length > 0" class="flex flex-col gap-2">
-				<span class="font-bold text-contrast">Completed ({{ completedEntries.length }})</span>
+				<span class="font-bold text-contrast">
+					{{ t('completed-projects', '已完成（{count}）', { count: completedEntries.length }) }}
+				</span>
 				<ul class="m-0 flex list-none flex-col gap-1 p-0">
 					<li v-for="entry in completedEntries" :key="entry.id">
 						<AutoLink :to="entry.link" class="text-primary hover:underline">{{
@@ -81,7 +85,9 @@ defineExpose({ show, hide })
 			</div>
 
 			<div v-if="skippedEntries.length > 0" class="flex flex-col gap-2">
-				<span class="font-bold text-contrast">Skipped ({{ skippedEntries.length }})</span>
+				<span class="font-bold text-contrast">
+					{{ t('skipped-projects', '已跳过（{count}）', { count: skippedEntries.length }) }}
+				</span>
 				<ul class="m-0 flex list-none flex-col gap-1 p-0">
 					<li v-for="entry in skippedEntries" :key="entry.id">
 						<AutoLink :to="entry.link" class="text-primary hover:underline">{{
@@ -95,7 +101,7 @@ defineExpose({ show, hide })
 				v-if="completedEntries.length === 0 && skippedEntries.length === 0"
 				class="text-secondary"
 			>
-				No projects were reviewed during this queue.
+				{{ t('no-projects-reviewed', '本次队列中没有审核任何项目。') }}
 			</div>
 
 			<div class="flex justify-end gap-2">
@@ -106,11 +112,15 @@ defineExpose({ show, hide })
 					@click="reviewSkipped"
 				>
 					<ScaleIcon />
-					Review skipped ({{ skippedEntries.length }})
+					{{
+						t('review-skipped-projects', '审核已跳过项目（{count}）', {
+							count: skippedEntries.length,
+						})
+					}}
 				</Button>
 				<Button @click="hide">
 					<XIcon />
-					Close
+					{{ t('close', '关闭') }}
 				</Button>
 			</div>
 		</div>

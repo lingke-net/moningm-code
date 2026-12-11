@@ -1451,8 +1451,8 @@ pub async fn remove_all_related_files(
         }
     }
 
-    // Iterate over all Modrinth project file paths in the json, and remove them
-    // (There should be few, but this removes any files the .mrpack intended as Modrinth projects but were unrecognized)
+    // Iterate over all Moningm project file paths in the json, and remove them
+    // (There should be few, but this removes any files the .mrpack intended as Moningm projects but were unrecognized)
     for file in pack.files {
         if crate::state::content_store::is_managed_content_path(
             file.path.as_str(),

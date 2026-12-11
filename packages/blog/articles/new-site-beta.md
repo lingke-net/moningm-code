@@ -1,6 +1,6 @@
 ---
-title: '(April Fools 2023) Powering up your experience: Modrinth Technologies™️ beta launch!'
-short_title: '(April Fools 2023) Modrinth Technologies™️ beta launch!'
+title: '(April Fools 2023) Powering up your experience: Moningm Technologies™️ beta launch!'
+short_title: '(April Fools 2023) Moningm Technologies™️ beta launch!'
 summary: Welcome to the new era of Modrinth. We can't wait to hear your feedback.
 short_summary: Power up your experience.
 date: 2023-04-01T00:00:00-08:00

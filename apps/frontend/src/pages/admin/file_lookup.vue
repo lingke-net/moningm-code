@@ -1,6 +1,6 @@
 <template>
 	<div>
-		<h2 class="m-0 mb-4 text-2xl font-semibold">File lookup</h2>
+		<h2 class="m-0 mb-4 text-2xl font-semibold">{{ t('file-lookup.title', '文件查询') }}</h2>
 		<div class="card flex flex-col gap-3">
 			<div
 				class="border-highlight-gray hover:bg-button-hover relative flex h-32 cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed bg-button-bg p-8 transition-colors"
@@ -10,10 +10,10 @@
 				@dragenter.prevent
 			>
 				<p class="mx-auto mb-0 flex items-center gap-2 text-center text-lg font-bold text-primary">
-					<UploadIcon /> Select file to lookup
+					<UploadIcon /> {{ t('file-lookup.select-file', '选择要查询的文件') }}
 				</p>
 				<p class="mx-auto mt-0 text-center text-sm text-secondary">
-					Drag and drop or click here to browse
+					{{ t('file-lookup.drop-file', '拖放文件到此处，或点击浏览文件') }}
 				</p>
 				<input ref="fileInput" type="file" class="hidden" @change="handleFileSelect" />
 			</div>
@@ -26,15 +26,17 @@
 
 				<div v-if="loadingHash" class="flex items-center gap-2 text-sm text-secondary">
 					<SpinnerIcon class="h-4 w-4 animate-spin" />
-					Calculating hashes...
+					{{ t('file-lookup.calculating-hashes', '正在计算哈希值…') }}
 				</div>
 				<div v-if="loadingLookup" class="flex items-center gap-2 text-sm text-secondary">
 					<SpinnerIcon class="h-4 w-4 animate-spin" />
-					Looking up file on Modrinth...
+					{{ t('file-lookup.searching', '正在查询文件…') }}
 				</div>
 
 				<template v-if="fileHashes">
-					<h3 class="mb-0 text-lg font-extrabold text-contrast">File hashes:</h3>
+					<h3 class="mb-0 text-lg font-extrabold text-contrast">
+						{{ t('file-lookup.hashes', '文件哈希值：') }}
+					</h3>
 					<div class="flex flex-col gap-2">
 						<span class="text-xs text-secondary">SHA512:</span>
 						<CopyCode :text="fileHashes.sha512" />
@@ -47,7 +49,9 @@
 			</template>
 
 			<template v-if="lookupResult">
-				<h3 class="mb-0 text-lg font-extrabold text-contrast">Modrinth project:</h3>
+				<h3 class="mb-0 text-lg font-extrabold text-contrast">
+					{{ t('file-lookup.project', '关联项目：') }}
+				</h3>
 				<nuxt-link
 					class="flex w-fit items-center gap-2 text-lg font-semibold text-contrast hover:underline"
 					target="_blank"
@@ -57,18 +61,24 @@
 					{{ lookupResult.name }}
 				</nuxt-link>
 				<CopyCode :text="lookupResult.projectId" />
-				<h3 class="mb-0 text-lg font-extrabold text-contrast">Modrinth version:</h3>
+				<h3 class="mb-0 text-lg font-extrabold text-contrast">
+					{{ t('file-lookup.version', '关联版本：') }}
+				</h3>
 				<nuxt-link
 					class="text-blue hover:underline"
 					:to="`/project/${lookupResult.projectId}/version/${lookupResult.versionId}`"
 					target="_blank"
 				>
-					Version {{ lookupResult.versionNumber }}
+					{{
+						t('file-lookup.version-number', '版本 {version}', {
+							version: lookupResult.versionNumber,
+						})
+					}}
 				</nuxt-link>
 				<CopyCode :text="lookupResult.versionId" />
 			</template>
 
-			<Admonition v-if="lookupError" type="critical" header="Lookup failed">
+			<Admonition v-if="lookupError" type="critical" :header="t('file-lookup.failed', '查询失败')">
 				{{ lookupError }}
 			</Admonition>
 		</div>
@@ -87,8 +97,11 @@ import {
 } from '@modrinth/ui'
 import type { Project, Version } from '@modrinth/utils'
 
+import { useAdminChinese } from '~/composables/admin-chinese'
+
 const { addNotification } = injectNotificationManager()
 
+const t = useAdminChinese()
 const formatBytes = useFormatBytes()
 
 const fileInput = ref<HTMLInputElement>()
@@ -162,8 +175,8 @@ async function calculateHashesAndLookup(file: File): Promise<void> {
 	} catch (error) {
 		console.error('Error calculating hashes:', error)
 		addNotification({
-			title: 'Hash calculation failed',
-			text: 'Failed to calculate file hashes.',
+			title: t('file-lookup.hash-error-title', '哈希计算失败'),
+			text: t('file-lookup.hash-error', '无法计算文件哈希值。'),
 			type: 'error',
 		})
 	} finally {
@@ -197,9 +210,9 @@ async function lookupFile(hash: string): Promise<void> {
 		}
 	} catch (error: any) {
 		if (error.status === 404) {
-			lookupError.value = `File not found on Modrinth across projects you have access to.`
+			lookupError.value = t('file-lookup.not-found', '在你有权访问的项目中找不到此文件。')
 		} else {
-			lookupError.value = getApiErrorMessage(error, 'Failed to lookup file.')
+			lookupError.value = getApiErrorMessage(error, t('file-lookup.error', '文件查询失败。'))
 		}
 	}
 }

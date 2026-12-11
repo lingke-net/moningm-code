@@ -9,8 +9,8 @@ export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE' | 'QUERY'
 export type RequestOptions = {
 	/**
 	 * API to use for this request
-	 * - 'labrinth': Main Modrinth API (resolves to labrinthBaseUrl)
-	 * - 'archon': Modrinth Hosting API (resolves to archonBaseUrl)
+	 * - 'labrinth': Main Moningm API (resolves to labrinthBaseUrl)
+	 * - 'archon': Moningm Hosting API (resolves to archonBaseUrl)
 	 * - 'sharedinstances': Shared Instances API (resolves to sharedInstancesBaseUrl)
 	 * - string: Custom base URL (e.g., 'https://custom-api.com')
 	 */

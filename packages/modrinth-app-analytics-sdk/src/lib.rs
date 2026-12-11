@@ -1,4 +1,4 @@
-//! Records Modrinth App analytics events and sends them to the ingest
+//! Records Moningm App analytics events and sends them to the ingest
 //! endpoint.
 //!
 //! Events are queued in memory and sent in batches by a background task,

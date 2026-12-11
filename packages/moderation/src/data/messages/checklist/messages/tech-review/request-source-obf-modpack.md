@@ -8,13 +8,13 @@ If the files listed are your own, please follow the instructions below, otherwis
 
 ## Obfuscation on Modrinth
 
-To ensure the safety of all Modrinth users, projects may only be uploaded with obfuscated code under specific circumstances.</br>
+To ensure the safety of all Moningm users, projects may only be uploaded with obfuscated code under specific circumstances.</br>
 
 - Projects that use third-party code or assets required by law or licensing restrictions to remain obfuscated.
 - Projects where the obfuscation demonstrably benefits end users in a way critical to its functionality or safety.
 - Projects where obfuscation is required to prevent the bypass of critical authorization checks.
 
-### Uploading your project to Modrinth without obfuscation
+### Uploading your project to Moningm without obfuscation
 
 If your project does NOT qualify for one of the above exemptions, we ask that you:
 

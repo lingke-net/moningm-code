@@ -99,34 +99,34 @@ const hasChanged = computed(
 const isMac = ref(false)
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
-	listen: { id: 'moderation.keybinds.listen', defaultMessage: 'Press a key…' },
+	listen: { id: 'moderation.keybinds.zh.listen', defaultMessage: '请按下按键…' },
 	change: {
-		id: 'moderation.keybinds.change',
-		defaultMessage: '{setting}: {binding}. Activate to change the binding.',
+		id: 'moderation.keybinds.zh.change',
+		defaultMessage: '{setting}：{binding}。激活以更改快捷键。',
 	},
 	recording: {
-		id: 'moderation.keybinds.recording',
-		defaultMessage: '{setting}: listening for a shortcut. Press Escape to clear this binding.',
+		id: 'moderation.keybinds.zh.recording',
+		defaultMessage: '{setting}：正在监听快捷键。按 Escape 清除此快捷键。',
 	},
 	projectScope: {
-		id: 'moderation.keybinds.scope-project-page',
-		defaultMessage: 'Used on project pages when project page shortcuts are enabled.',
+		id: 'moderation.keybinds.zh.scope-project-page',
+		defaultMessage: '启用项目页面快捷键后，可在项目页面使用。',
 	},
 	globalScope: {
-		id: 'moderation.keybinds.scope-global',
-		defaultMessage: 'Can be used anywhere on the website.',
+		id: 'moderation.keybinds.zh.scope-global',
+		defaultMessage: '可在网站的任意位置使用。',
 	},
 	techScope: {
-		id: 'moderation.keybinds.scope-tech',
-		defaultMessage: 'Used within the tech review pages.',
+		id: 'moderation.keybinds.zh.scope-tech',
+		defaultMessage: '在技术审核页面中使用。',
 	},
 	reset: {
-		id: 'moderation.keybinds.reset-default',
-		defaultMessage: 'Reset to default',
+		id: 'moderation.keybinds.zh.reset-default',
+		defaultMessage: '重置为默认值',
 	},
 	notBound: {
-		id: 'moderation.keybinds.not-bound',
-		defaultMessage: 'Not bound',
+		id: 'moderation.keybinds.zh.not-bound',
+		defaultMessage: '未设置',
 	},
 })
 

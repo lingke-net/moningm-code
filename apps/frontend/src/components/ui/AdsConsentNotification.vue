@@ -43,7 +43,7 @@ const messages = defineMessages({
 	body: {
 		id: 'ads-consent.body',
 		defaultMessage:
-			'Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies on the website to personalize ads and measure performance.',
+			'Ads make Moningm possible and fund creator payouts. Our partners may store or access cookies on the website to personalize ads and measure performance.',
 	},
 	manage: {
 		id: 'ads-consent.manage',

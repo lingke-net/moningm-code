@@ -531,7 +531,7 @@
     "defaultMessage": "{count} borttagna"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "Filer som inte publiceras på Modrinth granskas inte."
+    "defaultMessage": "Filer som inte publiceras på Moningm granskas inte."
   },
   "content.diff-modal.unknown-content-body": {
     "defaultMessage": "Något innehåll på din server kunde inte analyseras och kommer kanske påverkas av denna ändring."
@@ -1290,7 +1290,7 @@
     "defaultMessage": "Automatiskt tillskriven"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Vi har sett den här filen tidigare och har förberett en tillskrivning för dig. Om något verkar fel, vänligen kontakta Modrinth support genom hjälpcentret"
+    "defaultMessage": "Vi har sett den här filen tidigare och har förberett en tillskrivning för dig. Om något verkar fel, vänligen kontakta Moningm support genom hjälpcentret"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Licens"
@@ -3018,16 +3018,16 @@
     "defaultMessage": "Håll filer uppdaterade när servern ändras"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Skaffa Modrinth App"
+    "defaultMessage": "Skaffa Moningm App"
   },
   "modal.open-in-app.opening-automatically": {
     "defaultMessage": "Modrinth App kommer att öppnas automatiskt..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Öppnar Modrinth App"
+    "defaultMessage": "Öppnar Moningm App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Varför använda Modrinth App"
+    "defaultMessage": "Varför använda Moningm App"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Fäll ihop"
@@ -3222,7 +3222,7 @@
     "defaultMessage": "En Modrinth-användare."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} kommer inte att kunna skicka vänförfrågningar eller bjuda in dig till delade instanser och Modrinth Hosting-servrar."
+    "defaultMessage": "{username} kommer inte att kunna skicka vänförfrågningar eller bjuda in dig till delade instanser och Moningm Hosting-servrar."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Är du säker på att du vill blocka den här användaren?"
@@ -3864,7 +3864,7 @@
     "defaultMessage": "Spelades senast {count} {countPlural, plural, one {gång} other {gånger}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "Spelades på Modrinth {count} {countPlural, plural, one {gång} other {gånger}} i de 2 sista veckorna"
+    "defaultMessage": "Spelades på Moningm {count} {countPlural, plural, one {gång} other {gånger}} i de 2 sista veckorna"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Detta projektet använder ett modpaket"
@@ -4197,7 +4197,7 @@
     "defaultMessage": "Ditt projekt har flera miljöer"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Vi har just gjort om miljösystemet på Modrinth och nya alternativ finns nu tillgängliga. Vänligen kontrollera att rätt alternativ är valt nedan och klicka sedan på 'Verifiera' när du är klar!"
+    "defaultMessage": "Vi har just gjort om miljösystemet på Moningm och nya alternativ finns nu tillgängliga. Vänligen kontrollera att rätt alternativ är valt nedan och klicka sedan på 'Verifiera' när du är klar!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Vänligen granska alternativen nedan"
@@ -4542,13 +4542,13 @@
     "defaultMessage": "Shaderläsare"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "Vi kan inte garantera att allt innehåll på Modrinth har lämpliga etiketter."
+    "defaultMessage": "Vi kan inte garantera att allt innehåll på Moningm har lämpliga etiketter."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Innehållsetiketter för ljuskänslighetsutlösare är självtilldelade av skaparna som laddar upp deras innehåll på Modrinth. De här projekten har inte gått igenom någon säkerhetstest."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "Att använda innehåll på Modrinth görs på egen risk. Håll dig säker! 💚"
+    "defaultMessage": "Att använda innehåll på Moningm görs på egen risk. Håll dig säker! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Visa inte det här igen"
@@ -5472,7 +5472,7 @@
     "defaultMessage": "Ny server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Installera moddar, bjud in vänner och spela tillsammans, allt från Modrinth App."
+    "defaultMessage": "Installera moddar, bjud in vänner och spela tillsammans, allt från Moningm App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Välj dina favorit moddar så hanterar vi resten."
@@ -5643,7 +5643,7 @@
     "defaultMessage": "Ladda om"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Ett fel inträffade när du återprenumererade till din Modrinth server."
+    "defaultMessage": "Ett fel inträffade när du återprenumererade till din Moningm server."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Fel vid återprenumerering"
@@ -5754,7 +5754,7 @@
     "defaultMessage": "Spela server"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Spela med Modrinth App"
+    "defaultMessage": "Spela med Moningm App"
   },
   "servers.play.card.launcher.download-button": {
     "defaultMessage": "Ladda ner modpaket"
@@ -5796,7 +5796,7 @@
     "defaultMessage": "Försök igen"
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Ditt Modrinth Hosting-köp slutfördes."
+    "defaultMessage": "Ditt Moningm Hosting-köp slutfördes."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Lyckat köp"
@@ -5892,7 +5892,7 @@
     "defaultMessage": "Vart vill du att din server ska vara placerad?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Är området inte med i listan? <link>Berätta vart du vill se Modrinth Hosting härnäst!</link>"
+    "defaultMessage": "Är området inte med i listan? <link>Berätta vart du vill se Moningm Hosting härnäst!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "Singapore"
@@ -5967,7 +5967,7 @@
     "defaultMessage": "Ställ in server"
   },
   "servers.setup.onboarding.step.choose.description": {
-    "defaultMessage": "Välj ditt favoritmodpaket från Modrinth eller välj en moddläsare och lägg till moddarna du vill ha."
+    "defaultMessage": "Välj ditt favoritmodpaket från Moningm eller välj en moddläsare och lägg till moddarna du vill ha."
   },
   "servers.setup.onboarding.step.choose.title": {
     "defaultMessage": "Välj vad du vill spela"
@@ -5985,7 +5985,7 @@
     "defaultMessage": "Din server är redo. Här är vad du behöver göra för att börja spela!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Välkommen till Modrinth Hosting"
+    "defaultMessage": "Välkommen till Moningm Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Du blir hastighetsbegränsad. Vänligen försök igen senare."
@@ -6117,7 +6117,7 @@
     "defaultMessage": "Synkronisera tema mellan enheter"
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Logga in på Modrinth för att synkronisera tema"
+    "defaultMessage": "Logga in på Moningm för att synkronisera tema"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Synka med system"
@@ -6135,7 +6135,7 @@
     "defaultMessage": "Sökresultat"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Runt {percentage} % av Modrinth App finns tillgängligt i det här språket."
+    "defaultMessage": "Runt {percentage} % av Moningm App finns tillgängligt i det här språket."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage} % stött"
@@ -6951,7 +6951,7 @@
     "defaultMessage": "Okända filvarningar"
   },
   "unknown-file-warning-modal.reviewed-files": {
-    "defaultMessage": "Filer som inte publiceras på Modrinth granskas inte."
+    "defaultMessage": "Filer som inte publiceras på Moningm granskas inte."
   },
   "unknown-file-warning-modal.unrecognized-files": {
     "defaultMessage": "Okända filer"
@@ -7059,16 +7059,16 @@
     "defaultMessage": "Ladda upp nya versioner"
   },
   "user.profile.badge.alpha.about.1": {
-    "defaultMessage": "Den här användaren har varit med sedan Modrinth alfa, som avslutades i november 2020."
+    "defaultMessage": "Den här användaren har varit med sedan Moningm alfa, som avslutades i november 2020."
   },
   "user.profile.badge.alpha.name": {
     "defaultMessage": "Alfa-testare"
   },
   "user.profile.badge.beta.about.1": {
-    "defaultMessage": "Den här användaren har varit med sedan Modrinth beta, som avslutades i februari 2022."
+    "defaultMessage": "Den här användaren har varit med sedan Moningm beta, som avslutades i februari 2022."
   },
   "user.profile.badge.beta.link": {
-    "defaultMessage": "Klicka för att läsa om lanseringen av Modrinth Beta."
+    "defaultMessage": "Klicka för att läsa om lanseringen av Moningm Beta."
   },
   "user.profile.badge.beta.name": {
     "defaultMessage": "Beta-testare"
@@ -7080,7 +7080,7 @@
     "defaultMessage": "{download_sum} nedladdningar"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Den här användaren arbetar för Modrinth som en innehållsmoderator."
+    "defaultMessage": "Den här användaren arbetar för Moningm som en innehållsmoderator."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Innehållsmoderator"

@@ -1,6 +1,6 @@
 ---
-title: Modrinth Hosting in the App
-summary: Buy, setup, and manage your server all in the Modrinth App.
+title: Moningm Hosting in the App
+summary: Buy, setup, and manage your server all in the Moningm App.
 date: 2026-04-12T13:30:00-08:00
 authors: ['AJfd8YH6', 'bOHH0P9Z', '6EjnV9Uf', 'LnK8MbX7']
 ---
@@ -11,18 +11,18 @@ This release also includes a redesigned server console which has been brought ov
 
 ### Tl;dr
 
-- Modrinth Hosting in the app
-- New Modrinth Hosting page and server card states
+- Moningm Hosting in the app
+- New Moningm Hosting page and server card states
 - New server purchase flow
 - New server resubscribe flow
 - Overhauled server settings
 - New server console and instance logs page
 
-## Modrinth Hosting Page
+## Moningm Hosting Page
 
-The Modrinth Hosting page has gotten a fresh coat of paint, with new server card states like server provisioning and upcoming cancellation.
+The Moningm Hosting page has gotten a fresh coat of paint, with new server card states like server provisioning and upcoming cancellation.
 
-![A screenshot of the Modrinth Hosting tab in the app, showing the user's servers](./server-list.webp)
+![A screenshot of the Moningm Hosting tab in the app, showing the user's servers](./server-list.webp)
 
 ## Server Purchase Flow
 

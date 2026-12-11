@@ -13,7 +13,7 @@
 					v-model="currentMessageFilter"
 					class="!w-full flex-grow sm:!w-[200px] sm:flex-grow-0"
 					:options="messageFilterTypes"
-					:placeholder="formatMessage(commonMessages.filterByLabel)"
+					:placeholder="t('reports.filter-by', '筛选条件')"
 					trigger-type="base"
 					trigger-size="lg"
 					@select="goToPage(1)"
@@ -34,7 +34,7 @@
 					v-model="currentSortTypeSorting"
 					class="!w-full flex-grow sm:!w-[150px] sm:flex-grow-0 lg:!w-[150px]"
 					:options="sortTypes"
-					:placeholder="formatMessage(commonMessages.sortByLabel)"
+					:placeholder="t('reports.sort-by', '排序方式')"
 					trigger-type="base"
 					trigger-size="lg"
 					@select="goToPage(1)"
@@ -56,7 +56,7 @@
 					:options="reportFilterOptions"
 					:max-height="500"
 					dropdown-min-width="360px"
-					no-options-message="no options found"
+					:no-options-message="t('reports.no-options', '没有匹配项')"
 					:searchable="reportFilterOptions.length > 6"
 					:max-tag-rows="1"
 					fit-content
@@ -73,8 +73,10 @@
 							<span class="min-w-0 flex-1 truncate px-0.5 font-semibold text-inherit">
 								{{
 									currentReporterOrProject.length === 0
-										? 'All reports'
-										: `${currentReporterOrProject.length} selected`
+										? t('reports.all-reports', '全部举报')
+										: t('reports.selected-count', '已选 {count} 项', {
+												count: currentReporterOrProject.length,
+											})
 								}}
 							</span>
 							<ChevronLeftIcon
@@ -95,7 +97,7 @@
 								class="flex flex-row gap-2 px-4"
 							>
 								<span class="font-semibold text-primary">
-									{{ section.key }}
+									{{ filterSectionLabel(section.key) }}
 								</span>
 								<Checkbox v-model="section.enabled" />
 							</div>
@@ -120,7 +122,9 @@
 									class="h-5 w-5 shrink-0 text-primary"
 									:class="currentReporterOrProject.length === 0 ? 'text-contrast' : 'text-primary'"
 								/>
-								<span class="min-w-0 flex-1 font-semibold leading-tight">All reports</span>
+								<span class="min-w-0 flex-1 font-semibold leading-tight">
+									{{ t('reports.all-reports', '全部举报') }}
+								</span>
 								<span class="flex shrink-0 items-center justify-center text-brand">
 									<CheckIcon
 										v-if="currentReporterOrProject.length === 0"
@@ -133,42 +137,52 @@
 					</template>
 				</MultiSelect>
 
-				<TeleportPopoutMenu label="Advanced filters" size="lg" :auto-focus="false">
+				<TeleportPopoutMenu
+					:label="t('reports.advanced-filters', '高级筛选')"
+					size="lg"
+					:auto-focus="false"
+				>
 					<template #trigger>
 						<BlendIcon aria-hidden="true" />
-						Advanced filters
+						{{ t('reports.advanced-filters', '高级筛选') }}
 					</template>
 					<template #panel>
 						<div class="flex min-w-64 flex-col gap-3">
 							<div class="flex flex-col gap-2">
-								<span class="text-sm font-semibold text-secondary">Report target</span>
+								<span class="text-sm font-semibold text-secondary">
+									{{ t('reports.report-target', '举报对象') }}
+								</span>
 								<Combobox
 									v-model="currentReportTargetFilter"
 									class="!w-full"
 									:options="reportTargetFilterTypes"
-									:placeholder="formatMessage(commonMessages.filterByLabel)"
+									:placeholder="t('reports.filter-by', '筛选条件')"
 									@select="goToPage(1)"
 								/>
 							</div>
 							<div class="flex min-w-64 flex-col gap-3">
 								<div class="flex flex-col gap-2">
-									<span class="text-sm font-semibold text-secondary">Issue type</span>
+									<span class="text-sm font-semibold text-secondary">
+										{{ t('reports.issue-type', '问题类型') }}
+									</span>
 									<Combobox
 										v-model="currentReportIssueFilter"
 										class="!w-full"
 										:options="reportIssueFilterTypes"
-										:placeholder="formatMessage(commonMessages.filterByLabel)"
+										:placeholder="t('reports.filter-by', '筛选条件')"
 										@select="goToPage(1)"
 									/>
 								</div>
 							</div>
 							<div class="flex flex-col gap-2">
-								<span class="text-sm font-semibold text-secondary">Project type</span>
+								<span class="text-sm font-semibold text-secondary">
+									{{ t('reports.project-type', '项目类型') }}
+								</span>
 								<Combobox
 									v-model="currentProjectTypeFilter"
 									class="!w-full"
 									:options="projectTypeFilterTypes"
-									:placeholder="formatMessage(commonMessages.filterByLabel)"
+									:placeholder="t('reports.filter-by', '筛选条件')"
 									@select="goToPage(1)"
 								/>
 							</div>
@@ -178,8 +192,13 @@
 			</template>
 			<template #meta>
 				<div v-if="!isLoading && sortedReports.length > 0">
-					Showing {{ formatNumber(pageStart) }}–{{ formatNumber(pageEnd) }} of
-					{{ formatNumber(sortedReports.length) }} reports
+					{{
+						t('reports.showing-range', '正在显示 {start}–{end} 条，共 {total} 条举报', {
+							start: formatNumber(pageStart),
+							end: formatNumber(pageEnd),
+							total: formatNumber(sortedReports.length),
+						})
+					}}
 				</div>
 			</template>
 		</ModerationQueueToolbar>
@@ -189,7 +208,7 @@
 			v-else-if="paginatedReports.length === 0"
 			class="universal-card flex h-24 items-center justify-center text-secondary"
 		>
-			No reports in queue.
+			{{ t('reports.empty-queue', '举报队列为空。') }}
 		</div>
 		<div v-else class="flex flex-col gap-4 overflow-x-clip">
 			<ReportCard
@@ -224,7 +243,6 @@ import {
 	Checkbox,
 	Combobox,
 	type ComboboxOption,
-	commonMessages,
 	formatReportType,
 	injectModrinthClient,
 	MultiSelect,
@@ -241,9 +259,11 @@ import ModerationFilterCount from '~/components/ui/moderation/ModerationFilterCo
 import ModerationQueueSkeleton from '~/components/ui/moderation/ModerationQueueSkeleton.vue'
 import ModerationQueueToolbar from '~/components/ui/moderation/ModerationQueueToolbar.vue'
 import ReportCard from '~/components/ui/moderation/ModerationReportCard.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { enrichReportBatch } from '~/helpers/moderation.ts'
 
-useHead({ title: 'Reports queue - Modrinth' })
+const t = useModerationChinese()
+useHead({ title: t('reports.title', '举报队列 - Moningm') })
 
 const { formatMessage } = useVIntl()
 const formatNumber = useFormatNumber()
@@ -309,37 +329,37 @@ const isLoading = computed(() => reportsPending.value || allReports.value == nul
 
 const SORT_VALUES = ['oldest', 'newest'] as const
 const sortTypes: ComboboxOption<string>[] = [
-	{ value: 'oldest', label: 'Oldest' },
-	{ value: 'newest', label: 'Newest' },
+	{ value: 'oldest', label: t('reports.sort-oldest', '最早举报') },
+	{ value: 'newest', label: t('reports.sort-newest', '最新举报') },
 ]
 
 const MESSAGE_FILTERS = [
-	{ value: 'all', name: 'All' },
-	{ value: 'unread', name: 'Unread' },
-	{ value: 'read', name: 'Read' },
-	{ value: 'involved', name: 'Involved' },
+	{ value: 'all', name: t('reports.messages-all', '全部消息') },
+	{ value: 'unread', name: t('reports.messages-unread', '未读') },
+	{ value: 'read', name: t('reports.messages-read', '已读') },
+	{ value: 'involved', name: t('reports.messages-involved', '我参与的') },
 ] as const
 const MESSAGE_FILTER_VALUES = MESSAGE_FILTERS.map((filter) => filter.value)
 
 const PROJECT_TYPE_FILTERS = [
-	{ value: 'all', name: 'All project types' },
-	{ value: 'modpack', name: 'Modpacks' },
-	{ value: 'mod', name: 'Mods' },
-	{ value: 'resourcepack', name: 'Resource Packs' },
-	{ value: 'datapack', name: 'Data Packs' },
-	{ value: 'plugin', name: 'Plugins' },
-	{ value: 'shader', name: 'Shaders' },
-	{ value: 'minecraft_java_server', name: 'Servers' },
-	{ value: 'shared-instance', name: 'Shared instance' },
+	{ value: 'all', name: t('reports.project-types-all', '全部项目类型') },
+	{ value: 'modpack', name: t('reports.project-type-modpacks', '整合包') },
+	{ value: 'mod', name: t('reports.project-type-mods', '模组') },
+	{ value: 'resourcepack', name: t('reports.project-type-resource-packs', '资源包') },
+	{ value: 'datapack', name: t('reports.project-type-data-packs', '数据包') },
+	{ value: 'plugin', name: t('reports.project-type-plugins', '插件') },
+	{ value: 'shader', name: t('reports.project-type-shaders', '光影') },
+	{ value: 'minecraft_java_server', name: t('reports.project-type-servers', '服务器') },
+	{ value: 'shared-instance', name: t('reports.project-type-shared-instance', '共享实例') },
 ] as const
 const PROJECT_TYPE_VALUES = PROJECT_TYPE_FILTERS.map((filter) => filter.value)
 
 const REPORT_TARGET_FILTERS = [
-	{ value: 'all', name: 'All' },
-	{ value: 'project', name: 'Projects' },
-	{ value: 'user', name: 'Users' },
-	{ value: 'version', name: 'Versions' },
-	{ value: 'shared-instance', name: 'Shared instances' },
+	{ value: 'all', name: t('reports.targets-all', '全部对象') },
+	{ value: 'project', name: t('reports.targets-projects', '项目') },
+	{ value: 'user', name: t('reports.targets-users', '用户') },
+	{ value: 'version', name: t('reports.targets-versions', '版本') },
+	{ value: 'shared-instance', name: t('reports.targets-shared-instances', '共享实例') },
 ] as const
 const REPORT_TARGET_VALUES = REPORT_TARGET_FILTERS.map((filter) => filter.value)
 
@@ -379,7 +399,8 @@ const currentSortTypeSorting = ref(parseAllowed(route.query.sort, SORT_VALUES, '
 const currentMessageFilter = ref(parseAllowed(route.query.messages, MESSAGE_FILTER_VALUES, 'all'))
 const currentMessageFilterName = computed(
 	() =>
-		MESSAGE_FILTERS.find((filter) => filter.value === currentMessageFilter.value)?.name ?? 'All',
+		MESSAGE_FILTERS.find((filter) => filter.value === currentMessageFilter.value)?.name ??
+		t('reports.messages-all', '全部消息'),
 )
 const currentProjectTypeFilter = ref(
 	parseAllowed(route.query.projectType, PROJECT_TYPE_VALUES, 'all'),
@@ -483,6 +504,16 @@ type FilterSection = {
 	key: 'project' | 'reporter' | 'target'
 	enabled: boolean
 }
+
+function filterSectionLabel(key: FilterSection['key']) {
+	const labels = {
+		project: t('reports.section-projects', '项目'),
+		reporter: t('reports.section-reporters', '举报人'),
+		target: t('reports.section-targets', '举报对象'),
+	}
+	return labels[key]
+}
+
 const hiddenSections = ref<FilterSection[]>([
 	{ key: 'project', enabled: true },
 	{ key: 'reporter', enabled: true },
@@ -524,7 +555,7 @@ const reportFilterOptions = computed<MultiSelectItem<string>[]>(() => {
 	}
 
 	if (Object.keys(uniqueProjectIds).length !== 0) {
-		options.push({ type: 'section-header', label: 'Projects' })
+		options.push({ type: 'section-header', label: t('reports.section-projects', '项目') })
 		Object.values(uniqueProjectIds)
 			.sort((a, b) =>
 				a.report_item_count === b.report_item_count
@@ -541,7 +572,7 @@ const reportFilterOptions = computed<MultiSelectItem<string>[]>(() => {
 	}
 
 	if (Object.keys(uniqueReporterIds).length !== 0) {
-		options.push({ type: 'section-header', label: 'Reporters' })
+		options.push({ type: 'section-header', label: t('reports.section-reporters', '举报人') })
 		Object.values(uniqueReporterIds)
 			.sort((a, b) =>
 				a.report_item_count === b.report_item_count
@@ -558,7 +589,7 @@ const reportFilterOptions = computed<MultiSelectItem<string>[]>(() => {
 	}
 
 	if (Object.keys(uniqueTargetIds).length !== 0) {
-		options.push({ type: 'section-header', label: 'Targets' })
+		options.push({ type: 'section-header', label: t('reports.section-targets', '举报对象') })
 		Object.values(uniqueTargetIds)
 			.sort((a, b) =>
 				a.report_item_count === b.report_item_count
@@ -779,7 +810,7 @@ const reportTargetFilterTypes = computed<ComboboxOption<string>[]>(() =>
 const reportIssueFilterTypes = computed<ComboboxOption<string>[]>(() => {
 	const issueTypes = new Set((allReports.value ?? []).map((report) => report.report_type))
 	const options = [
-		{ value: 'all', name: 'All' },
+		{ value: 'all', name: t('reports.issue-types-all', '全部问题类型') },
 		...Array.from(issueTypes)
 			.sort()
 			.map((type) => ({
