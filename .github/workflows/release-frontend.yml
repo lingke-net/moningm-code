@@ -1,0 +1,98 @@
+# Knossos 前端编译版发布（GitHub Actions → GitHub Release）
+#
+# 用途：在 GitHub 的机器上以生产模式构建 Modrinth 前端（Knossos），
+# 把编译产物打包发布到仓库的 Releases 页面，服务器上下载解压即可运行。
+#
+# 使用方法：
+#   1. 把本文件放到你的 Fork 仓库的 .github/workflows/release-frontend.yml
+#   2. 发布方式二选一：
+#      a. 推一个版本 tag：git tag v0.1.0 && git push origin v0.1.0
+#      b. Actions 页面手动运行 "Release Knossos frontend"，填版本号（如 v0.1.0）
+#   3. 构建完成后，仓库 Releases 页面会出现对应版本，
+#      附件 knossos-frontend-<版本号>.tar.gz 即编译产物，
+#      解压后 `node .output/server/index.mjs` 运行
+#      （用 PORT / HOST 环境变量控制监听端口和地址）。
+#
+# API 地址：默认 https://api.moningm.com/v2/，可用仓库 Variables 里的
+# API_BASE_URL 或手动触发时的输入框覆盖。注意构建时会向该地址请求一次
+# 状态数据（分类/加载器等标签），所以构建当时 Labrinth 必须公网可达；
+# API 地址会写进产物，换域名需要重新发布一版。
+
+name: Release Knossos frontend
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: '发布版本号（如 v0.1.0）'
+        required: true
+        type: string
+      api_base_url:
+        description: 'Labrinth API 地址（带 /v2/ 结尾），留空则用仓库变量或默认值'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-frontend-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # 自托管关键：上游默认目标是 Cloudflare，这里切到 Node 服务器
+      NITRO_PRESET: node-server
+      NODE_ENV: production
+      VERSION: ${{ inputs.version || github.ref_name }}
+      BASE_URL: ${{ inputs.api_base_url || vars.API_BASE_URL || 'https://api.moningm.com/v2/' }}
+      BROWSER_BASE_URL: ${{ inputs.api_base_url || vars.API_BASE_URL || 'https://api.moningm.com/v2/' }}
+    steps:
+      - name: 显示构建参数
+        run: |
+          echo "版本：$VERSION"
+          echo "API 地址：$BASE_URL"
+
+      - uses: actions/checkout@v4
+
+      - name: 安装 pnpm（版本读 package.json 的 packageManager）
+        uses: pnpm/action-setup@v4
+
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: 安装依赖
+        run: pnpm install --frozen-lockfile
+
+      - name: 生成 i18n 覆盖率文件（与上游 pages:build 一致）
+        run: pnpm i18n:coverage
+
+      - name: 构建前端（生产模式）
+        run: pnpm --filter @modrinth/frontend build
+
+      - name: 打包产物
+        run: |
+          tar -czf "knossos-frontend-${VERSION}.tar.gz" -C apps/frontend .output
+          ls -lh "knossos-frontend-${VERSION}.tar.gz"
+
+      - name: 发布到 GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.VERSION }}
+          name: Knossos frontend ${{ env.VERSION }}
+          body: |
+            Moningm 前端（Knossos）生产编译产物。
+
+            - API 地址：${{ env.BASE_URL }}
+            - 运行：解压后 `node .output/server/index.mjs`（PORT / HOST 控制监听）
+          files: knossos-frontend-${{ env.VERSION }}.tar.gz
+          fail_on_unmatched_files: true
