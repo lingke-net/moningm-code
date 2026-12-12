@@ -1,6 +1,6 @@
-## Supported Languages
+## 支持的语言
 
-%R5.1% we ask that you confirm all selected languages are accurate. \
-Currently, you've selected %PROJECT_LANGUAGE_COUNT% [Languages](%PROJECT_LANGUAGE_SETTINGS%).
+%R5.1%，我们要求你确认所有选中的语言都准确无误。\
+目前，你选择了 %PROJECT_LANGUAGE_COUNT% 种[语言](%PROJECT_LANGUAGE_SETTINGS%)。
 
-Selected languages should represent what players can expect to see on your server, and all players should be able to get the full experience out of your server even if they only understand one of the selected languages.
+所选语言应代表玩家在你的服务器上实际能看到的语言；即使玩家只懂其中一种所选语言，也应能获得完整的服务器体验。

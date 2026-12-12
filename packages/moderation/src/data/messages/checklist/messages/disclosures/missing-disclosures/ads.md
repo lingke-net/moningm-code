@@ -1,1 +1,1 @@
-- [Advertisements](%DISCLOSURES_FAQ_ADS_LINK%) or sponsored promotions of outside content.
+- [广告](%DISCLOSURES_FAQ_ADS_LINK%)，或对外部内容的赞助推广。

@@ -1,1 +1,1 @@
-- 3.3d: Automatic or assisted PvP combat
+- 3.3d：自动或辅助 PvP 战斗

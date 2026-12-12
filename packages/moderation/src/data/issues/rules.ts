@@ -40,26 +40,35 @@ const escapeHtml = md().utils.escapeHtml
 
 const optInTypes = ['X-ray', 'Aimbot', 'Movement', 'PvP', 'Hiding', 'Dupes']
 
+const optInTypeLabels: Record<string, string> = {
+	'X-ray': 'X 光透视',
+	Aimbot: '自动瞄准',
+	Movement: '移动',
+	PvP: 'PvP',
+	Hiding: '隐藏',
+	Dupes: '物品复制',
+}
+
 export const rulesPaidAccessServerIssue = issue({
 	id: 'rules-paid-access-server',
-	title: 'Paid access server',
-	category: 'Project wide',
+	title: '付费访问服务器',
+	category: '项目整体',
 	message: paidAccessServerMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const rulesCheatOrHackAdvertisingIssue = issue({
 	id: 'rules-cheat-or-hack-advertising',
-	title: 'Cheat or hack advertising',
-	category: 'Project wide',
+	title: '宣传作弊或外挂',
+	category: '项目整体',
 	message: cheatOrHackAdvertisingMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const rulesServerSideOptOutIssue = issue({
 	id: 'rules-server-side-opt-out',
-	title: 'Server-side opt-out required',
-	category: 'Project wide',
+	title: '需要服务端主动退出',
+	category: '项目整体',
 	message: serverSideOptOutMessage,
 	suggestedStatus: 'flagged',
 })
@@ -67,8 +76,8 @@ export const rulesServerSideOptOutIssue = issue({
 export const rulesAiGeneratedIssue = issue({
 	id: 'rules-ai-generated',
 	priority: IssuePriority.Alerts,
-	title: 'AI-generated content',
-	category: 'Project wide',
+	title: 'AI 生成内容',
+	category: '项目整体',
 	message: ({ selected }) =>
 		selected.toggleIds.includes('rules-ai-fork') ? aiGeneratedForkMessage : aiGeneratedMessage,
 	actions: [issueTargets.acknowledge('reply')],
@@ -78,8 +87,8 @@ export const rulesAiGeneratedIssue = issue({
 
 export const rulesAiImagesIssue = issue({
 	id: 'rules-ai-images',
-	title: 'Prohibited images',
-	category: 'Project wide',
+	title: '违规图片',
+	category: '项目整体',
 	actions: ({ projectV3, selected, sendIssuesAsThreadMessage }) => {
 		if (sendIssuesAsThreadMessage) return []
 		const keys = new Set((selected.items['gallery-image'] ?? []).map(({ key }) => key))
@@ -106,7 +115,7 @@ export const rulesAiImagesIssue = issue({
 			const image = projectV3.icon_url
 				? `<image-viewer src="${escapeHtml(projectV3.icon_url)}" alt="" />`
 				: ''
-			entries.push(`[Project icon](${settingsUrl})\n${image}`)
+			entries.push(`[项目图标](${settingsUrl})\n${image}`)
 		}
 		const images = selectedGalleryImages(context)
 		if (images.length) {
@@ -114,15 +123,13 @@ export const rulesAiImagesIssue = issue({
 				(image) =>
 					`<image-viewer src="${escapeHtml(image.raw_url || image.url)}" alt="${escapeHtml(image.name ?? '')}" />`,
 			)
-			entries.push(`[Gallery](${settingsUrl}/gallery)\n${previews.join('\n')}`)
+			entries.push(`[相册](${settingsUrl}/gallery)\n${previews.join('\n')}`)
 		}
 		if (selected.toggleIds.includes('description-ai-images')) {
-			entries.push(
-				`[Description](${settingsUrl}/description)\n\nRemove any prohibited images in the description.`,
-			)
+			entries.push(`[描述](${settingsUrl}/description)\n\n请移除描述中的违规图片。`)
 		}
 		if (!entries.length) return aiImagesMessage.trimEnd()
-		const locations = `:\n\n${entries.join('\n\n')}`
+		const locations = `：\n\n${entries.join('\n\n')}`
 		return aiImagesTargetedMessage.replace('%AI_IMAGE_LOCATIONS%', locations).trimEnd()
 	},
 	suggestedStatus: 'flagged',
@@ -146,8 +153,8 @@ const prohibitedContentMessages: Record<string, string> = {
 
 export const rulesProhibitedContentIssue = issue({
 	id: 'rules-prohibited-content',
-	title: 'Prohibited content',
-	category: 'Project wide',
+	title: '违规内容',
+	category: '项目整体',
 	message: ({ selected }) =>
 		[
 			prohibitedContentHeaderMessage,
@@ -169,8 +176,8 @@ const serverSideOptInMessages: Record<string, string> = {
 
 export const rulesServerSideOptInIssue = issue({
 	id: 'rules-server-side-opt-in',
-	title: 'Server-side opt-in required',
-	category: 'Project wide',
+	title: '需要服务端主动加入',
+	category: '项目整体',
 	message: (ctx) =>
 		ctx.getSelectValues('rules-server-side-opt-in-features').length > 0
 			? [
@@ -184,8 +191,8 @@ export const rulesServerSideOptInIssue = issue({
 })
 
 export const rulesReviewPanel = panel({
-	title: 'Rule Following',
-	hint: 'Does this project violate the rules?',
+	title: '规则遵守',
+	hint: '该项目是否违反了规则？',
 	icon: ListBulletedIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e35ee711bf080709084f6269835607f',
@@ -193,150 +200,150 @@ export const rulesReviewPanel = panel({
 	section().content(
 		toggle({
 			issue: rulesPaidAccessServerIssue,
-			label: 'Paid access server',
+			label: '付费访问服务器',
 			shown: ({ projectV3 }) => !!projectV3.minecraft_server,
 		}),
 		toggle({
 			issue: rulesCheatOrHackAdvertisingIssue,
-			label: 'Hacks',
+			label: '作弊',
 		}),
 		toggle({
 			issue: rulesServerSideOptOutIssue,
-			label: 'Opt-out',
+			label: '选择退出',
 			id: 'rules-server-side-opt-out',
 			unselectToggles: ['rules-server-side-opt-in'],
 		}),
 		toggle({
 			issue: rulesServerSideOptInIssue,
-			label: 'Opt-in',
+			label: '选择加入',
 			id: 'rules-server-side-opt-in',
 			unselectToggles: ['rules-server-side-opt-out'],
 		}),
 		toggle({
 			issue: rulesAiGeneratedIssue,
-			label: 'AI Generated',
+			label: 'AI 生成',
 		}),
 		toggle({
 			issue: rulesAiImagesIssue,
-			label: 'AI Images',
+			label: 'AI 图片',
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Prohibited Content',
+			label: '违规内容',
 		}),
 	),
 	section({
-		label: 'Which rules does this project violate?',
+		label: '该项目违反了哪些规则？',
 		shown: ({ selected }) => selected.issueIds.includes(rulesAiGeneratedIssue.id),
 	}).content(
 		toggle({
 			issue: rulesAiGeneratedIssue,
-			label: 'AI Fork',
+			label: 'AI 分支',
 			id: 'rules-ai-fork',
 			issueCardDisplay: {
-				label: 'AI Fork',
-				group: 'AI Fork',
+				label: 'AI 分支',
+				group: 'AI 分支',
 			},
 		}),
 	),
 	section({
-		label: 'Which rules does this project violate?',
+		label: '该项目违反了哪些规则？',
 		shown: ({ selected }) => selected.issueIds.includes(rulesProhibitedContentIssue.id),
 	}).content(
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Objectionable',
+			label: '令人反感',
 			id: 'rules-prohibited-content-objectionable',
 			issueCardDisplay: {
-				label: 'Objectionable',
+				label: '令人反感',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Discriminatory or Explicit',
+			label: '歧视或露骨内容',
 			id: 'rules-prohibited-content-discriminatory',
 			issueCardDisplay: {
-				label: 'Discriminatory or Explicit',
+				label: '歧视或露骨内容',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'IP Infringement',
+			label: '侵犯知识产权',
 			id: 'rules-prohibited-content-ip-infringement',
 			issueCardDisplay: {
-				label: 'IP Infringement',
+				label: '侵犯知识产权',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Rights Violation',
+			label: '侵犯权利',
 			id: 'rules-prohibited-content-legal-rights',
 			issueCardDisplay: {
-				label: 'Rights Violation',
+				label: '侵犯权利',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Illegal Activity',
+			label: '非法活动',
 			id: 'rules-prohibited-content-illegal-activity',
 			issueCardDisplay: {
-				label: 'Illegal Activity',
+				label: '非法活动',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Harmful or Deceptive',
+			label: '有害或欺骗性',
 			id: 'rules-prohibited-content-harmful',
 			issueCardDisplay: {
-				label: 'Harmful or Deceptive',
+				label: '有害或欺骗性',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Misleading claims',
+			label: '误导性表述',
 			id: 'rules-prohibited-content-misleading',
 			issueCardDisplay: {
-				label: 'Misleading claims',
+				label: '误导性表述',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Impersonation',
+			label: '冒充他人',
 			id: 'rules-prohibited-content-impersonation',
 			issueCardDisplay: {
-				label: 'Impersonation',
+				label: '冒充他人',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'False Endorsement',
+			label: '虚假背书',
 			id: 'rules-prohibited-content-false-endorsement',
 			issueCardDisplay: {
-				label: 'False Endorsement',
+				label: '虚假背书',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Profanity',
+			label: '粗俗语言',
 			id: 'rules-prohibited-content-profanity',
 			issueCardDisplay: {
-				label: 'Profanity',
+				label: '粗俗语言',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Undisclosed Data Upload',
+			label: '未披露的数据上传',
 			id: 'rules-prohibited-content-undisclosed-upload',
 			issueCardDisplay: {
-				label: 'Undisclosed Data Upload',
+				label: '未披露的数据上传',
 			},
 		}),
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Mojang Bypass',
+			label: '绕过 Mojang 验证',
 			id: 'rules-prohibited-content-mojang-bypass',
 			issueCardDisplay: {
-				label: 'Mojang Bypass',
+				label: '绕过 Mojang 验证',
 			},
 		}),
 	),
@@ -345,28 +352,28 @@ export const rulesReviewPanel = panel({
 	}).content(
 		select({
 			issue: rulesServerSideOptInIssue,
-			label: 'Which features require a Server-side Opt-in?',
+			label: '哪些功能需要服务端主动加入？',
 			id: 'rules-server-side-opt-in-features',
 			multiple: true,
 			required: true,
 			options: () =>
 				optInTypes.map((type) => ({
 					value: `rules-server-side-opt-in-${type.toLowerCase()}`,
-					label: type,
+					label: optInTypeLabels[type] ?? type,
 				})),
 		}),
 	),
 	section({
-		label: 'Type of potentially illegal activity?',
+		label: '可能涉及哪种非法活动？',
 		shown: ({ selected }) =>
 			selected.toggleIds.includes('rules-prohibited-content-illegal-activity'),
 	}).content(
 		toggle({
 			issue: rulesProhibitedContentIssue,
-			label: 'Piracy',
+			label: '盗版',
 			id: 'rules-prohibited-content-illegal-activity-piracy',
 			issueCardDisplay: {
-				label: 'Piracy',
+				label: '盗版',
 			},
 		}),
 	),

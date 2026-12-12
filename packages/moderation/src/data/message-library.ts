@@ -31,37 +31,37 @@ export interface MessageLibraryEntry extends MessageTemplate {
 
 export const messageLibrary: readonly MessageLibraryEntry[] = [
 	{
-		label: 'Corrections applied',
+		label: '已应用修正',
 		body: correctionsApplied,
 		shown: ({ project }) => project.status !== 'approved',
 	},
 	{
-		label: 'Corrections applied',
+		label: '已应用修正',
 		body: correctionsAppliedApproved,
 		shown: ({ project }) => project.status === 'approved',
 	},
 	{
-		label: 'Private-use project',
+		label: '私人使用的项目',
 		body: privateProject,
 		shown: ({ project }) => !project.minecraft_server && !project.project_types.includes('modpack'),
 	},
 	{
-		label: 'Private-use modpack',
+		label: '私人使用的整合包',
 		body: [privateProject.trimEnd(), sharedInstances.trimStart()].join('\n\n'),
 		shown: ({ project }) => !project.minecraft_server && project.project_types.includes('modpack'),
 	},
 	{
-		label: 'Private-use server',
+		label: '私人使用的服务器',
 		body: privateServer,
 		shown: ({ project }) => !!project.minecraft_server,
 	},
 	{
-		label: 'Server-use project',
+		label: '服务器专用项目',
 		body: serverUse,
 		shown: ({ project }) => project.project_types.includes('modpack') && !project.minecraft_server,
 	},
 	{
-		label: 'Demonetized project',
+		label: '已退出收益化的项目',
 		body: demonetized,
 		shown: ({ project }) =>
 			project.monetization_status === 'force-demonetized' &&
@@ -69,7 +69,7 @@ export const messageLibrary: readonly MessageLibraryEntry[] = [
 			!project.minecraft_server,
 	},
 	{
-		label: 'Demonetized modpack',
+		label: '已退出收益化的整合包',
 		body: demonetizedModpack,
 		shown: ({ project }) =>
 			project.monetization_status === 'force-demonetized' &&
@@ -77,18 +77,18 @@ export const messageLibrary: readonly MessageLibraryEntry[] = [
 			!project.minecraft_server,
 	},
 	{
-		label: 'Post-approval issue warning',
+		label: '审核通过后的问题警告',
 		body: warning,
 		shown: ({ project }) => project.status === 'approved',
 	},
 	{
-		label: 'Missed review deadline',
+		label: '错过审核期限',
 		body: deadline,
 		shown: ({ project }) => project.status === 'approved',
-		fields: [{ token: '%STATUS%', label: 'What status is the project being set to?' }],
+		fields: [{ token: '%STATUS%', label: '项目将被设置为什么状态？' }],
 	},
-	{ label: 'Account issues', body: account },
-	{ label: 'Malware', body: malware },
+	{ label: '账号问题', body: account },
+	{ label: '恶意软件', body: malware },
 ]
 
 export function getMessageTemplates(context: MessageLibraryContext): MessageTemplate[] {

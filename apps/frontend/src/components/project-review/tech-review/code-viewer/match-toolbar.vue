@@ -32,20 +32,20 @@ const bindings = computed(() => new Map([...keybinds.value]))
 const isSearchMode = computed(() => props.mode === 'search')
 const counterText = computed(() =>
 	props.total && (!isSearchMode.value || query.value)
-		? `${props.current + 1} of ${props.total}`
-		: 'No results',
+		? `${props.current + 1} / ${props.total}`
+		: '无结果',
 )
 const modeControls = computed(() =>
 	isSearchMode.value
 		? {
 				previousKeybind: 'tech-review-find-previous',
 				nextKeybind: 'tech-review-find-next',
-				closeLabel: 'Close find',
+				closeLabel: '关闭查找',
 			}
 		: {
 				previousKeybind: 'tech-review-previous-highlight',
 				nextKeybind: 'tech-review-next-highlight',
-				closeLabel: 'Hide trace matches',
+				closeLabel: '隐藏追踪匹配项',
 			},
 )
 const isMac = ref(false)
@@ -55,11 +55,11 @@ onMounted(() => {
 		.includes('MAC')
 })
 const searchOptions = [
-	{ key: 'matchCase', text: 'Aa', label: 'Match case', keybind: 'tech-review-find-match-case' },
+	{ key: 'matchCase', text: 'Aa', label: '区分大小写', keybind: 'tech-review-find-match-case' },
 	{
 		key: 'wholeWord',
 		text: 'ab',
-		label: 'Match whole word',
+		label: '全字匹配',
 		keybind: 'tech-review-find-whole-word',
 	},
 	{ key: 'regex', text: '.*', label: 'Use regular expression', keybind: 'tech-review-find-regex' },
@@ -87,26 +87,26 @@ defineExpose({
 	<div
 		ref="root"
 		role="search"
-		aria-label="Find in source file"
+		aria-label="在源文件中查找"
 		class="absolute right-5 top-2 z-30 flex max-w-[calc(100%_-_2rem)] flex-wrap items-center gap-0.5 rounded-xl border border-solid border-surface-5 bg-surface-3 p-1 shadow-lg"
 		:class="isSearchMode ? 'w-[28rem]' : 'w-max'"
 	>
 		<template v-if="mode === 'closed'">
 			<IconButton
-				v-tooltip="tooltip('Find in file', 'tech-review-find')"
+				v-tooltip="tooltip('在文件中查找', 'tech-review-find')"
 				type="quiet"
 				size="xs"
-				label="Find in file"
+				label="在文件中查找"
 				@click="emit('search')"
 			>
 				<SearchIcon />
 			</IconButton>
 			<IconButton
 				v-if="hasTraceMatches"
-				v-tooltip="tooltip('Show trace matches', 'tech-review-show-highlights')"
+				v-tooltip="tooltip('显示追踪匹配项', 'tech-review-show-highlights')"
 				type="quiet"
 				size="xs"
-				label="Show trace matches"
+				label="显示追踪匹配项"
 				@click="emit('traces')"
 			>
 				<FileScanIcon />
@@ -121,8 +121,8 @@ defineExpose({
 						v-model="query"
 						type="text"
 						class="h-7 min-w-0 flex-1 rounded-lg border-0 bg-transparent px-1.5 py-0 text-sm text-primary !outline-none placeholder:text-secondary focus:!shadow-none focus-visible:!outline-none"
-						placeholder="Find in file"
-						aria-label="Find in file"
+						placeholder="在文件中查找"
+						aria-label="在文件中查找"
 						:aria-invalid="!!error"
 						:aria-describedby="error ? errorId : undefined"
 						spellcheck="false"
@@ -155,25 +155,25 @@ defineExpose({
 				:class="{ 'mx-1.5': !isSearchMode }"
 			>
 				<span v-if="isSearchMode" aria-hidden="true" class="invisible col-start-1 row-start-1"
-					>No results</span
+					>无结果</span
 				>
 				<span class="col-start-1 row-start-1">{{ counterText }}</span>
 			</span>
 			<IconButton
-				v-tooltip="tooltip('Previous match', modeControls.previousKeybind)"
+				v-tooltip="tooltip('上一个匹配', modeControls.previousKeybind)"
 				type="quiet"
 				size="xs"
-				label="Previous match"
+				label="上一个匹配"
 				:disabled="!total"
 				@click="emit('navigate', -1)"
 			>
 				<ArrowUpIcon />
 			</IconButton>
 			<IconButton
-				v-tooltip="tooltip('Next match', modeControls.nextKeybind)"
+				v-tooltip="tooltip('下一个匹配', modeControls.nextKeybind)"
 				type="quiet"
 				size="xs"
-				label="Next match"
+				label="下一个匹配"
 				:disabled="!total"
 				@click="emit('navigate', 1)"
 			>

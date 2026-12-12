@@ -1,5 +1,5 @@
-The ARR license of this content does _not_ permit redistribution of files.
+此内容的 ARR 许可证 _不_ 允许重新分发文件。
 
-Listing content as ARR or "no license" indicates that the author intends to reserve **all** rights to their content, including the sole right to redistribution, unless otherwise specified.
+将内容标记为 ARR 或“无许可证”，表示作者意图保留其内容的**所有**权利，包括独家再分发权，除非另有说明。
 
-If the author has indicated that this content may be distributed in Modpacks, please provide proof of this exception.
+如果作者已表示此内容可以在整合包中分发，请提供该例外情况的证明。

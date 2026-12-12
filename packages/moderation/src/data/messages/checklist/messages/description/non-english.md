@@ -1,5 +1,5 @@
-## No English Description
+## 描述未使用英文
 
-%R2.2%, a project's %PROJECT_SUMMARY_FLINK% and %PROJECT_DESCRIPTION_FLINK% must be in English, unless meant exclusively for non-English use, such as translations.
+%R2.2%，项目的%PROJECT_SUMMARY_FLINK%和%PROJECT_DESCRIPTION_FLINK%必须使用英文，除非该项目专供非英文用户使用（例如翻译类项目）。
 
-You may include your non-English Description if you would like but we ask that you also add an English translation of the Description to your project page, if you would like to use an online translator to do this, we recommend [DeepL](https://www.deepl.com/translator).
+如果你愿意，可以在描述中保留非英文内容，但我们要求你同时在项目页面中添加描述的英文翻译。如果想借助在线翻译工具，我们推荐 [DeepL](https://www.deepl.com/translator)。

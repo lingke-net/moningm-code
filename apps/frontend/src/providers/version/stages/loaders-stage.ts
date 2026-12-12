@@ -11,6 +11,7 @@ export const stageConfig: StageConfigInput<ManageVersionContextValue> = {
 	stageContent: markRaw(LoadersStage),
 	title: (ctx) => (ctx.editingVersion.value ? 'Edit version' : 'Loaders'),
 	skip: (ctx) => {
+		if (ctx.isAppProject.value) return true
 		const inferredLoadersLength = ctx.inferredVersionData.value?.loaders?.length ?? 0
 		return (
 			inferredLoadersLength > 0 ||

@@ -255,6 +255,8 @@ export const acceptFileFromProjectType = (projectType) => {
 			return `.jar,.zip,.litemod,application/java-archive,application/x-java-archive,application/zip,${commonTypes}`
 		case 'modpack':
 			return `.mrpack,application/x-modrinth-modpack+zip,application/zip,${commonTypes}`
+		case 'app':
+			return `.exe,.msi,.dmg,.pkg,.deb,.rpm,.AppImage,.zip,.tar.gz,.tgz,application/octet-stream,application/zip,application/x-apple-diskimage,application/vnd.microsoft.portable-executable,${commonTypes}`
 		default:
 			// all of the above
 			return `.jar,.zip,.litemod,.mrpack,application/java-archive,application/x-java-archive,application/zip,application/x-modrinth-modpack+zip,${commonTypes}`

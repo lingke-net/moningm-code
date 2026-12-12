@@ -1,1 +1,1 @@
-Please only submit legitimate evidence and do not attempt to spam external content notes with unnecessary information.
+请只提交正当证据，不要试图用不必要的信息刷屏外部内容备注。

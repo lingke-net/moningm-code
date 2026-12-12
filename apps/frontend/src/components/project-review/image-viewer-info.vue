@@ -40,7 +40,7 @@ const format = computed(() => {
 		@close="open = false"
 	>
 		<IconButton
-			label="Image information"
+			label="图片信息"
 			type="quiet"
 			class="!cursor-default !bg-transparent"
 			:aria-expanded="open"
@@ -52,7 +52,7 @@ const format = computed(() => {
 		</IconButton>
 		<template #popper>
 			<section
-				aria-label="Image information"
+				aria-label="图片信息"
 				class="w-64 max-w-[calc(100vw_-_2rem)] rounded-xl border border-solid border-surface-5 bg-surface-3 p-4 text-sm text-primary shadow-2xl"
 				@keydown.escape.stop="menu?.hide()"
 			>
@@ -61,12 +61,12 @@ const format = computed(() => {
 					<dd class="m-0 text-right tabular-nums">
 						{{ metadata.width }} × {{ metadata.height }} px
 					</dd>
-					<dt class="text-secondary">File size</dt>
+					<dt class="text-secondary">文件大小</dt>
 					<dd class="m-0 text-right tabular-nums">
 						{{ formatBytes(metadata.size) }}
 					</dd>
 					<dt class="text-secondary">Format</dt>
-					<dd class="m-0 text-right">{{ format || 'Unknown' }}</dd>
+					<dd class="m-0 text-right">{{ format || '未知' }}</dd>
 				</dl>
 			</section>
 		</template>

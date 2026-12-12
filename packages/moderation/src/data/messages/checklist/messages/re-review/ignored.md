@@ -1,1 +1,1 @@
-Please address all moderation concerns or correct all issues before resubmitting this project.
+请处理完所有审核问题或修正所有问题后，再重新提交此项目。

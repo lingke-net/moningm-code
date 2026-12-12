@@ -1,1 +1,1 @@
-- 1.6: Content likely to cause annoyance, harm, embarrassment, alarm, or deception to others
+- 1.6：可能对他人造成烦扰、伤害、尴尬、惊恐或欺骗的内容

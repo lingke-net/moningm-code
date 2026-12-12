@@ -35,12 +35,12 @@ function openSlicer(event: MouseEvent) {
 <template>
 	<div class="flex shrink-0 items-center gap-1">
 		<ButtonLink
-			v-tooltip="'Open in Slicer'"
+			v-tooltip="'在 Slicer 中打开'"
 			type="quiet"
 			size="sm"
 			icon-only
 			circular
-			aria-label="Open in Slicer"
+			aria-label="在 Slicer 中打开"
 			:href="slicerUrl"
 			target="_blank"
 			:aria-busy="openingSlicer || undefined"
@@ -57,12 +57,12 @@ function openSlicer(event: MouseEvent) {
 		</ButtonLink>
 		<ButtonLink
 			v-if="!entryPath"
-			v-tooltip="'Download archive'"
+			v-tooltip="'下载压缩包'"
 			type="quiet"
 			size="sm"
 			icon-only
 			circular
-			aria-label="Download archive"
+			aria-label="下载压缩包"
 			:href="file.download_url"
 			:download="file.file_name"
 			class="shrink-0"

@@ -18,19 +18,19 @@ import { issueTargets } from './component-builders/targets'
 
 export const reuploadReuploadIssue = issue({
 	id: 'reupload-reupload',
-	title: 'Reuploads are forbidden',
-	category: 'Project wide',
+	title: '禁止重新上传',
+	category: '项目整体',
 	message: ({ getTextValue }) => {
 		const msg = reuploadMessage
 
 		if (!getTextValue('reupload-original-project') && !getTextValue('reupload-original-author')) {
-			return msg.replaceAll('%ORIGINAL_PROJECT%%ORIGINAL_AUTHOR%', 'from other creators')
+			return msg.replaceAll('%ORIGINAL_PROJECT%%ORIGINAL_AUTHOR%', '来自其他创作者')
 		} else if (
 			getTextValue('reupload-original-project') &&
 			!getTextValue('reupload-original-author')
 		) {
 			return msg
-				.replaceAll('%ORIGINAL_PROJECT%', () => `from ${getTextValue('reupload-original-project')}`)
+				.replaceAll('%ORIGINAL_PROJECT%', () => `来自 ${getTextValue('reupload-original-project')}`)
 				.replaceAll('%ORIGINAL_AUTHOR%', '')
 		} else if (
 			!getTextValue('reupload-original-project') &&
@@ -38,11 +38,17 @@ export const reuploadReuploadIssue = issue({
 		) {
 			return msg
 				.replaceAll('%ORIGINAL_PROJECT%', '')
-				.replaceAll('%ORIGINAL_AUTHOR%', () => `by ${getTextValue('reupload-original-author')}`)
+				.replaceAll(
+					'%ORIGINAL_AUTHOR%',
+					() => `由 ${getTextValue('reupload-original-author')} 创作`,
+				)
 		} else {
 			return msg
-				.replaceAll('%ORIGINAL_PROJECT%', () => `from ${getTextValue('reupload-original-project')}`)
-				.replaceAll('%ORIGINAL_AUTHOR%', () => ` by ${getTextValue('reupload-original-author')}`)
+				.replaceAll('%ORIGINAL_PROJECT%', () => `来自 ${getTextValue('reupload-original-project')}`)
+				.replaceAll(
+					'%ORIGINAL_AUTHOR%',
+					() => `、由 ${getTextValue('reupload-original-author')} 创作`,
+				)
 		}
 	},
 	suggestedStatus: 'rejected',
@@ -50,8 +56,8 @@ export const reuploadReuploadIssue = issue({
 
 export const reuploadUnclearForkIssue = issue({
 	id: 'reupload-unclear-fork',
-	title: 'Unclear fork',
-	category: 'Project wide',
+	title: '分支关系不明确',
+	category: '项目整体',
 	message: unclearForkMessage,
 	suggestedStatus: 'rejected',
 	actions: [issueTargets.acknowledge('reply')],
@@ -59,16 +65,16 @@ export const reuploadUnclearForkIssue = issue({
 
 export const reuploadInsufficientForkIssue = issue({
 	id: 'reupload-insufficient-fork',
-	title: 'Insufficient fork',
-	category: 'Project wide',
+	title: '分支依据不足',
+	category: '项目整体',
 	message: insufficientForkMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const reuploadRequestProofIssue = issue({
 	id: 'reupload-request-proof',
-	title: 'Proof of permissions',
-	category: 'Project wide',
+	title: '权限证明',
+	category: '项目整体',
 	message: requestProofMessage,
 	suggestedStatus: 'rejected',
 	actions: [issueTargets.acknowledge('reply')],
@@ -76,8 +82,8 @@ export const reuploadRequestProofIssue = issue({
 
 export const reuploadIdentityVerificationIssue = issue({
 	id: 'reupload-identity-verification',
-	title: 'Identity verification',
-	category: 'Project wide',
+	title: '身份验证',
+	category: '项目整体',
 	message: ({ getTextValue }) =>
 		identityVerificationMessage.replaceAll('%PLATFORM%', () => getTextValue('reupload-platform')),
 	suggestedStatus: 'rejected',
@@ -85,13 +91,13 @@ export const reuploadIdentityVerificationIssue = issue({
 
 export const reuploadIdentityVerificationServerIssue = issue({
 	id: 'reupload-identity-verification-server',
-	title: 'Server identity verification',
-	category: 'Project wide',
+	title: '服务器身份验证',
+	category: '项目整体',
 	message: ({ getTextValue }) => {
 		const msg = identityVerificationServerMessage
 		const contact = getTextValue('server-contact') || getTextValue('reupload-contact')
 		if (contact.length > 0) {
-			return msg.replaceAll('%CONTACT%', () => `, such as \`${contact}\``)
+			return msg.replaceAll('%CONTACT%', () => `，例如 \`${contact}\``)
 		}
 		return msg.replaceAll('%CONTACT%', '')
 	},
@@ -100,16 +106,16 @@ export const reuploadIdentityVerificationServerIssue = issue({
 
 export const reuploadRequestProofServerIssue = issue({
 	id: 'reupload-request-proof-server',
-	title: 'Server proof of permissions',
-	category: 'Project wide',
+	title: '服务器权限证明',
+	category: '项目整体',
 	message: requestProofServerMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const reuploadCustomPackProhibitedIssue = issue({
 	id: 'reupload-custom-pack-prohibited',
-	title: 'Prohibited custom modpack',
-	category: 'Project wide',
+	title: '违规的自定义整合包',
+	category: '项目整体',
 	message: ({ getMarkdownValue }) =>
 		customPackProhibitedMessage.replaceAll(
 			'%OVERRIDES%',
@@ -121,16 +127,16 @@ export const reuploadCustomPackProhibitedIssue = issue({
 export const reuploadMissingAttributionIssue = issue({
 	id: 'reupload-missing-attribution',
 	locations: [issueLocation('disclosures')],
-	title: 'Missing attribution',
-	category: 'Project wide',
+	title: '缺少署名',
+	category: '项目整体',
 	message: missingAttributionMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const reuploadCustomPackVerificationIssue = issue({
 	id: 'reupload-custom-pack-verification',
-	title: 'Custom modpack verification',
-	category: 'Project wide',
+	title: '自定义整合包验证',
+	category: '项目整体',
 	message: ({ selected, getMarkdownValue }) =>
 		[
 			customPackVerificationMessage,
@@ -145,59 +151,59 @@ export const reuploadCustomPackVerificationIssue = issue({
 })
 
 export const reuploadReviewPanel = panel({
-	title: 'Reupload',
-	hint: 'Does the author have proper permissions to post this project?',
+	title: '重新上传',
+	hint: '作者是否有适当的权限发布此项目？',
 	icon: CopyrightIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e35ee711bf080d1a0a2cda3ff2ce997',
 }).content(
 	toggle({
 		issue: reuploadReuploadIssue,
-		label: 'Re-upload',
+		label: '重新上传',
 		shown: (ctx) => !ctx.projectV3.minecraft_server,
 	}),
 
 	toggle({
 		issue: reuploadUnclearForkIssue,
-		label: 'Unclear Fork',
+		label: '分支关系不明确',
 		shown: (ctx) => !ctx.projectV3.minecraft_server,
 	}),
 	toggle({
 		issue: reuploadInsufficientForkIssue,
-		label: 'Insufficient Fork',
+		label: '分支依据不足',
 		shown: (ctx) => !ctx.projectV3.minecraft_server,
 	}),
 	toggle({
 		issue: reuploadRequestProofIssue,
-		label: 'Proof of permissions',
+		label: '权限证明',
 	}),
 	toggle({
 		issue: reuploadIdentityVerificationIssue,
-		label: 'Verify Identity',
+		label: '验证身份',
 		shown: (ctx) => !ctx.projectV3.minecraft_server,
 	}),
 	toggle({
 		issue: reuploadIdentityVerificationServerIssue,
-		label: 'Verify Identity',
+		label: '验证身份',
 		shown: (ctx) => !!ctx.projectV3.minecraft_server,
 	}),
 	toggle({
 		issue: reuploadRequestProofServerIssue,
-		label: 'Reuploaded pack',
+		label: '重新上传的整合包',
 		shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 	}),
 	toggle({
 		issue: reuploadCustomPackProhibitedIssue,
-		label: 'Forbidden Overrides',
+		label: '禁止的覆盖项',
 		shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 	}),
 	toggle({
 		issue: reuploadMissingAttributionIssue,
-		label: 'Missing Attribution',
+		label: '缺少署名',
 	}),
 	toggle({
 		issue: reuploadCustomPackVerificationIssue,
-		label: 'Override verification',
+		label: '覆盖项验证',
 		shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 	}),
 	section({
@@ -207,13 +213,13 @@ export const reuploadReviewPanel = panel({
 		text({
 			issue: reuploadReuploadIssue,
 			id: 'reupload-original-project',
-			label: 'Original Project Title',
+			label: '原项目标题',
 			required: false,
 		}),
 		text({
 			issue: reuploadReuploadIssue,
 			id: 'reupload-original-author',
-			label: 'Original project Author',
+			label: '原项目作者',
 			required: false,
 		}),
 	),
@@ -225,7 +231,7 @@ export const reuploadReviewPanel = panel({
 		text({
 			issue: reuploadIdentityVerificationIssue,
 			id: 'reupload-platform',
-			label: 'Where else can the project be found?',
+			label: '该项目还可以在哪里找到？',
 			required: true,
 		}),
 	),
@@ -237,7 +243,7 @@ export const reuploadReviewPanel = panel({
 		text({
 			issue: reuploadIdentityVerificationServerIssue,
 			id: 'reupload-contact',
-			label: 'Known public contact method',
+			label: '已知的公开联系方式',
 			required: false,
 		}),
 	),
@@ -250,7 +256,7 @@ export const reuploadReviewPanel = panel({
 		markdown({
 			issue: reuploadCustomPackProhibitedIssue,
 			id: 'reupload-overrides',
-			label: 'Forbidden overrides list',
+			label: '禁止的覆盖项列表',
 			required: true,
 		}),
 	),
@@ -262,10 +268,10 @@ export const reuploadReviewPanel = panel({
 	}).content(
 		toggle({
 			issue: reuploadCustomPackVerificationIssue,
-			label: 'List overrides?',
+			label: '列出覆盖项？',
 			id: 'reupload-list',
 			issueCardDisplay: {
-				label: 'Reupload: List overrides?',
+				label: '重新上传：列出覆盖项？',
 			},
 		}),
 		section({
@@ -274,7 +280,7 @@ export const reuploadReviewPanel = panel({
 			markdown({
 				issue: reuploadCustomPackVerificationIssue,
 				id: 'reupload-overrides',
-				label: 'Add list of overrides.',
+				label: '添加覆盖项列表。',
 				required: false,
 			}),
 		),

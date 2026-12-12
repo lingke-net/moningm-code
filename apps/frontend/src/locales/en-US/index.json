@@ -1475,6 +1475,9 @@
   "create.project.type-project": {
     "message": "Project"
   },
+  "create.project.type-app": {
+    "message": "Software / App"
+  },
   "create.project.type-server": {
     "message": "Server"
   },

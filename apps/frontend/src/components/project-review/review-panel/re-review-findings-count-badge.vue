@@ -6,7 +6,7 @@
 		<TagCategoryRefreshCcwIcon class="size-3 shrink-0 text-orange" aria-hidden="true" />
 		<span aria-hidden="true">{{ count }}</span>
 		<span class="sr-only">{{
-			count === 1 ? `${count} re-review item` : `${count} re-review items`
+			count === 1 ? `${count} 个重新审核项` : `${count} 个重新审核项`
 		}}</span>
 	</span>
 </template>

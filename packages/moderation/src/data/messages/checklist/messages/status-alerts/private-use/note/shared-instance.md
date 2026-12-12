@@ -1,1 +1,1 @@
-We've recently launched %SHARED_INSTANCES_FLINK% which allow you to share your modpacks directly to other users. This feature may be better suited for your use case than creating a project page!
+我们最近推出了%SHARED_INSTANCES_FLINK%，可以直接将整合包分享给其他用户。这个功能可能比创建项目页面更适合你的使用场景！

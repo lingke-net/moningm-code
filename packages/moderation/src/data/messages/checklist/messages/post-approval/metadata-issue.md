@@ -1,6 +1,6 @@
-## Incorrect Metadata
+## 元数据不正确
 
-Unfortunately, it has come to our attention that there may be issues with your project that require attention.
+遗憾的是，我们注意到你的项目可能存在需要处理的问题。
 
-%R5.1%, it's important that all project metadata be accurate to ensure the best experience for all modrinth users. \
-Currently, some information may be incorrect.
+%R5.1%，所有项目元数据都必须准确，以确保所有 modrinth 用户获得最佳体验。\
+目前，部分信息可能不正确。

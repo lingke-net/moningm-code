@@ -1,3 +1,3 @@
-The information provided may have been inaccurate or could not be confirmed.
+所提供的信息可能不准确，或无法得到确认。
 
-Our moderation team has updated this file with accurate information.
+我们的审核团队已使用准确信息更新了此文件。

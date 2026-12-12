@@ -1,1 +1,1 @@
-    - [AI-generated or assisted text](%DISCLOSURES_FAQ_AI_TEXT_LINK%).
+    - [AI 生成或辅助撰写的文本](%DISCLOSURES_FAQ_AI_TEXT_LINK%)。

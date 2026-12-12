@@ -47,7 +47,7 @@ const value = computed(() => {
 	if (entry.format === 'date') return relativeTime(entry.value as string) || String(entry.value)
 	if (entry.format === 'bytes' && typeof entry.value === 'number') return formatBytes(entry.value)
 	if (typeof entry.value === 'number') return formatNumber(entry.value)
-	if (typeof entry.value === 'boolean') return entry.value ? 'Enabled' : 'Disabled'
+	if (typeof entry.value === 'boolean') return entry.value ? '已启用' : '已禁用'
 	return entry.value
 })
 

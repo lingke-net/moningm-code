@@ -69,8 +69,8 @@ const userQuery = useQuery({
 })
 const restrictionLabel = computed(() =>
 	(userQuery.data.value ?? props.user).restriction
-		? `Edit restrictions for ${props.user.username}`
-		: `Restrict ${props.user.username}`,
+		? `编辑 ${props.user.username} 的限制`
+		: `限制 ${props.user.username}`,
 )
 
 async function openRestrictions() {
@@ -81,8 +81,8 @@ async function openRestrictions() {
 	if (props.user.id !== id || !techReviewMode.value) return
 	if (result.isError || !result.data) {
 		addNotification({
-			title: 'Could not load user restrictions',
-			text: 'Try opening the restriction dialog again.',
+			title: '无法加载用户限制',
+			text: '请重新打开限制对话框。',
 			type: 'error',
 		})
 		return

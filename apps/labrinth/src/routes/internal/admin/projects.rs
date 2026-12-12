@@ -171,9 +171,9 @@ pub async fn list_projects(
                 }),
                 owner_username: row.owner_username,
                 provider: row.provider,
-                external_project_id: row.external_project_id,
+                external_project_id: Some(row.external_project_id),
                 external_project_url: row.external_project_url,
-                last_synced_at: row.last_synced_at,
+                last_synced_at: Some(row.last_synced_at),
             })
             .collect(),
         total,
@@ -227,9 +227,9 @@ pub async fn get_project(
         }),
         owner_username: row.owner_username,
         provider: row.provider,
-        external_project_id: row.external_project_id,
+        external_project_id: Some(row.external_project_id),
         external_project_url: row.external_project_url,
-        last_synced_at: row.last_synced_at,
+        last_synced_at: Some(row.last_synced_at),
     }))
 }
 

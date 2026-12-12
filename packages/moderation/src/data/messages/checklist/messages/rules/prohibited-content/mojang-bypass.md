@@ -1,1 +1,1 @@
-- 1.12: Content bypassing restrictions placed by Mojang to prevent users from joining certain in-game servers
+- 1.12：绕过 Mojang 为阻止用户加入特定游戏内服务器而设置的限制的内容

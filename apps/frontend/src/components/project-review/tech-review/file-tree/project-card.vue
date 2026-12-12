@@ -49,27 +49,27 @@ const {
 const projectNameRef = ref<HTMLElement | null>(null)
 const { revealPanel } = injectReviewContext()
 const disclosurePresentation = {
-	ai_content: { label: 'AI-generated content', icon: SparklesIcon, key: 'ai' },
+	ai_content: { label: 'AI 生成内容', icon: SparklesIcon, key: 'ai' },
 	ai_functionality: {
-		label: 'Generative AI functionality',
+		label: '生成式 AI 功能',
 		icon: BrainCogIcon,
 		key: 'ai-functionality',
 	},
-	advertisements: { label: 'Contains advertising', icon: MegaphoneIcon, key: 'ads' },
+	advertisements: { label: '包含广告', icon: MegaphoneIcon, key: 'ads' },
 	paid_features: {
-		label: 'Contains paid features',
+		label: '包含付费功能',
 		icon: CircleDollarSignIcon,
 		key: 'paid-features',
 	},
-	telemetry: { label: 'Contains telemetry', icon: RadioTowerIcon, key: 'telemetry' },
-	derivative_work: { label: 'Derivative work', icon: GitForkIcon, key: 'derivative-content' },
-	epilepsy_triggers: { label: 'Photosensitivity warning', icon: EyeIcon, key: 'photosensitivity' },
+	telemetry: { label: '包含遥测', icon: RadioTowerIcon, key: 'telemetry' },
+	derivative_work: { label: '衍生作品', icon: GitForkIcon, key: 'derivative-content' },
+	epilepsy_triggers: { label: '光敏性警告', icon: EyeIcon, key: 'photosensitivity' },
 	system_interactions: {
-		label: 'External system interactions',
+		label: '外部系统交互',
 		icon: MonitorCogIcon,
 		key: 'system-interactions',
 	},
-	archived: { label: 'Archived', icon: ArchiveIcon, key: 'archive' },
+	archived: { label: '已归档', icon: ArchiveIcon, key: 'archive' },
 }
 const activeDisclosures = computed(() =>
 	disclosures.currentSnapshot.value.disclosures.map(({ type }) => ({
@@ -105,20 +105,20 @@ const analyticsOwnerId = computed(
 const options = computed<ButtonMenuOption[]>(() => [
 	{
 		id: 'copy-project-id',
-		label: projectIdCopied.value ? 'Copied project ID' : 'Copy project ID',
+		label: projectIdCopied.value ? '已复制项目 ID' : '复制项目 ID',
 		icon: projectIdCopied.value ? CheckIcon : CopyIcon,
 		action: () => copyProjectId(project.value?.id ?? ''),
 	},
 	{
 		id: 'copy-permalink',
-		label: permalinkCopied.value ? 'Copied permanent link' : 'Copy permanent link',
+		label: permalinkCopied.value ? '已复制永久链接' : '复制永久链接',
 		icon: permalinkCopied.value ? CheckIcon : CopyIcon,
 		action: () => copyPermalink(permalink.value),
 	},
 	{
 		id: 'analytics',
 		type: 'link',
-		label: 'Go to analytics',
+		label: '前往分析',
 		icon: ExternalIcon,
 		href: `/dashboard/analytics?${new URLSearchParams({
 			user: analyticsOwnerId.value ?? '',
@@ -134,7 +134,7 @@ const options = computed<ButtonMenuOption[]>(() => [
 <template>
 	<section
 		v-if="project"
-		aria-label="Project overview"
+		aria-label="项目概览"
 		class="max-h-[35%] min-h-0 shrink-0 overflow-y-auto border-0 border-t border-solid border-surface-3 pr-2 pt-1.5"
 	>
 		<div>
@@ -160,43 +160,43 @@ const options = computed<ButtonMenuOption[]>(() => [
 						class="!size-3"
 						aria-hidden="true"
 					/>
-					{{ projectTypeLabels[projectType] ?? 'Project' }}
+					{{ projectTypeLabels[projectType] ?? '项目' }}
 				</TagItem>
 				<div class="ml-auto flex shrink-0 items-center gap-0">
 					<ButtonLink
 						v-if="sourceUrl"
-						v-tooltip="'Source code'"
+						v-tooltip="'源码'"
 						:href="sourceUrl"
 						target="_blank"
 						type="quiet"
 						size="sm"
 						icon-only
 						circular
-						aria-label="Source code"
+						aria-label="源码"
 					>
 						<CodeIcon aria-hidden="true" />
 					</ButtonLink>
 					<TeleportOverflowMenu
-						label="Project options"
+						label="项目选项"
 						:options="options"
 						type="quiet"
 						size="sm"
 						class="shrink-0"
 					>
 						<MoreVerticalIcon aria-hidden="true" />
-						<span class="sr-only">Project options</span>
+						<span class="sr-only">项目选项</span>
 					</TeleportOverflowMenu>
 				</div>
 			</div>
 
 			<hr class="my-1.5 border-0 border-t border-solid border-surface-3" />
 			<p v-if="membersLoading" role="status" class="mb-0 mt-2 text-xs text-secondary">
-				Loading members...
+				正在加载成员……
 			</p>
 			<p v-else-if="membersError" role="alert" class="mb-0 mt-2 text-xs text-secondary">
-				Could not load members.
+				无法加载成员。
 			</p>
-			<ul v-else aria-label="Project members" class="m-0 flex list-none flex-col gap-1.5 p-0">
+			<ul v-else aria-label="项目成员" class="m-0 flex list-none flex-col gap-1.5 p-0">
 				<ProjectMember
 					v-for="member in members"
 					:key="member.user.id"
@@ -206,7 +206,7 @@ const options = computed<ButtonMenuOption[]>(() => [
 			</ul>
 			<section
 				v-if="activeDisclosures.length"
-				aria-label="Project disclosures"
+				aria-label="项目披露信息"
 				class="mt-1.5 border-0 border-t border-solid border-surface-3 pl-1 pt-1.5"
 			>
 				<ul class="m-0 flex list-none flex-wrap gap-x-2 gap-y-0.5 p-0">

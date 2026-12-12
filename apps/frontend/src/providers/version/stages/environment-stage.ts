@@ -11,6 +11,7 @@ export const stageConfig: StageConfigInput<ManageVersionContextValue> = {
 	stageContent: markRaw(EnvironmentStage),
 	title: (ctx) => (ctx.editingVersion.value ? 'Edit version' : 'Environment'),
 	skip: (ctx) =>
+		ctx.isAppProject.value ||
 		ctx.noEnvironmentProject.value ||
 		(!ctx.editingVersion.value && !!ctx.inferredVersionData.value?.environment) ||
 		(ctx.editingVersion.value && !!ctx.draftVersion.value.environment),

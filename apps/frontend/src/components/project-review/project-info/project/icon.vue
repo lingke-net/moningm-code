@@ -1,10 +1,10 @@
 <template>
-	<Section heading="Icon" :target="{ kind: 'icon' }">
+	<Section heading="图标" :target="{ kind: 'icon' }">
 		<template #heading-after>
 			<KbdChip keybind="review-toggle-icon" class="ml-1" />
 		</template>
 		<template #right>
-			<EditButton v-if="!editing" section="Icon" @click="startEditing" />
+			<EditButton v-if="!editing" section="图标" @click="startEditing" />
 		</template>
 		<IconEdit v-if="editing" :key="projectId" @done="editing = false" />
 		<template v-else-if="project">
@@ -12,7 +12,7 @@
 				v-if="iconUrl"
 				type="button"
 				class="w-fit cursor-zoom-in rounded-xl border-0 bg-transparent p-0"
-				aria-label="View enlarged project icon"
+				aria-label="查看放大的项目图标"
 				@click="viewer?.show(0)"
 			>
 				<Avatar :key="iconUrl" :src="iconUrl" :alt="project.name" size="5rem" no-shadow />

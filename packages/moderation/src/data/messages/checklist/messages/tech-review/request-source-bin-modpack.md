@@ -1,25 +1,25 @@
-Some of the external content in this project may include native code usage or binary files. \
-If the files listed are your own, please follow the instructions below, otherwise, we ask that you remove this content from your modpack.
+此项目中的部分外部内容可能包含原生代码或二进制文件。\
+如果列出的文件是你自己的作品，请按照下面的说明操作；否则，我们要求你从整合包中移除此内容。
 
 - %LIST_MODS_HERE%
 
 <details>
-<summary>Instructions</summary>
+<summary>说明</summary>
 
-## Source Code Requested
+## 要求提供源代码
 
-To ensure the safety of all Moningm users, we ask that you provide the source code or equivalent origin for any native code or binary files in use by this project.
+为确保所有 Moningm 用户的安全，我们要求你提供此项目所使用的任何原生代码或二进制文件的源代码或等效来源。
 
-If these files are your own work:
+如果这些文件是你自己的作品：
 
-- Ensure that our moderation team is able to verify the safety of your source code and that compiled outputs match provided sources.
-- Ensure that binary files are built through transparent automation so we can verify from the provided source code is always identical to the files uploaded to Modrinth.
+- 请确保我们的审核团队能够验证你源代码的安全性，并确保编译输出与提供的源代码一致。
+- 请确保二进制文件通过透明的自动化流程构建，以便我们能够验证所提供的源代码始终与上传到 Modrinth 的文件一致。
 
-We understand that you may not want to publish the source code for this project, so you are welcome to share it privately to the [Modrinth Content Moderation Team](https://github.com/ModrinthModeration) on GitHub.
-Remember to ensure your repository is up-to-date with the content being published on Modrinth.
+我们理解你可能不想公开此项目的源代码，因此欢迎你私下分享给 GitHub 上的 [Modrinth 内容审核团队](https://github.com/ModrinthModeration)。
+请记得确保你的仓库与在 Modrinth 上发布的内容保持同步。
 
-If these files are third-party work:
+如果这些文件是第三方作品：
 
-- Please provide a publicly available link to the origin of the files or source-code from a known safe source, including the exact version used if applicable.
+- 请提供可公开访问的链接，指向来自已知安全来源的文件来源或源代码，并在适用时注明所使用的确切版本。
 
 </details>

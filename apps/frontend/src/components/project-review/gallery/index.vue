@@ -9,13 +9,13 @@
 			class="shrink-0"
 		/>
 		<div class="min-h-0 flex-1 overflow-y-auto overscroll-contain">
-			<p v-if="!selection" class="m-0 text-secondary">No project selected</p>
+			<p v-if="!selection" class="m-0 text-secondary">未选择项目</p>
 			<p v-else-if="isLoading" role="status" class="m-0">Loading...</p>
 			<div v-else-if="error" role="alert">
-				<p class="m-0">Could not load project data</p>
+				<p class="m-0">无法加载项目数据</p>
 				<Button @click="refresh">Retry</Button>
 			</div>
-			<p v-else-if="!gallery.length" class="m-0 text-secondary">No gallery images</p>
+			<p v-else-if="!gallery.length" class="m-0 text-secondary">暂无画廊图片</p>
 			<div
 				v-else
 				class="gallery-grid"
@@ -33,12 +33,12 @@
 					<button
 						type="button"
 						class="cursor-zoom-in border-0 p-0"
-						:aria-label="`Open image ${index + 1}`"
+						:aria-label="`打开图片 ${index + 1}`"
 						@click="viewer?.show(index)"
 					>
 						<img
 							:src="item.raw_url || item.url"
-							:alt="item.name || `Image ${index + 1}`"
+							:alt="item.name || `图片 ${index + 1}`"
 							class="aspect-video w-full object-contain"
 							loading="lazy"
 						/>
@@ -46,13 +46,13 @@
 					<div class="flex flex-1 flex-col gap-1.5 p-3">
 						<div class="flex flex-wrap items-center gap-2">
 							<h3 class="m-0 min-w-0 flex-1 break-words text-lg font-semibold text-contrast">
-								{{ item.name || `Image ${index + 1}` }}
+								{{ item.name || `图片 ${index + 1}` }}
 							</h3>
 							<TagItem
 								v-if="item.featured"
 								class="-my-0.5 !border-brand !bg-transparent !text-brand opacity-90"
 							>
-								Featured
+								精选
 							</TagItem>
 						</div>
 						<p v-if="item.description" class="m-0 whitespace-pre-wrap break-words">
@@ -117,7 +117,7 @@ const viewerItems = computed(() =>
 	gallery.value.map((item, index) => ({
 		id: item.url,
 		src: item.raw_url || item.url,
-		alt: item.name || `Image ${index + 1}`,
+		alt: item.name || `图片 ${index + 1}`,
 		title: item.name,
 		description: item.description,
 	})),

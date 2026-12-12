@@ -1,1 +1,1 @@
-- 1.10: Excessive profanity
+- 1.10：过度使用粗俗语言

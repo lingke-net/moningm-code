@@ -1,4 +1,4 @@
-## Insufficient Description
+## 描述内容不足
 
-%R2.1%, your %PROJECT_DESCRIPTION_FLINK% should clearly inform the reader of the content, purpose, and appeal of your %PROJECT_TYPE_FORMATTED_LOWER%.</br>
-Currently, it looks like there are some missing details.
+%R2.1%，你的 %PROJECT_DESCRIPTION_FLINK% 应清晰地告知读者你的%PROJECT_TYPE_FORMATTED_LOWER%的内容、用途和亮点。</br>
+目前，看起来还有一些细节缺失。

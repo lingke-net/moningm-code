@@ -1,7 +1,7 @@
-## Description Accessibility
+## 描述可访问性
 
-%R2.2%, we ask that `# header`s not be used as body text.
+%R2.2%，我们要求不要将 `# 标题` 用作正文内容。
 
-Headers are interpreted differently by screen-readers and thus should generally only be used for things like separating sections of your Description.
+屏幕阅读器对标题的解读方式不同，因此标题通常应只用于分隔描述中的各个部分等用途。
 
-If you would like to emphasize a particular sentence or paragraph, instead consider using `**bold**` text using the **B** button above the text editor.
+如果你想强调某个句子或段落，请改用文本编辑器上方的 **B** 按钮，将文字设置为 `**加粗**`。

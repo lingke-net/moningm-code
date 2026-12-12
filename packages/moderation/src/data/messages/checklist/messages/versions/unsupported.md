@@ -1,7 +1,7 @@
-## Unsupported Project
+## 不受支持的项目
 
-Unfortunately, Moningm does not currently support the upload of %INVALID_TYPE%.
+遗憾的是，Moningm 目前不支持上传%INVALID_TYPE%。
 
-If you would like to publish this project in the future and help Moningm grow, consider creating an [issue](https://github.com/modrinth/code/issues) suggesting support for this type of content.
+如果你希望将来能发布此类项目并帮助 Moningm 成长，可以考虑创建一个[议题](https://github.com/modrinth/code/issues)，建议支持此类内容。
 
-We appreciate your understanding and look forward to hosting your other creations.
+感谢你的理解，我们期待托管你的其他创作。

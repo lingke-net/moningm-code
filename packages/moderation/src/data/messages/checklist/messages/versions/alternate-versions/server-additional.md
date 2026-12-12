@@ -1,4 +1,4 @@
-## Incorrect Additional Files
+## 附加文件不正确
 
-%R5.7%, the additional files section should only be used for specific designated purposes such as a `Sources.jar`. \
-To ensure a smooth experience for you and your users, please upload each alternate version of your modpack as its own Modpack project, thank you.
+%R5.7%，附加文件部分只应用于特定指定用途，例如 `Sources.jar`。\
+为确保你和用户都能获得顺畅的体验，请将整合包的每个替代版本作为独立的整合包项目上传，谢谢。

@@ -1,5 +1,5 @@
-Thank you for your report, we understand your concerns.
+感谢你的举报，我们理解你的担忧。
 
-At this time, projects containing AI-generated content released before August 13th are given a 45-day grace period which ends on September 27th to ensure full compliance with [Modrinth's Content Rules](https://modrinth.com/legal/rules), after which, if the author does not comply, action may be taken.
+目前，在 8 月 13 日之前发布的包含 AI 生成内容的项目享有 45 天的宽限期，截止日期为 9 月 27 日，以确保完全遵守 [Modrinth 内容规则](https://modrinth.com/legal/rules)；此后，如果作者仍未遵守，可能会采取相应措施。
 
-To make it easier on our moderation team working to remove this content when the time comes, we ask that you wait to create any further reports regarding AI-generated content until September 28th 2026 or later, thank you.
+为了让我们的审核团队在届时更顺利地清除此类内容，我们要求你在 2026 年 9 月 28 日或之后，再就 AI 生成内容创建新的举报，谢谢。

@@ -1,7 +1,7 @@
 <template>
-	<Section heading="Compatibility" :target="{ kind: 'compatibility' }">
+	<Section heading="兼容性" :target="{ kind: 'compatibility' }">
 		<dl class="m-0 grid grid-cols-[max-content_minmax(0,1fr)] gap-x-3 gap-y-2.5">
-			<dt class="text-sm font-medium text-secondary">Game versions</dt>
+			<dt class="text-sm font-medium text-secondary">游戏版本</dt>
 			<dd class="m-0 flex flex-wrap items-start gap-1">
 				<TagItem
 					v-for="version in gameVersions"
@@ -10,7 +10,7 @@
 					>{{ version }}</TagItem
 				>
 				<span v-if="compatibilityError">Unavailable</span>
-				<span v-else-if="gameVersions.length === 0">No versions</span>
+				<span v-else-if="gameVersions.length === 0">暂无版本</span>
 			</dd>
 			<dt class="text-sm font-medium text-secondary">Platforms</dt>
 			<dd class="m-0 flex flex-wrap items-start gap-1">
@@ -26,7 +26,7 @@
 					/>
 					{{ loaderName(loader) }}
 				</TagItem>
-				<span v-if="!project?.loaders.length">No platforms</span>
+				<span v-if="!project?.loaders.length">暂无平台</span>
 			</dd>
 			<template v-if="requiresEnvironmentInfo(project?.project_types ?? [])">
 				<dt class="text-sm font-medium text-secondary">Environments</dt>
@@ -37,7 +37,7 @@
 						class="max-w-full !text-wrap !border-surface-4 !bg-surface-3 !text-secondary"
 						>{{ environmentLabels[environment] }}</TagItem
 					>
-					<span v-if="!project?.environment?.length">No environments</span>
+					<span v-if="!project?.environment?.length">暂无环境</span>
 				</dd>
 			</template>
 		</dl>
@@ -56,16 +56,16 @@ import Section from '../section.vue'
 import { loaderName } from '../tag-labels'
 
 const environmentLabels = {
-	client_only: 'Client-side only',
-	server_only: 'Server-side only, works in singleplayer too',
-	singleplayer_only: 'Singleplayer only',
-	dedicated_server_only: 'Server-side only',
-	client_and_server: 'Client and server, required on both',
-	client_only_server_optional: 'Client and server, optional on server',
-	server_only_client_optional: 'Client and server, optional on client',
-	client_or_server: 'Client and server, optional on both',
-	client_or_server_prefers_both: 'Client and server, best when installed on both',
-	unknown: 'Unknown environment',
+	client_only: '仅客户端',
+	server_only: '仅服务端，单人游戏也可用',
+	singleplayer_only: '仅单人游戏',
+	dedicated_server_only: '仅服务端',
+	client_and_server: '客户端与服务端均需要',
+	client_only_server_optional: '客户端与服务端，服务端可选',
+	server_only_client_optional: '客户端与服务端，客户端可选',
+	client_or_server: '客户端与服务端，两端均可选',
+	client_or_server_prefers_both: '客户端与服务端，推荐两端都安装',
+	unknown: '未知环境',
 }
 
 const { project, projectV2, compatibilityError } = injectProjectReviewPageContext()

@@ -42,15 +42,15 @@ watch(
 
 <template>
 	<section
-		:aria-label="label ?? 'All archives'"
+		:aria-label="label ?? '全部压缩包'"
 		class="review-scrollbars flex w-[34rem] max-w-[calc(100vw-2rem)] flex-col gap-2 rounded-xl border border-solid border-surface-5 bg-surface-2 p-1.5 shadow-2xl"
 	>
 		<Input
 			v-if="files.length > 6"
 			v-model="search"
 			:icon="SearchIcon"
-			placeholder="Search archives..."
-			aria-label="Search archives"
+			placeholder="搜索压缩包……"
+			aria-label="搜索压缩包"
 		/>
 		<div
 			v-bind="containerProps"
@@ -67,6 +67,6 @@ watch(
 				</div>
 			</div>
 		</div>
-		<p v-if="!filteredFiles.length" class="m-0 p-3 text-sm text-secondary">No matching archives</p>
+		<p v-if="!filteredFiles.length" class="m-0 p-3 text-sm text-secondary">没有匹配的压缩包</p>
 	</section>
 </template>

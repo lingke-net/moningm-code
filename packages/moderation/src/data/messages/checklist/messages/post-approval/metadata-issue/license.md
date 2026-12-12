@@ -1,4 +1,4 @@
-## Inconsistent Licensing
+## 许可证不一致
 
-Your project's files, source, or listings outside of Moningm may list licensing information that does not match your %PROJECT_LICENSE_FLINK% settings.
-We strongly encourage you to ensure your licensing is listed consistently anywhere your project can be found, and your licensing on Moningm should match any in-file licensing.
+你项目在 Moningm 之外的文件、源代码或展示页面可能列出了与%PROJECT_LICENSE_FLINK%设置不一致的许可信息。
+我们强烈建议你在项目可以出现的所有位置保持许可信息一致，并且你在 Moningm 上的许可应与文件内的许可保持一致。

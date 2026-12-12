@@ -1,6 +1,6 @@
-## Unsupported Project
+## 不受支持的项目
 
-%R5.8%, Moningm does not support uploading multiple variations of your project as separate versions. \
-New Versions of your project should strictly be a linear upgrade of the same content. \
-Having alternate versions of your content on the same project will hurt the functionality of the Moningm App and other supported launchers as it would prevent users from updating your content, and may make it harder for your users to find the content they want. \
-We ask that you upload each alternate version of your project as a new project, ensuring that all users will be able to access and easily find your content.
+%R5.8%，Moningm 不支持将项目的多个变体作为不同版本上传。\
+项目的新版本应严格是同一内容的线性升级。\
+在同一项目上放置内容的替代版本会影响 Moningm 应用及其他受支持启动器的功能，因为这会导致用户无法更新你的内容，也可能让用户更难找到想要的内容。\
+我们要求你将项目的每个替代版本作为新项目上传，确保所有用户都能访问并轻松找到你的内容。

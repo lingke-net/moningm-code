@@ -1,4 +1,4 @@
-## No Versions
+## 无版本
 
-It looks like all versions of your project have been deleted, meaning that our Moderation Team cannot finish reviewing your project.  
-Please resubmit your project once you've uploaded a new version.
+看起来你项目的所有版本都已被删除，这意味着我们的审核团队无法完成对项目的审核。\
+请在上传新版本后重新提交项目。

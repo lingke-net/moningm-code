@@ -19,10 +19,10 @@ export function useProjectTextEdit(field: TextField, focus: () => unknown) {
 	const validationMessage = computed(() => {
 		const length = Array.from(value.value).length
 		if (length < limits[field].min || length > limits[field].max) {
-			return `Enter between ${limits[field].min} and ${limits[field].max} characters.`
+			return `请输入 ${limits[field].min} 到 ${limits[field].max} 个字符。`
 		}
 		if (field === 'slug' && !/^[a-zA-Z0-9._-]+$/.test(value.value)) {
-			return 'Use only letters, numbers, periods, underscores, and hyphens.'
+			return '仅可使用字母、数字、句点、下划线和连字符。'
 		}
 		return ''
 	})

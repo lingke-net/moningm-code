@@ -1,7 +1,7 @@
-## Insufficient Summary
+## 摘要内容不足
 
-%R5.3%, your %PROJECT_SUMMARY_FLINK% can not be the same as your project's Title.
+%R5.3%，你的%PROJECT_SUMMARY_FLINK%不能与项目标题相同。
 
-Your project summary should provide a brief overview of your project that informs and entices users.
+项目摘要应简要概述你的项目，为用户提供信息并吸引他们。
 
-This is the first thing most people will see about your %PROJECT_TYPE_FORMATTED_LOWER% other than the Icon, so it's important it be accurate, reasonably detailed, and exciting.
+这是大多数人除了图标之外第一眼看到的关于你的%PROJECT_TYPE_FORMATTED_LOWER%的内容，因此摘要必须准确、足够详细并且有吸引力。

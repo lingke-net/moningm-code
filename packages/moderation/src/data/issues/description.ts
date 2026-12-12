@@ -20,8 +20,8 @@ import { rulesAiImagesIssue } from './rules'
 
 export const insufficientDescriptionIssue = issue({
 	id: 'description-insufficient',
-	title: 'Insufficient description',
-	category: 'Description',
+	title: '描述不充分',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'flagged',
 	message: ({ projectV3, selected, getMarkdownValue }) => {
@@ -54,8 +54,8 @@ export const insufficientDescriptionIssue = issue({
 
 export const nonEnglishDescriptionIssue = issue({
 	id: 'description-non-english',
-	title: 'Non-English description',
-	category: 'Description',
+	title: '描述非英文',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'flagged',
 	message: ({ projectV3 }) => (projectV3.minecraft_java_server ? nonEnglishServer : nonEnglish),
@@ -63,8 +63,8 @@ export const nonEnglishDescriptionIssue = issue({
 
 export const descriptionHeadersAsBodyIssue = issue({
 	id: 'description-headers-as-body',
-	title: 'Headers used as body text',
-	category: 'Description',
+	title: '将标题用作正文',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'flagged',
 	message: headersAsBody,
@@ -72,8 +72,8 @@ export const descriptionHeadersAsBodyIssue = issue({
 
 export const imageOnlyDescriptionIssue = issue({
 	id: 'description-image-only',
-	title: 'Image-only description',
-	category: 'Description',
+	title: '仅含图片的描述',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'flagged',
 	message: imageOnly,
@@ -81,8 +81,8 @@ export const imageOnlyDescriptionIssue = issue({
 
 export const nonStandardDescriptionTextIssue = issue({
 	id: 'description-non-standard-text',
-	title: 'Non-standard description text',
-	category: 'Description',
+	title: '描述含非标准字符',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'flagged',
 	message: nonStandardText,
@@ -90,81 +90,81 @@ export const nonStandardDescriptionTextIssue = issue({
 
 export const unclearDescriptionIssue = issue({
 	id: 'description-clarity',
-	title: 'Unclear or misleading description',
-	category: 'Description',
+	title: '描述含糊或具有误导性',
+	category: '描述',
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'rejected',
 	message: clarity,
 })
 
 export const descriptionReviewPanel = panel({
-	title: 'Description',
-	hint: 'Is the description sufficient, accurate, and accessible?',
+	title: '描述',
+	hint: '描述是否充分、准确且便于无障碍阅读？',
 	icon: LibraryIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf080508042e70089dd787e',
 }).content(
 	toggle({
-		label: 'Insufficient',
+		label: '不充分',
 		issue: insufficientDescriptionIssue,
 	}),
 	toggle({
-		label: 'Non-English',
+		label: '非英文',
 		issue: nonEnglishDescriptionIssue,
 		shown: ({ projectV3 }) =>
 			!projectV3.minecraft_java_server || !!projectV3.minecraft_server?.languages?.includes('en'),
 	}),
 	toggle({
-		label: 'Headers as body text',
+		label: '标题用作正文',
 		issue: descriptionHeadersAsBodyIssue,
 	}),
 	toggle({
-		label: 'Image-only',
+		label: '仅图片',
 		issue: imageOnlyDescriptionIssue,
 	}),
 	toggle({
-		label: 'Non-standard text',
+		label: '非标准文本',
 		issue: nonStandardDescriptionTextIssue,
 	}),
 	toggle({
-		label: 'Unclear / Misleading',
+		label: '含糊 / 误导',
 		issue: unclearDescriptionIssue,
 	}),
 	toggle({
-		label: 'AI Images',
+		label: 'AI 图片',
 		issue: rulesAiImagesIssue,
 		id: 'description-ai-images',
 		issueCardDisplay: {
-			group: 'AI images',
-			label: 'Description',
+			group: 'AI 图片',
+			label: '描述',
 		},
 	}),
 	section({
-		label: 'Why is this Description Insufficient?',
+		label: '为什么描述不充分？',
 		shown: ({ selected }) => selected.issueIds.includes(insufficientDescriptionIssue.id),
 	}).content(
 		toggle({
-			label: 'Custom',
+			label: '自定义',
 			id: 'description-custom',
-			issueCardDisplay: { label: 'Custom' },
+			issueCardDisplay: { label: '自定义' },
 			issue: insufficientDescriptionIssue,
 		}),
 		toggle({
-			label: 'Fork',
+			label: '分支',
 			id: 'description-fork',
-			issueCardDisplay: { label: 'Fork' },
+			issueCardDisplay: { label: '分支' },
 			issue: insufficientDescriptionIssue,
 		}),
 		toggle({
-			label: 'Unfinished',
+			label: '未完成',
 			id: 'description-unfinished',
-			issueCardDisplay: { label: 'Unfinished' },
+			issueCardDisplay: { label: '未完成' },
 			issue: insufficientDescriptionIssue,
 		}),
 		toggle({
-			label: 'Spoilers',
+			label: '剧透',
 			id: 'description-spoilers',
-			issueCardDisplay: { label: 'Spoilers' },
+			issueCardDisplay: { label: '剧透' },
 			issue: insufficientDescriptionIssue,
 		}),
 	),
@@ -174,7 +174,7 @@ export const descriptionReviewPanel = panel({
 			selected.toggleIds.includes('description-custom'),
 	}).content(
 		markdown({
-			label: 'How can the author improve their description?',
+			label: '作者可以如何改进描述？',
 			issue: insufficientDescriptionIssue,
 			id: 'description-explainer',
 			required: true,

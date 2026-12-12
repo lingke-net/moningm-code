@@ -1,1 +1,1 @@
-**Please ensure these disclosures are written in English:**
+**请确保这些披露内容使用英文撰写：**

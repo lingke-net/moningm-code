@@ -1,6 +1,6 @@
-## Reuploads are forbidden
+## 禁止重新上传
 
-This project appears to contain content %ORIGINAL_PROJECT%%ORIGINAL_AUTHOR%.
+该项目似乎包含%ORIGINAL_PROJECT%%ORIGINAL_AUTHOR%的内容。
 
-%R4%, this is strictly forbidden. \
-If you believe this is an error, or you can verify you are the creator and rightful owner of this content please let us know. Otherwise, we ask that you **do not resubmit this project**.
+%R4%，这是严格禁止的。\
+如果你认为这是一个错误，或者你可以证明自己是此内容的创作者和合法所有者，请告知我们。否则，我们要求你 **不要重新提交此项目**。

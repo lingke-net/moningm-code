@@ -4,7 +4,7 @@
 			v-if="iconUrl"
 			type="button"
 			class="shrink-0 cursor-zoom-in rounded-full border-0 bg-transparent p-0"
-			:aria-label="`View enlarged icon for ${organization.name}`"
+			:aria-label="`查看 ${organization.name} 的放大图标`"
 			@click="viewer?.show(0)"
 		>
 			<Avatar
@@ -35,13 +35,13 @@
 					class="truncate font-medium text-primary hover:underline"
 					>{{ organization.name }}</NuxtLink
 				>
-				<CrownIcon class="size-3 shrink-0" aria-label="Owner" />
+				<CrownIcon class="size-3 shrink-0" aria-label="所有者" />
 			</div>
 			<div class="flex items-center gap-1 text-xs">
 				<p class="m-0 text-xs">Organization</p>
 				<span aria-hidden="true">•</span>
 				<p class="m-0">
-					{{ memberCount === 1 ? `${memberCount} member` : `${memberCount} members` }}
+					{{ memberCount === 1 ? `${memberCount} 位成员` : `${memberCount} 位成员` }}
 				</p>
 			</div>
 			<ProjectStatusStats :stats="stats" />

@@ -1,7 +1,7 @@
-## External Content Contains Commercial Restrictions
+## 外部内容包含商业使用限制
 
-Some external content in your Modpack was found to be licensed under non-commercial terms.</br>
-To ensure your Modpack complies with these licensing requirements, you must [opt-out of project monetization](%PROJECT_MONETIZATION_SETTINGS_LINK%), or provide proof of your explicit permission to include this content in your monetized Modpack.</br>
-Keep in mind, if your project is approved with monetization disabled, you will not be able to re-enable it.
+你整合包中的部分外部内容被发现采用非商业条款授权。</br>
+为确保你的整合包符合这些许可要求，你必须[退出项目收益化](%PROJECT_MONETIZATION_SETTINGS_LINK%)，或提供明确许可证明，说明你可以在收益化的整合包中包含此内容。</br>
+请注意，如果你的项目在禁用收益化的情况下通过审核，之后将无法重新启用收益化。
 
-Please view your project's %PROJECT_PERMISSIONS_FLINK% for a list of content with non-commercial licensing requirements.
+请查看项目%PROJECT_PERMISSIONS_FLINK%，其中列出了具有非商业许可要求的内容。

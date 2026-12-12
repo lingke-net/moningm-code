@@ -674,7 +674,7 @@ function selectSourceMatch(line: number, range: SourceMatch) {
 					: 'contents',
 				{ 'overflow-x-hidden': scrollable && wrapCode },
 			]"
-			:aria-label="scrollable ? 'File content' : undefined"
+			:aria-label="scrollable ? '文件内容' : undefined"
 		>
 			<div
 				v-if="highlightedSource.length > 0"
@@ -720,9 +720,9 @@ function selectSourceMatch(line: number, range: SourceMatch) {
 							:class="lineSelection ? 'cursor-text' : 'cursor-default'"
 							style="min-width: 3.5rem"
 							:data-line-number="n + 1"
-							:aria-label="`Select line ${n + 1}`"
+							:aria-label="`选择第 ${n + 1} 行`"
 							:aria-pressed="isLineSelected(n)"
-							title="Drag to select lines; Shift-click to extend. Enter or Space selects a line."
+							title="拖动以选择行；按住 Shift 点击可扩展选择。按 Enter 或空格选择一行。"
 							@pointerdown="startLineSelection($event, n)"
 							@click="$event.detail === 0 && selectGutterLine(n, $event.shiftKey)"
 						/>
@@ -738,11 +738,9 @@ function selectSourceMatch(line: number, range: SourceMatch) {
 				</div>
 			</div>
 			<div v-else-if="!isLoadingSource" class="p-4">
-				<p class="text-sm text-secondary">
-					Source code not available or failed to decompile for this file.
-				</p>
+				<p class="text-sm text-secondary">此文件没有可用源码或反编译失败。</p>
 			</div>
-			<p v-else class="m-0 p-4 text-sm text-secondary" role="status">Loading source...</p>
+			<p v-else class="m-0 p-4 text-sm text-secondary" role="status">正在加载源码……</p>
 		</section>
 		<div
 			v-if="scrollable"

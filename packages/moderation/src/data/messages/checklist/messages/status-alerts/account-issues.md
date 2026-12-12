@@ -1,4 +1,4 @@
-## Account Issues Indicated
+## 提示账号问题
 
-We're sorry to hear you're having trouble accessing your accounts, unfortunately, our moderation team is unable to assist with account-related issues.  
-Before resubmitting your project, %SUPPORT%
+很抱歉得知你在访问账号时遇到困难，但遗憾的是，我们的审核团队无法协助处理账号相关问题。\
+在重新提交项目之前，%SUPPORT%

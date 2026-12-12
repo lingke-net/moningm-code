@@ -147,6 +147,7 @@ const layoutPreferenceKeys = {
 	resourcepack: 'resourcepacks',
 	modpack: 'modpacks',
 	server: 'servers',
+	app: 'apps',
 	user: 'users',
 } as const satisfies Partial<Record<DisplayLocation, keyof Labrinth.Users.v3.LayoutPreferences>>
 

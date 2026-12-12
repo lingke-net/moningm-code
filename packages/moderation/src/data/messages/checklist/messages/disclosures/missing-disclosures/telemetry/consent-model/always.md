@@ -1,1 +1,1 @@
-    - [Consent model](%DISCLOSURES_FAQ_TELEMETRY_CONSENT_LINK%): Always active.
+    - [同意模式](%DISCLOSURES_FAQ_TELEMETRY_CONSENT_LINK%)：始终启用。

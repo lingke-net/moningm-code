@@ -1,1 +1,1 @@
-- 1.3: Content infringing patents, trademarks, trade secrets, copyright, or other intellectual property rights
+- 1.3：侵犯专利、商标、商业秘密、版权或其他知识产权的内容

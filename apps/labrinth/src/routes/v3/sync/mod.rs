@@ -234,7 +234,8 @@ pub async fn modrinth_callback(
 
     let expires_at =
         token.expires_in.map(|seconds| Utc::now() + Duration::seconds(seconds));
-    let encrypted = encrypt_sync_token(&token.access_token)?;
+    let encrypted = encrypt_sync_token(&token.access_token)
+        .map_err(ApiError::Internal)?;
 
     sqlx::query!(
         r#"
@@ -251,7 +252,7 @@ pub async fn modrinth_callback(
             token_expires_at = EXCLUDED.token_expires_at,
             updated_at = NOW()
         "#,
-        db_user.id,
+        db_user.id.0,
         remote_user.id,
         remote_user.username,
         remote_user.avatar_url,
@@ -298,7 +299,7 @@ pub async fn get_modrinth_connection(
         FROM sync_accounts
         WHERE user_id = $1 AND provider = 'modrinth'
         "#,
-        db_user_id,
+        db_user_id.0,
     )
     .fetch_optional(&**pool)
     .await
@@ -330,7 +331,7 @@ pub async fn get_modrinth_connection(
         INNER JOIN team_members tm ON tm.team_id = m.team_id AND tm.is_owner = TRUE
         WHERE sm.provider = 'modrinth' AND tm.user_id = $1
         "#,
-        db_user_id,
+        db_user_id.0,
     )
     .fetch_one(&**pool)
     .await
@@ -376,7 +377,7 @@ pub async fn disconnect_modrinth(
 
     sqlx::query!(
         "DELETE FROM sync_accounts WHERE user_id = $1 AND provider = 'modrinth'",
-        db_user_id,
+        db_user_id.0,
     )
     .execute(&**pool)
     .await
@@ -515,7 +516,7 @@ pub(crate) async fn load_account(
         FROM sync_accounts
         WHERE user_id = $1 AND provider = 'modrinth'
         "#,
-        user_id,
+        user_id.0,
     )
     .fetch_optional(pool)
     .await
@@ -552,9 +553,9 @@ pub(crate) async fn create_job(
         "#,
         id,
         provider,
-        target_user_id,
-        created_by,
-        Json(request),
+        target_user_id.0,
+        created_by.map(|id| id.0),
+        request,
     )
     .execute(pool)
     .await

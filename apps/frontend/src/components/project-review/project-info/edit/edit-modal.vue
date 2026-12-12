@@ -1,7 +1,7 @@
 <template>
 	<NewModal
 		ref="modal"
-		:header="`Edit ${section}`"
+		:header="`编辑 ${section}`"
 		:width="width"
 		:disable-close="saving"
 		:on-hide="() => emit('cancel')"
@@ -22,7 +22,7 @@
 					:disabled="!canSave"
 					@click="emit('save')"
 				>
-					Save project
+					保存项目
 				</Button>
 			</div>
 		</template>

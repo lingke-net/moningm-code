@@ -1,4 +1,4 @@
-## Incorrect Loaders
+## 加载器不正确
 
-%R5.7%, the loader labels on each of your %PROJECT_VERSIONS_FLINK% must accurately reflect what the uploaded files support. \
-Currently, some of your versions appear to use the following incorrect loader label(s). Please remove these loaders from any affected versions before resubmitting your project:
+%R5.7%，你每个%PROJECT_VERSIONS_FLINK%上的加载器标签必须准确反映所上传文件支持的加载器。\
+目前，你的部分版本似乎使用了以下不正确的加载器标签。请在重新提交项目前，从所有受影响的版本中移除这些加载器：

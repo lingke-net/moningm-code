@@ -16,8 +16,8 @@ const escapeHtml = md().utils.escapeHtml
 
 export const galleryInsufficientIssue = issue({
 	id: 'gallery-insufficient',
-	title: 'Insufficient gallery images',
-	category: 'Gallery',
+	title: '相册图片不足',
+	category: '相册',
 	actions: [issueTargets.addGalleryImages()],
 	message: insufficientMessage,
 	suggestedStatus: 'flagged',
@@ -26,8 +26,8 @@ export const galleryInsufficientIssue = issue({
 
 export const galleryNotRelevantIssue = issue({
 	id: 'gallery-not-relevant',
-	title: 'Irrelevant gallery images',
-	category: 'Gallery',
+	title: '相册图片不相关',
+	category: '相册',
 	actions: ({ projectV3, selected, sendIssuesAsThreadMessage }) => {
 		if (sendIssuesAsThreadMessage) return []
 		const keys = new Set((selected.items['gallery-image'] ?? []).map(({ key }) => key))
@@ -41,7 +41,7 @@ export const galleryNotRelevantIssue = issue({
 			(image) =>
 				`<image-viewer src="${escapeHtml(image.raw_url || image.url)}" alt="${escapeHtml(image.name ?? '')}" />`,
 		)
-		const list = entries.length ? `Please remove the following images:\n${entries.join('\n')}` : ''
+		const list = entries.length ? `请移除以下图片：\n${entries.join('\n')}` : ''
 		return notRelevantMessage.replace('%GALLERY_IMAGES%', list).trimEnd()
 	},
 	suggestedStatus: 'flagged',
@@ -50,8 +50,8 @@ export const galleryNotRelevantIssue = issue({
 export const galleryShowcaseClarityIssue = issue({
 	id: 'gallery-showcase-clarity',
 	locations: [issueLocation('gallery')],
-	title: 'Unclear gallery showcase',
-	category: 'Gallery',
+	title: '相册展示不清晰',
+	category: '相册',
 	message: showcaseClarityMessage,
 	suggestedStatus: 'rejected',
 	priority: IssuePriority.Rules,
@@ -61,49 +61,49 @@ export function galleryImageReviewPanel(
 	image: Labrinth.Projects.v3.GalleryItem,
 	imageNumber: number,
 ) {
-	const imageLabel = image.name ?? `Gallery image ${imageNumber}`
+	const imageLabel = image.name ?? `相册图片 ${imageNumber}`
 	return panel({
 		parent: 'gallery',
 		title: imageLabel,
-		hint: "Are this project's gallery images sufficient?",
+		hint: '项目的相册图片是否充分？',
 		icon: ImageIcon,
 		guidanceUrl:
 			'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08096828bd1c3f24d8b8e',
 	}).content(
 		toggle({
 			issue: galleryNotRelevantIssue,
-			label: 'Not relevant',
+			label: '不相关',
 			issueCardDisplay: {
 				label: imageLabel,
 				icon: () => image.url,
-				group: 'Irrelevant images',
-				dropdownSection: 'Gallery images',
+				group: '不相关图片',
+				dropdownSection: '相册图片',
 			},
 		}),
 
 		toggle({
 			issue: rulesAiImagesIssue,
-			label: 'AI Images',
+			label: 'AI 图片',
 			issueCardDisplay: {
 				label: imageLabel,
 				icon: () => image.url,
-				group: 'AI images',
-				dropdownSection: 'Gallery images',
+				group: 'AI 图片',
+				dropdownSection: '相册图片',
 			},
 		}),
 	)
 }
 
 export const galleryReviewPanel = panel({
-	title: 'Gallery',
-	hint: "Are this project's gallery images sufficient?",
+	title: '相册',
+	hint: '项目的相册图片是否充分？',
 	icon: ImageIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08096828bd1c3f24d8b8e',
 }).content(
-	toggle({ issue: galleryInsufficientIssue, label: 'Insufficient' }),
+	toggle({ issue: galleryInsufficientIssue, label: '不充分' }),
 	toggle({
 		issue: galleryShowcaseClarityIssue,
-		label: 'Showcase Clarity',
+		label: '展示清晰度',
 	}),
 )

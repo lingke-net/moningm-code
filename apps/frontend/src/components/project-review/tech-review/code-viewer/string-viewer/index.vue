@@ -28,7 +28,7 @@ const languages = hljs
 			value === 'xml'
 				? 'HTML / XML'
 				: value === 'dos'
-					? 'Batch'
+					? '批处理'
 					: (hljs.getLanguage(value)?.name ?? value),
 	}))
 	.sort((a, b) => a.label.localeCompare(b.label))
@@ -126,7 +126,7 @@ async function onContextMenu(event: MouseEvent) {
 	await menu.value?.open(event, [
 		{
 			id: 'view-contents',
-			label: context.value.string ? 'View string contents' : 'View selected text',
+			label: context.value.string ? '查看字符串内容' : '查看选中文本',
 			action: openViewer,
 		},
 	])
@@ -163,13 +163,13 @@ function openViewer(event: MouseEvent) {
 async function copy() {
 	try {
 		const clipboard = content.value?.ownerDocument.defaultView?.navigator.clipboard
-		if (!clipboard) throw new Error('Clipboard unavailable')
+		if (!clipboard) throw new Error('剪贴板不可用')
 		await clipboard.writeText(displayed.value)
-		copyStatus.value = 'Copied'
+		copyStatus.value = '已复制'
 	} catch {
 		addNotification({
-			title: 'Could not copy contents',
-			text: 'Select the text and copy it manually.',
+			title: '无法复制内容',
+			text: '请手动选择文本并复制。',
 			type: 'error',
 		})
 	}
@@ -179,46 +179,46 @@ defineExpose({ onContextMenu })
 </script>
 
 <template>
-	<ContextMenu ref="menu" label="Code actions" />
+	<ContextMenu ref="menu" label="代码操作" />
 	<NewModal
 		ref="modal"
-		:header="isString ? 'String contents' : 'Selected text'"
+		:header="isString ? '字符串内容' : '选中文本'"
 		width="60rem"
 		max-width="calc(100vw - 2rem)"
 		:animate-resize="false"
 	>
 		<div class="flex min-w-0 flex-col gap-3">
 			<div class="flex flex-wrap items-center gap-5">
-				<label :for="languageId" class="font-semibold text-contrast">Language</label>
+				<label :for="languageId" class="font-semibold text-contrast">语言</label>
 				<Combobox
 					v-model="language"
 					:options="languageOptions"
-					:search-input-attrs="{ id: languageId, 'aria-label': 'Language' }"
+					:search-input-attrs="{ id: languageId, 'aria-label': '语言' }"
 					searchable
 					select-search-text-on-focus
-					search-placeholder="Search languages..."
+					search-placeholder="搜索语言……"
 					class="!w-48 max-w-full"
 				/>
-				<Checkbox v-if="isString" v-model="decode" label="Decode escapes" />
-				<Checkbox v-model="wrap" label="Wrap lines" />
-				<Checkbox v-model="formatCode" label="Format code" :disabled="!formatParser" />
+				<Checkbox v-if="isString" v-model="decode" label="解码转义" />
+				<Checkbox v-model="wrap" label="自动换行" />
+				<Checkbox v-model="formatCode" label="格式化代码" :disabled="!formatParser" />
 				<Button class="ml-auto" :disabled="formatting" @click="copy"
 					><CopyIcon aria-hidden="true" />Copy</Button
 				>
 				<span role="status" class="text-sm text-secondary">{{ copyStatus }}</span>
 			</div>
 			<p v-if="isString && decode && decoded === undefined" class="m-0 text-sm text-secondary">
-				This string could not be decoded. Showing the original text.
+				无法解码此字符串，正在显示原始文本。
 			</p>
 			<p v-if="formatting" role="status" class="m-0 text-sm text-secondary">Formatting...</p>
 			<p v-else-if="formatError" role="status" class="m-0 text-sm text-secondary">
-				Could not format this text. Showing the original contents.
+				无法格式化此文本，正在显示原始内容。
 			</p>
 			<div
 				ref="content"
 				class="max-h-[60vh] overflow-auto rounded-lg bg-surface-1 p-3"
 				tabindex="0"
-				aria-label="String contents"
+				aria-label="字符串内容"
 			>
 				<div
 					class="font-mono text-[13px] font-normal leading-5 [tab-size:2]"

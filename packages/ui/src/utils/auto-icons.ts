@@ -51,6 +51,7 @@ export const PROJECT_TYPE_ICONS: Record<ProjectType, Component> = {
 	shader: GlassesIcon,
 	plugin: PlugIcon,
 	datapack: BracesIcon,
+	app: BoxIcon,
 	project: BoxIcon,
 	minecraft_java_server: ServerIcon,
 }

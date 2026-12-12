@@ -1,5 +1,5 @@
-## Forks and Reuploads
+## 分支与重新上传
 
-%R4%, please provide proof that this project is both license-abiding and significantly divergent from the source work. \
-Alternatively, please provide proof of your explicit permission from the author of the source work to distribute this content on Modrinth. \
-Please remember to appropriately credit all external content you've included or forked in your project's derivative content %PROJECT_CONTENT_DISCLOSURES_FLINK%, this may be required by the license of the source work.
+%R4%，请提供证明，说明此项目既遵守许可证，又与源作品有显著差异。\
+或者，请提供源作品作者出具的明确许可，证明你可以在 Modrinth 上分发此内容。\
+请记得在项目的衍生内容%PROJECT_CONTENT_DISCLOSURES_FLINK%中适当署名你所包含或分支的所有外部内容，源作品的许可证可能要求这样做。

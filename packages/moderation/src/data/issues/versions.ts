@@ -20,8 +20,8 @@ import { sourceRequiredExtrasSection, sourceRequiredToggle } from './license'
 
 export const versionsIncorrectAdditionalFilesIssue = issue({
 	id: 'versions-incorrect-additional-files',
-	title: 'Incorrect additional files',
-	category: 'Versions',
+	title: '附加文件不正确',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: incorrectAdditionalFilesMessage,
 	suggestedStatus: 'flagged',
@@ -29,8 +29,8 @@ export const versionsIncorrectAdditionalFilesIssue = issue({
 
 export const versionsVanillaAssetsIssue = issue({
 	id: 'versions-vanilla-assets',
-	title: 'Vanilla assets',
-	category: 'Versions',
+	title: '原版资源文件',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: vanillaAssetsMessage,
 	suggestedStatus: 'rejected',
@@ -38,8 +38,8 @@ export const versionsVanillaAssetsIssue = issue({
 
 export const versionsRedistLibsIssue = issue({
 	id: 'versions-redist-libs',
-	title: 'Redistributed libraries',
-	category: 'Versions',
+	title: '重新分发的库',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: redistLibsMessage,
 	suggestedStatus: 'rejected',
@@ -53,8 +53,8 @@ const incorrectProjectTypeMessages: Record<string, string> = {
 
 export const versionsIncorrectProjectTypeIssue = issue({
 	id: 'versions-incorrect-project-type',
-	title: 'Incorrect project type',
-	category: 'Versions',
+	title: '项目类型不正确',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: ({ getSelectValue }) =>
 		incorrectProjectTypeMessages[getSelectValue('versions-type')] ?? '',
@@ -72,8 +72,8 @@ const alternateVersionsMessages: Record<string, string> = {
 
 export const versionsAlternateVersionsIssue = issue({
 	id: 'versions-alternate-versions',
-	title: 'Alternate versions',
-	category: 'Versions',
+	title: '替代版本',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: ({ getSelectValue }) =>
 		alternateVersionsMessages[getSelectValue('versions-distribution')] ?? '',
@@ -82,8 +82,8 @@ export const versionsAlternateVersionsIssue = issue({
 
 export const versionsUnsupportedIssue = issue({
 	id: 'versions-unsupported',
-	title: 'Unsupported versions',
-	category: 'Versions',
+	title: '不受支持的版本',
+	category: '版本',
 	locations: [issueLocation('versions')],
 	message: ({ getTextValue }) =>
 		unsupportedMessage.replaceAll('%INVALID_TYPE%', () => getTextValue('versions-invalid-type')),
@@ -92,16 +92,16 @@ export const versionsUnsupportedIssue = issue({
 
 export const metadataDependenciesIssue = issue({
 	id: 'metadata-dependencies',
-	title: 'Incorrect dependencies',
-	category: 'Metadata',
+	title: '依赖不正确',
+	category: '元数据',
 	locations: [issueLocation('versions')],
 	message: dependenciesMessage,
 	suggestedStatus: 'flagged',
 })
 
 export const versionsReviewPanel = panel({
-	title: 'Versions',
-	hint: "Are this project's files correct?",
+	title: '版本',
+	hint: '项目的文件是否正确？',
 	icon: VersionIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e25ee711bf0804bad38e9055951ff31',
@@ -109,27 +109,27 @@ export const versionsReviewPanel = panel({
 }).content(
 	toggle({
 		issue: versionsIncorrectAdditionalFilesIssue,
-		label: 'Incorrect additional files',
+		label: '附加文件不正确',
 		shown: ({ versionsV3 }) => versionsV3?.some((version) => version.files.length > 1),
 	}),
 	toggle({
 		issue: versionsVanillaAssetsIssue,
-		label: 'Vanilla Assets',
+		label: '原版资源',
 		shown: ({ projectV3 }) => projectV3.project_types.includes('resourcepack'),
 	}),
 	toggle({
 		issue: versionsRedistLibsIssue,
-		label: 'Packed Libs',
+		label: '打包的库',
 		shown: ({ projectV3 }) =>
 			projectV3.project_types.includes('mod') || projectV3.project_types.includes('plugin'),
 	}),
 	toggle({
 		issue: versionsIncorrectProjectTypeIssue,
-		label: 'Incorrect Project Type',
+		label: '项目类型不正确',
 	}),
 	toggle({
 		issue: versionsAlternateVersionsIssue,
-		label: 'Alternate Versions',
+		label: '替代版本',
 		shown: ({ projectV3, versionsV3 }) =>
 			versionsV3.length > 1 ||
 			versionsV3?.some((version) => version.files.length > 1) ||
@@ -138,11 +138,11 @@ export const versionsReviewPanel = panel({
 	}),
 	toggle({
 		issue: versionsUnsupportedIssue,
-		label: 'Unsupported',
+		label: '不受支持',
 	}),
 	toggle({
 		issue: metadataDependenciesIssue,
-		label: 'Dependencies',
+		label: '依赖',
 	}),
 	sourceRequiredToggle,
 	sourceRequiredExtrasSection,
@@ -152,13 +152,13 @@ export const versionsReviewPanel = panel({
 		select({
 			issue: versionsIncorrectProjectTypeIssue,
 			id: 'versions-type',
-			label: 'Correct Project Type',
+			label: '正确的项目类型',
 			required: true,
-			placeholder: 'Unknown',
+			placeholder: '未知',
 			options: [
-				{ value: 'modpack', label: 'Modpack' },
-				{ value: 'resourcepack', label: 'Resource Pack' },
-				{ value: 'datapack', label: 'Data Pack' },
+				{ value: 'modpack', label: '整合包' },
+				{ value: 'resourcepack', label: '资源包' },
+				{ value: 'datapack', label: '数据包' },
 			],
 		}),
 	),
@@ -168,36 +168,36 @@ export const versionsReviewPanel = panel({
 		select({
 			issue: versionsAlternateVersionsIssue,
 			id: 'versions-distribution',
-			label: 'Distribution Type',
+			label: '分发类型',
 			required: true,
-			placeholder: 'Unknown',
+			placeholder: '未知',
 			options: [
 				{
 					value: 'primary',
-					label: 'Primary Files',
+					label: '主文件',
 					shown: ({ versionsV3 }) => versionsV3.length > 1,
 				},
 				{
 					value: 'additional',
-					label: 'Additional Files',
+					label: '附加文件',
 					shown: ({ versionsV3 }) => versionsV3?.some((version) => version.files.length > 1),
 				},
 				{
 					value: 'mono',
-					label: 'Monofile',
+					label: '单文件',
 					shown: ({ projectV3 }) =>
 						projectV3.project_types.includes('resourcepack') ||
 						projectV3.loaders.includes('datapack'),
 				},
 				{
 					value: 'server',
-					label: 'Server Files (Primary Files)',
+					label: '服务器文件（主文件）',
 					shown: ({ projectV3, versionsV3 }) =>
 						projectV3.project_types.includes('modpack') && versionsV3.length > 1,
 				},
 				{
 					value: 'server-additional',
-					label: 'Server Files (Additional Files)',
+					label: '服务器文件（附加文件）',
 					shown: ({ projectV3, versionsV3 }) =>
 						projectV3.project_types.includes('modpack') &&
 						versionsV3?.some((version) => version.files.length > 1),
@@ -219,7 +219,7 @@ export const versionsReviewPanel = panel({
 		text({
 			issue: versionsUnsupportedIssue,
 			id: 'versions-invalid-type',
-			label: 'Unsupported Type',
+			label: '不受支持的类型',
 			required: true,
 		}),
 	),

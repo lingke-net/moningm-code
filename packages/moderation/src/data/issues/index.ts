@@ -90,27 +90,27 @@ export const reviewPanels = {
 	misc: [
 		{
 			key: 're-review-misc',
-			label: 'Re-review',
+			label: '重新审核',
 			panel: reReviewMiscReviewPanel,
 		},
 		{
 			key: 'post-approval',
-			label: 'Post-Approval',
+			label: '审核通过后',
 			panel: postApprovalReviewPanel,
 		},
 		{
 			key: 'reupload',
-			label: 'Reupload',
+			label: '重新上传',
 			panel: reuploadReviewPanel,
 		},
 		{
 			key: 'rules',
-			label: 'Rule Following',
+			label: '规则遵守',
 			panel: rulesReviewPanel,
 		},
 		{
 			key: 'tech-review',
-			label: 'Tech review',
+			label: '技术审核',
 			panel: techReviewPanel,
 		},
 	],

@@ -1,3 +1,3 @@
-## Server-side opt-out required
+## 需要服务端主动退出
 
-%R3.2%, we ask that your project implements a server-side opt-out.
+%R3.2%，我们要求你的项目实现服务端主动退出机制。

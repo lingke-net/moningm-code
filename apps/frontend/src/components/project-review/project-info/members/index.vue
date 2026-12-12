@@ -1,9 +1,7 @@
 <template>
-	<Section heading="Members">
+	<Section heading="成员">
 		<p v-if="membersLoading || organizationLoading" role="status" class="m-0">Loading...</p>
-		<p v-else-if="membersError || organizationError" role="alert" class="m-0">
-			Could not load project data
-		</p>
+		<p v-else-if="membersError || organizationError" role="alert" class="m-0">无法加载项目数据</p>
 		<ul v-else class="m-0 flex list-none flex-col gap-2 p-0">
 			<li v-if="organization" class="flex flex-col gap-2.5">
 				<OrganizationItem :organization="organization" :stats="organizationStats" />

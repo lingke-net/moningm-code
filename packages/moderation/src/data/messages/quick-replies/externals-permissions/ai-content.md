@@ -1,1 +1,1 @@
-Please note that per section 6.1 of [Modrinth's Content Rules](https://modrinth.com/legal/rules), you will be required to apply the "Contains AI Generated Content" disclosure in your disclosure settings if you wish to include this file in your Modpack.
+请注意，根据 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 6.1 节，如果你希望将此文件包含在整合包中，你需要在披露设置中启用“包含 AI 生成内容”的披露。

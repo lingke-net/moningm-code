@@ -1,1 +1,1 @@
-- 1.2: Sexually explicit or pornographic material, or content promoting violence or discrimination based on race, sex, gender, religion, nationality, disability, sexual orientation, or age
+- 1.2：色情或淫秽材料，或基于种族、性别、社会性别、宗教、国籍、残疾、性取向或年龄宣扬暴力或歧视的内容

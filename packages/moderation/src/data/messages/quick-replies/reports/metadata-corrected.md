@@ -1,3 +1,3 @@
-Thank you for your report.
+感谢你的举报。
 
-After additional verification we have alerted the creator(s) and corrected the mislabeled information.
+经过进一步核实，我们已提醒创作者，并修正了信息标注错误。

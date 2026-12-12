@@ -249,6 +249,7 @@ pub async fn version_create(
                     ordering: legacy_create.ordering,
                     minecraft_mod: Some(component),
                     app: None,
+                    external_files: Vec::new(),
                     fields: HashMap::new(),
                 })
             }

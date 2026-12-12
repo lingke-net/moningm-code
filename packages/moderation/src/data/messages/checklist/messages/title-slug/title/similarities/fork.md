@@ -1,2 +1,2 @@
-You may reference the source work in the Description of your fork, however, you must do so in a way that is unlikely to cause confusion or imply association with or endorsement from the author of the source work. \
-%R4%, we also ask that you ensure your project's Name and Branding abide by the license of the source work.
+你可以在分支的描述中提及源作品，但方式不得容易造成混淆，也不得暗示与源作品作者存在关联或获得其认可。\
+%R4%，我们还要求你确保项目的名称和品牌遵守源作品的许可证。

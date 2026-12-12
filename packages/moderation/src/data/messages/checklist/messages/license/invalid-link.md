@@ -1,4 +1,4 @@
-## Invalid License Link
+## 许可证链接无效
 
-It's important that your project's %PROJECT_LICENSE_FLINK% link is accurate and leads directly to a valid license for this content.
-Your current link: `%PROJECT_LICENSE_URL%` does not appear to lead to a valid license for this project, or it is not publicly accessible.
+项目%PROJECT_LICENSE_FLINK%链接必须准确，并直接指向适用于该内容的有效许可证，这一点很重要。
+你当前的链接：`%PROJECT_LICENSE_URL%` 似乎并未指向适用于该项目的有效许可证，或者无法公开访问。

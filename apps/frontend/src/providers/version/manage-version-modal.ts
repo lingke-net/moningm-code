@@ -84,6 +84,7 @@ export interface ManageVersionContextValue {
 	existingFilesToDelete: Ref<Labrinth.Versions.v3.VersionFileHash['sha1'][]>
 	inferredVersionData: Ref<InferredVersionInfo | undefined>
 	projectType: Ref<Labrinth.Projects.v2.ProjectType | undefined>
+	isAppProject: ComputedRef<boolean>
 	dependencyProjects: Ref<Record<string, Labrinth.Projects.v3.Project>>
 	dependencyVersions: Ref<Record<string, Labrinth.Versions.v3.Version>>
 	projectsFetchLoading: Ref<boolean>
@@ -247,6 +248,8 @@ export function createManageVersionContext(
 	})
 
 	const projectType = computed<Labrinth.Projects.v2.ProjectType>(() => {
+		if (projectV2.value.project_type === 'app') return 'app'
+
 		const primaryFile = filesToAdd.value[0]?.file
 		if (
 			(primaryFile && primaryFile.name.toLowerCase().endsWith('.mrpack')) ||
@@ -538,6 +541,7 @@ export function createManageVersionContext(
 		return !hasModLoaders && projectType.value !== 'modpack'
 	})
 	const noDependenciesProject = computed(() => projectType.value === 'modpack')
+	const isAppProject = computed(() => projectType.value === 'app')
 
 	const getProject = async (projectId: string) => {
 		if (dependencyProjects.value[projectId]) {
@@ -897,6 +901,7 @@ export function createManageVersionContext(
 				game_versions: version.game_versions,
 				loaders: version.loaders,
 				environment: version.environment,
+				app: version.app,
 				file_types: version.existing_files
 					?.filter((file) => file.file_type)
 					.map((file) => ({
@@ -1019,6 +1024,7 @@ export function createManageVersionContext(
 		editingVersion,
 		noEnvironmentProject,
 		noDependenciesProject,
+		isAppProject,
 
 		// Stage helpers
 		getNextLabel,

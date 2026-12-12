@@ -315,7 +315,7 @@ vars! {
     MODRINTH_OAUTH_CLIENT_SECRET: String = "";
     MODRINTH_OAUTH_REDIRECT_URI: String = "";
     SYNC_TOKEN_ENCRYPTION_KEY: String = "";
-    SYNC_MAX_PROJECTS_PER_JOB: u64 = 500;
+    SYNC_MAX_PROJECTS_PER_JOB: u64 = 500u64;
     CURSEFORGE_API_KEY: String = "";
     CURSEFORGE_API_URL: String = "https://api.curseforge.com";
     CURSEFORGE_GAME_ID: i32 = 432;

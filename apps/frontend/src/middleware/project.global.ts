@@ -17,6 +17,7 @@ const PROJECT_TYPES = [
 	'resourcepack',
 	'modpack',
 	'server',
+	'app',
 	'minecraft_java_server',
 ]
 

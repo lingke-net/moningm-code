@@ -5,12 +5,12 @@ import misused from '../messages/checklist/messages/title-slug/slug/misused.md'
 import { issue, panel, section, text, toggle } from './component-builders/builders'
 import { issueTargets } from './component-builders/targets'
 
-const panelCategory = 'Slug'
+const panelCategory = 'URL 缩写'
 
 export const misusedSlugIssue = issue({
 	id: 'slug-misused',
-	title: 'Misused project URL',
-	category: 'Slug',
+	title: '项目 URL 使用不当',
+	category: 'URL 缩写',
 	suggestedStatus: 'flagged',
 	actions: [
 		issueTargets.modifySlug(({ getTextValue }) => {
@@ -23,14 +23,14 @@ export const misusedSlugIssue = issue({
 })
 
 export const slugReviewPanel = panel({
-	title: 'Slug',
-	hint: "Is the project's URL accurate and appropriate?",
+	title: 'URL 缩写',
+	hint: '项目的 URL 是否准确且恰当？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf0803c9660e90f0fead705',
 }).content(
 	toggle({
-		label: 'Misused slug',
+		label: 'URL 缩写使用不当',
 		issue: misusedSlugIssue,
 	}),
 	section({
@@ -39,7 +39,7 @@ export const slugReviewPanel = panel({
 		text({
 			issue: misusedSlugIssue,
 			id: 'correct-slug',
-			label: 'Correct project URL',
+			label: '正确的项目 URL',
 		}),
 	),
 )

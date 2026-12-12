@@ -1,19 +1,19 @@
 </br>
 
-**How to setup spoilers blocks:**
+**如何设置剧透块：**
 
 ```md
 <details>
-<summary>Spoilers!</summary>
+<summary>剧透内容！</summary>
 
-- Features!
+- 功能亮点！
 
 </details>
 ```
 
 <details>
-<summary>Spoilers!</summary>
+<summary>剧透内容！</summary>
 
-- Features!
+- 功能亮点！
 
 </details>

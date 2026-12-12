@@ -1089,6 +1089,7 @@ export namespace Labrinth {
 				| 'shader'
 				| 'plugin'
 				| 'datapack'
+				| 'app'
 				| 'project'
 
 			export type GalleryImage = {
@@ -1251,6 +1252,7 @@ export namespace Labrinth {
 				| 'shader'
 				| 'plugin'
 				| 'datapack'
+				| 'app'
 
 			export type Environment =
 				| 'client_and_server'
@@ -1407,6 +1409,14 @@ export namespace Labrinth {
 				nags: ProjectNag[]
 			}
 
+			export type DeviceSystem = 'windows-x64' | 'windows-x86' | 'windows-arm' | 'macos' | 'linux'
+
+			export type AppProject = Record<string, never>
+
+			export type AppVersion = {
+				device_systems: DeviceSystem[]
+			}
+
 			export type Project = {
 				id: string
 				slug?: string
@@ -1452,6 +1462,7 @@ export namespace Labrinth {
 				minecraft_java_server?: MinecraftJavaServer | null
 				minecraft_bedrock_server?: MinecraftBedrockServer | null
 				minecraft_mod?: unknown | null
+				app?: AppProject | null
 
 				/**
 				 * @deprecated Not recommended to use.
@@ -1527,6 +1538,13 @@ export namespace Labrinth {
 				minecraft_java_server?: Omit<MinecraftJavaServer, 'ping'>
 				minecraft_bedrock_server?: MinecraftBedrockServer
 			}
+
+			export interface CreateAppProjectRequest {
+				base: CreateProjectBase
+				app: AppProject
+			}
+
+			export type CreateProjectRequest = CreateServerProjectRequest | CreateAppProjectRequest
 
 			export type EditProjectRequest = {
 				name?: string
@@ -1922,6 +1940,7 @@ export namespace Labrinth {
 				files_missing_attribution?: string[]
 				environment?: Labrinth.Projects.v3.Environment
 				mrpack_loaders?: string[]
+				app?: Labrinth.Projects.v3.AppVersion
 
 				minecraft_java_server?: JavaServerVersion
 			}
@@ -1963,6 +1982,7 @@ export namespace Labrinth {
 				environment?: Labrinth.Projects.v3.Environment
 				mrpack_loaders?: string[]
 				external_files?: Labrinth.Versions.v3.ExternalVersionFile[]
+				app?: Labrinth.Projects.v3.AppVersion
 			}
 
 			export type ModifyVersionRequest = Partial<

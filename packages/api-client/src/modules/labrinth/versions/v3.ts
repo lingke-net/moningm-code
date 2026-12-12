@@ -185,6 +185,7 @@ export class LabrinthVersionsV3Module extends AbstractModule {
 			environment: draftVersion.environment,
 			loaders: draftVersion.loaders,
 			external_files: draftVersion.external_files,
+			app: draftVersion.app,
 		}
 
 		if (projectType === 'modpack') {

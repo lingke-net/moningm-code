@@ -1,6 +1,6 @@
-Unfortunately, the Moderation team is unable to assist with your issue.
+很遗憾，审核团队无法协助处理你的问题。
 
-The reporting system is exclusively for reporting issues to Moderation staff; only violations of [Modrinth's Content Rules](https://modrinth.com/legal/rules) should be reported. The members of the project you're reporting do not see that you have submitted a report.
+举报系统仅用于向审核人员举报问题；只应举报违反 [Modrinth 内容规则](https://modrinth.com/legal/rules)的行为。你举报的项目成员不会看到你已提交举报。
 
-If you are having issues with crashes, please check out our helpful guide to [Debugging Minecraft Crashes](https://support.modrinth.com/aen/articles/8792916) to learn how to diagnose and fix crashes.</br>
-For other project-specific issues consider asking the project's own community, check for a Discord or Issues link on the project page.
+如果你遇到崩溃问题，请查看我们关于[调试 Minecraft 崩溃](https://support.modrinth.com/aen/articles/8792916)的实用指南，了解如何诊断并修复崩溃。</br>
+对于其他与项目相关的问题，建议咨询项目自己的社区，可查看项目页面上的 Discord 或问题反馈链接。

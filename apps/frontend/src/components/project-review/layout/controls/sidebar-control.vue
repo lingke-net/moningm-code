@@ -47,7 +47,7 @@ const cornerGroupId = computed(() =>
 	props.side === 'left' ? topLeftGroupId.value : topRightGroupId.value,
 )
 const label = computed(() => {
-	if (props.side === 'left') return visible.value ? 'Hide project details' : 'Show project details'
-	return visible.value ? 'Hide panel' : 'Show panel'
+	if (props.side === 'left') return visible.value ? '隐藏项目详情' : '显示项目详情'
+	return visible.value ? '隐藏面板' : '显示面板'
 })
 </script>

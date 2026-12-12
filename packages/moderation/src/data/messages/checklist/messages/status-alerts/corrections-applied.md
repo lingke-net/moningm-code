@@ -1,4 +1,4 @@
-## Corrections Applied
+## 已应用修正
 
-Your submission contained some issues that may have prevented your project from being published. \
-These have been corrected by our Moderation Team so your project can be Approved, be sure to read and understand each issue listed below to ensure a smooth review for your next submission.
+你的提交包含一些可能导致项目无法发布的问题。\
+我们的审核团队已修正这些问题，以便你的项目能够通过审核。请务必阅读并理解下面列出的每个问题，以确保你下次提交时能顺利通过审核。

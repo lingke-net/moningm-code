@@ -53,42 +53,42 @@ type DisclosureTypeOption = (typeof disclosureOptions)[keyof typeof disclosureOp
 type DisclosureIssueType = (typeof disclosureIssueTypes)[keyof typeof disclosureIssueTypes]
 
 const disclosureIssueTypes = {
-	missing: { type: 'missing', label: 'Missing' },
-	misused: { type: 'misused', label: 'Misused' },
-	nonEnglish: { type: 'non_english', label: 'Non-English' },
-	formatting: { type: 'formatting', label: 'Formatting' },
+	missing: { type: 'missing', label: '缺少' },
+	misused: { type: 'misused', label: '使用不当' },
+	nonEnglish: { type: 'non_english', label: '非英文' },
+	formatting: { type: 'formatting', label: '格式' },
 }
 
 const disclosureOptions = {
-	aiAssets: { type: 'assets', label: 'AI Assets' },
-	aiCode: { type: 'code', label: 'AI Code' },
-	aiText: { type: 'text', label: 'AI Text' },
-	consentIn: { type: 'opt_in', label: 'Telemetry: Opt-in' },
-	consentOut: { type: 'opt_out', label: 'Telemetry: Opt-out' },
-	consentAlways: { type: 'always', label: 'Telemetry: Always' },
+	aiAssets: { type: 'assets', label: 'AI 素材' },
+	aiCode: { type: 'code', label: 'AI 代码' },
+	aiText: { type: 'text', label: 'AI 文本' },
+	consentIn: { type: 'opt_in', label: '遥测：选择加入' },
+	consentOut: { type: 'opt_out', label: '遥测：选择退出' },
+	consentAlways: { type: 'always', label: '遥测：始终启用' },
 }
 
 const disclosureTypes = {
 	aic: {
 		type: 'ai_content',
-		label: 'AI Content',
+		label: 'AI 内容',
 		options: [disclosureOptions.aiAssets, disclosureOptions.aiCode, disclosureOptions.aiText],
 	},
 	aif: {
 		type: 'ai_functionality',
-		label: 'AI Functionality',
+		label: 'AI 功能',
 	},
 	ads: {
 		type: 'advertisements',
-		label: 'Advertisements',
+		label: '广告',
 	},
 	paid: {
 		type: 'paid_features',
-		label: 'Paid Features',
+		label: '付费功能',
 	},
 	telemetry: {
 		type: 'telemetry',
-		label: 'Telemetry',
+		label: '遥测',
 		options: [
 			disclosureOptions.consentIn,
 			disclosureOptions.consentOut,
@@ -97,19 +97,19 @@ const disclosureTypes = {
 	},
 	derivative: {
 		type: 'derivative_work',
-		label: 'Derivative Content',
+		label: '衍生内容',
 	},
 	photosensitivity: {
 		type: 'epilepsy_triggers',
-		label: 'Photosensitivity',
+		label: '光敏性',
 	},
 	system: {
 		type: 'system_interactions',
-		label: 'System Interactions',
+		label: '系统交互',
 	},
 	archive: {
 		type: 'archived',
-		label: 'Archive',
+		label: '归档',
 	},
 } satisfies Record<
 	string,
@@ -131,8 +131,8 @@ function getDisclosureToggleID(disclosureType: string, issueType: string, option
 export const disclosuresIssue = issue({
 	id: 'disclosures',
 	locations: [issueLocation('disclosures')],
-	title: 'Invalid disclosures',
-	category: 'Disclosures',
+	title: '披露信息无效',
+	category: '披露',
 	actions: ({ selected }) => {
 		const actions: IssueAction[] = []
 
@@ -418,15 +418,15 @@ export const disclosuresIssue = issue({
 })
 
 export const disclosuresReviewPanel = panel({
-	title: 'Disclosures',
-	hint: 'Does this project provide accurate disclosure information?',
+	title: '披露',
+	hint: '该项目是否提供了准确的披露信息？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 }).content(
 	toggle({
 		issue: disclosuresIssue,
 		id: 'disclosures-issues',
-		label: 'Incorrect',
+		label: '不正确',
 		disabled: ({ selected }) => selected.toggleIds.some((id) => id.includes('-disclosure-')),
 	}),
 )
@@ -532,8 +532,8 @@ function disclosureIssueToggle(
 }
 
 export const aiDisclosureReviewPanel = panel({
-	title: 'AI Usage',
-	hint: 'Has this project accurately disclosed this content?',
+	title: 'AI 使用情况',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -543,7 +543,7 @@ export const aiDisclosureReviewPanel = panel({
 	disclosureIssueToggle(disclosureTypes.aic, disclosureIssueTypes.nonEnglish),
 	disclosureIssueToggle(disclosureTypes.aic, disclosureIssueTypes.formatting),
 	section({
-		label: 'Type of missing disclosure?',
+		label: '缺少哪类披露？',
 		shown: ({ selected }) =>
 			selected.toggleIds.includes(
 				getDisclosureToggleID(disclosureTypes.aic.type, disclosureIssueTypes.missing.type),
@@ -566,7 +566,7 @@ export const aiDisclosureReviewPanel = panel({
 		),
 	),
 	section({
-		label: 'Type of misused disclosure?',
+		label: '哪类披露使用不当？',
 		shown: ({ selected }) =>
 			selected.toggleIds.includes(
 				getDisclosureToggleID(disclosureTypes.aic.type, disclosureIssueTypes.misused.type),
@@ -591,8 +591,8 @@ export const aiDisclosureReviewPanel = panel({
 )
 
 export const aiFunctionalityDisclosureReviewPanel = panel({
-	title: 'AI Functionality',
-	hint: 'Has this project accurately disclosed this content?',
+	title: 'AI 功能',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -604,8 +604,8 @@ export const aiFunctionalityDisclosureReviewPanel = panel({
 )
 
 export const adsDisclosureReviewPanel = panel({
-	title: 'Advertisements',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '广告',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -617,8 +617,8 @@ export const adsDisclosureReviewPanel = panel({
 )
 
 export const paidFeaturesDisclosureReviewPanel = panel({
-	title: 'Paid Features',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '付费功能',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -630,8 +630,8 @@ export const paidFeaturesDisclosureReviewPanel = panel({
 )
 
 export const telemetryDisclosureReviewPanel = panel({
-	title: 'Telemetry',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '遥测',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -641,7 +641,7 @@ export const telemetryDisclosureReviewPanel = panel({
 	disclosureIssueToggle(disclosureTypes.telemetry, disclosureIssueTypes.nonEnglish),
 	disclosureIssueToggle(disclosureTypes.telemetry, disclosureIssueTypes.formatting),
 	section({
-		label: "What is the telemetry's consent model?",
+		label: '遥测采用哪种同意模式？',
 		shown: ({ selected }) => selected.toggleIds.includes('telemetry-disclosure-missing'),
 	}).content(
 		disclosureIssueToggle(
@@ -663,8 +663,8 @@ export const telemetryDisclosureReviewPanel = panel({
 )
 
 export const derivativeContentDisclosureReviewPanel = panel({
-	title: 'Derivative Content',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '衍生内容',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -676,8 +676,8 @@ export const derivativeContentDisclosureReviewPanel = panel({
 )
 
 export const photosensitivityDisclosureReviewPanel = panel({
-	title: 'Photosensitivity',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '光敏性',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -689,8 +689,8 @@ export const photosensitivityDisclosureReviewPanel = panel({
 )
 
 export const systemInteractionsDisclosureReviewPanel = panel({
-	title: 'System Interactions',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '系统交互',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,
@@ -702,8 +702,8 @@ export const systemInteractionsDisclosureReviewPanel = panel({
 )
 
 export const archiveDisclosureReviewPanel = panel({
-	title: 'Archive',
-	hint: 'Has this project accurately disclosed this content?',
+	title: '归档',
+	hint: '该项目是否准确披露了此内容？',
 	icon: TriangleAlertIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	maxWidth: DISCLOSURES_MAX_WIDTH,

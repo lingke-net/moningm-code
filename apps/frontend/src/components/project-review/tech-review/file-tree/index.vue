@@ -79,12 +79,12 @@ function closeContextMenu() {
 async function copyPath(text: string, ownerDocument: Document) {
 	try {
 		const clipboard = ownerDocument.defaultView?.navigator.clipboard
-		if (!clipboard) throw new Error('Clipboard unavailable')
+		if (!clipboard) throw new Error('剪贴板不可用')
 		await clipboard.writeText(text)
 	} catch {
 		addNotification({
-			title: 'Could not copy path',
-			text: 'Try copying it again.',
+			title: '无法复制路径',
+			text: '请重试复制。',
 			type: 'error',
 		})
 	}
@@ -99,7 +99,7 @@ function openContextMenu(event: MouseEvent, node: TreeNode) {
 	if (node.classItem) {
 		const entry = slicerEntry(props.downloadUrl, node.classItem)
 		const href = `https://slicer.run/?url=${encodeURIComponent(props.downloadUrl)}&file=${encodeURIComponent(entry)}`
-		const option = { id: 'open-slicer', label: 'Open in slicer', icon: CoffeeIcon }
+		const option = { id: 'open-slicer', label: '在 Slicer 中打开', icon: CoffeeIcon }
 		options.push(
 			slicer
 				? { ...option, action: () => slicer.open([props.downloadUrl], entry) }
@@ -109,13 +109,13 @@ function openContextMenu(event: MouseEvent, node: TreeNode) {
 	options.push(
 		{
 			id: 'copy-name',
-			label: 'Copy name',
+			label: '复制名称',
 			icon: ClipboardCopyIcon,
 			action: () => copyPath(node.path.split('/').pop() ?? node.name, ownerDocument),
 		},
 		{
 			id: 'copy-location',
-			label: 'Copy location (full path)',
+			label: '复制位置（完整路径）',
 			icon: ClipboardCopyIcon,
 			action: () => copyPath(node.path, ownerDocument),
 		},
@@ -172,7 +172,7 @@ const previews = computed(
 					{
 						severityRank: severityOrder[severity],
 						unsafeCount,
-						unsafeLabel: `${unsafeCount} traces marked unsafe`,
+						unsafeLabel: `${unsafeCount} 条追踪被标记为不安全`,
 						tagClass: severity === 'low' ? '!border-surface-5' : undefined,
 						tagStyle: {
 							'--_bg-color': presentation.bgColor,
@@ -336,19 +336,19 @@ function setFolderExpansion(action: 'collapse-resolved' | 'collapse-all' | 'expa
 const folderActions: ButtonMenuOption[] = [
 	{
 		id: 'expand-all',
-		label: 'Expand all',
+		label: '全部展开',
 		icon: ChevronsUpDownIcon,
 		action: () => setFolderExpansion('expand-all'),
 	},
 	{
 		id: 'collapse-all',
-		label: 'Collapse all',
+		label: '全部折叠',
 		icon: ChevronsDownUpIcon,
 		action: () => setFolderExpansion('collapse-all'),
 	},
 	{
 		id: 'collapse-resolved',
-		label: 'Collapse resolved',
+		label: '折叠已解决项',
 		icon: ChevronsDownUpIcon,
 		action: () => setFolderExpansion('collapse-resolved'),
 	},
@@ -611,14 +611,14 @@ watch(
 </script>
 
 <template>
-	<nav aria-label="Archive files" class="review-scrollbars flex min-h-0 min-w-0 flex-col">
+	<nav aria-label="压缩包文件" class="review-scrollbars flex min-h-0 min-w-0 flex-col">
 		<div class="flex shrink-0 items-center gap-0.5 pr-2">
 			<Input
 				v-model="search"
 				:icon="SearchIcon"
 				type="search"
-				aria-label="Filter archive files"
-				placeholder="Filter files..."
+				aria-label="筛选压缩包文件"
+				placeholder="筛选文件……"
 				size="small"
 				wrapper-class="min-w-0 flex-1"
 			/>
@@ -626,7 +626,7 @@ watch(
 				v-model="selectedTraceTypes"
 				:options="traceTypeOptions"
 				:searchable="traceTypeOptions.length > 6"
-				search-placeholder="Search trace types..."
+				search-placeholder="搜索追踪类型……"
 				show-selection-actions
 				:show-chevron="false"
 				:clearable="false"
@@ -639,7 +639,7 @@ watch(
 			>
 				<template #input-content>
 					<FilterIcon class="size-4 shrink-0" aria-hidden="true" />
-					<span class="sr-only">Filter by trace type</span>
+					<span class="sr-only">按追踪类型筛选</span>
 					<span
 						v-if="selectedTraceTypes.length"
 						class="absolute right-0 top-0 text-[10px] leading-3"
@@ -664,9 +664,9 @@ watch(
 				type="quiet"
 				size="sm"
 				class="size-8 shrink-0"
-				label="Folder actions"
+				label="文件夹操作"
 				:circular="false"
-				aria-label="Folder actions"
+				aria-label="文件夹操作"
 				placement="bottom-end"
 				:options="folderActions"
 				@open="folderActionsCoordination.open"
@@ -682,7 +682,7 @@ watch(
 			class="flex-1 py-2"
 			@scroll.capture="onTreeScroll"
 		>
-			<p v-if="!rows.length" class="m-0 p-2 text-sm text-secondary">No matching files</p>
+			<p v-if="!rows.length" class="m-0 p-2 text-sm text-secondary">没有匹配的文件</p>
 			<div class="flow-root pr-2.5">
 				<div v-bind="wrapperProps">
 					<FolderMenu
@@ -748,10 +748,10 @@ watch(
 							>
 								<span
 									v-if="unavailableSources.has(node.classItem.key)"
-									title="Source code unavailable or failed to decompile"
+									title="源码不可用或反编译失败"
 									class="inline-flex shrink-0"
 									role="img"
-									aria-label="Source code unavailable or failed to decompile"
+									aria-label="源码不可用或反编译失败"
 								>
 									<XIcon class="size-3 text-red" aria-hidden="true" />
 								</span>
@@ -790,7 +790,7 @@ watch(
 										>
 											<ul
 												class="m-0 flex max-h-[min(60vh,24rem)] list-none flex-col gap-2 overflow-y-auto p-0"
-												aria-label="Trace preview"
+												aria-label="追踪预览"
 											>
 												<li
 													v-for="trace in previews.get(node.classItem.key)?.traceTypes"
@@ -817,7 +817,7 @@ watch(
 						</button>
 						<template v-if="!node.classItem" #popper>
 							<section
-								:aria-label="`Trace actions for ${node.name}`"
+								:aria-label="`${node.name} 的追踪操作`"
 								class="review-scrollbars flex max-w-[calc(100vw-2rem)] flex-col gap-2 rounded-xl border border-solid border-surface-5 bg-surface-2 p-3 shadow-2xl"
 							>
 								<div class="flex min-w-0 items-end justify-between gap-3">
@@ -839,15 +839,15 @@ watch(
 			<Checkbox
 				v-model="showGloballyPassed"
 				class="!gap-1.5 !text-sm !text-primary [&>span:first-child]:!size-4 [&>span:first-child]:!rounded"
-				:label="`Show ${globallyPassedCount} globally passed`"
+				:label="`显示 ${globallyPassedCount} 条全局通过`"
 			/>
 			<Checkbox
 				v-model="showHidden"
 				class="!gap-1.5 !text-sm !text-primary [&>span:first-child]:!size-4 [&>span:first-child]:!rounded"
-				:label="`Show ${hiddenCount} hidden`"
+				:label="`显示 ${hiddenCount} 条隐藏`"
 			/>
 		</div>
-		<ContextMenu ref="contextMenu" label="File tree actions" @close="closeContextMenu" />
+		<ContextMenu ref="contextMenu" label="文件树操作" @close="closeContextMenu" />
 		<ProjectCard />
 		<Tooltip :reference="hoveredName ?? null" :text="hoveredNameText" />
 	</nav>

@@ -14,16 +14,15 @@ import { issueTargets } from './component-builders/targets'
 const safetyChanges = [
 	{
 		value: 'download-consent',
-		label: 'Informed consent',
-		message:
-			'Ensure that all file downloads, including project updates, require informed consent from the user before being initiated.',
+		label: '知情同意',
+		message: '确保所有文件下载（包括项目更新）在开始前都获得用户的知情同意。',
 	},
 ]
 
 export const techReviewUnclearMisleadingIssue = issue({
 	id: 'tech-review-unclear-misleading',
-	title: 'Unclear or misleading functionality',
-	category: 'Tech review',
+	title: '功能含糊或具有误导性',
+	category: '技术审核',
 	message: unclearMisleading,
 	actions: [issueTargets.modifyDescription()],
 	suggestedStatus: 'rejected',
@@ -31,8 +30,8 @@ export const techReviewUnclearMisleadingIssue = issue({
 
 export const techReviewUnsafeFunctionalityIssue = issue({
 	id: 'tech-review-unsafe-functionality',
-	title: 'Unsafe functionality',
-	category: 'Tech review',
+	title: '功能不安全',
+	category: '技术审核',
 	message: ({ getSelectValues, getMarkdownValue }) => {
 		const selectedChanges = getSelectValues('tech-review-safety-change-types')
 		const changes = safetyChanges
@@ -51,8 +50,8 @@ export const techReviewUnsafeFunctionalityIssue = issue({
 
 export const techReviewRequestSourceIssue = issue({
 	id: 'tech-review-request-source',
-	title: 'Source code requested',
-	category: 'Tech review',
+	title: '要求提供源代码',
+	category: '技术审核',
 	message: ({ projectV3, selected, getMarkdownValue, getSelectValues }) => {
 		const isModpack = projectV3.project_types.includes('modpack')
 		let message = requestSource
@@ -78,33 +77,33 @@ export const techReviewRequestSourceIssue = issue({
 
 export const techReviewMisusedObfuscationIssue = issue({
 	id: 'tech-review-misused-obfuscation',
-	title: 'Misused obfuscation',
-	category: 'Tech review',
+	title: '滥用混淆',
+	category: '技术审核',
 	message: misusedObfuscation,
 	suggestedStatus: 'rejected',
 })
 
 export const techReviewPanel = panel({
-	title: 'Tech review',
-	hint: 'Is the project’s functionality safe and verifiable?',
+	title: '技术审核',
+	hint: '项目的功能是否安全且可验证？',
 	icon: CodeIcon,
 	guidanceUrl: '',
 }).content(
-	toggle({ issue: techReviewUnclearMisleadingIssue, label: 'Unclear / Misleading' }),
-	toggle({ issue: techReviewUnsafeFunctionalityIssue, label: 'Unsafe functionality' }),
+	toggle({ issue: techReviewUnclearMisleadingIssue, label: '含糊 / 误导' }),
+	toggle({ issue: techReviewUnsafeFunctionalityIssue, label: '功能不安全' }),
 	toggle({
 		issue: techReviewRequestSourceIssue,
-		label: 'Request source',
+		label: '要求提供源代码',
 		clearIssueTogglesOnDisable: true,
 	}),
-	toggle({ issue: techReviewMisusedObfuscationIssue, label: 'Misused obfuscation' }),
+	toggle({ issue: techReviewMisusedObfuscationIssue, label: '滥用混淆' }),
 	section({
 		shown: ({ selected }) => selected.issueIds.includes(techReviewUnsafeFunctionalityIssue.id),
 	}).content(
 		select({
 			issue: techReviewUnsafeFunctionalityIssue,
 			id: 'tech-review-safety-change-types',
-			label: 'Required functionality changes',
+			label: '所需的功能变更',
 			multiple: true,
 			options: safetyChanges.map(({ value, label }) => ({ value, label })),
 		}),
@@ -118,28 +117,28 @@ export const techReviewPanel = panel({
 		}),
 	),
 	section({
-		label: 'Source request',
+		label: '源代码要求',
 		shown: ({ selected }) => selected.issueIds.includes(techReviewRequestSourceIssue.id),
 	}).content(
 		toggle({
 			issue: techReviewRequestSourceIssue,
 			id: 'tech-review-source-general',
-			label: 'General',
-			issueCardDisplay: { label: 'General' },
+			label: '通用',
+			issueCardDisplay: { label: '通用' },
 			unselectToggles: ['tech-review-source-obfuscated', 'tech-review-source-binaries'],
 		}),
 		toggle({
 			issue: techReviewRequestSourceIssue,
 			id: 'tech-review-source-obfuscated',
-			label: 'Obfuscated code',
-			issueCardDisplay: { label: 'Obfuscated code' },
+			label: '混淆代码',
+			issueCardDisplay: { label: '混淆代码' },
 			unselectToggles: ['tech-review-source-general', 'tech-review-source-binaries'],
 		}),
 		toggle({
 			issue: techReviewRequestSourceIssue,
 			id: 'tech-review-source-binaries',
-			label: 'Native code / binaries',
-			issueCardDisplay: { label: 'Native code / binaries' },
+			label: '原生代码 / 二进制文件',
+			issueCardDisplay: { label: '原生代码 / 二进制文件' },
 			unselectToggles: ['tech-review-source-general', 'tech-review-source-obfuscated'],
 		}),
 		section({
@@ -151,8 +150,8 @@ export const techReviewPanel = panel({
 			select({
 				issue: techReviewRequestSourceIssue,
 				id: 'tech-review-source-external-files',
-				label: 'Affected files',
-				placeholder: 'Select affected files',
+				label: '受影响的文件',
+				placeholder: '选择受影响的文件',
 				multiple: true,
 				includeSelectAllOption: true,
 				options: ({ permissions, versionsV3 }) => {
@@ -172,7 +171,7 @@ export const techReviewPanel = panel({
 				issue: techReviewRequestSourceIssue,
 				id: 'tech-review-source-files',
 				label: '',
-				placeholder: 'List affected mods or files…',
+				placeholder: '列出受影响的模组或文件…',
 				required: ({ getSelectValues }) =>
 					getSelectValues('tech-review-source-external-files', techReviewRequestSourceIssue.id)
 						.length === 0,

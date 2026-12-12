@@ -53,6 +53,14 @@ export function useDiscoverProjectTypeLinks() {
 			href: `/discover/servers`,
 			type: 'servers',
 		},
+		{
+			label: formatMessage({
+				id: 'project-type.app.category',
+				defaultMessage: 'Apps',
+			}),
+			href: `/discover/apps`,
+			type: 'apps',
+		},
 	]
 
 	const projectTypeLinks = computed(() => {

@@ -1,7 +1,7 @@
 <template>
 	<TeleportOverflowMenu
 		v-bind="$attrs"
-		label="More options"
+		label="更多选项"
 		:options="menuOptions"
 		type="quiet"
 		:size="size"
@@ -11,7 +11,7 @@
 	</TeleportOverflowMenu>
 	<template v-if="activated">
 		<EditUserModal v-if="isAdmin" ref="editModal" :user="user" :user-id="user.id" />
-		<NewModal v-if="isStaffViewing" ref="detailsModal" header="User details">
+		<NewModal v-if="isStaffViewing" ref="detailsModal" header="用户详情">
 			<dl class="m-0 flex flex-col gap-3">
 				<div v-for="detail in userDetails" :key="detail.label">
 					<dt class="font-semibold text-contrast">
@@ -102,7 +102,7 @@ async function openEditUser() {
 const menuOptions = computed<ButtonMenuOption[]>(() => [
 	{
 		id: 'copy-id',
-		label: 'Copy ID',
+		label: '复制 ID',
 		icon: ClipboardCopyIcon,
 		action: () => {
 			void copy(user.value.id)
@@ -110,7 +110,7 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 	},
 	{
 		id: 'copy-permalink',
-		label: 'Copy permanent link',
+		label: '复制永久链接',
 		icon: ClipboardCopyIcon,
 		action: () => {
 			void copy(`${config.public.siteUrl}/user/${user.value.id}`)
@@ -119,7 +119,7 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 	{ type: 'divider', shown: isStaffViewing.value },
 	{
 		id: 'open-info',
-		label: 'View user details',
+		label: '查看用户详情',
 		icon: InfoIcon,
 		action: () => detailsModal.value?.show(),
 		tone: 'orange',
@@ -129,7 +129,7 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 	{
 		id: 'open-shared-instances',
 		type: 'link',
-		label: 'View shared instances',
+		label: '查看共享实例',
 		icon: BoxesIcon,
 		href: `/admin/shared-instances/${encodeURIComponent(user.value.id)}`,
 		target: '_blank',
@@ -141,7 +141,7 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 	{
 		id: 'open-analytics',
 		type: 'link',
-		label: 'View user analytics',
+		label: '查看用户分析',
 		icon: ChartIcon,
 		href: `/dashboard/analytics?user=${encodeURIComponent(user.value.id)}`,
 		target: '_blank',
@@ -153,7 +153,7 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 	{ type: 'divider', shown: isAdmin.value },
 	{
 		id: 'edit-user',
-		label: 'Edit user',
+		label: '编辑用户',
 		icon: EditIcon,
 		action: () => {
 			void openEditUser()
@@ -165,13 +165,13 @@ const menuOptions = computed<ButtonMenuOption[]>(() => [
 ])
 
 const userDetails = computed(() => {
-	const yesNo = (value: unknown) => (value ? 'Yes' : 'No')
+	const yesNo = (value: unknown) => (value ? '是' : '否')
 	return [
 		...(isAdmin.value
 			? [
-					{ label: 'Email', value: user.value.email ?? '—' },
+					{ label: '邮箱', value: user.value.email ?? '—' },
 					{
-						label: 'Auth providers',
+						label: '认证方式',
 						value:
 							(user.value.auth_providers ?? [])
 								.map((provider) => {
@@ -188,7 +188,7 @@ const userDetails = computed(() => {
 								.join(', ') || '—',
 					},
 					{
-						label: 'Payment methods',
+						label: '支付方式',
 						value:
 							[user.value.payout_data?.paypal_address, user.value.payout_data?.venmo_handle]
 								.filter(Boolean)
@@ -196,9 +196,9 @@ const userDetails = computed(() => {
 					},
 				]
 			: []),
-		{ label: 'Email verified', value: yesNo(user.value.email_verified) },
-		{ label: 'Has password', value: yesNo(user.value.has_password) },
-		{ label: 'Has TOTP', value: yesNo(user.value.has_totp) },
+		{ label: '邮箱已验证', value: yesNo(user.value.email_verified) },
+		{ label: '已设置密码', value: yesNo(user.value.has_password) },
+		{ label: '已启用 TOTP', value: yesNo(user.value.has_totp) },
 	]
 })
 </script>

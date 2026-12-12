@@ -1,3 +1,3 @@
-## Misuse of Tags
+## 标签使用不当
 
-%R5.1%, it is important that the metadata of your projects is accurate. Including that selected tags honestly represent your project.
+%R5.1%，项目元数据必须准确，其中包括所选标签要如实反映你的项目。

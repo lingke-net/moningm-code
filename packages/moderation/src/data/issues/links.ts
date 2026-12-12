@@ -19,7 +19,7 @@ function linkSuggestionSection(linkType: string) {
 	}).content(
 		text({
 			id: `${linkType}-link-suggestion`,
-			label: 'Suggested replacement URL',
+			label: '建议的替换 URL',
 			placeholder: 'https://',
 		}),
 	)
@@ -27,13 +27,13 @@ function linkSuggestionSection(linkType: string) {
 
 function linkMessageWithSuggestion(message: string, suggestion: string) {
 	if (!suggestion) return message
-	return `${message}\n    - Suggested replacement: <inline-copy-code>${md().utils.escapeHtml(suggestion)}</inline-copy-code>`
+	return `${message}\n    - 建议替换为：<inline-copy-code>${md().utils.escapeHtml(suggestion)}</inline-copy-code>`
 }
 
 export const linksIssue = issue({
 	id: 'links',
-	title: 'Invalid project links',
-	category: 'Links',
+	title: '项目链接无效',
+	category: '链接',
 	actions: [
 		issueTargets.modifySelectedLinks(
 			(platform, { getTextValue }) =>
@@ -68,7 +68,7 @@ export const linksIssue = issue({
 
 			switch (type) {
 				case 'source':
-					label = 'Source code'
+					label = '源代码'
 					if (inaccessibleSelected) notes.push(sourceInaccessible)
 					if (toggleIds.has('source-link:empty')) {
 						inaccessibleSelected = true
@@ -76,7 +76,7 @@ export const linksIssue = issue({
 					}
 					break
 				case 'discord':
-					label = 'Discord invite'
+					label = 'Discord 邀请'
 					if (inaccessibleSelected) notes.push(discordInaccessible)
 					if (toggleIds.has('discord-link:expiring')) {
 						inaccessibleSelected = true
@@ -84,24 +84,24 @@ export const linksIssue = issue({
 					}
 					break
 				case 'issues':
-					label = 'Issue tracker'
+					label = '问题反馈'
 					if (toggleIds.has('issues-link:disabled')) {
 						inaccessibleSelected = true
 						notes.push(issuesDisabled)
 					}
 					break
 				case 'wiki':
-					label = 'Wiki page'
+					label = 'Wiki 页面'
 					if (toggleIds.has('wiki-link:disabled')) {
 						inaccessibleSelected = true
 						notes.push(wikiDisabled)
 					}
 					break
 				case 'site':
-					label = 'Website'
+					label = '网站'
 					break
 				case 'store':
-					label = 'Store'
+					label = '商店'
 					break
 				case 'patreon':
 					label = 'Patreon'
@@ -119,7 +119,7 @@ export const linksIssue = issue({
 					label = 'Ko-fi'
 					break
 				case 'other':
-					label = 'Other'
+					label = '其他'
 					break
 				default:
 					continue
@@ -163,8 +163,8 @@ function isHttpUrl(value: string | undefined): boolean {
 }
 
 export const issuesReviewPanel = panel({
-	title: 'Issue tracker',
-	hint: "Is the project's link accurate and accessible?",
+	title: '问题反馈',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -174,33 +174,33 @@ export const issuesReviewPanel = panel({
 		issue: linksIssue,
 		id: 'issues-link:misused',
 		issueCardDisplay: {
-			label: 'Issue tracker: Misused',
+			label: '问题反馈：使用不当',
 		},
-		label: 'Misused',
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'issues-link:inaccessible',
 		issueCardDisplay: {
-			label: 'Issue tracker: Inaccessible',
+			label: '问题反馈：无法访问',
 		},
-		label: 'Inaccessible',
+		label: '无法访问',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'issues-link:disabled',
-		label: 'Disabled',
+		label: '已禁用',
 		issueCardDisplay: {
-			group: 'Inaccessible',
-			label: 'Issues: Disabled',
+			group: '无法访问',
+			label: '问题反馈：已禁用',
 		},
 	}),
 	linkSuggestionSection('issues'),
 )
 
 export const sourceReviewPanel = panel({
-	title: 'Source code',
-	hint: "Is the project's link accurate and accessible?",
+	title: '源代码',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -209,30 +209,30 @@ export const sourceReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'source-link:misused',
-		issueCardDisplay: { label: 'Source code: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: '源代码：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'source-link:inaccessible',
-		issueCardDisplay: { label: 'Source code: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: '源代码：无法访问' },
+		label: '无法访问',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'source-link:empty',
-		label: 'Empty Repo',
+		label: '空仓库',
 		issueCardDisplay: {
-			group: 'Inaccessible',
-			label: 'Source: Empty Repo',
+			group: '无法访问',
+			label: '源代码：空仓库',
 		},
 	}),
 	linkSuggestionSection('source'),
 )
 
 export const wikiReviewPanel = panel({
-	title: 'Wiki page',
-	hint: "Is the project's link accurate and accessible?",
+	title: 'Wiki 页面',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -241,30 +241,30 @@ export const wikiReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'wiki-link:misused',
-		issueCardDisplay: { label: 'Wiki page: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'Wiki 页面：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'wiki-link:inaccessible',
-		issueCardDisplay: { label: 'Wiki page: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'Wiki 页面：无法访问' },
+		label: '无法访问',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'wiki-link:disabled',
-		label: 'Disabled',
+		label: '已禁用',
 		issueCardDisplay: {
-			group: 'Inaccessible',
-			label: 'Wiki: Disabled',
+			group: '无法访问',
+			label: 'Wiki：已禁用',
 		},
 	}),
 	linkSuggestionSection('wiki'),
 )
 
 export const discordReviewPanel = panel({
-	title: 'Discord invite',
-	hint: "Is the project's link accurate and accessible?",
+	title: 'Discord 邀请',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -273,30 +273,30 @@ export const discordReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'discord-link:misused',
-		issueCardDisplay: { label: 'Discord invite: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'Discord 邀请：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'discord-link:inaccessible',
-		issueCardDisplay: { label: 'Discord invite: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'Discord 邀请：无法访问' },
+		label: '无法访问',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'discord-link:expiring',
-		label: 'Expiring',
+		label: '即将失效',
 		issueCardDisplay: {
-			group: 'Inaccessible',
-			label: 'Discord: Expiring',
+			group: '无法访问',
+			label: 'Discord：即将失效',
 		},
 	}),
 	linkSuggestionSection('discord'),
 )
 
 export const siteReviewPanel = panel({
-	title: 'Website',
-	hint: "Is the project's link accurate and accessible?",
+	title: '网站',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -305,21 +305,21 @@ export const siteReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'site-link:misused',
-		issueCardDisplay: { label: 'Website: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: '网站：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'site-link:inaccessible',
-		issueCardDisplay: { label: 'Website: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: '网站：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('site'),
 )
 
 export const storeReviewPanel = panel({
-	title: 'Store',
-	hint: "Is the project's link accurate and accessible?",
+	title: '商店',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -328,21 +328,21 @@ export const storeReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'store-link:misused',
-		issueCardDisplay: { label: 'Store: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: '商店：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'store-link:inaccessible',
-		issueCardDisplay: { label: 'Store: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: '商店：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('store'),
 )
 
 export const patreonReviewPanel = panel({
 	title: 'Patreon',
-	hint: "Is the project's link accurate and accessible?",
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -351,21 +351,21 @@ export const patreonReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'patreon-link:misused',
-		issueCardDisplay: { label: 'Patreon: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'Patreon：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'patreon-link:inaccessible',
-		issueCardDisplay: { label: 'Patreon: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'Patreon：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('patreon'),
 )
 
 export const bmacReviewPanel = panel({
 	title: 'Buy Me A Coffee',
-	hint: "Is the project's link accurate and accessible?",
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -374,21 +374,21 @@ export const bmacReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'bmac-link:misused',
-		issueCardDisplay: { label: 'Buy Me A Coffee: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'Buy Me A Coffee：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'bmac-link:inaccessible',
-		issueCardDisplay: { label: 'Buy Me A Coffee: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'Buy Me A Coffee：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('bmac'),
 )
 
 export const paypalReviewPanel = panel({
 	title: 'PayPal',
-	hint: "Is the project's link accurate and accessible?",
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -397,21 +397,21 @@ export const paypalReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'paypal-link:misused',
-		issueCardDisplay: { label: 'PayPal: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'PayPal：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'paypal-link:inaccessible',
-		issueCardDisplay: { label: 'PayPal: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'PayPal：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('paypal'),
 )
 
 export const githubReviewPanel = panel({
 	title: 'GitHub Sponsors',
-	hint: "Is the project's link accurate and accessible?",
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -420,21 +420,21 @@ export const githubReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'github-link:misused',
-		issueCardDisplay: { label: 'GitHub Sponsors: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'GitHub Sponsors：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'github-link:inaccessible',
-		issueCardDisplay: { label: 'GitHub Sponsors: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'GitHub Sponsors：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('github'),
 )
 
 export const koFiReviewPanel = panel({
 	title: 'Ko-fi',
-	hint: "Is the project's link accurate and accessible?",
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -443,21 +443,21 @@ export const koFiReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'ko-fi-link:misused',
-		issueCardDisplay: { label: 'Ko-fi: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: 'Ko-fi：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'ko-fi-link:inaccessible',
-		issueCardDisplay: { label: 'Ko-fi: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: 'Ko-fi：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('ko-fi'),
 )
 
 export const otherReviewPanel = panel({
-	title: 'Other',
-	hint: "Is the project's link accurate and accessible?",
+	title: '其他',
+	hint: '项目的链接是否准确且可访问？',
 	icon: LinkIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf08013b36cd75cbf1a9177',
@@ -466,14 +466,14 @@ export const otherReviewPanel = panel({
 	toggle({
 		issue: linksIssue,
 		id: 'other-link:misused',
-		issueCardDisplay: { label: 'Other: Misused' },
-		label: 'Misused',
+		issueCardDisplay: { label: '其他：使用不当' },
+		label: '使用不当',
 	}),
 	toggle({
 		issue: linksIssue,
 		id: 'other-link:inaccessible',
-		issueCardDisplay: { label: 'Other: Inaccessible' },
-		label: 'Inaccessible',
+		issueCardDisplay: { label: '其他：无法访问' },
+		label: '无法访问',
 	}),
 	linkSuggestionSection('other'),
 )

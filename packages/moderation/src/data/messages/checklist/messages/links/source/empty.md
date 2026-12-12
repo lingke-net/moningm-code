@@ -1,1 +1,1 @@
-The current Source link directs to a repository that does not contain the source code for your %PROJECT_TYPE_FORMATTED_LOWER%.
+当前的源代码链接指向的仓库中不包含你的%PROJECT_TYPE_FORMATTED_LOWER%的源代码。

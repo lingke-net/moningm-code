@@ -1,7 +1,7 @@
 <template>
-	<Section heading="Tags" :target="{ kind: 'tags' }">
+	<Section heading="标签" :target="{ kind: 'tags' }">
 		<template #right>
-			<EditButton section="Tags" @click="editModal?.show()" />
+			<EditButton section="标签" @click="editModal?.show()" />
 		</template>
 		<EditModal :key="project?.id" ref="editModal" />
 		<div v-if="project && hasTags" class="flex flex-wrap gap-1.5">
@@ -19,7 +19,7 @@
 				{{ categoryName(category) }}
 			</TagItem>
 		</div>
-		<span v-else>No tags</span>
+		<span v-else>暂无标签</span>
 	</Section>
 </template>
 

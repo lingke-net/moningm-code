@@ -1,9 +1,9 @@
-## Image Descriptions
+## 图片描述
 
-%R2.2%, we ask that you provide a text alternative to your current Description.
+%R2.2%，我们要求你为当前的描述提供文字替代内容。
 
-It is important that your Description contains enough detail about your project that a user can have a full understanding of it from text alone.
+描述中必须包含足够的项目细节，使用户仅通过文字就能完整了解项目。
 
-A text-based transcription allows for those using screen readers, and users with slow internet connections unable to load images to be able to access the contents of your Description. This also acts as a backup in case the image in your Description ever goes offline for some reason.
+基于文字的转录内容可以让使用屏幕阅读器的用户，以及因网络缓慢而无法加载图片的用户，也能获取描述的内容。如果描述中的图片因某种原因失效，这些文字也可以作为备份。
 
-We appreciate how much effort you put into your Description, but accessibility is important to us at Modrinth, if you would like you could put the transcription of your Description entirely in a `details` tag, so as to not spoil the visuals of your Description.
+我们非常感谢你为描述付出的心血，但在 Modrinth，可访问性对我们很重要。如果你愿意，可以把描述的转录内容全部放进一个 `details` 标签中，以免影响描述的视觉效果。

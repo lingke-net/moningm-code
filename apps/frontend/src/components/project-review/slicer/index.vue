@@ -2,7 +2,7 @@
 	<div v-if="frameSrc" class="relative flex h-full min-h-0 flex-col gap-2">
 		<PageLoadingBar :key="target?.key" :loading="loadingFiles" />
 		<div v-if="loadFailed && !loadingFiles" role="alert" class="flex items-center gap-2">
-			<p class="m-0">Could not load project data</p>
+			<p class="m-0">无法加载项目数据</p>
 			<Button @click="retry">Retry</Button>
 		</div>
 		<iframe
@@ -16,7 +16,7 @@
 		/>
 	</div>
 	<p v-else-if="isLoading || versionsQuery.isPending.value" role="status" class="m-0">Loading...</p>
-	<p v-else class="m-0 text-secondary">No versions</p>
+	<p v-else class="m-0 text-secondary">暂无版本</p>
 </template>
 
 <script setup lang="ts">

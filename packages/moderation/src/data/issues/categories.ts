@@ -28,8 +28,8 @@ function removedTags(ctx: ReviewContext) {
 
 export const categoriesInaccurateIssue = issue({
 	id: 'categories-inaccurate',
-	title: 'Inaccurate tags',
-	category: 'Tags',
+	title: '标签不准确',
+	category: '标签',
 	locations: [issueLocation('tags')],
 	actions: (ctx) =>
 		removedTags(ctx).length > 0
@@ -46,7 +46,7 @@ export const categoriesInaccurateIssue = issue({
 				? resolutionsMisusedMessage
 				: '',
 			tags.length
-				? `Please remove these tags from your project:  \n\n${tags.map((tag) => `- ${capitalizeString(tag)}`).join('\n')}`
+				? `请从项目中移除以下标签：  \n\n${tags.map((tag) => `- ${capitalizeString(tag)}`).join('\n')}`
 				: '',
 		]
 			.filter((message) => message.trim())
@@ -56,8 +56,8 @@ export const categoriesInaccurateIssue = issue({
 })
 
 export const categoriesReviewPanel = panel({
-	title: 'Tags',
-	hint: "Are the project's tags accurate?",
+	title: '标签',
+	hint: '项目的标签是否准确？',
 	icon: TagsIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf0802f96aafc0397a9f6d3',
@@ -66,21 +66,21 @@ export const categoriesReviewPanel = panel({
 }).content(
 	toggle({
 		issue: categoriesInaccurateIssue,
-		label: 'Inaccurate',
+		label: '不准确',
 	}),
 	toggle({
 		issue: categoriesInaccurateIssue,
-		label: 'Optimization',
+		label: '优化',
 		id: 'categories-optimization-misused',
-		issueCardDisplay: { label: 'Optimization' },
+		issueCardDisplay: { label: '优化' },
 		shown: ({ projectV3 }) =>
 			[...projectV3.categories, ...projectV3.additional_categories].includes('optimization'),
 	}),
 	toggle({
 		issue: categoriesInaccurateIssue,
-		label: 'Resolutions',
+		label: '分辨率',
 		id: 'categories-resolutions-misused',
-		issueCardDisplay: { label: 'Resolutions' },
+		issueCardDisplay: { label: '分辨率' },
 		shown: ({ projectV3 }) =>
 			projectV3.project_types.includes('resourcepack') &&
 			(projectV3.categories.some((tag) => resolutionTags.has(tag)) ||
@@ -97,8 +97,8 @@ export const categoriesReviewPanel = panel({
 			id: 'categories-remove-tags',
 			label: ({ selected }) =>
 				selected.toggleIds.includes('categories-optimization-misused')
-					? 'Remove additional inaccurate tags'
-					: 'Remove inaccurate tags',
+					? '移除额外的错误标签'
+					: '移除不准确的标签',
 			multiple: true,
 			options: (ctx) => {
 				let opts = [

@@ -253,6 +253,7 @@ pub async fn project_create(
                             ordering: v.ordering,
                             minecraft_mod: Some(component),
                             app: None,
+                            external_files: Vec::new(),
                             fields: HashMap::new(),
                     })
                     })

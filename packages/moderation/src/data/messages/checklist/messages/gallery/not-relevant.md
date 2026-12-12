@@ -1,5 +1,5 @@
-## Unrelated Gallery Images
+## 相册图片与项目无关
 
-%R5.5%, any images in your project's %PROJECT_GALLERY_FLINK% must be relevant to the project and also include a Title.
+%R5.5%，项目%PROJECT_GALLERY_FLINK%中的任何图片都必须与项目相关，并且包含标题。
 
 %GALLERY_IMAGES%

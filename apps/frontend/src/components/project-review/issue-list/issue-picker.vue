@@ -6,9 +6,9 @@
 		:max-tag-rows="3"
 		:disabled="pending"
 		:searchable="true"
-		search-placeholder="Search issues…"
-		no-options-message="No matching issues."
-		no-results-message="No matching issues."
+		search-placeholder="搜索问题……"
+		no-options-message="没有匹配的问题。"
+		no-results-message="没有匹配的问题。"
 		:dropdown-width="288"
 		dropdown-align="right"
 		:max-height="440"
@@ -54,7 +54,7 @@ const shortcuts = injectReviewShortcuts()
 const draft = ref([...selected.value])
 const isOpen = ref(false)
 const options = computed<MultiSelectItem<string>[]>(() => {
-	const items: MultiSelectItem<string>[] = [{ value: 'add-custom-issue', label: 'Custom issue' }]
+	const items: MultiSelectItem<string>[] = [{ value: 'add-custom-issue', label: '自定义问题' }]
 	const selectedIds = new Set(selected.value)
 	const categories = new Map<string, ReviewIssue[]>()
 	for (const issue of panels.availableIssues.value) {
@@ -71,7 +71,12 @@ const options = computed<MultiSelectItem<string>[]>(() => {
 	for (const [category, issues] of orderedCategories) {
 		items.push({
 			type: 'section-header',
-			label: category,
+			label:
+				category === 'Tech review'
+					? '技术审核'
+					: category === 'Project wide'
+						? '项目全局'
+						: category,
 			key: category,
 			showSelectionActions: false,
 		})

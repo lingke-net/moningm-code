@@ -1,3 +1,3 @@
-Please confirm you have permission to distribute the following content as overrides:
+请确认你有权将以下内容作为覆盖项分发：
 
 %OVERRIDES%

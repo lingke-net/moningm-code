@@ -1,6 +1,6 @@
-## Proof of permissions
+## 权限证明
 
-This project appears to contain content from other creators. \
-%R4%, we ask that you provide proof of your permission to distribute this content, or derivatives of this content in your project on Modrinth. \
-Either implicit permission abiding by the terms of the content's license(s) or explicit permission from the original creator of the content. \
-Please remember to appropriately credit all external content you've included or forked in your project's derivative content %PROJECT_CONTENT_DISCLOSURES_FLINK%, this may be required by the license of the content.
+此项目似乎包含来自其他创作者的内容。\
+%R4%，我们要求你提供证明，说明你有权在 Modrinth 上的项目中分发此内容或其衍生内容。\
+可以是遵守内容许可证条款的默示许可，也可以是内容原作者的明确许可。\
+请记得在项目的衍生内容%PROJECT_CONTENT_DISCLOSURES_FLINK%中适当署名你所包含或分支的所有外部内容，内容的许可证可能要求这样做。

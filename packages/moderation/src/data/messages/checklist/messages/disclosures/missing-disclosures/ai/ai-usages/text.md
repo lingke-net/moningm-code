@@ -1,1 +1,1 @@
-    - [AI-generated or assisted text](%DISCLOSURES_FAQ_AI_TEXT_LINK%) such as item names, project description, or translations.
+    - [AI 生成或辅助撰写的文本](%DISCLOSURES_FAQ_AI_TEXT_LINK%)，例如物品名称、项目描述或翻译。

@@ -1,12 +1,12 @@
-## Showcase Clarity
+## 展示清晰度
 
-%R2%, it's important that your project page accurately and honestly represent the content of your project.
+%R2%，项目页面必须准确、真实地展现项目内容，这一点很重要。
 
-Currently, it looks like some images do not accurately represent the content of your %PROJECT_TYPE_FORMATTED_LOWER%.
-Please make sure you use authentic images such as in-game screenshots when showcasing the content or functionality of your work.
+目前，部分图片似乎未能准确反映你的%PROJECT_TYPE_FORMATTED_LOWER%的内容。
+请确保在展示作品内容或功能时使用真实的图片，例如游戏内截图。
 
-Images such as renders, or heavily modified images should not be used to demonstrate the functionality of your project in the %PROJECT_DESCRIPTION_FLINK% or %PROJECT_GALLERY_FLINK%.
+渲染图或经过大幅修改的图片不应用于在%PROJECT_DESCRIPTION_FLINK%或%PROJECT_GALLERY_FLINK%中展示项目功能。
 
-You may still include these types of branding assets or unrelated images on your project page, so long as it is clear they are not authentic representations of the content.
+你仍然可以在项目页面中包含这类品牌素材或无关图片，只要明确说明它们并非内容的真实呈现即可。
 
-Per section 6.2 of %RULES%, the use of AI images is strictly prohibited.
+根据%RULES%第 6.2 节，严禁使用 AI 图片。

@@ -1,1 +1,1 @@
-It looks like some %PROJECT_VERSIONS_FLINK% of your project should have unique environments from other versions, please ensure each version is set correctly.
+看起来你项目中的部分%PROJECT_VERSIONS_FLINK%应当与其他版本使用不同的运行环境，请确保每个版本都设置正确。

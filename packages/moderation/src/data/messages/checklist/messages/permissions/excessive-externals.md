@@ -1,7 +1,7 @@
-## Excessive External Files
+## 外部文件过多
 
-It looks like your project is distributing a lot of content as external files. \
-Most of the time, this is unnecessary and excessive overrides can create a worse experience for your users, make it hard to update your modpack, and prevent mod creators from earning rewards. \
-We ask that you ensure any applicable content is included as an embedded part of your modpack instead of being distributed as external content, for instance, by using the version of a mod available on Moningm directly. If you've already followed this step, you may need to re-export your modpack. Keep in mind, modifying the files in any way will mean the file must be distributed as an external. \
-Remember to delete prior versions of your modpack before resubmitting. \
-If your modpack still contains a high number of external files when you resubmit, please ensure all permission steps are completed accurately.
+看起来你的项目将大量内容作为外部文件分发。\
+大多数情况下，这既不必要，过多的覆盖项还会给用户带来更差的体验、使整合包难以更新，并让模组作者无法获得收益。\
+我们要求你确保将所有适用内容作为整合包的嵌入式内容包含在内，而不是作为外部内容分发，例如直接使用 Moningm 上提供的模组版本。如果你已经这样做了，可能需要重新导出整合包。请注意，以任何方式修改文件都意味着该文件必须作为外部内容分发。\
+在重新提交前，请记得删除整合包之前的版本。\
+如果你重新提交时整合包中仍有大量外部文件，请确保所有权限步骤都已准确完成。

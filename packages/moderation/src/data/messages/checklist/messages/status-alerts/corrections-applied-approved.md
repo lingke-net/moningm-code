@@ -1,4 +1,4 @@
-## Corrections Applied
+## 已应用修正
 
-These have been corrected by our Moderation Team so your project can remain Approved, be sure to read and understand each issue listed below to ensure a smooth review for your next submission. \
-If you have further questions, %SUPPORT%
+我们的审核团队已修正这些问题，以便你的项目能够保持已通过状态。请务必阅读并理解下面列出的每个问题，以确保你下次提交时能顺利通过审核。\
+如果你还有其他问题，%SUPPORT%

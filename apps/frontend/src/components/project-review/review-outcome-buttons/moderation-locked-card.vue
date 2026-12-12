@@ -14,11 +14,11 @@
 			>
 				{{ heldBy.username }}
 			</NuxtLink>
-			is moderating
+			正在审核
 		</span>
 		<IconButton
-			v-tooltip="'Take over project'"
-			label="Take over project"
+			v-tooltip="'接管项目'"
+			label="接管项目"
 			type="colored"
 			color="orange"
 			size="xs"

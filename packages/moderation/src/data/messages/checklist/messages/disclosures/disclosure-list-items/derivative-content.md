@@ -1,1 +1,1 @@
-- [Derivative content](%DISCLOSURES_FAQ_DERIVATIVE_LINK%).
+- [衍生内容](%DISCLOSURES_FAQ_DERIVATIVE_LINK%)。

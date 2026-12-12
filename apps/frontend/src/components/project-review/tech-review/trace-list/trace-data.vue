@@ -65,7 +65,7 @@ const text = computed(() => {
 			<TraceData :value="item" :can-highlight="canHighlight" @select="emit('select', $event)" />
 		</li>
 	</ul>
-	<span v-else-if="Array.isArray(value)" class="text-xs text-secondary">Empty list</span>
+	<span v-else-if="Array.isArray(value)" class="text-xs text-secondary">空列表</span>
 	<div
 		v-else-if="value !== null && typeof value === 'object' && entries.length"
 		class="flex min-w-0 flex-col gap-2 text-xs leading-relaxed"
@@ -98,7 +98,7 @@ const text = computed(() => {
 		</dl>
 	</div>
 	<span v-else-if="value !== null && typeof value === 'object'" class="text-xs text-secondary"
-		>No fields</span
+		>无字段</span
 	>
 	<a
 		v-else-if="url"
@@ -106,14 +106,14 @@ const text = computed(() => {
 		target="_blank"
 		rel="noopener noreferrer"
 		class="rounded-sm font-mono text-xs leading-relaxed text-brand-blue [overflow-wrap:anywhere] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
-		:title="interactive ? 'Go to source (Ctrl/Cmd-click to open link)' : undefined"
+		:title="interactive ? '跳转到源码（按 Ctrl/Cmd 点击可打开链接）' : undefined"
 		@click="onUrlClick"
 		>{{ text }}</a
 	>
 	<button
 		v-else-if="interactive"
 		type="button"
-		title="Go to source"
+		title="跳转到源码"
 		class="cursor-pointer rounded-sm border-0 bg-transparent p-0 text-left font-mono text-xs leading-relaxed text-brand-blue [overflow-wrap:anywhere] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
 		@click="select"
 	>

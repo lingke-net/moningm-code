@@ -3,7 +3,6 @@ use std::time::Duration;
 
 use anyhow::{Context, Result, bail};
 use reqwest::header::RANGE;
-use reqwest::redirect::Policy;
 use serde::{Deserialize, Serialize};
 use validator::Validate;
 
@@ -137,7 +136,6 @@ fn build_hashes(hashes: &HashMap<String, String>) -> Vec<HashBuilder> {
 async fn verify_remote_size(url: &url::Url, expected_size: u32) -> Result<()> {
     let response = HTTP_CLIENT
         .head(url.clone())
-        .redirect(Policy::none())
         .timeout(EXTERNAL_FILE_TIMEOUT)
         .send()
         .await
@@ -179,7 +177,6 @@ async fn verify_remote_size_with_range(
 ) -> Result<()> {
     let response = HTTP_CLIENT
         .get(url.clone())
-        .redirect(Policy::none())
         .header(RANGE, "bytes=0-0")
         .timeout(EXTERNAL_FILE_TIMEOUT)
         .send()

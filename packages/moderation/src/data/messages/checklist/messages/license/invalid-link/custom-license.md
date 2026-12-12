@@ -1,1 +1,1 @@
-If this is a project-specific License you've written yourself, you must host the full License in a way that makes it publicly available, for instance, in a public source repository on a platform like GitHub.
+如果这是你自行撰写的项目专属许可证，你必须以可公开访问的方式托管完整许可证，例如托管在 GitHub 等平台的公开源码仓库中。

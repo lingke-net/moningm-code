@@ -1,7 +1,7 @@
 <template>
 	<EditModal
 		ref="modal"
-		section="Server details"
+		section="服务器详情"
 		:saving="saving"
 		:can-save="canSave"
 		width="52rem"
@@ -23,7 +23,7 @@
 			</div>
 			<div class="flex flex-col gap-2">
 				<label for="project-review-server-languages" class="font-semibold text-contrast">
-					Languages
+					语言
 				</label>
 				<MultiSelect
 					id="project-review-server-languages"
@@ -37,7 +37,7 @@
 			</div>
 			<div class="flex flex-col gap-2">
 				<label for="project-review-java-address" class="font-semibold text-contrast">
-					Java address
+					Java 地址
 				</label>
 				<Input
 					id="project-review-java-address"
@@ -48,8 +48,8 @@
 				/>
 				<div v-if="javaAddress.trim()" class="flex items-start gap-1.5 text-sm" role="status">
 					<IconButton
-						v-tooltip="'Refresh ping'"
-						label="Refresh ping"
+						v-tooltip="'刷新 Ping'"
+						label="刷新 Ping"
 						:disabled="javaPingLoading || saving"
 						type="quiet"
 						color="orange"
@@ -60,24 +60,23 @@
 						<SpinnerIcon v-if="javaPingLoading" class="animate-spin" />
 						<RefreshCwIcon v-else />
 					</IconButton>
-					<span v-if="javaPingOnline === true" class="mt-0.5 text-green"> Server is online! </span>
+					<span v-if="javaPingOnline === true" class="mt-0.5 text-green"> 服务器在线！ </span>
 					<div v-else-if="javaPingOnline === false" class="mt-0.5 text-orange">
-						We couldn't ping this server. It may be blocked by your host so try refreshing a few
-						times. If it still doesn't respond please
+						我们无法 Ping 通此服务器。它可能被你的主机阻止，请多刷新几次。如果仍然没有响应，请
 						<a
 							href="https://support.modrinth.com"
 							target="_blank"
 							rel="noopener noreferrer"
 							class="inline underline"
 						>
-							contact support </a
+							联系支持 </a
 						>.
 					</div>
 				</div>
 			</div>
 			<div class="flex flex-col gap-2">
 				<label for="project-review-bedrock-address" class="font-semibold text-contrast">
-					Bedrock address
+					基岩版地址
 				</label>
 				<Input
 					id="project-review-bedrock-address"
@@ -128,7 +127,7 @@ const {
 const javaPingOnline = computed(() => javaPingResult.value?.online ?? null)
 
 async function saveCompatibility(patch: Labrinth.Projects.v3.EditProjectRequest) {
-	if (!(await saveProject(patch))) throw new Error('Failed to save server compatibility')
+	if (!(await saveProject(patch))) throw new Error('保存服务器兼容性失败')
 	return true
 }
 

@@ -58,6 +58,7 @@ export type DisplayProjectType =
 	| 'modpack'
 	| 'shader'
 	| 'server'
+	| 'app'
 	| 'project'
 
 export type PlatformTag = {
@@ -273,6 +274,7 @@ function formatMinecraftMinorVersion(major: string, minor: number): string {
 }
 
 export const PROJECT_TYPE_PRECEDENCE = [
+	'app',
 	'server',
 	'modpack',
 	'datapack',

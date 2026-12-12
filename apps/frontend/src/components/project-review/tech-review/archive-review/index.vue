@@ -261,17 +261,15 @@ async function batchMarkRemainingGlobally(flags: FlagItem[], verdict: 'safe' | '
 		)
 
 		notifySuccess(
-			`Globally marked ${details.length} trace keys as ${verdict}`,
-			`All remaining eligible traces have been globally marked as ${
-				verdict === 'safe' ? 'false positives' : 'malicious'
-			}.`,
+			`已全局标记 ${details.length} 个追踪键为${verdict === 'safe' ? '误报' : '恶意'}`,
+			`其余所有符合条件的追踪均已全局标记为${'误报'}。`,
 		)
 
 		maybeReturnToFileList()
 		emit('refetch')
 	} catch (error) {
 		console.error('Failed to batch update global traces:', error)
-		notifyError('Global batch update failed', 'An error occurred while globally updating traces.')
+		notifyError('全局批量更新失败', '全局更新追踪时发生错误。')
 	} finally {
 		isBatchUpdating.value = false
 	}
@@ -292,17 +290,15 @@ async function batchMarkRemaining(flags: FlagItem[], verdict: 'safe' | 'unsafe',
 		applyDecisionToRelatedDetails(detailIds, verdictToDecision(verdict), 'local')
 
 		notifySuccess(
-			`Marked ${detailIds.length} traces as ${verdict}`,
-			`All remaining traces${inJar ? ' in this JAR' : ''} have been marked as ${
-				verdict === 'safe' ? 'false positives' : 'malicious'
-			}.`,
+			`已将 ${detailIds.length} 条追踪标记为${verdict === 'safe' ? '误报' : '恶意'}`,
+			`其余所有追踪${inJar ? '（在此 JAR 中）' : ''}均已标记为误报。`,
 		)
 
 		maybeReturnToFileList()
 		emit('refetch')
 	} catch (error) {
 		console.error('Failed to batch update:', error)
-		notifyError('Batch update failed', 'An error occurred while updating traces.')
+		notifyError('批量更新失败', '更新追踪时发生错误。')
 	} finally {
 		isBatchUpdating.value = false
 	}
@@ -350,29 +346,20 @@ async function updateDetailStatus(
 			afterSuccessfulMark(previousMarkedCount)
 		}
 
-		const otherText =
-			otherMatchedCount > 0
-				? ` (${otherMatchedCount} other trace${otherMatchedCount === 1 ? '' : 's'} also marked)`
-				: ''
+		const otherText = otherMatchedCount > 0 ? `（另有 ${otherMatchedCount} 条追踪也被标记）` : ''
 
 		if (verdict === 'pending') {
-			notifySuccess(
-				'Local trace verdict unset',
-				`The project-local verdict has been removed.${otherText}`,
-			)
+			notifySuccess('本地追踪判定已取消', `此项目内的本地判定已被移除。${otherText}`)
 		} else if (verdict === 'safe') {
-			notifySuccess(
-				'Issue marked as pass',
-				`This issue has been marked as a false positive.${otherText}`,
-			)
+			notifySuccess('问题已标记为通过', `此问题已被标记为误报。${otherText}`)
 		} else {
-			notifySuccess('Issue marked as fail', `This issue has been flagged as malicious.${otherText}`)
+			notifySuccess('问题已标记为不通过', `此问题已被标记为恶意。${otherText}`)
 		}
 
 		emit('refetch')
 	} catch (error) {
 		console.error('Failed to update detail status:', error)
-		notifyError('Failed to update issue', 'An error occurred while updating the issue status.')
+		notifyError('更新问题失败', '更新问题状态时发生错误。')
 	} finally {
 		updatingDetails.delete(detailId)
 	}
@@ -383,7 +370,7 @@ async function updateGlobalDetailStatus(
 	verdict: Labrinth.TechReview.Internal.DelphiReportIssueStatus,
 ) {
 	if (!canUpdateGlobalDetail(detail)) {
-		notifyError('Global update unavailable', 'Generated trace keys cannot be marked globally.')
+		notifyError('无法进行全局更新', '生成的追踪键不能全局标记。')
 		return
 	}
 
@@ -405,31 +392,23 @@ async function updateGlobalDetailStatus(
 		}
 
 		const otherText =
-			otherMatchedCount > 0
-				? ` (${otherMatchedCount} other trace${otherMatchedCount === 1 ? '' : 's'} also marked in this project)`
-				: ''
+			otherMatchedCount > 0 ? `（此项目中另有 ${otherMatchedCount} 条追踪也被标记）` : ''
 
 		if (verdict === 'pending') {
-			notifySuccess(
-				'Global trace verdict unset',
-				`The global verdict for this trace key has been removed.${otherText}`,
-			)
+			notifySuccess('全局追踪判定已取消', `此追踪键的全局判定已被移除。${otherText}`)
 		} else {
 			notifySuccess(
-				verdict === 'safe' ? 'Trace globally marked as pass' : 'Trace globally marked as fail',
+				verdict === 'safe' ? '追踪已全局标记为通过' : '追踪已全局标记为不通过',
 				verdict === 'safe'
-					? `This trace key has been marked as a global false positive.${otherText}`
-					: `This trace key has been globally flagged as malicious.${otherText}`,
+					? `此追踪键已被全局标记为误报。${otherText}`
+					: `此追踪键已被全局标记为恶意。${otherText}`,
 			)
 		}
 
 		emit('refetch')
 	} catch (error) {
 		console.error('Failed to update global detail status:', error)
-		notifyError(
-			'Failed to update global trace',
-			'An error occurred while updating the global trace status.',
-		)
+		notifyError('更新全局追踪失败', '更新全局追踪状态时发生错误。')
 	} finally {
 		updatingGlobalDetailKeys.delete(detail.key)
 	}
@@ -659,7 +638,7 @@ watch(
 			<VerdictButtons v-bind="fileVerdictProps" />
 			<label v-if="!fileTree" class="ml-auto flex cursor-pointer items-center gap-3 text-sm">
 				<span class="text-right text-secondary">
-					Show globally passed
+					显示全局通过项
 					<span class="block text-xs text-secondary">
 						{{ globallyResolvedCount }}/{{ getFileDetailCount(file) }} traces globally resolved
 					</span>
@@ -692,7 +671,7 @@ watch(
 			</FileTree>
 			<PanelDivider
 				v-model="treeWidth"
-				label="File tree width"
+				label="文件树宽度"
 				width-property="--tree-width"
 				side="left"
 				:min="140"
@@ -727,12 +706,12 @@ watch(
 				class="archive-empty-panes grid min-h-0 min-w-0"
 				:style="{ '--traces-width': `${tracesWidth}px` }"
 			>
-				<section aria-label="File content" class="min-h-0 min-w-0 overflow-auto">
-					<p class="m-0 p-4 text-secondary">No files match the current filters.</p>
+				<section aria-label="文件内容" class="min-h-0 min-w-0 overflow-auto">
+					<p class="m-0 p-4 text-secondary">没有文件匹配当前筛选条件。</p>
 				</section>
 				<PanelDivider
 					v-model="tracesWidth"
-					label="Traces width"
+					label="追踪列表宽度"
 					width-property="--traces-width"
 					side="right"
 					:min="220"

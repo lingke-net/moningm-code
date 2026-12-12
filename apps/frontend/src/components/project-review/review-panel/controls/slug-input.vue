@@ -22,7 +22,7 @@
 			{{ status.message }}
 		</p>
 		<div v-if="suggestions.length" class="flex flex-wrap items-center gap-2">
-			<span class="text-sm text-secondary">Suggestions:</span>
+			<span class="text-sm text-secondary">建议：</span>
 			<TagItem
 				v-for="suggestion in suggestions"
 				:key="suggestion"
@@ -95,27 +95,25 @@ const availability = useQuery(
 )
 const resolvedStatus = computed(() => {
 	if (!slug.value) return undefined
-	if (isSuggestion.value) return { type: 'success', message: 'This project URL is available.' }
+	if (isSuggestion.value) return { type: 'success', message: '此项目 URL 可用。' }
 	if (!isValidProjectSlug(slug.value))
 		return {
 			type: 'error',
-			message: 'Use 3–64 letters, numbers, periods, underscores, or hyphens.',
+			message: '请使用 3–64 个字母、数字、句点、下划线或连字符。',
 		}
 	if (slug.value === project.value?.slug?.toLowerCase())
 		return {
 			type: 'error',
-			message: 'Choose a URL different from the current project URL.',
+			message: '请选择与当前项目 URL 不同的 URL。',
 		}
 	if (checkedSlug.value !== slug.value) return undefined
 	if (availability.isError.value)
 		return {
 			type: 'error',
-			message: 'Unable to check URL availability. Try again.',
+			message: '无法检查 URL 是否可用，请重试。',
 		}
-	if (availability.data.value === true)
-		return { type: 'success', message: 'This project URL is available.' }
-	if (availability.data.value === false)
-		return { type: 'error', message: 'This project URL is already taken.' }
+	if (availability.data.value === true) return { type: 'success', message: '此项目 URL 可用。' }
+	if (availability.data.value === false) return { type: 'error', message: '此项目 URL 已被占用。' }
 	return undefined
 })
 const status = ref<typeof resolvedStatus.value>()

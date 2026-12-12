@@ -1,6 +1,6 @@
-## Supported Loaders
+## 支持的加载器
 
-Some %PROJECT_VERSIONS_FLINK% of your project may be labeled with loaders that are not properly supported.
-Please ensure that your project's supported loaders are listed accurately for all %PROJECT_VERSIONS_FLINK%.
+你项目的部分%PROJECT_VERSIONS_FLINK%可能标注了并未被妥善支持的加载器。
+请确保项目所有%PROJECT_VERSIONS_FLINK%的支持加载器都填写准确。
 
 %SPECIFICS%

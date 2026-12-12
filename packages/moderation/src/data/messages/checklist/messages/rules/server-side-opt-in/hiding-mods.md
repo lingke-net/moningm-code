@@ -1,1 +1,1 @@
-- 3.3e: Active client-side hiding of third-party modifications that have server-side opt-outs
+- 3.3e：在客户端主动隐藏已被服务端要求退出的第三方修改

@@ -10,6 +10,7 @@ export const stageConfig: StageConfigInput<ManageVersionContextValue> = {
 	id: 'metadata',
 	stageContent: markRaw(MetadataStage),
 	title: (ctx) => (ctx.editingVersion.value ? 'Edit version' : 'Metadata'),
+	skip: (ctx) => ctx.isAppProject.value,
 	nonProgressStage: (ctx) => ctx.editingVersion.value,
 	leftButtonConfig: (ctx) =>
 		ctx.editingVersion.value

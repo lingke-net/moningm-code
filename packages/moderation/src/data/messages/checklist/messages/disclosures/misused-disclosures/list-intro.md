@@ -1,1 +1,1 @@
-**These disclosures appear to be inaccurate or unnecessary:**
+**以下披露内容似乎不准确或没有必要：**

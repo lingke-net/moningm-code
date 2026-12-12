@@ -1,5 +1,5 @@
-## No Source Code Provided
+## 未提供源代码
 
-Your project's %PROJECT_LICENSE_FLINK% of `%PROJECT_LICENSE_NAME%`, requires source disclosure. \
-Consider adding a Source link to your project's repository, or including a Sources file for each version as an Additional File. \
-%R4%, you may be required to publish your source work by the terms of the source work's licensing.
+你项目的%PROJECT_LICENSE_FLINK%为 `%PROJECT_LICENSE_NAME%`，该许可证要求公开源代码。\
+请考虑在项目的代码仓库中添加源代码链接，或为每个版本添加 Sources 文件作为附加文件。\
+%R4%，根据源作品的许可条款，你可能被要求公开你的源代码作品。

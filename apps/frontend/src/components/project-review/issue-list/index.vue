@@ -15,7 +15,7 @@
 			Loading...
 		</div>
 		<div v-else-if="wasReviewed && threadQuery.isError.value" class="flex flex-col gap-2 p-2">
-			<p class="m-0 text-sm text-red" role="alert">Could not load project data</p>
+			<p class="m-0 text-sm text-red" role="alert">无法加载项目数据</p>
 			<Button class="w-fit" @click="() => threadQuery.refetch()">Retry</Button>
 		</div>
 		<div v-if="issues.length" class="flex flex-col gap-1">
@@ -31,7 +31,7 @@
 			v-else-if="!wasReviewed || (!threadQuery.isPending.value && !threadQuery.isError.value)"
 			class="m-0 p-2 text-sm text-secondary"
 		>
-			{{ reReview ? 'No previous issues to re-review.' : 'No issues flagged.' }}
+			{{ reReview ? '没有需要重新审核的历史问题。' : '未标记任何问题。' }}
 		</p>
 		<Accordion
 			v-if="reReview && resolvedIssues.length"
@@ -43,7 +43,7 @@
 			<template #button="{ open }">
 				<span class="flex items-center gap-1 text-primary">
 					<span>
-						{{ `Auto resolved (${resolvedIssues.length})` }}
+						{{ `已自动解决（${resolvedIssues.length}）` }}
 					</span>
 					<DropdownIcon
 						class="size-5 shrink-0 text-primary transition-transform duration-300 motion-reduce:transition-none"

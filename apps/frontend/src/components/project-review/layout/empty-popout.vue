@@ -1,7 +1,7 @@
 <template>
 	<div class="flex h-full items-center justify-center p-3 text-secondary">
 		<span v-if="params.group?.api.location.type === 'popout'" role="status">
-			No tabs open in this panel
+			此面板中没有打开的标签页
 		</span>
 	</div>
 </template>

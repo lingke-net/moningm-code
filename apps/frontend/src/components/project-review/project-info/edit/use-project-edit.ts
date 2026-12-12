@@ -49,7 +49,7 @@ export function useProjectInfoEdit() {
 		},
 		onError: (error) => {
 			addNotification({
-				title: 'An error occurred',
+				title: '发生错误',
 				text: error instanceof Error ? error.message : String(error),
 				type: 'error',
 			})

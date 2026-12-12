@@ -115,13 +115,13 @@ reset()
 				:issues="threadIssues"
 				show-project-area-link
 			/>
-			<p v-else class="text-secondary">Choose an option or enter text to preview this message.</p>
+			<p v-else class="text-secondary">选择一个选项或输入文本以预览此消息。</p>
 		</div>
 		<div
 			class="issue-catalogue-controls flex min-w-0 flex-col gap-4 border-0 border-t border-solid border-surface-5 pt-4"
 		>
 			<div class="flex items-center justify-between gap-2">
-				<h3 class="m-0 text-base font-bold text-contrast">Issue controls</h3>
+				<h3 class="m-0 text-base font-bold text-contrast">问题控件</h3>
 				<Button size="sm" @click="reset">Reset</Button>
 			</div>
 			<section
@@ -134,9 +134,9 @@ reset()
 					)
 				"
 				class="flex min-w-0 flex-col gap-2.5 text-sm"
-				aria-label="Issue card options"
+				aria-label="问题卡片选项"
 			>
-				<h3 class="m-0 text-sm font-semibold text-contrast">Issue card options</h3>
+				<h3 class="m-0 text-sm font-semibold text-contrast">问题卡片选项</h3>
 				<IssueToggles :issue="issue" @remove="panels.removeIssue(issueId)" />
 			</section>
 			<section
@@ -185,7 +185,7 @@ reset()
 									:model-value="panels.selectValues(binding, control)"
 									:options="control.options"
 									:max-tag-rows="3"
-									:placeholder="control.placeholder ?? 'Select an option'"
+									:placeholder="control.placeholder ?? '选择一个选项'"
 									:aria-label="control.label"
 									:aria-required="control.required"
 									:dropdown-gap="0"
@@ -198,11 +198,11 @@ reset()
 									:options="[
 										{
 											value: '',
-											label: control.placeholder ?? 'Select an option',
+											label: control.placeholder ?? '选择一个选项',
 										},
 										...control.options,
 									]"
-									:placeholder="control.placeholder ?? 'Select an option'"
+									:placeholder="control.placeholder ?? '选择一个选项'"
 									:aria-label="control.label"
 									:aria-required="control.required"
 									:dropdown-gap="0"
@@ -212,7 +212,7 @@ reset()
 								<Input
 									v-else-if="control.type === 'text'"
 									:model-value="panels.textValue(binding, control)"
-									:placeholder="control.placeholder || 'Enter text…'"
+									:placeholder="control.placeholder || '输入文本…'"
 									:aria-label="control.label"
 									:aria-required="control.required"
 									class="w-full"
@@ -221,7 +221,7 @@ reset()
 								<Textarea
 									v-else-if="control.type === 'textarea'"
 									:model-value="panels.textValue(binding, control)"
-									:placeholder="control.placeholder || 'Enter text…'"
+									:placeholder="control.placeholder || '输入文本…'"
 									:aria-label="control.label"
 									:aria-required="control.required"
 									:maxlength="control.maxlength"
@@ -236,7 +236,7 @@ reset()
 									:heading-buttons="false"
 									:max-height="240"
 									:min-height="72"
-									:placeholder="control.placeholder ?? 'Explain what needs to change…'"
+									:placeholder="control.placeholder ?? '说明需要更改的内容…'"
 									:aria-label="control.label"
 									hide-markdown-hint
 									class="w-full"
@@ -247,7 +247,7 @@ reset()
 									class="m-0 ml-0.5 text-xs text-orange"
 									role="status"
 								>
-									Complete this required field.
+									请填写此必填字段。
 								</p>
 							</div>
 						</template>

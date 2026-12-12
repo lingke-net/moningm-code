@@ -30,7 +30,7 @@
 			role="separator"
 			tabindex="0"
 			aria-orientation="horizontal"
-			aria-label="Resize project checks"
+			aria-label="调整项目检查区域大小"
 			:aria-valuenow="Math.round(measuredHeight)"
 			:aria-valuemin="80"
 			:aria-valuemax="maxActionsHeight"

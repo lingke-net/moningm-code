@@ -1,4 +1,4 @@
-## Content Disclosures
+## 内容披露
 
-%R5.9%, please ensure all applicable %PROJECT_CONTENT_DISCLOSURES_FLINK% are filled out accurately. \
-Refer to our %DISCLOSURES_FAQ_FLINK% for guidance.
+%R5.9%，请确保所有适用的%PROJECT_CONTENT_DISCLOSURES_FLINK%都已准确填写。\
+相关指引请参阅我们的%DISCLOSURES_FAQ_FLINK%。

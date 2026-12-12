@@ -26,25 +26,25 @@ import { injectProjectReviewPageContext } from '~/providers/project-review'
 import { injectReviewPanels } from '~/providers/project-review/review-panels'
 
 const aiUsageLabels = {
-	code: 'Code',
-	assets: 'Assets',
-	text: 'Text',
+	code: '代码',
+	assets: '资源',
+	text: '文本',
 }
 const consentLabels = {
-	opt_in: 'Opt-in',
-	opt_out: 'Opt-out',
-	always_active: 'Always active',
+	opt_in: '主动选择',
+	opt_out: '主动退出',
+	always_active: '始终启用',
 }
 const disclosureTitles = {
-	ai_content: 'AI-generated content',
-	ai_functionality: 'Generative AI functionality',
-	advertisements: 'Advertisements',
-	paid_features: 'Paid features',
-	telemetry: 'Telemetry',
-	derivative_work: 'Derivative content',
-	epilepsy_triggers: 'Photosensitivity triggers',
-	system_interactions: 'External system interactions',
-	archived: 'Archived',
+	ai_content: 'AI 生成内容',
+	ai_functionality: '生成式 AI 功能',
+	advertisements: '广告',
+	paid_features: '付费功能',
+	telemetry: '遥测',
+	derivative_work: '衍生内容',
+	epilepsy_triggers: '光敏性诱因',
+	system_interactions: '外部系统交互',
+	archived: '已归档',
 }
 
 const props = defineProps<{ type: DisclosureType }>()
@@ -150,7 +150,7 @@ const sections = computed(() =>
 			<template v-if="section.data" #expanded>
 				<dl class="disclosure-fields">
 					<div v-if="section.data.type === 'ai_content'">
-						<dt>Content types</dt>
+						<dt>内容类型</dt>
 						<dd>
 							<div v-if="section.data.uses.length" class="flex flex-wrap gap-1.5">
 								<TagItem
@@ -161,12 +161,12 @@ const sections = computed(() =>
 									{{ aiUsageLabels[use] }}
 								</TagItem>
 							</div>
-							<p v-else class="empty-field">None listed.</p>
+							<p v-else class="empty-field">未列出。</p>
 						</dd>
 					</div>
 					<template v-if="section.data.type === 'telemetry'">
 						<div>
-							<dt>Consent model</dt>
+							<dt>同意模式</dt>
 							<dd>
 								<TagItem class="!border-surface-5 !bg-surface-4 !text-primary">{{
 									consentLabels[section.data.consent]
@@ -174,30 +174,30 @@ const sections = computed(() =>
 							</dd>
 						</div>
 						<div>
-							<dt>Data collected</dt>
+							<dt>收集的数据</dt>
 							<dd>
 								<ul v-if="section.data.data_collected.length">
 									<li v-for="(entry, index) in section.data.data_collected" :key="index">
 										{{ entry }}
 									</li>
 								</ul>
-								<p v-else class="empty-field">None listed.</p>
+								<p v-else class="empty-field">未列出。</p>
 							</dd>
 						</div>
 					</template>
 					<div v-if="section.data.type === 'paid_features'">
-						<dt>Paid features</dt>
+						<dt>付费功能</dt>
 						<dd>
 							<ul v-if="section.data.features.length">
 								<li v-for="(feature, index) in section.data.features" :key="index">
 									{{ feature }}
 								</li>
 							</ul>
-							<p v-else class="empty-field">None listed.</p>
+							<p v-else class="empty-field">未列出。</p>
 						</dd>
 					</div>
 					<div v-if="section.data.type === 'system_interactions'">
-						<dt>System interactions</dt>
+						<dt>系统交互</dt>
 						<dd>
 							<ul v-if="section.data.interactions.some((entry) => entry.trim())">
 								<li
@@ -209,11 +209,11 @@ const sections = computed(() =>
 									{{ interaction }}
 								</li>
 							</ul>
-							<p v-else class="empty-field">None listed.</p>
+							<p v-else class="empty-field">未列出。</p>
 						</dd>
 					</div>
 					<div v-if="section.data.type === 'derivative_work'" class="original-works">
-						<dt>Original works</dt>
+						<dt>原创作品</dt>
 						<dd>
 							<div v-if="section.data.sources.length" class="flex flex-col gap-4">
 								<dl
@@ -225,7 +225,7 @@ const sections = computed(() =>
 										<dt>Name</dt>
 										<dd>
 											<span v-if="source.label">{{ source.label }}</span>
-											<span v-else class="empty-field">None provided.</span>
+											<span v-else class="empty-field">未提供。</span>
 										</dd>
 									</div>
 									<div>
@@ -241,38 +241,38 @@ const sections = computed(() =>
 												<span class="min-w-0 break-all underline">{{ source.link }}</span>
 												<ExternalIcon class="mt-0.5 size-4 shrink-0" aria-hidden="true" />
 											</AutoLink>
-											<p v-else class="empty-field">None provided.</p>
+											<p v-else class="empty-field">未提供。</p>
 										</dd>
 									</div>
 									<div>
-										<dt>How it's used</dt>
+										<dt>使用方式</dt>
 										<dd>
 											<p v-if="source.note" class="field-text">
 												{{ source.note }}
 											</p>
-											<p v-else class="empty-field">None provided.</p>
+											<p v-else class="empty-field">未提供。</p>
 										</dd>
 									</div>
 								</dl>
 							</div>
-							<p v-else class="empty-field">None listed.</p>
+							<p v-else class="empty-field">未列出。</p>
 						</dd>
 					</div>
 					<div v-if="'note' in section.data">
 						<dt>
 							{{
 								section.type === 'epilepsy_triggers'
-									? 'Photosensitivity triggers'
+									? '光敏性诱因'
 									: section.type === 'archived'
-										? 'Reason for archiving'
-										: 'Explanation'
+										? '归档原因'
+										: '说明'
 							}}
 						</dt>
 						<dd>
 							<p v-if="section.data.note?.trim()" class="field-text">
 								{{ section.data.note }}
 							</p>
-							<p v-else class="empty-field">None provided.</p>
+							<p v-else class="empty-field">未提供。</p>
 						</dd>
 					</div>
 				</dl>

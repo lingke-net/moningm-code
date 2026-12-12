@@ -27,12 +27,11 @@ use crate::models::teams::{
 use crate::models::threads::ThreadType;
 use crate::search::SearchState;
 use crate::util::error::Context as _;
-use anyhow::{Context, Result, anyhow};
+use anyhow::{Result, anyhow};
 use chrono::Utc;
 use minecraft_meta_model::model::MinecraftVersionName;
 use rust_decimal::Decimal;
 use serde_json::json;
-use sqlx::types::Json;
 use uuid::Uuid;
 use xredis::RedisPool;
 
@@ -139,7 +138,7 @@ async fn run_modrinth_job(
                 versions_imported += versions;
                 files_imported += files;
                 DBProject::clear_cache(
-                    local_project_id,
+                    local_project_id.0,
                     project.slug.clone(),
                     Some(true),
                     redis,
@@ -200,7 +199,7 @@ pub(crate) async fn import_project(
         provider,
         project.id,
     )
-    .fetch_optional(&mut *txn)
+    .fetch_optional(&mut txn)
     .await
     .context("looking up imported project")?
     .flatten()
@@ -249,10 +248,10 @@ pub(crate) async fn import_project(
         provider,
         project.id,
         external_url,
-        local_project_id,
+        local_project_id.0,
         project.updated,
     )
-    .execute(&mut *txn)
+    .execute(&mut txn)
     .await
     .context("upserting project mapping")?;
 
@@ -281,7 +280,7 @@ async fn create_project(
             ordering: 0,
         }],
     }
-    .insert(&mut *txn)
+    .insert(&mut txn)
     .await
     .context("creating team for imported project")?;
 
@@ -290,14 +289,14 @@ async fn create_project(
         .context("generating imported project id")?;
 
     let categories = category_ids(
-        &mut *txn,
+        &mut txn,
         &project.categories,
         redis,
         false,
     )
     .await?;
     let additional_categories = category_ids(
-        &mut *txn,
+        &mut txn,
         &project.additional_categories,
         redis,
         true,
@@ -305,7 +304,7 @@ async fn create_project(
     .await?;
 
     let slug = unique_slug(
-        &mut *txn,
+        &mut txn,
         project.slug.as_deref().unwrap_or(project.id.as_str()),
         &project.id,
     )
@@ -386,7 +385,7 @@ async fn create_project(
         },
     }
     .insert(
-        &mut *txn,
+        &mut txn,
         redis,
         &crate::file_hosting::MockHost::new(),
         &mut Vec::new(),
@@ -400,7 +399,7 @@ async fn create_project(
         project_id: Some(project_id),
         report_id: None,
     }
-    .insert(&mut *txn)
+    .insert(&mut txn)
     .await
     .context("creating thread for imported project")?;
 
@@ -416,7 +415,7 @@ async fn import_versions(
     author_id: DBUserId,
     redis: &RedisPool,
 ) -> Result<(i64, i64)> {
-    let loaders = Loader::list(&mut *txn, redis)
+    let loaders = Loader::list(&mut txn, redis)
         .await
         .context("fetching loaders")?;
     let loaders_by_name = loaders
@@ -438,7 +437,7 @@ async fn import_versions(
             provider,
             version.id,
         )
-        .fetch_one(&mut *txn)
+        .fetch_one(&mut txn)
         .await
         .context("checking imported version mapping")?
         {
@@ -478,7 +477,7 @@ async fn import_versions(
 
         let dependencies = dependency_builders(
             provider,
-            &mut *txn,
+            &mut txn,
             &version.dependencies,
         )
         .await?;
@@ -545,7 +544,7 @@ async fn import_versions(
             },
         }
         .insert(
-            &mut *txn,
+            &mut txn,
             redis,
             &crate::file_hosting::MockHost::new(),
             &mut Vec::new(),
@@ -571,7 +570,7 @@ async fn import_versions(
             local_project_id,
             version_id,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .context("upserting version mapping")?;
 
@@ -597,7 +596,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(&mut *txn)
+            .fetch_optional(&mut txn)
             .await
             .context("resolving imported dependency project")?
             .flatten()
@@ -614,7 +613,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(&mut *txn)
+            .fetch_optional(&mut txn)
             .await
             .context("resolving imported dependency version")?
             .flatten()
@@ -643,7 +642,7 @@ async fn category_ids(
 ) -> Result<Vec<crate::database::models::ids::CategoryId>> {
     let mut ids = Vec::new();
     for name in names {
-        if let Some(category) = Category::get_ids(name, &mut *txn)
+        if let Some(category) = Category::get_ids(name, &mut txn)
             .await
             .context("fetching category")?
             .into_values()
@@ -683,7 +682,7 @@ async fn unique_slug(
             "SELECT EXISTS(SELECT 1 FROM mods WHERE slug = $1) AS \"exists!\"",
             &candidate,
         )
-        .fetch_one(&mut *txn)
+        .fetch_one(&mut txn)
         .await
         .context("checking project slug")?;
         if !exists {
@@ -740,7 +739,7 @@ async fn update_stats(
     sqlx::query!(
         "UPDATE sync_jobs SET stats = $2 WHERE id = $1",
         job_id,
-        Json(stats),
+        stats,
     )
     .execute(pool)
     .await

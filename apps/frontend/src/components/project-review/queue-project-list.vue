@@ -7,17 +7,17 @@
 			v-if="projectIds.length > 6 || search"
 			v-model="search"
 			class="shrink-0"
-			placeholder="Search..."
-			aria-label="Search"
+			placeholder="搜索……"
+			aria-label="搜索"
 			size="small"
 		/>
 		<div v-bind="containerProps" class="min-h-0 flex-1 overscroll-contain">
-			<span v-if="indexing" class="text-xs text-secondary">Searching projects…</span>
+			<span v-if="indexing" class="text-xs text-secondary">正在搜索项目……</span>
 			<span v-else-if="indexError && search.trim()" class="pt-1 text-xs text-secondary"
-				>Could not load project data</span
+				>无法加载项目数据</span
 			>
 			<span v-if="!filteredIds.length && !indexing" class="pt-1 text-secondary">{{
-				search.trim() ? 'No matching projects' : emptyMessage
+				search.trim() ? '没有匹配的项目' : emptyMessage
 			}}</span>
 			<div v-bind="wrapperProps">
 				<div v-for="item in list" :key="item.data" class="flex h-8 items-center">

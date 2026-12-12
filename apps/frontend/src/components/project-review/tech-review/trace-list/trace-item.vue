@@ -39,18 +39,18 @@ async function copyDetailCelInput() {
 	try {
 		const input = await client.labrinth.tech_review_internal.getDetailRuleInput(detailId)
 		const clipboard = row.value?.ownerDocument.defaultView?.navigator.clipboard
-		if (!clipboard) throw new Error('Clipboard unavailable')
+		if (!clipboard) throw new Error('剪贴板不可用')
 		await clipboard.writeText(JSON.stringify(input, null, 2))
 		copiedCel.value = true
 		setTimeout(() => {
 			copiedCel.value = false
 		}, 2000)
 	} catch (error) {
-		console.error('Failed to copy CEL input:', error)
+		console.error('复制 CEL 输入失败：', error)
 		addNotification({
 			type: 'error',
-			title: 'Failed to copy CEL input',
-			text: 'An error occurred while loading the trace rule input.',
+			title: '复制 CEL 输入失败',
+			text: '加载追踪规则输入时发生错误。',
 		})
 	} finally {
 		copyingCel.value = false
@@ -81,10 +81,10 @@ async function copyDetailCelInput() {
 
 			<div class="flex flex-wrap items-center gap-1">
 				<IconButton
-					v-tooltip="copiedCel ? 'Copied!' : 'Copy CEL to clipboard'"
+					v-tooltip="copiedCel ? '已复制！' : '复制 CEL 到剪贴板'"
 					type="quiet"
 					size="sm"
-					:label="copiedCel ? 'Copied!' : 'Copy CEL to clipboard'"
+					:label="copiedCel ? '已复制！' : '复制 CEL 到剪贴板'"
 					:disabled="copyingCel"
 					@click="copyDetailCelInput"
 				>

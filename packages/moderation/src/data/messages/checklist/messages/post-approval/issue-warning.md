@@ -1,5 +1,5 @@
 ---
 
-Please note that failure to address these concerns in a timely manner may result in this project being temporarily or permanently unlisted or removed by moderation.</br>
-If you believe the above notice has been issued in error or with incorrect information, feel free to send a message in this moderation thread letting us know.</br>
-If you have other questions or need additional assistance, %SUPPORT%
+请注意，如果未能及时处理这些问题，本项目可能会被暂时或永久下架，或被审核团队移除。</br>
+如果你认为上述通知有误或信息不正确，欢迎在本审核帖中留言告知我们。</br>
+如果你还有其他问题或需要额外帮助，%SUPPORT%

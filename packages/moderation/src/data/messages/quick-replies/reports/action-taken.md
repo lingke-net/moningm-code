@@ -1,3 +1,3 @@
-Thank you for your report.
+感谢你的举报。
 
-After additional verification, we have taken this project down from Moningm accordingly.
+经过进一步核实，我们已相应地将该项目从 Moningm 下架。

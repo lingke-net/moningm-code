@@ -1,1 +1,1 @@
-- [Archive Project](%DISCLOSURES_FAQ_ARCHIVE_LINK%).
+- [归档项目](%DISCLOSURES_FAQ_ARCHIVE_LINK%)。

@@ -1,3 +1,3 @@
-Unfortunately, anti-virus software has consistently been found to be an unreliable tool for Minecraft content.
+遗憾的是，杀毒软件一直被证明是检测 Minecraft 内容的不可靠工具。
 
-If you have evidence of malicious activity concerning a specific project, or of malicious code decompiled from a project on Modrinth, please create a new report and provide the required details, thank you.
+如果你掌握某个具体项目存在恶意活动的证据，或从 Modrinth 上的某个项目反编译出了恶意代码，请创建新的举报并提供所需详细信息，谢谢。

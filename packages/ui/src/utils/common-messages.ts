@@ -871,6 +871,10 @@ export const commonProjectTypeCategoryMessages = defineMessages({
 		id: 'project-type.server.category',
 		defaultMessage: 'Servers',
 	},
+	app: {
+		id: 'project-type.app.category',
+		defaultMessage: 'Apps',
+	},
 	project: {
 		id: 'project-type.project.category',
 		defaultMessage: 'Projects',
@@ -905,6 +909,10 @@ export const commonProjectTypeTitleMessages = defineMessages({
 	server: {
 		id: 'project-type.server.capital',
 		defaultMessage: '{count, plural, one {Server} other {Servers}}',
+	},
+	app: {
+		id: 'project-type.app.capital',
+		defaultMessage: '{count, plural, one {App} other {Apps}}',
 	},
 	project: {
 		id: 'project-type.project.capital',
@@ -941,6 +949,10 @@ export const commonProjectTypeSentenceMessages = defineMessages({
 		id: 'project-type.server.lowercase',
 		defaultMessage: '{count, plural, one {server} other {servers}}',
 	},
+	app: {
+		id: 'project-type.app.lowercase',
+		defaultMessage: '{count, plural, one {app} other {apps}}',
+	},
 	project: {
 		id: 'project-type.project.lowercase',
 		defaultMessage: '{count, plural, one {project} other {projects}}',
@@ -957,15 +969,18 @@ function getProjectTypeMessageKey(type: string | undefined): ProjectTypeMessageK
 }
 
 export function getProjectTypeCategoryMessage(type: string | undefined): MessageDescriptor {
-	return commonProjectTypeCategoryMessages[getProjectTypeMessageKey(type)]
+	const key = getProjectTypeMessageKey(type)
+	return commonProjectTypeCategoryMessages[key] ?? commonProjectTypeCategoryMessages.project
 }
 
 export function getProjectTypeTitleMessage(type: string | undefined): MessageDescriptor {
-	return commonProjectTypeTitleMessages[getProjectTypeMessageKey(type)]
+	const key = getProjectTypeMessageKey(type)
+	return commonProjectTypeTitleMessages[key] ?? commonProjectTypeTitleMessages.project
 }
 
 export function getProjectTypeSentenceMessage(type: string | undefined): MessageDescriptor {
-	return commonProjectTypeSentenceMessages[getProjectTypeMessageKey(type)]
+	const key = getProjectTypeMessageKey(type)
+	return commonProjectTypeSentenceMessages[key] ?? commonProjectTypeSentenceMessages.project
 }
 
 export function formatProjectTypeSentence(

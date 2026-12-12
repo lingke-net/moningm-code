@@ -1,3 +1,3 @@
-Thank you for your report.
+感谢你的举报。
 
-We have alerted the creator(s) to this issue and asked them to ensure full compliance with [Modrinth's Content Rules](https://modrinth.com/legal/rules).
+我们已就这一问题提醒创作者，并要求他们确保完全遵守 [Modrinth 内容规则](https://modrinth.com/legal/rules)。

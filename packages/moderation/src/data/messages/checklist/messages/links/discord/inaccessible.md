@@ -1,1 +1,1 @@
-The current Discord invite is invalid, likely because your invite has expired. Make sure to set your invite link to permanent with unlimited uses before resubmitting your project.
+当前的 Discord 邀请链接无效，很可能是因为邀请已过期。请确保在重新提交项目前，将邀请链接设置为永久有效且使用次数不限。

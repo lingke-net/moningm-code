@@ -5,15 +5,15 @@ import { issue, panel, toggle } from './component-builders/builders'
 
 export const undefinedProjectNoVersionsIssue = issue({
 	id: 'undefined-project-no-versions',
-	title: 'No project versions',
-	category: 'Project wide',
+	title: '项目无版本',
+	category: '项目整体',
 	message: noVersionsMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const undefinedProjectReviewPanel = panel({
-	title: 'Undefined Project',
-	hint: 'This project is undefined!',
+	title: '未定义项目',
+	hint: '此项目未定义！',
 	icon: XIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#3475ee711bf080018bf3d822a2f51a35',
@@ -21,6 +21,6 @@ export const undefinedProjectReviewPanel = panel({
 }).content(
 	toggle({
 		issue: undefinedProjectNoVersionsIssue,
-		label: 'No Versions',
+		label: '无版本',
 	}),
 )

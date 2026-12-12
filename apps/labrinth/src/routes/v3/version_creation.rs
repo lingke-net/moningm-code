@@ -1065,8 +1065,8 @@ async fn upload_file_to_version_inner(
         let mut seen_names = version
             .files
             .iter()
-            .chain(file_builders.iter())
             .map(|file| file.filename.clone())
+            .chain(file_builders.iter().map(|file| file.filename.clone()))
             .collect::<std::collections::HashSet<_>>();
         for external_file in &file_data.external_files {
             let mut file =

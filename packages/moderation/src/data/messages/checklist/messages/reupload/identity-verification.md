@@ -1,8 +1,8 @@
-## Identity Verification
+## 身份验证
 
-**Welcome to Modrinth!**
+**欢迎来到 Modrinth！**
 
-We're happy to see you here, we just want to make sure you're you.
+很高兴见到你，我们只是想确认一下你的身份。
 
-Since this project already exists on the internet we ask that you provide evidence you are the rightful owner of this content.
-For instance, by submitting a screenshot accessing the settings of the project's existing pages such as %PLATFORM%.
+由于该项目已存在于互联网上，我们要求你提供证据，证明你是此内容的合法所有者。
+例如，你可以提交一张访问该项目现有页面（如 %PLATFORM%）设置界面的截图。

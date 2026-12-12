@@ -15,7 +15,7 @@
 					:key="entry.control.id ?? 'active'"
 					size="sm"
 					:disabled="pending || disabled || entry.control.disabled"
-					:aria-label="`Remove ${entry.control.issueCardDisplay.label}`"
+					:aria-label="`移除${entry.control.issueCardDisplay.label}`"
 					@click="removeOption(entry)"
 				>
 					{{ entry.control.issueCardDisplay.label }}
@@ -45,7 +45,7 @@
 					<template #input-content>
 						<span class="flex items-center gap-1">
 							<PlusIcon class="size-4 shrink-0" aria-hidden="true" />
-							<span class="sr-only">Add issue option</span>
+							<span class="sr-only">添加问题选项</span>
 						</span>
 					</template>
 				</MultiSelect>

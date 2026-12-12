@@ -18,7 +18,7 @@ pub fn config(cfg: &mut web::ServiceConfig) {
     cfg.service(start_curseforge_sync);
 }
 
-#[derive(Debug, Deserialize)]
+#[derive(Debug, Deserialize, Serialize)]
 pub struct CurseForgeSyncRequest {
     #[serde(default)]
     pub owner_user_id: Option<String>,

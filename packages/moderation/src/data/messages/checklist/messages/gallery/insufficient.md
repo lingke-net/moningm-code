@@ -1,8 +1,8 @@
-## Insufficient Gallery Images
+## 相册图片不足
 
-%R2.1%, we ask that projects like yours show off their content using images in the %PROJECT_GALLERY_FLINK%, or optionally in the Description, in order to effectively and clearly inform users of its content. \
-Keep in mind that you should:
+%R2.1%，我们要求像你这样的项目通过%PROJECT_GALLERY_FLINK%（也可选在描述中）中的图片来展示内容，以便有效、清晰地向用户介绍其内容。\
+请注意，你应该：
 
-- Set a featured image that best represents your project.
-- Ensure all your images have titles that accurately label the image, and optionally, details on the contents of the image in the images Description.
-- Upload any relevant images in your Description to your Gallery tab for best results.
+- 设置一张最能代表你项目的精选图片。
+- 确保所有图片都带有准确的标题，并可选在图片描述中补充图片内容的详细信息。
+- 将描述中的相关图片上传到相册标签页，以获得最佳效果。

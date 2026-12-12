@@ -10,17 +10,15 @@
 		]"
 		:style="{ '--traces-width': `${tracesWidth}px` }"
 	>
-		<p v-if="!selection" class="m-0 text-secondary">No project selected</p>
+		<p v-if="!selection" class="m-0 text-secondary">未选择项目</p>
 		<div v-else-if="error || reportsQuery.isError.value" role="alert">
-			<p class="m-0">Could not load project data</p>
+			<p class="m-0">无法加载项目数据</p>
 			<Button @click="retry">Retry</Button>
 		</div>
 		<p v-else-if="isLoading || reportsQuery.isPending.value" role="status" class="m-0">
 			Loading...
 		</p>
-		<p v-else-if="!reports.length" class="m-0 text-secondary">
-			No technical-review reports are available for this project
-		</p>
+		<p v-else-if="!reports.length" class="m-0 text-secondary">此项目没有可用的技术审核报告</p>
 		<ArchiveReview
 			v-else-if="showArchiveReview && selectedFile"
 			ref="archiveReview"
@@ -60,7 +58,7 @@
 									type="button"
 									class="flex max-w-full items-center gap-1 rounded-lg bg-transparent px-1.5 py-1 font-[inherit] text-[inherit] hover:bg-surface-3"
 									:title="selectedFile.file_name"
-									:aria-label="`${selectedFile.file_name}: choose archive`"
+									:aria-label="`${selectedFile.file_name}：选择压缩包`"
 								>
 									<span class="min-w-0 truncate">{{ selectedFile.file_name }}</span>
 									<ChevronDownIcon class="size-4 shrink-0" aria-hidden="true" />
@@ -86,13 +84,13 @@
 						v-if="pendingReports.length"
 						class="flex shrink-0 items-center"
 						role="group"
-						aria-label="Archive navigation"
+						aria-label="压缩包导航"
 					>
 						<FloatingMenu ref="archiveMenu" placement="bottom-end" :arrow="false" bare>
 							<button
 								type="button"
 								class="mr-1 rounded-full bg-transparent p-0 transition-[filter] hover:brightness-125"
-								:aria-label="`Choose pending archive (${pendingReports.length} pending)`"
+								:aria-label="`选择待处理压缩包（${pendingReports.length} 个待处理）`"
 							>
 								<TagItem style="--_bg-color: var(--color-orange-bg); --_color: var(--color-orange)">
 									{{ pendingReports.length }} pending
@@ -102,28 +100,28 @@
 								<ArchivePicker
 									:files="pendingReports"
 									:selected-id="selectedFile.id"
-									label="Pending archives"
+									label="待处理压缩包"
 									@select="selectFile"
 								/>
 							</template>
 						</FloatingMenu>
 						<IconButton
-							v-tooltip="'Previous pending archive'"
+							v-tooltip="'上一个待处理压缩包'"
 							type="quiet"
 							size="sm"
 							circular
-							label="Previous pending archive"
+							label="上一个待处理压缩包"
 							:disabled="!previousFile"
 							@click="previousFile && selectFile(previousFile)"
 						>
 							<ChevronLeftIcon aria-hidden="true" />
 						</IconButton>
 						<IconButton
-							v-tooltip="'Next pending archive'"
+							v-tooltip="'下一个待处理压缩包'"
 							type="quiet"
 							size="sm"
 							circular
-							label="Next pending archive"
+							label="下一个待处理压缩包"
 							:disabled="!nextFile"
 							@click="nextFile && selectFile(nextFile)"
 						>
@@ -132,16 +130,16 @@
 					</div>
 				</div>
 				<div v-if="sourceQueries.some((query) => query.isError)" role="alert">
-					<p class="m-0">Could not load source code for some files.</p>
+					<p class="m-0">部分文件的源码无法加载。</p>
 					<Button @click="retrySources">Retry</Button>
 				</div>
 			</template>
 		</ArchiveReview>
-		<p v-else class="m-0 text-secondary">No archive selected</p>
+		<p v-else class="m-0 text-secondary">未选择压缩包</p>
 		<PanelDivider
 			v-if="$slots.conversation && !showArchiveReview"
 			v-model="tracesWidth"
-			label="Conversation width"
+			label="讨论区宽度"
 			width-property="--traces-width"
 			side="right"
 			:min="220"
@@ -173,11 +171,11 @@
 					maxWidth: 'calc(100vw - 16px)',
 				}"
 				:disabled="pending"
-				aria-label="Add to message"
+				aria-label="添加到消息"
 				@pointerdown.prevent
 				@click="addSelectedCode"
 			>
-				<span class="min-w-0 truncate">Add to message</span>
+				<span class="min-w-0 truncate">添加到消息</span>
 				<ArrowRightToLineIcon aria-hidden="true" />
 			</Button>
 		</Teleport>

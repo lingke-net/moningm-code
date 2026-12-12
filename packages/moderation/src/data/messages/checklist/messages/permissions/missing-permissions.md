@@ -1,3 +1,3 @@
-## Permissions Incomplete
+## 权限流程未完成
 
-%R4%, we ask that you complete all steps requested in your project's %PROJECT_PERMISSIONS_FLINK%.
+%R4%，我们要求你完成项目%PROJECT_PERMISSIONS_FLINK%中要求的所有步骤。

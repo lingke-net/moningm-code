@@ -61,7 +61,7 @@ const projectTypeListFormatter = computed(
 )
 
 function formatProjectTypeName(type: string) {
-	return (projectTypeLabels[type] ?? 'Project').toLowerCase()
+	return (projectTypeLabels[type] ?? '项目').toLowerCase()
 }
 
 function formatGroupTitle(header: string, types: string[]) {
@@ -78,13 +78,13 @@ function formatGroupDescription(header: string, types: string[]) {
 	const type = formatProjectTypeName(types.length > 1 ? 'project' : types[0])
 	switch (header) {
 		case 'categories':
-			return `Select all categories that reflect the themes or function of your ${type}.`
+			return `选择所有能体现你的${type}主题或功能的分类。`
 		case 'features':
-			return `Select all of the features that your ${type} makes use of.`
+			return `选择你的${type}使用的所有功能。`
 		case 'resolutions':
-			return `Select the resolution(s) of textures in your ${type}.`
+			return `选择你的${type}中纹理的分辨率。`
 		case 'performance impact':
-			return `Select the realistic performance impact of your ${type}. Select multiple if the ${type} is configurable to different levels of performance impact.`
+			return `选择你的${type}符合实际的性能影响。如果你的${type}可配置为不同性能级别，可多选。`
 		default:
 			return undefined
 	}
@@ -194,7 +194,7 @@ defineExpose({ show })
 <template>
 	<EditModal
 		ref="modal"
-		section="Tags"
+		section="标签"
 		:saving="saving"
 		:can-save="canSave"
 		width="60rem"
@@ -204,8 +204,8 @@ defineExpose({ show })
 		<EmptyState
 			v-if="!canSelectTags"
 			type="no-documents"
-			heading="Upload versions before adding tags"
-			description="Upload a version before selecting project tags."
+			heading="上传版本后才能添加标签"
+			description="选择项目标签前请先上传版本。"
 		/>
 		<div v-else class="flex flex-col gap-4">
 			<div
@@ -237,14 +237,12 @@ defineExpose({ show })
 
 			<div class="rounded-2xl border border-solid border-surface-4 bg-surface-3 p-4">
 				<div class="mb-1 flex items-center gap-2">
-					<h3 class="m-0 text-lg font-semibold text-contrast">Featured tags</h3>
+					<h3 class="m-0 text-lg font-semibold text-contrast">精选标签</h3>
 					<TagItem> {{ featuredTags.length }}/{{ MAX_FEATURED_TAGS }} </TagItem>
 				</div>
-				<p class="mb-3 mt-0 text-sm text-secondary">
-					Select your most relevant tags. These are displayed before the rest of your tags.
-				</p>
+				<p class="mb-3 mt-0 text-sm text-secondary">选择最相关的标签，它们会显示在其他标签之前。</p>
 				<p v-if="selectedTags.length === 0" class="m-0 text-secondary">
-					Select at least one category in order to feature a category.
+					至少选择一个分类才能设置精选分类。
 				</p>
 				<div v-else class="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-4">
 					<Checkbox
@@ -263,7 +261,7 @@ defineExpose({ show })
 					</Checkbox>
 				</div>
 				<p v-if="featuredTags.length === 0" class="mb-0 mt-3 text-sm text-red" role="alert">
-					You must have at least one featured tag.
+					你必须至少有一个精选标签。
 				</p>
 			</div>
 		</div>

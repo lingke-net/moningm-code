@@ -1,1 +1,1 @@
-You may reference the projects that make up the focus point of your modpack, however, you must do so in a way that is unlikely to cause confusion or imply association with or endorsement from the author of that content.
+你可以提及构成你整合包核心内容的项目，但方式不得容易造成混淆，也不得暗示与该内容的作者存在关联或获得其认可。

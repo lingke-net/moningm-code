@@ -1,9 +1,9 @@
-## Project Accessibility
+## 项目可访问性
 
-It's important that your content is accessible to all users. \
-Your project's Icon image may be a risk to certain users. \
-We ask that you _slow down_ the speed of this image, ensuring that color oscillation happens at a rate no faster than 3 times per second. \
-Additionally, if this image reflects the content of your pack, we ask that you either:
+确保内容对所有用户都可访问，这一点很重要。\
+你的项目图标可能对部分用户造成风险。\
+我们要求你 _降低_ 该图片的闪烁速度，确保颜色变化的频率不超过每秒 3 次。\
+此外，如果该图片反映了你整合包的内容，我们要求你采取以下任一措施：
 
-- Make similar changes to the content of your pack.
-- Enable the appropriate %PROJECT_CONTENT_DISCLOSURES_FLINK%.
+- 对整合包内容进行类似的调整。
+- 启用相应的%PROJECT_CONTENT_DISCLOSURES_FLINK%。

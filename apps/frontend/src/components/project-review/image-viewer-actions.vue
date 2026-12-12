@@ -25,7 +25,7 @@ async function downloadImage() {
 	downloading.value = true
 	try {
 		const response = await fetch(src)
-		if (!response.ok) throw new Error(`Could not load image: ${response.statusText}`)
+		if (!response.ok) throw new Error(`无法加载图片：${response.statusText}`)
 		const url = URL.createObjectURL(await response.blob())
 		const link = document.createElement('a')
 		link.href = url
@@ -44,8 +44,8 @@ async function downloadImage() {
 
 <template>
 	<IconButton
-		v-tooltip="pixelated ? 'Disable pixel-art rendering' : 'Enable pixel-art rendering'"
-		:label="pixelated ? 'Disable pixel-art rendering' : 'Enable pixel-art rendering'"
+		v-tooltip="pixelated ? '关闭像素画渲染' : '启用像素画渲染'"
+		:label="pixelated ? '关闭像素画渲染' : '启用像素画渲染'"
 		:type="pixelated ? 'colored' : 'quiet'"
 		:color="pixelated ? 'brand' : undefined"
 		:aria-pressed="pixelated"
@@ -54,8 +54,8 @@ async function downloadImage() {
 		<GridIcon aria-hidden="true" />
 	</IconButton>
 	<IconButton
-		v-tooltip="'Download image'"
-		label="Download image"
+		v-tooltip="'下载图片'"
+		label="下载图片"
 		type="quiet"
 		:loading="downloading"
 		@click="downloadImage"
@@ -63,10 +63,10 @@ async function downloadImage() {
 		<DownloadIcon aria-hidden="true" />
 	</IconButton>
 	<ButtonLink
-		v-tooltip="'Open image in new tab'"
+		v-tooltip="'在新标签页中打开图片'"
 		type="quiet"
 		class="!w-9 !rounded-full !p-0"
-		aria-label="Open image in new tab"
+		aria-label="在新标签页中打开图片"
 		:href="src"
 		target="_blank"
 	>

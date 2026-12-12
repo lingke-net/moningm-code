@@ -1,6 +1,6 @@
-## Misuse of custom URL
+## 自定义 URL 使用不当
 
-We ask that you ensure your project's %PROJECT_SLUG_FLINK% accurately represents your project. \
-Your current slug of `%PROJECT_SLUG%` may not accurately match your project's Name or contain excess information. \
-A mismatched URL may make it more difficult for users to find your content. Abbreviations or similar are fine to use if applicable. \
-If your preferred URL is not available, and you cannot find a matching public project, let us know in this moderation thread when you resubmit your project, and our moderation team may be able to free it up for your project.
+我们要求你确保项目的%PROJECT_SLUG_FLINK%能准确代表你的项目。\
+你当前使用的短链接 `%PROJECT_SLUG%` 可能无法准确匹配项目名称，或包含多余信息。\
+URL 不匹配可能会让用户更难找到你的内容。如适用，使用缩写或类似形式是可以的。\
+如果你想要的 URL 不可用，且找不到匹配的公开项目，请在重新提交项目时在此审核帖中告知我们，我们的审核团队可能会为你释放该 URL。

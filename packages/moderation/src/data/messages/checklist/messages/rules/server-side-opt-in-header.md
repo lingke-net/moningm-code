@@ -1,3 +1,3 @@
-## Server-side opt-in required
+## 需要服务端主动加入
 
-%R3.3%, we ask that any features in this project that violate the following rules require a server-side opt-in:
+%R3.3%，我们要求此项目中违反以下规则的功能都需要服务端主动加入后才能使用：

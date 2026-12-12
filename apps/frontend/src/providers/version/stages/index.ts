@@ -4,6 +4,7 @@ import {
 } from './add-files-stage'
 import { fromDetailsStageConfig as fromDetailsDependenciesStageConfig } from './dependencies-stage'
 import { stageConfig as detailsStageConfig } from './details-stage'
+import { stageConfig as deviceSystemsStageConfig } from './device-systems-stage'
 import {
 	fromDetailsStageConfig as fromDetailsEnvironmentStageConfig,
 	stageConfig as environmentStageConfig,
@@ -20,6 +21,7 @@ import { stageConfig as metadataStageConfig } from './metadata-stage'
 
 export const stageConfigs = [
 	addFilesStageConfig,
+	deviceSystemsStageConfig,
 	loadersStageConfig,
 	mcVersionsStageConfig,
 	environmentStageConfig,

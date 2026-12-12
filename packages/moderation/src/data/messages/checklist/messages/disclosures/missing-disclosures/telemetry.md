@@ -1,1 +1,1 @@
-- [Telemetry](%DISCLOSURES_FAQ_TELEMETRY_LINK%), or data sent to a remote server that the user did not connect to.
+- [遥测](%DISCLOSURES_FAQ_TELEMETRY_LINK%)，即向用户并未连接的远程服务器发送数据。

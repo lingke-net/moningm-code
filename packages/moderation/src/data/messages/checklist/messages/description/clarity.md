@@ -1,7 +1,7 @@
-## Description Clarity
+## 描述清晰度
 
-%R2%, It's important that your Description accurately and honestly represents the content of your project. \
-Currently, some elements in your Description may be confusing or misleading. \
-Please edit your description to ensure it accurately represents the current functionality of your project. \
-Avoid making hyperbolic claims that could misrepresent the facts of your project. \
-Ensure that your Description is accurate and not likely to confuse users.
+%R2%，请务必确保你的描述准确、真实地反映项目内容。\
+目前，描述中的部分内容可能令人困惑或具有误导性。\
+请修改描述，确保其准确反映项目当前的功能。\
+避免使用可能歪曲事实的夸张表述。\
+确保描述准确，且不会让用户产生误解。

@@ -1,5 +1,5 @@
-## No English Summary
+## 摘要未使用英文
 
-%R2.2%, a project's %PROJECT_SUMMARY_FLINK% and %PROJECT_DESCRIPTION_FLINK% must be in English, unless meant exclusively for non-English use, such as translations.
+%R2.2%，项目的%PROJECT_SUMMARY_FLINK%和%PROJECT_DESCRIPTION_FLINK%必须使用英文，除非该项目专供非英文用户使用（例如翻译类项目）。
 
-You may include your non-English Summary but we ask that you also add an English translation.
+你可以保留非英文的摘要，但我们要求你同时添加英文翻译。

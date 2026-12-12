@@ -1,3 +1,3 @@
-This file appears to be pay-walled by its author or requires a license to access its features.
+此文件似乎被作者设置了付费墙，或需要许可证才能访问其功能。
 
-The permissions and licensing of this content's standard version do not apply to this file, or it cannot be distributed on Modrinth.
+此内容标准版本的权限和许可不适用于此文件，或者它无法在 Modrinth 上分发。

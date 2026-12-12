@@ -10,7 +10,7 @@
 			role="separator"
 			tabindex="0"
 			aria-orientation="horizontal"
-			aria-label="Resize message box"
+			aria-label="调整消息框大小"
 			:aria-valuenow="Math.round(measuredHeight)"
 			:aria-valuemin="minimumHeight"
 			class="message-box-resize absolute -top-2 left-0 z-10 h-4 w-full cursor-row-resize touch-none"
@@ -30,7 +30,7 @@
 				v-model="draft"
 				:disabled="pending"
 				:templates="templates"
-				placeholder="Reply to thread…"
+				placeholder="回复讨论……"
 				:on-image-upload="uploadImage"
 				:heading-buttons="false"
 				:hide-formatting-buttons="
@@ -45,12 +45,12 @@
 			<Button :disabled="!canSubmit || pending || !draft.trim()" @click="submit('note')">
 				<SpinnerIcon v-if="loadingAction === 'note'" class="animate-spin" aria-hidden="true" />
 				<StickyNotePlusIcon v-else aria-hidden="true" />
-				Private note
+				私密备注
 			</Button>
 			<Button :disabled="!canSubmit || pending || !draft.trim()" @click="submit('reply')">
 				<SpinnerIcon v-if="loadingAction === 'reply'" class="animate-spin" aria-hidden="true" />
 				<ReplyIcon v-else aria-hidden="true" />
-				Reply
+				回复
 			</Button>
 			<Button
 				v-if="showClearIssues"
@@ -63,7 +63,7 @@
 					aria-hidden="true"
 				/>
 				<ReplyIcon v-else aria-hidden="true" />
-				Reply and clear issues
+				回复并清除问题
 			</Button>
 		</div>
 	</div>

@@ -7,8 +7,8 @@ import type { Panel } from './component-builders/types'
 
 export const reReviewIgnoredIssue = issue({
 	id: 're-review-ignored',
-	title: 'Previous review ignored',
-	category: 'Project wide',
+	title: '无视了之前的审核',
+	category: '项目整体',
 	message: ({ selected }) =>
 		[
 			ignoredMessage,
@@ -19,8 +19,8 @@ export const reReviewIgnoredIssue = issue({
 })
 
 export const reReviewReviewPanel = panel({
-	title: 'Re-Review',
-	hint: 'Did the author ignore previous review messages?',
+	title: '重新审核',
+	hint: '作者是否无视了之前的审核消息？',
 	icon: RefreshCwIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	shown: ({ wasReviewed, hasPreviousStructuredIssues }) =>
@@ -28,14 +28,14 @@ export const reReviewReviewPanel = panel({
 }).content(
 	toggle({
 		issue: reReviewIgnoredIssue,
-		label: 'Ignored issues',
+		label: '无视的问题',
 	}),
 	toggle({
 		issue: reReviewIgnoredIssue,
-		label: 'Multiple times in a row',
+		label: '多次无视',
 		id: 're-review-warning',
 		issueCardDisplay: {
-			label: 'Multiple times in a row',
+			label: '多次无视',
 		},
 		shown: (ctx) => ctx.selected.issueIds.includes(reReviewIgnoredIssue.id),
 	}),

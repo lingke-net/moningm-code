@@ -20,7 +20,7 @@
 			<h2 class="m-0 text-lg font-semibold text-contrast">
 				{{ reviewPanelLabels[slotName] }}
 			</h2>
-			<p class="m-0 text-secondary">No project selected</p>
+			<p class="m-0 text-secondary">未选择项目</p>
 		</template>
 	</section>
 </template>

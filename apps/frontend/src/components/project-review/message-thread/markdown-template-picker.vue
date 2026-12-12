@@ -27,7 +27,7 @@
 					{{ field.label }}
 					<Input v-model="values[field.token]" required />
 				</label>
-				<Button :disabled="!fieldsComplete" @click="insertSelected"> Insert message </Button>
+				<Button :disabled="!fieldsComplete" @click="insertSelected"> 插入消息 </Button>
 			</form>
 			<template v-else>
 				<Input
@@ -119,16 +119,12 @@ const emit = defineEmits<{
 	dismiss: []
 }>()
 
-const libraryLabel = computed(() =>
-	props.kind === 'placeholders' ? 'Placeholders' : 'Message Library',
-)
+const libraryLabel = computed(() => (props.kind === 'placeholders' ? '占位符' : '消息库'))
 const searchLabel = computed(() =>
-	props.kind === 'placeholders' ? 'Search placeholders…' : 'Search messages and placeholders…',
+	props.kind === 'placeholders' ? '搜索占位符……' : '搜索消息和占位符……',
 )
 const emptyLabel = computed(() =>
-	props.kind === 'placeholders'
-		? 'No matching placeholders.'
-		: 'No matching messages or placeholders.',
+	props.kind === 'placeholders' ? '没有匹配的占位符。' : '没有匹配的消息或占位符。',
 )
 const trigger = ref<InstanceType<typeof Button>>()
 const popup = ref<HTMLElement>()
@@ -170,12 +166,12 @@ const sections = computed(() => {
 	return [
 		{
 			kind: 'messages',
-			label: 'Template messages',
+			label: '模板消息',
 			items: items.filter(({ item }) => item.kind !== 'placeholder'),
 		},
 		{
 			kind: 'placeholders',
-			label: 'Placeholders',
+			label: '占位符',
 			items: items.filter(({ item }) => item.kind === 'placeholder'),
 		},
 	].filter((section) => section.items.length)

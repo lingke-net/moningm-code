@@ -1,13 +1,13 @@
 <template>
-	<Section heading="Slug" :target="{ kind: 'slug' }">
+	<Section heading="短链接" :target="{ kind: 'slug' }">
 		<template #right>
-			<EditButton v-if="!editing" section="Slug" :disabled="saving" @click="startEditing" />
+			<EditButton v-if="!editing" section="短链接" :disabled="saving" @click="startEditing" />
 		</template>
 		<div v-if="editing" class="flex flex-col gap-1.5">
 			<Input
 				ref="input"
 				v-model="draft"
-				aria-label="Slug"
+				aria-label="短链接"
 				:maxlength="64"
 				autocomplete="off"
 				:disabled="saving"
@@ -40,8 +40,8 @@
 				</span>
 				<TriangleAlertIcon
 					v-if="isNonSuggestedSlug"
-					v-tooltip="'This slug does not match any of the suggested slugs.'"
-					aria-label="This slug does not match any of the suggested slugs."
+					v-tooltip="'此短链接与任何建议的短链接都不匹配。'"
+					aria-label="此短链接与任何建议的短链接都不匹配。"
 					class="size-4 shrink-0 text-orange"
 				/>
 			</div>

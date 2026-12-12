@@ -1,5 +1,5 @@
-## Loader Metadata
+## 加载器元数据
 
-%R5.1%, it is important that the metadata of your project is accurate, including which loaders are selected.
+%R5.1%，项目元数据必须准确，其中包括所选的加载器。
 
 %CORRECT%

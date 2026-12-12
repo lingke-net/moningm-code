@@ -1,5 +1,5 @@
-## Prohibited Content
+## 违规内容
 
-This project may violate section 3.1 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#cheats-and-hacks).
+此项目可能违反了 [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks)第 3.1 节。
 
-We ask that you ensure your project does not endorse, promote, or enable hacks or the use of hacks. Additionally, your project page should not contain language that endorses or promotes hacks or the use of hacks.
+我们要求你确保项目不认可、宣传或支持作弊，也不支持使用作弊。此外，你的项目页面不应包含认可或宣传作弊、或使用作弊的措辞。

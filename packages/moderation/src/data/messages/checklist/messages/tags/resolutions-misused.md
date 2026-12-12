@@ -1,5 +1,5 @@
-Currently, your pack has multiple Resolutions selected, in most cases, this will misrepresent your project.  
-For a brief rundown of how this works:  
-Vanilla Minecraft textures like blocks and items have a width and height of 16 pixels.  
-This means that packs with textures the same size as the default are considered 16x.  
-Some packs make the resolution of textures smaller than the default, such as 8x, and some bigger, such as 32x.
+目前，你的整合包选择了多个分辨率标签，大多数情况下这会错误地描述你的项目。\
+简要说明如下：\
+原版 Minecraft 的贴图（如方块和物品）宽高均为 16 像素。\
+这意味着贴图尺寸与默认大小相同的整合包被视为 16x。\
+有些整合包会将贴图分辨率调低（如 8x），也有些会调高（如 32x）。

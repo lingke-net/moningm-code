@@ -1,1 +1,1 @@
-- 1.8: Impersonation of a person, or misrepresentation of identity or affiliation with any person or organization
+- 1.8：冒充他人，或歪曲身份，或谎称与任何人或组织存在关联

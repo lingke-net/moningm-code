@@ -1,8 +1,8 @@
-## Project Monetization
+## 项目收益化
 
-It looks like you've set this project to [opt-out of monetization](%PROJECT_MONETIZATION_SETTINGS_LINK%) as required by the licensing of some included external content.
+看起来你已将此项目设置为[退出收益化](%PROJECT_MONETIZATION_SETTINGS_LINK%)，这是部分所包含外部内容的许可要求。
 
-So that your project can be Approved, you will not be able to re-enable monetization.</br>
-Please view your project's %PROJECT_PERMISSIONS_FLINK% for a list of content with non-commercial licensing requirements.
+为让项目通过审核，你将无法重新启用收益化。</br>
+请查看项目%PROJECT_PERMISSIONS_FLINK%，其中列出了具有非商业许可要求的内容。
 
-If you think this is a mistake, %SUPPORT%
+如果你认为这是一个错误，%SUPPORT%

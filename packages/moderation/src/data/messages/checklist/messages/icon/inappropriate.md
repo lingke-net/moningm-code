@@ -1,3 +1,3 @@
-## Inappropriate Icon
+## 图标不当
 
-%R1%, we ask that you remove or modify your icon to avoid displaying any inappropriate or otherwise upsetting content.
+%R1%，我们要求你移除或修改图标，避免展示任何不当或令人不适的内容。

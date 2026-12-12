@@ -1,1 +1,1 @@
-Continued resubmission without abiding by %RULES% or any other attempts at spam may result in account suspension.
+在不遵守%RULES%的情况下继续重新提交，或进行任何其他形式的刷屏，可能导致账号被封禁。

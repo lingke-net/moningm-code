@@ -1,1 +1,1 @@
-- 1.11: Undisclosed upload of data to a remote server without clear disclosure
+- 1.11：未明确披露的情况下，将数据上传到远程服务器

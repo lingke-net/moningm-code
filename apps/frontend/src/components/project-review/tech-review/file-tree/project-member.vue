@@ -36,7 +36,7 @@ defineProps<{
 				<CrownIcon
 					v-if="member.is_owner"
 					class="size-3 shrink-0 text-secondary"
-					aria-label="Owner"
+					aria-label="所有者"
 				/>
 			</div>
 			<p class="m-0 truncate text-xs text-secondary">{{ member.role }}</p>

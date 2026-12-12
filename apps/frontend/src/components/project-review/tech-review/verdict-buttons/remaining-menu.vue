@@ -178,14 +178,14 @@ function select(fileKey: string) {
 		</button>
 		<template #popper>
 			<section
-				aria-label="Remaining traces"
+				aria-label="剩余追踪"
 				class="review-scrollbars flex w-[500px] max-w-[calc(100vw-2rem)] flex-col gap-2 rounded-xl border border-solid border-surface-5 bg-surface-2 p-1.5 shadow-2xl"
 			>
 				<Input
 					v-model="search"
 					:icon="SearchIcon"
-					placeholder="Search files or issue types..."
-					aria-label="Search files or issue types"
+					placeholder="搜索文件或问题类型……"
+					aria-label="搜索文件或问题类型"
 				/>
 				<div ref="container" class="max-h-[60vh] overflow-y-auto overscroll-contain">
 					<div ref="content" class="relative flow-root">
@@ -236,7 +236,7 @@ function select(fileKey: string) {
 						</Accordion>
 					</div>
 				</div>
-				<p v-if="!groups.length" class="m-0 p-3 text-sm text-secondary">No matching traces</p>
+				<p v-if="!groups.length" class="m-0 p-3 text-sm text-secondary">没有匹配的追踪</p>
 			</section>
 		</template>
 	</FloatingMenu>

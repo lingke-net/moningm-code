@@ -1,11 +1,11 @@
-## Forbidden Overrides
+## 禁止的覆盖项
 
-It looks like the custom modpack for your server is distributing content from outside of the Moningm ecosystem, known as "Overrides."
+看起来你服务器的自定义整合包正在分发来自 Moningm 生态系统之外的内容，也就是所谓的“覆盖项（Overrides）”。
 
-Some of these overrides are forbidden from distribution on Modrinth.
+其中部分覆盖项禁止在 Modrinth 上分发。
 
-We ask that you please remove the content listed below from your server's custom modpack before resubmission.
+我们要求你在重新提交前，从服务器的自定义整合包中移除下面列出的内容。
 
-For all other content distributed as overrides, we ask that you verify you are abiding by all licensing requirements and have permission to distribute the content included in your modpack. By resubmitting your server while including this content, you acknowledge that you have seen this notice and have all necessary rights and permissions to upload your custom server pack to Modrinth.
+对于作为覆盖项分发的其他内容，我们要求你确认自己遵守所有许可要求，并拥有分发整合包中所含内容的权限。在你保留这些内容并重新提交服务器时，即表示你已阅读本通知，并拥有将自定义服务器整合包上传到 Modrinth 所需的所有权利和权限。
 
 %OVERRIDES%

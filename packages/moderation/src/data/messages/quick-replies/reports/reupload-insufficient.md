@@ -1,11 +1,11 @@
-If you have reason to believe that a project on Moningm is reuploading code or assets without permission, or otherwise violating section 4 of [Modrinth's Content Rules](https://modrinth.com/legal/rules), we ask that you create a new report and provide the necessary details for our Moderation team to take any applicable actions.
+如果你有理由认为 Moningm 上的某个项目未经许可重新上传了代码或素材，或以其他方式违反了 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 4 节，我们要求你创建新的举报并提供必要的详细信息，以便我们的审核团队采取相应措施。
 
-We ask that you provide examples of identical or significantly derived code or assets likely to have been copied from an original work.</br>
-Be sure to include:
+我们要求你提供可能复制自原创作品的相同或显著衍生的代码或素材示例。</br>
+请务必包含：
 
-- A link to the original work and its licensing, if available.
-- The relative file path of the identical class(es) or asset(s) for the infringing and source work.
-- Explanation of a reasonable belief that this content is copied from the provided source work, and not likely to have mutually originated or derived from another source.
+- 原创作品及其许可证的链接（如可获得）。
+- 侵权作品与源作品中相同类或素材的相对文件路径。
+- 说明有合理理由认为该内容复制自所提供的源作品，而非可能同源或来自其他来源。
 
-Keep in mind that our Moderation team only enforces [Modrinth's Content Rules](https://modrinth.com/legal/rules) and can not arbitrate copyright disputes.</br>
-For more information, please read our [Copyright Policy](https://modrinth.com/legal/copyright).
+请注意，我们的审核团队只执行 [Modrinth 内容规则](https://modrinth.com/legal/rules)，无法裁决版权纠纷。</br>
+更多信息请阅读我们的[版权政策](https://modrinth.com/legal/copyright)。

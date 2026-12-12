@@ -48,7 +48,7 @@ const meta = {
 					<p class="text-sm text-secondary">{{ visibleIds.size }} of {{ issues.length }} issues</p>
 				</header>
 				<IssueCatalogueRow v-for="issue in issues" v-show="visibleIds.has(issue.id)" :key="issue.id" :issue-id="issue.id" />
-				<p v-if="!visibleIds.size">No matching issues.</p>
+				<p v-if="!visibleIds.size">没有匹配的问题。</p>
 			</div>
 		`,
 	}),

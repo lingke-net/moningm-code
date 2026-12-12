@@ -1,3 +1,3 @@
-Per section 4 of [Modrinth's Content Rules](https://modrinth.com/legal/rules), projects forked from existing content are subject to the licensing and permissions of the source work.
+根据 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 4 节，从现有内容分支出来的项目需遵守源作品的许可和权限要求。
 
-Please provide proof that this fork is license-abiding and can be distributed in this modpack.
+请提供证明，说明此分支遵守许可证，并且可以在本整合包中分发。

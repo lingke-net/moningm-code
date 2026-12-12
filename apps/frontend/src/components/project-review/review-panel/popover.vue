@@ -25,9 +25,9 @@
 				<slot name="title" />
 				<div class="flex shrink-0 items-center gap-1">
 					<IconButton
-						v-tooltip="pinned ? 'Unpin review controls' : 'Pin review controls'"
+						v-tooltip="pinned ? '取消固定审核控件' : '固定审核控件'"
 						size="sm"
-						:label="pinned ? 'Unpin review controls' : 'Pin review controls'"
+						:label="pinned ? '取消固定审核控件' : '固定审核控件'"
 						:aria-pressed="pinned"
 						type="quiet"
 						:color="pinned ? 'green' : undefined"
@@ -35,7 +35,7 @@
 					>
 						<PinIcon />
 					</IconButton>
-					<IconButton size="sm" label="Close review controls" type="quiet" @click="dismiss()">
+					<IconButton size="sm" label="关闭审核控件" type="quiet" @click="dismiss()">
 						<XIcon />
 					</IconButton>
 				</div>

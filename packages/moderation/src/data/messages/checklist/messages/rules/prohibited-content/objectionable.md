@@ -1,1 +1,1 @@
-- 1.1: Defamatory, obscene, indecent, abusive, offensive, harassing, violent, hateful, inflammatory, or otherwise objectionable material
+- 1.1：诽谤、淫秽、下流、辱骂、冒犯、骚扰、暴力、仇恨、煽动或其他令人反感的材料

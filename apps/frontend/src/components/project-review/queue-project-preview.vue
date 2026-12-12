@@ -1,4 +1,4 @@
-<template>
+﻿<template>
 	<NuxtLink
 		v-if="project"
 		:to="`/project/${project.id}`"
@@ -9,7 +9,7 @@
 		<Avatar :src="project.icon_url" size="1.25rem" no-shadow />
 		<span class="truncate" :title="project.name">{{ project.name }}</span>
 	</NuxtLink>
-	<span v-else class="text-secondary">{{ projectError ? 'Unavailable' : 'Loading...' }}</span>
+	<span v-else class="text-secondary">{{ projectError ? '不可用' : '加载中……' }}</span>
 </template>
 
 <script setup lang="ts">

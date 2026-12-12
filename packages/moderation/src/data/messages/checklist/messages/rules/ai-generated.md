@@ -1,8 +1,8 @@
-## AI-generated Content
+## AI 生成内容
 
-%R6.2b%, this project is not suitable to be published publicly on Modrinth.
+%R6.2b%，此项目不适合在 Modrinth 上公开发布。
 
-If you believe this is incorrect, please provide significant evidence that your project consists of primarily non-AI-generated content. \
-Otherwise, we ask that you **do not resubmit**.
+如果你认为这一判断有误，请提供充分的证据，证明你的项目主要由非 AI 生成的内容构成。\
+否则，我们要求你 **不要重新提交**。
 
-Please refer to our guidelines on %AI_USAGE_FLINK% for more information.
+更多信息请参阅我们的%AI_USAGE_FLINK%指南。

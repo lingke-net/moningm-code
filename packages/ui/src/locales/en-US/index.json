@@ -4193,6 +4193,15 @@
   "project-type.resourcepack.lowercase": {
     "defaultMessage": "{count, plural, one {resource pack} other {resource packs}}"
   },
+  "project-type.app.capital": {
+    "defaultMessage": "{count, plural, one {App} other {Apps}}"
+  },
+  "project-type.app.category": {
+    "defaultMessage": "Apps"
+  },
+  "project-type.app.lowercase": {
+    "defaultMessage": "{count, plural, one {app} other {apps}}"
+  },
   "project-type.server.capital": {
     "defaultMessage": "{count, plural, one {Server} other {Servers}}"
   },

@@ -1,3 +1,3 @@
-## Resource Packs on Modrinth
+## Modrinth 上的资源包
 
-It looks like you've selected loaders for your Resource Pack that are causing it to be marked as a different project type. Resource Packs must only be uploaded with the "Resource Pack" loader selected. Please re-upload all versions of your resource pack and make sure to only select "Resource Pack" as the loader.
+看起来你为资源包选择的加载器导致它被标记为其他项目类型。资源包上传时必须只选择“资源包”（Resource Pack）加载器。请重新上传资源包的所有版本，并确保只选择“资源包”作为加载器。

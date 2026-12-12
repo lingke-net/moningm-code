@@ -1,1 +1,1 @@
-    - [AI-generated or assisted code](%DISCLOSURES_FAQ_AI_CODE_LINK%).
+    - [AI 生成或辅助编写的代码](%DISCLOSURES_FAQ_AI_CODE_LINK%)。

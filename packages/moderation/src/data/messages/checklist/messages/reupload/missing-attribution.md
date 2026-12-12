@@ -1,4 +1,4 @@
-## Missing Attribution
+## 缺少署名
 
-Please ensure you've provided proper attribution to the source of all assets you have not created yourself by listing them accordingly in your project's %PROJECT_CONTENT_DISCLOSURES_FLINK%.
-Per section 4 of %RULES%, this is strictly required for any content licensed with an attribution requirement clause.
+请确保在项目的%PROJECT_CONTENT_DISCLOSURES_FLINK%中，对你并非自行创作的所有素材的来源进行适当署名。
+根据%RULES%第 4 节，对于任何带有署名要求条款的内容，这是强制性的要求。

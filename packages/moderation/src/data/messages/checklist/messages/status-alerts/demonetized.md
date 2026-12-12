@@ -1,7 +1,7 @@
-## Project Monetization
+## 项目收益化
 
-It looks like you've set this project to [opt-out of monetization](%PROJECT_MONETIZATION_SETTINGS_LINK%) in order to comply with the licensing requirements of included content.
+看起来你将此项目设置为[退出收益化](%PROJECT_MONETIZATION_SETTINGS_LINK%)，以符合所包含内容的许可要求。
 
-So that your project can be Approved, you will not be able to re-enable monetization.
+为让项目通过审核，你将无法重新启用收益化。
 
-If you think this is a mistake, %SUPPORT%
+如果你认为这是一个错误，%SUPPORT%

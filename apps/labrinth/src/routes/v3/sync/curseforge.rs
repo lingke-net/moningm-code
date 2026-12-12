@@ -482,7 +482,7 @@ async fn update_stats(
     sqlx::query!(
         "UPDATE sync_jobs SET stats = $2 WHERE id = $1",
         job_id,
-        sqlx::types::Json(stats),
+        stats,
     )
     .execute(pool)
     .await

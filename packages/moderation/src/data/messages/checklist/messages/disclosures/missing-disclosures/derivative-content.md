@@ -1,1 +1,1 @@
-- [Derivative content](%DISCLOSURES_FAQ_DERIVATIVE_LINK%), such as code or assets from another project or creator. List its origin when the license requires attribution.
+- [衍生内容](%DISCLOSURES_FAQ_DERIVATIVE_LINK%)，例如来自其他项目或创作者的代码或素材。当许可证要求署名时，请注明其来源。

@@ -1,4 +1,4 @@
-## Proof of Permissions
+## 权限证明
 
-You may not have the necessary rights or permissions to distribute some of the external content included in your Modpack. </br>
-Per section 4 of %RULES%, we ask that you please complete all steps and address all notes left by moderators if any in your project's %PROJECT_PERMISSIONS_FLINK%.
+你可能没有分发整合包中所含部分外部内容所需的必要权利或权限。</br>
+根据%RULES%第 4 节，我们要求你完成项目%PROJECT_PERMISSIONS_FLINK%中的所有步骤，并处理审核人员留下的所有备注（如有）。

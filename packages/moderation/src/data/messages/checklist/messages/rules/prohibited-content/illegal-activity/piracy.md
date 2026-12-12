@@ -1,2 +1,2 @@
 </br>
-	- We ask that you ensure your project does not endorse, promote, or enable piracy or the use of "cracked" copies of Minecraft.
+	- 我们要求你确保项目不认可、宣传或支持盗版，也不支持使用“破解版”Minecraft。

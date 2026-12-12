@@ -3,16 +3,16 @@
 		<div class="shrink-0 p-2">
 			<ReviewPanel mode="inline" :target="{ kind: 'disclosures' }" hide-title />
 		</div>
-		<p v-if="isPending" role="status">Loading disclosures…</p>
+		<p v-if="isPending" role="status">正在加载披露信息……</p>
 		<div v-else-if="isError" role="alert">
-			<p>Could not load disclosures.</p>
+			<p>无法加载披露信息。</p>
 			<Button @click="refetch()">Retry</Button>
 		</div>
 		<EmptyState
 			v-else-if="!canEditDisclosures"
 			type="no-documents"
-			heading="Upload versions before adding disclosures"
-			description="Come back once you've uploaded your versions."
+			heading="上传版本后才能添加披露信息"
+			description="请先上传你的版本后再回来。"
 		/>
 		<template v-else>
 			<div class="min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pb-2 pt-3">
@@ -25,7 +25,7 @@
 			</div>
 			<div class="z-10 mt-auto shrink-0">
 				<p v-if="saveError" role="alert" class="text-red">
-					Could not save all disclosure changes. Your edits have been kept. Try saving again.
+					无法保存全部披露修改。你的修改已保留，请重试保存。
 				</p>
 				<UnsavedChangesPopup
 					inline

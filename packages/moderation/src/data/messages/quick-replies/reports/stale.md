@@ -1,3 +1,3 @@
-We haven't received a response in some time, so this report thread is being closed.
+我们已有一段时间未收到回复，因此将关闭此举报帖。
 
-If you have additional information to share we ask that you create a new report.
+如果你还有更多信息要分享，我们要求你创建新的举报。

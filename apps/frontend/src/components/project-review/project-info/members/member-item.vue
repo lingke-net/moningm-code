@@ -4,7 +4,7 @@
 			v-if="avatarUrl"
 			type="button"
 			class="shrink-0 cursor-zoom-in rounded-full border-0 bg-transparent p-0"
-			:aria-label="`View enlarged avatar for ${member.user.username}`"
+			:aria-label="`查看 ${member.user.username} 的放大头像`"
 			@click="viewer?.show(0)"
 		>
 			<Avatar
@@ -35,7 +35,7 @@
 					class="truncate font-medium text-primary hover:underline"
 					>{{ member.user.username }}</NuxtLink
 				>
-				<CrownIcon v-if="member.is_owner" class="size-3 shrink-0" aria-label="Owner" />
+				<CrownIcon v-if="member.is_owner" class="size-3 shrink-0" aria-label="所有者" />
 			</div>
 			<p class="m-0 text-xs">{{ member.role }}</p>
 			<ProjectStatusStats :stats="stats" />

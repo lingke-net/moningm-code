@@ -1,7 +1,7 @@
-## Private Use
+## 私人使用
 
-Under normal circumstances, your project would be rejected due to the issues listed below. \
-However, since it looks like this project is primarily intended to be shared privately or amongst a specific community, these requirements will be waived so your project can remain Unlisted.
+通常情况下，你的项目会因下面列出的问题而被拒绝。\
+不过，由于此项目看起来主要用于私下分享或在特定社区内分享，这些要求将被豁免，以便项目可以保持未上架状态。
 
-If you're okay with this, or submitted your project to be unlisted, then no further action is necessary. \
-If you would like to publish your project publicly, please address all moderation concerns before resubmitting this project.
+如果你接受这一点，或者本来就是为了让项目保持未上架而提交的，那么无需进一步操作。\
+如果你希望公开发布项目，请在重新提交前处理完所有审核问题。

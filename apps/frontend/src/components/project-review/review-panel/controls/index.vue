@@ -39,7 +39,7 @@
 							"
 							:max-height="240"
 							:min-height="72"
-							:placeholder="control.placeholder ?? 'Explain what needs to change…'"
+							:placeholder="control.placeholder ?? '说明需要更改的内容……'"
 							hide-markdown-hint
 							@update:model-value="writeControl(control, $event)"
 						/>
@@ -47,7 +47,7 @@
 							v-else-if="control.type === 'text' && control.key === 'correct-slug'"
 							:ref="(field) => setFieldRef(fieldKey(control), field)"
 							:model-value="panels.textValue(panelBinding, control)"
-							:placeholder="control.placeholder || 'Enter text…'"
+							:placeholder="control.placeholder || '输入文本……'"
 							:disabled="control.disabled"
 							:label="control.label"
 							:required="control.required"
@@ -57,7 +57,7 @@
 							v-else-if="control.type === 'text'"
 							:ref="(field) => setFieldRef(fieldKey(control), field)"
 							:model-value="panels.textValue(panelBinding, control)"
-							:placeholder="control.placeholder || 'Enter text…'"
+							:placeholder="control.placeholder || '输入文本……'"
 							:disabled="control.disabled"
 							:aria-label="control.label"
 							:aria-required="control.required"
@@ -67,7 +67,7 @@
 							v-else-if="control.type === 'textarea'"
 							:ref="(field) => setFieldRef(fieldKey(control), field)"
 							:model-value="panels.textValue(panelBinding, control)"
-							:placeholder="control.placeholder || 'Enter text…'"
+							:placeholder="control.placeholder || '输入文本……'"
 							:disabled="control.disabled"
 							:aria-label="control.label"
 							:aria-required="control.required"
@@ -82,7 +82,7 @@
 							:model-value="panels.selectValues(panelBinding, control)"
 							:options="control.options"
 							:max-tag-rows="3"
-							:placeholder="control.placeholder ?? 'Select an option'"
+							:placeholder="control.placeholder ?? '选择一个选项'"
 							:disabled="control.disabled"
 							:aria-label="control.label"
 							:aria-required="control.required"
@@ -97,11 +97,11 @@
 							:options="[
 								{
 									value: '',
-									label: control.placeholder ?? 'Select an option',
+									label: control.placeholder ?? '选择一个选项',
 								},
 								...control.options,
 							]"
-							:placeholder="control.placeholder ?? 'Select an option'"
+							:placeholder="control.placeholder ?? '选择一个选项'"
 							:disabled="control.disabled"
 							:aria-label="control.label"
 							:aria-required="control.required"
@@ -116,7 +116,7 @@
 							class="m-0 ml-0.5 text-xs text-orange"
 							role="status"
 						>
-							Complete this required field.
+							请填写此必填字段。
 						</p>
 					</div>
 					<MessagePreview
@@ -154,7 +154,7 @@
 						:href="panelBinding.panel.guidanceUrl"
 						target="_blank"
 						rel="noopener noreferrer"
-						aria-label="Open review guidance in new tab"
+						aria-label="在新标签页中打开审核指南"
 						class="flex text-secondary hover:text-contrast"
 					>
 						<InfoIcon class="size-4" aria-hidden="true" />
@@ -165,7 +165,7 @@
 	</div>
 	<div v-else class="flex items-center gap-2 text-secondary">
 		<p class="m-0 text-base">
-			{{ panelBinding ? 'No issues.' : 'No review actions available for this section' }}
+			{{ panelBinding ? '没有未解决的问题。' : '本节没有可用的审核操作' }}
 		</p>
 		<Tooltip
 			v-if="panelBinding && (!panelBinding.panel.title || hideTitle) && panelBinding.panel.hint"
@@ -176,7 +176,7 @@
 				:href="panelBinding.panel.guidanceUrl"
 				target="_blank"
 				rel="noopener noreferrer"
-				aria-label="Open review guidance in new tab"
+				aria-label="在新标签页中打开审核指南"
 				class="flex text-secondary hover:text-contrast"
 			>
 				<InfoIcon class="size-4" aria-hidden="true" />

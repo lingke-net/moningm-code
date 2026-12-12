@@ -1,4 +1,4 @@
-## Project Branding
+## 项目品牌
 
-%R1.8%, your project or its branding must not imply association or be easily confused with any other person or organization. \
-We ask that you change your project's [Icon](%PROJECT_SETTINGS_LINK%) and other relevant branding to avoid causing confusion or implying association with existing projects or individuals.
+%R1.8%，你的项目或品牌不得暗示与他人或其他组织存在关联，也不得容易与他人或组织混淆。\
+我们要求你更改项目的[图标](%PROJECT_SETTINGS_LINK%)和其他相关品牌信息，以免造成混淆或暗示与现有项目或个人存在关联。

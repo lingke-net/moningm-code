@@ -1,1 +1,1 @@
-- We understand you may not want to spoil some of the details of your projects contents, you can put important details in a spoiler!</br>
+- 我们理解你可能不想提前透露项目内容中的部分细节，你可以把重要细节放进剧透块中！</br>

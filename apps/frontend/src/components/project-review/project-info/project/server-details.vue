@@ -1,7 +1,7 @@
 <template>
-	<Section heading="Server details" :target="{ kind: 'server' }">
+	<Section heading="服务器详情" :target="{ kind: 'server' }">
 		<template #right>
-			<EditButton section="Server details" @click="editModal?.show()" />
+			<EditButton section="服务器详情" @click="editModal?.show()" />
 		</template>
 		<EditModal :key="project?.id" ref="editModal" />
 		<dl v-if="project" class="m-0 grid grid-cols-[max-content_minmax(0,1fr)] gap-x-3 gap-y-2.5">
@@ -12,11 +12,11 @@
 					:text="project.minecraft_java_server.address"
 					class="!-my-0.5"
 				/>
-				<span v-else>No address.</span>
+				<span v-else>暂无地址。</span>
 				<TriangleAlertIcon
 					v-if="isTemporaryHost"
-					v-tooltip="'This address uses a temporary server host.'"
-					aria-label="This address uses a temporary server host."
+					v-tooltip="'此地址使用临时服务器主机。'"
+					aria-label="此地址使用临时服务器主机。"
 					class="size-4 shrink-0 text-orange"
 				/>
 			</dd>
@@ -27,7 +27,7 @@
 				</TagItem>
 				<span v-else>—</span>
 			</dd>
-			<dt class="font-medium">Languages</dt>
+			<dt class="font-medium">语言</dt>
 			<dd class="m-0 flex flex-wrap items-start gap-1">
 				<TagItem
 					v-for="language in languages"
@@ -36,7 +36,7 @@
 				>
 					{{ language.name }}
 				</TagItem>
-				<span v-if="languages.length === 0">No languages.</span>
+				<span v-if="languages.length === 0">暂无语言。</span>
 			</dd>
 
 			<dt class="font-medium">Content</dt>
@@ -45,7 +45,7 @@
 					v-if="content?.kind === 'vanilla'"
 					class="!border-surface-4 !bg-surface-3 !text-secondary"
 				>
-					Vanilla
+					原版
 				</TagItem>
 				<TagItem v-else-if="isMrpack" class="!border-surface-4 !bg-surface-3 !text-secondary">
 					.mrpack
@@ -54,12 +54,12 @@
 					v-else-if="content?.kind === 'modpack'"
 					class="!border-surface-4 !bg-surface-3 !text-secondary"
 				>
-					Modpack
+					整合包
 				</TagItem>
 				<span v-else>—</span>
 			</dd>
 			<template v-if="content?.kind === 'vanilla'">
-				<dt class="font-medium">Game versions</dt>
+				<dt class="font-medium">游戏版本</dt>
 				<dd class="m-0 flex flex-wrap items-start gap-1">
 					<TagItem
 						v-if="content.recommended_game_version"
@@ -108,10 +108,10 @@
 								rel="noopener noreferrer"
 								class="truncate hover:underline"
 							>
-								{{ `Version ${modpackVersionLabel}` }}
+								{{ `版本 ${modpackVersionLabel}` }}
 							</NuxtLink>
 							<span v-else class="truncate">
-								{{ `Version ${modpackVersionLabel}` }}
+								{{ `版本 ${modpackVersionLabel}` }}
 							</span>
 							<template v-if="modpackAuthorId">
 								<BulletDivider aria-hidden="true" />

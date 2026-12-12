@@ -1,1 +1,1 @@
-- [Advertisements](%DISCLOSURES_FAQ_ADS_LINK%).
+- [广告](%DISCLOSURES_FAQ_ADS_LINK%)。

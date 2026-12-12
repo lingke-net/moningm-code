@@ -1,4 +1,4 @@
-## Vanilla Assets
+## 原版资源文件
 
-Your %PROJECT_TYPES_FORMATTED_LOWER% currently includes an excessive amount of unmodified assets from vanilla Minecraft. \
-Please remove these from your pack and ensure your project only contains original assets created by you, thank you.
+你的%PROJECT_TYPES_FORMATTED_LOWER%目前包含大量未经修改的原版 Minecraft 素材。\
+请从整合包中移除这些内容，确保项目只包含你原创的素材，谢谢。

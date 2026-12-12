@@ -12,8 +12,8 @@
 				<FileButton
 					:max-size="globals?.max_project_icon_size"
 					accept="image/png,image/jpeg,image/gif,image/webp"
-					prompt="Upload icon"
-					aria-label="Upload icon"
+					prompt="上传图标"
+					aria-label="上传图标"
 					:disabled="!globals?.max_project_icon_size || saving"
 					size="sm"
 					@change="selectIcon"
@@ -27,7 +27,7 @@
 					@click="removeIcon"
 				>
 					<TrashIcon aria-hidden="true" />
-					Remove icon
+					移除图标
 				</Button>
 			</div>
 		</div>

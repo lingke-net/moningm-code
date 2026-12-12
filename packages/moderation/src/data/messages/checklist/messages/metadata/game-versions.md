@@ -1,4 +1,4 @@
-## Supported Minecraft Versions
+## 支持的 Minecraft 版本
 
-Per section 5.1 of %RULES%, it is important that the metadata of your project is accurate, including which Minecraft versions are supported. \
-Please ensure that your project's supported game versions are listed accurately.
+根据%RULES%第 5.1 节，项目元数据必须准确，其中包括所支持的 Minecraft 版本。\
+请确保项目的支持游戏版本填写准确。

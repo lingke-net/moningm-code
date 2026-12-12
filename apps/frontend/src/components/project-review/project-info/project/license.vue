@@ -1,12 +1,12 @@
 <template>
-	<Section heading="License" :target="{ kind: 'license' }">
+	<Section heading="许可证" :target="{ kind: 'license' }">
 		<template #heading-after>
 			<TagItem v-if="isCustomLicense" class="!border-surface-4 !bg-surface-3 !text-secondary">
 				Custom
 			</TagItem>
 		</template>
 		<template #right>
-			<EditButton section="License" @click="editModal?.show()" />
+			<EditButton section="许可证" @click="editModal?.show()" />
 		</template>
 		<EditModal :key="project?.id" ref="editModal" />
 		<div v-if="project" class="flex flex-col gap-1">
@@ -23,7 +23,7 @@
 				</span>
 				<TagItem
 					v-if="promptSourceRequired(project.license.id, project.project_types)"
-					v-tooltip="'License requires source code.'"
+					v-tooltip="'许可证要求提供源码。'"
 					class="!border-orange !bg-surface-4 !px-1.5 !py-0.5 !text-orange"
 				>
 					<TagCategoryScrollTextIcon />

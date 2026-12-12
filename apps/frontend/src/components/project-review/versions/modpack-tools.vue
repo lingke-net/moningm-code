@@ -3,13 +3,13 @@
 		<ModpackScanModal ref="scanModal" :project_id="project.id" />
 		<TeleportOverflowMenu
 			type="quiet"
-			label="Modpack tools"
+			label="整合包工具"
 			:options="actions"
 			:icon-only="false"
 			:circular="false"
 			:disabled="isLoading || !!error || pending"
 		>
-			Modpack tools
+			整合包工具
 			<ChevronDownIcon aria-hidden="true" />
 		</TeleportOverflowMenu>
 	</template>
@@ -47,14 +47,14 @@ const c2paUrls = computed(() => [
 const actions = computed(() => [
 	{
 		id: 'rescan-modpack',
-		label: 'Rescan modpack',
+		label: '重新扫描整合包',
 		icon: FolderSearchIcon,
 		tone: 'orange' as const,
 		action: () => scanModal.value?.show(),
 	},
 	{
 		id: 'check-modpack-archives',
-		label: isCheckingModpackArchives.value ? 'Checking...' : 'Check modpack unzip',
+		label: isCheckingModpackArchives.value ? '检查中……' : '检查整合包解压',
 		icon: FileArchiveIcon,
 		tone: 'orange' as const,
 		disabled: isCheckingModpackArchives.value,
@@ -62,7 +62,7 @@ const actions = computed(() => [
 	},
 	{
 		id: 'view-c2pa-info',
-		label: 'View C2PA Info',
+		label: '查看 C2PA 信息',
 		icon: ScanEyeIcon,
 		tone: 'orange' as const,
 		disabled:
@@ -89,8 +89,8 @@ async function checkModpackArchives() {
 
 		if (files.length === 0) {
 			addNotification({
-				title: 'An error occurred',
-				text: 'No .mrpack files were found for this project.',
+				title: '发生错误',
+				text: '此项目未找到 .mrpack 文件。',
 				type: 'error',
 			})
 			return
@@ -103,7 +103,7 @@ async function checkModpackArchives() {
 			try {
 				const response = await fetch(file.url)
 				if (!response.ok) {
-					throw new Error(`Download failed (${response.status} ${response.statusText})`)
+					throw new Error(`下载失败（${response.status} ${response.statusText}）`)
 				}
 
 				await JSZip.loadAsync(await response.blob(), { checkCRC32: true })
@@ -117,7 +117,7 @@ async function checkModpackArchives() {
 
 		if (failures.length > 0) {
 			addNotification({
-				title: 'Some modpack files could not be unzipped',
+				title: '部分整合包文件无法解压',
 				text: failures.map((failure) => `${failure.filename}: ${failure.error}`).join('\n'),
 				type: 'error',
 			})
@@ -125,16 +125,14 @@ async function checkModpackArchives() {
 		}
 
 		addNotification({
-			title: 'Success',
+			title: '成功',
 			text:
-				files.length === 1
-					? 'The modpack file can be unzipped.'
-					: `All ${files.length} modpack files can be unzipped.`,
+				files.length === 1 ? '整合包文件可以解压。' : `全部 ${files.length} 个整合包文件均可解压。`,
 			type: 'success',
 		})
 	} catch (error) {
 		addNotification({
-			title: 'An error occurred',
+			title: '发生错误',
 			text: error instanceof Error ? error.message : String(error),
 			type: 'error',
 		})

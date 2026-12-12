@@ -1,3 +1,3 @@
-This project's license contains a non-commercial clause.
+此项目的许可证包含非商业条款。
 
-This may prohibit your ability to monetize this Modpack if included.
+如果将其包含在内，可能会禁止你对本整合包进行收益化。

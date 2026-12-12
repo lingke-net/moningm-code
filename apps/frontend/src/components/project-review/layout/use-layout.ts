@@ -220,19 +220,19 @@ export function useProjectReviewLayout(
 			id: crypto.randomUUID(),
 			type: 'neutral',
 			containerClass: '!py-1.5 !pr-0.5 !pb-2 !rounded-xl',
-			title: 'Popout window closed',
-			text: `Panels from this window have been moved to the main window: ${panels}.`,
+			title: '弹出窗口已关闭',
+			text: `此窗口中的面板已移动到主窗口：${panels}。`,
 			autoCloseMs: null,
 			noIcon: true,
 			buttons: [
 				{
-					label: 'Reopen window',
+					label: '重新打开窗口',
 					keepOpen: true,
 					color: 'green',
 					action: () => reopenPopout(popout),
 				},
 				{
-					label: 'Keep closed',
+					label: '保持关闭',
 					keepOpen: true,
 					action: () => keepPopoutClosed(popout),
 				},
@@ -496,7 +496,7 @@ export function useProjectReviewLayout(
 	function notifyPopoutFailure() {
 		addNotification({
 			type: 'error',
-			title: 'Could not open the panel window',
+			title: '无法打开面板窗口',
 		})
 	}
 

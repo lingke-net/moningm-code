@@ -11,8 +11,8 @@ import { issueLocation } from './component-builders/locations'
 export const permissionsInvalidPermissionsIssue = issue({
 	id: 'permissions-invalid-permissions',
 	locations: [issueLocation('permissions')],
-	title: 'Invalid permissions',
-	category: 'Permissions',
+	title: '权限无效',
+	category: '权限',
 	message: invalidPermissionsMessage,
 	suggestedStatus: 'rejected',
 })
@@ -20,8 +20,8 @@ export const permissionsInvalidPermissionsIssue = issue({
 export const permissionsProhibitedExternalContentIssue = issue({
 	id: 'permissions-prohibited-external-content',
 	locations: [issueLocation('permissions')],
-	title: 'Prohibited external content',
-	category: 'Permissions',
+	title: '外部内容违规',
+	category: '权限',
 	message: prohibitedExternalContentMessage,
 	suggestedStatus: 'rejected',
 })
@@ -29,8 +29,8 @@ export const permissionsProhibitedExternalContentIssue = issue({
 export const permissionsMissingPermissionsIssue = issue({
 	id: 'permissions-missing-permissions',
 	locations: [issueLocation('permissions')],
-	title: 'Missing permissions',
-	category: 'Permissions',
+	title: '缺少权限',
+	category: '权限',
 	message: missingPermissionsMessage,
 	suggestedStatus: 'rejected',
 })
@@ -38,8 +38,8 @@ export const permissionsMissingPermissionsIssue = issue({
 export const permissionsNonCommercialExternalContentIssue = issue({
 	id: 'permissions-non-commercial-external-content',
 	locations: [issueLocation('permissions')],
-	title: 'Non-commercial external content',
-	category: 'Permissions',
+	title: '外部内容非商业性',
+	category: '权限',
 	message: nonCommercialExternalContentMessage,
 	suggestedStatus: 'rejected',
 })
@@ -47,15 +47,15 @@ export const permissionsNonCommercialExternalContentIssue = issue({
 export const permissionsExcessiveOverridesIssue = issue({
 	id: 'permissions-excessive-overrides',
 	locations: [issueLocation('permissions')],
-	title: 'Excessive overrides',
-	category: 'Permissions',
+	title: '覆盖项过多',
+	category: '权限',
 	message: excessiveOverridesMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const permissionsReviewPanel = panel({
-	title: 'Modpack Permissions',
-	hint: "Does this project's external content have any issues?",
+	title: '整合包权限',
+	hint: '项目的外部内容是否存在问题？',
 	icon: SignatureIcon,
 	guidanceUrl: 'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892',
 	shown: ({ projectV3 }) =>
@@ -63,26 +63,26 @@ export const permissionsReviewPanel = panel({
 }).content(
 	toggle({
 		issue: permissionsInvalidPermissionsIssue,
-		label: 'Invalid permissions',
+		label: '权限无效',
 		shown: ({ permissions }) => permissions.loaded && permissions.unresolvedCount > 0,
 	}),
 	toggle({
 		issue: permissionsProhibitedExternalContentIssue,
-		label: 'Prohibited externals',
+		label: '违规外部内容',
 		shown: ({ permissions }) => permissions.loaded && permissions.unresolvedCount > 0,
 	}),
 	toggle({
 		issue: permissionsMissingPermissionsIssue,
-		label: 'Missing permissions',
+		label: '缺少权限',
 		shown: ({ permissions }) => permissions.loaded && permissions.unresolvedCount > 0,
 	}),
 	toggle({
 		issue: permissionsNonCommercialExternalContentIssue,
-		label: 'Non-commercial externals',
+		label: '非商业外部内容',
 		shown: ({ projectV3 }) => projectV3.monetization_status === 'monetized',
 	}),
 	toggle({
 		issue: permissionsExcessiveOverridesIssue,
-		label: 'Excessive overrides',
+		label: '覆盖项过多',
 	}),
 )

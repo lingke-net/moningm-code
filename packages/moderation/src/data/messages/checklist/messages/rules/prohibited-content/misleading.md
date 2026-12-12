@@ -1,1 +1,1 @@
-- 1.7: Intentionally wrong or misleading claims
+- 1.7：故意作出的错误或误导性表述

@@ -25,14 +25,14 @@ const { getMarkedFlagsCount } = injectTechReviewDecisions()
 const traceSections = computed(() => [
 	{
 		id: 'traces',
-		label: 'Traces',
+		label: '追踪',
 		flags: props.flags
 			.filter((flag) => flag.detail.severity !== 'hidden')
 			.sort((a, b) => severityOrder[b.detail.severity] - severityOrder[a.detail.severity]),
 	},
 	{
 		id: 'hidden',
-		label: 'Hidden traces',
+		label: '隐藏的追踪',
 		flags: props.flags.filter((flag) => flag.detail.severity === 'hidden'),
 	},
 ])

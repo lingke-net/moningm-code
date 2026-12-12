@@ -15,19 +15,18 @@ const { data: flags, isError } = useQuery({
 <template>
 	<section v-if="flags?.length || isError" class="flex flex-col gap-2 rounded-xl bg-surface-3 p-3">
 		<h3 class="m-0 text-sm font-semibold">Project flag violations ({{ flags?.length ?? 0 }})</h3>
-		<p v-if="isError" class="m-0 text-sm text-red">Could not load project flag violations.</p>
+		<p v-if="isError" class="m-0 text-sm text-red">无法加载项目标记违规。</p>
 		<article v-for="flag in flags" :key="flag.key" class="flex flex-col gap-1 text-sm">
 			<div class="flex flex-wrap gap-2 font-semibold">
 				<span>{{ flag.key }}</span>
-				<span>{{ flag.active ? 'Active' : 'Resolved · Retained' }}</span>
+				<span>{{ flag.active ? '生效中' : '已解决 · 保留' }}</span>
 			</div>
 			<p v-if="!flag.active" class="m-0 text-secondary">
-				This flag is no longer current but is retained by the rule. It remains a violation and
-				blocks automatic approval.
+				此标记已不再生效，但被规则保留。它仍属于违规，并会阻止自动通过。
 			</p>
 			<p v-if="flag.reason" class="m-0 whitespace-pre-wrap">{{ flag.reason }}</p>
 			<details>
-				<summary class="cursor-pointer">Flag evidence</summary>
+				<summary class="cursor-pointer">标记证据</summary>
 				<pre class="m-0 overflow-auto whitespace-pre-wrap">{{ JSON.stringify(flag, null, 2) }}</pre>
 			</details>
 		</article>

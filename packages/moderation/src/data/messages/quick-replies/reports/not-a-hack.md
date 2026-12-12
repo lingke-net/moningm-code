@@ -1,4 +1,4 @@
-Thank you for your report, we understand your concerns.
+感谢你的举报，我们理解你的担忧。
 
-Currently, Moningm does not prohibit "%TERM%" style mods or consider these to de facto violate section 3 of [Modrinth's Content Rules](https://modrinth.com/legal/rules) due to their considerable legitimate use-cases.</br>
-If you have reason to believe a project on Moningm is intentionally enabling or promoting cheating, we ask that you create a new report and provide sufficient evidence.
+目前，Moningm 并不禁止“%TERM%”类模组，也不认为它们事实上违反了 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 3 节，因为这类模组有相当多的正当用途。</br>
+如果你有理由认为 Moningm 上的某个项目正在有意支持或宣传作弊，我们要求你创建新的举报并提供充分证据。

@@ -1,7 +1,7 @@
-## Incorrect Use of Additional Files
+## 附加文件使用不当
 
-%R5.7%, each Version of your project must include only one primary file that corresponds to its respective Minecraft and loader versions.
+%R5.7%，你项目的每个版本只能包含一个主文件，且该文件应对应其相应的 Minecraft 版本和加载器版本。
 
-It looks like you've uploaded multiple primary files to one Version as Additional Files. \
-Ensuring your project's upload scheme is correct allows users to easily find and download the content they need for their game profile with ease. The Additional Files feature can be used for things like a `Sources.jar`. \
-Please upload each version of your project separately, thank you.
+看起来你将多个主文件作为附加文件上传到了同一个版本中。\
+确保项目的上传方式正确，可以让用户轻松找到并下载其游戏配置所需的内容。附加文件功能可用于 `Sources.jar` 等文件。\
+请分别上传项目的每个版本，谢谢。

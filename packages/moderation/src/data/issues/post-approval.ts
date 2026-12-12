@@ -9,8 +9,8 @@ import { issue, panel, section, text, toggle } from './component-builders/builde
 
 export const postApprovalMetadataIssueIssue = issue({
 	id: 'post-approval-metadata-issue',
-	title: 'Post-approval metadata issues',
-	category: 'Project wide',
+	title: '审核通过后的元数据问题',
+	category: '项目整体',
 	message: ({ selected, getTextValue }) =>
 		[
 			metadataIssueMessage,
@@ -35,8 +35,8 @@ export const postApprovalMetadataIssueIssue = issue({
 })
 
 export const postApprovalReviewPanel = panel({
-	title: 'Post-Approval',
-	hint: 'Issue warnings, notices, or takedowns?',
+	title: '审核通过后',
+	hint: '是否需要发出警告、通知或下架处理？',
 	icon: ScaleIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#3475ee711bf080c5a13cda0b1e4ae9ed',
@@ -44,33 +44,33 @@ export const postApprovalReviewPanel = panel({
 }).content(
 	toggle({
 		issue: postApprovalMetadataIssueIssue,
-		label: 'Incorrect metadata',
+		label: '元数据不正确',
 	}),
 	section({
 		shown: (ctx) => ctx.selected.issueIds.includes(postApprovalMetadataIssueIssue.id),
 	}).content(
 		toggle({
 			issue: postApprovalMetadataIssueIssue,
-			label: 'Missing Dependencies',
+			label: '缺少依赖',
 			id: 'post-approval-dependencies',
 			issueCardDisplay: {
-				label: 'Missing Dependencies',
+				label: '缺少依赖',
 			},
 		}),
 		toggle({
 			issue: postApprovalMetadataIssueIssue,
-			label: 'Game versions',
+			label: '游戏版本',
 			id: 'post-approval-mc-versions',
 			issueCardDisplay: {
-				label: 'Game versions',
+				label: '游戏版本',
 			},
 		}),
 		toggle({
 			issue: postApprovalMetadataIssueIssue,
-			label: 'Loaders',
+			label: '加载器',
 			id: 'post-approval-loaders',
 			issueCardDisplay: {
-				label: 'Loaders',
+				label: '加载器',
 			},
 		}),
 		section({
@@ -79,13 +79,13 @@ export const postApprovalReviewPanel = panel({
 			text({
 				issue: postApprovalMetadataIssueIssue,
 				id: 'post-approval-name',
-				label: 'Dependency name',
+				label: '依赖名称',
 				required: true,
 			}),
 			text({
 				issue: postApprovalMetadataIssueIssue,
 				id: 'post-approval-link',
-				label: 'Dependency link',
+				label: '依赖链接',
 				required: true,
 			}),
 		),
@@ -95,7 +95,7 @@ export const postApprovalReviewPanel = panel({
 			text({
 				issue: postApprovalMetadataIssueIssue,
 				id: 'post-approval-mc-versions-specifics',
-				label: 'More details about the game versions issue?',
+				label: '游戏版本问题的更多细节？',
 				required: false,
 			}),
 		),
@@ -105,15 +105,15 @@ export const postApprovalReviewPanel = panel({
 			text({
 				issue: postApprovalMetadataIssueIssue,
 				id: 'post-approval-loaders-specifics',
-				label: 'More details about the loaders issue?',
+				label: '加载器问题的更多细节？',
 				required: false,
 			}),
 		),
 		toggle({
 			issue: postApprovalMetadataIssueIssue,
-			label: 'Inconsistent Licensing',
+			label: '许可证不一致',
 			id: 'post-approval-license',
-			issueCardDisplay: { label: 'Inconsistent Licensing' },
+			issueCardDisplay: { label: '许可证不一致' },
 		}),
 	),
 )

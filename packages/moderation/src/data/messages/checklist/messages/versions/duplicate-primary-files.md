@@ -1,5 +1,5 @@
-## Broken Version
+## 版本损坏
 
-It looks like you've uploaded multiple files with the same name to the same version. This triggers a bug that produces duplicate primary file entries.
-This may cause issues for users and creators as it would prevent Modpacks that include this content from functioning in the Moningm App and other launchers.
-We ask that you delete and reupload all applicable versions. Be sure to only upload one file to each version before resubmission.
+看起来你在同一个版本中上传了多个同名文件。这会触发一个缺陷，产生重复的主文件条目。
+这可能会给用户和创作者带来问题，因为这会导致包含该内容的整合包无法在 Moningm 应用及其他启动器中正常运行。
+我们要求你删除并重新上传所有受影响的版本。重新提交前，请确保每个版本只上传一个文件。

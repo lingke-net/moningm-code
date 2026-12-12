@@ -19,7 +19,7 @@ export function searchSource(lines: string[], query: string, options: SourceSear
 			options.matchCase ? 'gu' : 'giu',
 		)
 	} catch (error) {
-		return { matches, error: error instanceof Error ? error.message : 'Invalid regular expression' }
+		return { matches, error: error instanceof Error ? error.message : '正则表达式无效' }
 	}
 	const wordCharacter = /[\p{L}\p{N}_$]/u
 	for (const [lineNumber, line] of lines.entries()) {

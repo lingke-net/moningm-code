@@ -1,6 +1,6 @@
-## Prohibited External Content
+## 外部内容违规
 
-Some external content in your mod was found to be prohibited.</br>
-This means you cannot include these files in your Modpack on Modrinth, likely because it violates one of %RULES%.
+你的模组中的部分外部内容被发现属于违规内容。</br>
+这意味着你不能在 Modrinth 上的整合包中包含这些文件，原因很可能是其违反了%RULES%中的某一条。
 
-Please view your project's %PROJECT_PERMISSIONS_FLINK% for a list of what content must be removed from your pack before distribution on Modrinth.
+请查看项目%PROJECT_PERMISSIONS_FLINK%，其中列出了在 Modrinth 分发前必须从整合包中移除的内容。

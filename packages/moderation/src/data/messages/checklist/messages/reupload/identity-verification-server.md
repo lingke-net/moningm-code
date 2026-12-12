@@ -1,10 +1,10 @@
-## Identity Verification
+## 身份验证
 
-**Welcome to Modrinth!**
+**欢迎来到 Modrinth！**
 
-We're happy to see you here and are looking forward to sharing your server with our users.
-First, we just want to make sure you have the necessary authority to create this listing.
+很高兴见到你，我们期待与我们的用户分享你的服务器。
+首先，我们只是想确认你拥有创建此项目页面所需的权限。
 
-To verify, please contact our support team `support@modrinth.com` from a known public contact associated with the ownership or management of this server%CONTACT%.
+为完成验证，请通过与该服务器的所有权或管理相关的公开已知联系方式，联系我们的支持团队 `support@modrinth.com`%CONTACT%。
 
-If you would like to use an alternate known contact for verification, please let us know here in this moderation thread before contacting our support team, and ensure the method is something publicly known to be credibly linked to your server or its management, thank you.
+如果你想使用其他已知联系方式进行验证，请先在此审核帖中告知我们，然后再联系支持团队，并确保该方式可公开查证与该服务器或其管理团队存在可信关联，谢谢。

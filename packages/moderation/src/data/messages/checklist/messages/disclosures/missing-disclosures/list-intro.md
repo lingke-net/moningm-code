@@ -1,1 +1,1 @@
-**Please provide accurate disclosure information for:**
+**请为以下内容提供准确的披露信息：**

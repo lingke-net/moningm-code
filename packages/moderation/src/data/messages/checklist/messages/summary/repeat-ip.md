@@ -1,7 +1,7 @@
-## Insufficient Summary
+## 摘要内容不足
 
-Currently, your %PROJECT_SUMMARY_FLINK% includes your server's Address, this is redundant information that should instead be appropriately listed in the %PROJECT_SERVER_SETTINGS_FLINK%.
+目前，你的%PROJECT_SUMMARY_FLINK%中包含服务器的地址，这是冗余信息，应改为在%PROJECT_SERVER_SETTINGS_FLINK%中妥善填写。
 
-Your server's summary should provide a brief overview of your server that informs and entices players.
+你的服务器摘要应简要概述你的服务器，为玩家提供信息并吸引他们。
 
-This is the first thing most people will see about your listing other than the Icon, so it's important it be accurate, reasonably detailed, and exciting.
+这是大多数人除了图标之外第一眼看到的关于你的项目页面的内容，因此摘要必须准确、足够详细并且有吸引力。

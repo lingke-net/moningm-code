@@ -1,7 +1,7 @@
 <template>
-	<Section heading="Links">
+	<Section heading="链接">
 		<template #right>
-			<EditButton section="Links" @click="editModal?.show()" />
+			<EditButton section="链接" @click="editModal?.show()" />
 		</template>
 		<EditModal :key="project?.id" ref="editModal" />
 		<div v-if="links.length" class="flex flex-col gap-3">
@@ -21,14 +21,14 @@
 								project &&
 								promptSourceRequired(project.license.id, project.project_types)
 							"
-							v-tooltip="'License requires source code.'"
+							v-tooltip="'许可证要求提供源码。'"
 							class="!border-orange !bg-surface-4 !px-1.5 !py-0.5 !text-orange"
 						>
 							<TagCategoryScrollTextIcon />
 						</TagItem>
 					</h4>
 					<span v-if="link.unavailable && !link.removed" class="text-xs text-secondary">
-						Link unavailable
+						链接不可用
 					</span>
 					<div v-if="link.url" class="flex min-w-0 items-center gap-1.5">
 						<LinkInfoTooltip
@@ -42,9 +42,9 @@
 								:aria-describedby="tooltipId"
 								:aria-label="
 									link.removed
-										? `Link removed: ${link.url}`
+										? `链接已移除：${link.url}`
 										: link.unavailable
-											? `Previous link: ${link.url}`
+											? `之前的链接：${link.url}`
 											: undefined
 								"
 								target="_blank"
@@ -67,7 +67,7 @@
 				</div>
 			</ReviewPanel>
 		</div>
-		<span v-else>No links</span>
+		<span v-else>暂无链接</span>
 	</Section>
 </template>
 
@@ -168,18 +168,18 @@ const links = computed(() => {
 				'other',
 			]
 	const labels = {
-		site: 'Website',
-		store: 'Store',
-		source: 'Source code',
-		issues: 'Issue tracker',
-		discord: isServerProject ? 'Discord' : 'Discord invite',
-		wiki: 'Wiki page',
+		site: '网站',
+		store: '商店',
+		source: '源码',
+		issues: '问题跟踪',
+		discord: isServerProject ? 'Discord' : 'Discord 邀请',
+		wiki: 'Wiki 页面',
 		patreon: 'Patreon',
 		bmac: 'Buy Me A Coffee',
 		paypal: 'PayPal',
-		github: 'GitHub Sponsors',
+		github: 'GitHub 赞助',
 		'ko-fi': 'Ko-fi',
-		other: 'Other',
+		other: '其他',
 	}
 
 	const currentLinks = project.value?.link_urls ?? {}

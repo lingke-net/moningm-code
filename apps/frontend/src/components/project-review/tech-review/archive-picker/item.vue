@@ -89,9 +89,9 @@ function viewFlags() {
 				}}</span>
 				<span
 					v-if="hasUnsafeTraces"
-					v-tooltip="'Unsafe'"
+					v-tooltip="'不安全'"
 					role="img"
-					aria-label="Unsafe"
+					aria-label="不安全"
 					class="pointer-events-auto inline-flex shrink-0 items-center text-red"
 					@click="viewFlags"
 				>
@@ -102,7 +102,7 @@ function viewFlags() {
 					class="shrink-0 !px-1.5 !py-0.5 !text-xs"
 					style="--_bg-color: var(--color-orange-bg); --_color: var(--color-orange)"
 				>
-					Pending
+					待处理
 				</TagItem>
 			</span>
 			<span class="flex shrink-0 items-center gap-1">
@@ -110,13 +110,13 @@ function viewFlags() {
 					<template v-if="reviewableDetails.length">
 						{{ reviewedCount }}/{{ reviewableDetails.length }} done
 					</template>
-					<template v-else>No actionable traces</template>
+					<template v-else>没有需要处理的追踪</template>
 				</TagItem>
 				<TagItem
 					v-if="hasFlags"
-					v-tooltip="`Highest trace severity: ${severityLabel}`"
+					v-tooltip="`最高追踪严重级别：${severityLabel}`"
 					role="img"
-					:aria-label="`Highest trace severity: ${severityLabel}`"
+					:aria-label="`最高追踪严重级别：${severityLabel}`"
 					class="pointer-events-auto !px-0.5 !py-0.5 !text-xs"
 					:style="severityStyle"
 					@click="viewFlags"
@@ -134,7 +134,7 @@ function viewFlags() {
 						'--_color': isManualReview ? 'var(--color-blue)' : 'var(--color-secondary)',
 					}"
 				>
-					{{ isManualReview ? 'Manual review' : 'No flags' }}
+					{{ isManualReview ? '手动审核' : '无标记' }}
 				</TagItem>
 			</span>
 		</span>
@@ -157,7 +157,7 @@ function viewFlags() {
 					@click.stop
 					@auxclick.stop
 				>
-					View version
+					查看版本
 					<ExternalIcon class="size-3" aria-hidden="true" />
 				</a>
 			</span>

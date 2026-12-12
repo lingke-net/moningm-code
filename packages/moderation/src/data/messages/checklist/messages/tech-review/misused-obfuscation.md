@@ -1,13 +1,13 @@
-## Obfuscation on Modrinth
+## Modrinth 上的代码混淆
 
-To ensure the safety of all Moningm users, projects may only be uploaded with obfuscated code under specific circumstances.</br>
+为确保所有 Moningm 用户的安全，项目只有在特定情况下才能上传含混淆代码的内容。</br>
 
-- Projects that use third-party code or assets required by law or licensing restrictions to remain obfuscated.
-- Projects where the obfuscation demonstrably benefits end users in a way critical to its functionality or safety.
-- Projects where obfuscation is required to prevent the bypass of critical authorization checks.
+- 因法律或许可限制而必须保持混淆的第三方代码或素材。
+- 混淆能明显为用户带来对其功能或安全至关重要的好处的项目。
+- 必须通过混淆来防止绕过关键授权检查的项目。
 
-Upon review, our moderation team has determined that this project does not qualify under one of the above exemptions.</br>
-With this in mind, we ask that you:
+经过审核，我们的审核团队已认定此项目不符合上述任何豁免条件。</br>
+因此，我们要求你：
 
-- Remove the use of obfuscation from your project.
-- Remove all versions containing obfuscated code from your project before resubmission.
+- 从项目中移除混淆的使用。
+- 在重新提交前，从项目中移除所有包含混淆代码的版本。

@@ -1,13 +1,13 @@
 <template>
-	<Section heading="Summary" :target="{ kind: 'summary' }">
+	<Section heading="简介" :target="{ kind: 'summary' }">
 		<template #right>
-			<EditButton v-if="!editing" section="Summary" :disabled="saving" @click="startEditing" />
+			<EditButton v-if="!editing" section="简介" :disabled="saving" @click="startEditing" />
 		</template>
 		<div v-if="editing" class="flex flex-col gap-1.5">
 			<Textarea
 				ref="summaryInput"
 				v-model="draft"
-				aria-label="Summary"
+				aria-label="简介"
 				:maxlength="256"
 				:disabled="saving"
 				resize="vertical"

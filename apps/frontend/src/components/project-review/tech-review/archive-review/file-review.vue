@@ -116,7 +116,7 @@ defineExpose({
 				<IconButton
 					v-if="!splitView"
 					type="quiet"
-					label="Toggle details"
+					label="切换详情"
 					class="transition-transform"
 					:class="{ 'rotate-180': expanded }"
 				>
@@ -139,7 +139,7 @@ defineExpose({
 						<div v-if="isLoadingSource" class="text-secondary">
 							<span class="flex items-center gap-1.5 text-sm font-medium text-secondary">
 								<LoaderCircleIcon class="size-4 animate-spin" />
-								Loading source...
+								正在加载源码……
 							</span>
 						</div>
 					</Transition>
@@ -155,7 +155,7 @@ defineExpose({
 						? 'col-start-3 row-span-2 row-start-1 flex min-h-0 min-w-0 flex-col pb-1 pl-1'
 						: 'contents'
 				"
-				:aria-label="splitView ? 'Traces' : undefined"
+				:aria-label="splitView ? '追踪' : undefined"
 			>
 				<div
 					:class="splitView ? 'flex min-h-0 flex-col overflow-hidden' : 'contents'"
@@ -192,7 +192,7 @@ defineExpose({
 				v-if="splitView"
 				v-model="tracesWidth"
 				class="col-start-2 row-span-2 row-start-1"
-				label="Traces width"
+				label="追踪列表宽度"
 				width-property="--traces-width"
 				side="right"
 				:min="220"

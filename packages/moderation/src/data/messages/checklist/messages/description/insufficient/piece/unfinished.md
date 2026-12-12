@@ -1,1 +1,1 @@
-- It looks like your project Description is still a work in progress, please remember to submit only when ready.
+- 看起来你的项目描述仍在编写中，请记得在完成后再提交。

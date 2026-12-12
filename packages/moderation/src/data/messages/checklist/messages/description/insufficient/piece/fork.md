@@ -1,1 +1,1 @@
-- Since your project is a fork, you should briefly describe the function or features of the %PROJECT_TYPE_FORMATTED_LOWER% your project is forked from, in addition to what changes you've made in your version.</br>
+- 由于你的项目是一个分支，除了说明你在自己的版本中做了哪些改动外，你还应简要介绍你的项目所源自的%PROJECT_TYPE_FORMATTED_LOWER%的功能或特性。</br>

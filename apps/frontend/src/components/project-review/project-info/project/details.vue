@@ -1,11 +1,11 @@
 <template>
-	<Section heading="Details">
+	<Section heading="详情">
 		<template #right>
-			<EditButton section="Details" @click="editModal?.show()" />
+			<EditButton section="详情" @click="editModal?.show()" />
 		</template>
 		<EditModal :key="project?.id" ref="editModal" />
 		<dl v-if="project" class="m-0 grid grid-cols-[5.5rem_minmax(0,1fr)] gap-x-3 gap-y-2">
-			<dt class="font-medium">Project</dt>
+			<dt class="font-medium">项目</dt>
 			<dd class="m-0 flex min-w-0 items-center gap-1">
 				<Tooltip class="flex shrink-0">
 					<template #popper>
@@ -51,7 +51,7 @@
 						:class="{
 							underline: projectTypes.length > 1 && type.id === primaryProjectType,
 						}"
-						>{{ projectTypeLabels[type.id] ?? 'Project' }}</span
+						>{{ projectTypeLabels[type.id] ?? '项目' }}</span
 					>
 				</div>
 			</dd>
@@ -76,9 +76,7 @@
 					<template v-if="submissionCount">
 						<BulletDivider aria-hidden="true" />
 						<span>{{
-							submissionCount === 1
-								? `${submissionCount} submission`
-								: `${submissionCount} submissions`
+							submissionCount === 1 ? `${submissionCount} 次提交` : `${submissionCount} 次提交`
 						}}</span>
 					</template>
 				</dd>
@@ -89,38 +87,38 @@
 			<dd class="m-0">
 				{{
 					monetizationStatus === 'monetized'
-						? 'Enabled'
+						? '已启用'
 						: monetizationStatus === 'demonetized'
-							? 'Disabled'
+							? '已禁用'
 							: monetizationStatus === 'forceDemonetized'
-								? 'Force disabled'
-								: 'Unknown'
+								? '强制禁用'
+								: '未知'
 				}}
 			</dd>
 
-			<dt class="mt-0.5 self-start font-medium">Actions</dt>
+			<dt class="mt-0.5 self-start font-medium">操作</dt>
 			<dd class="m-0 flex flex-wrap items-center gap-2">
 				<Button
-					v-tooltip="`Copy: ${project.id}`"
+					v-tooltip="`复制：${project.id}`"
 					type="outlined"
 					class="!text-primary"
 					size="sm"
-					aria-label="Copy ID"
+					aria-label="复制 ID"
 					@click="copyProjectId(project.id)"
 				>
-					Project ID
+					项目 ID
 					<CheckIcon v-if="projectIdCopied" aria-hidden="true" />
 					<CopyIcon v-else aria-hidden="true" />
 				</Button>
 				<Button
-					v-tooltip="`Copy: ${permalink}`"
+					v-tooltip="`复制：${permalink}`"
 					type="outlined"
 					class="!text-primary"
 					size="xs"
-					aria-label="Copy permanent link"
+					aria-label="复制永久链接"
 					@click="copyPermalink(permalink)"
 				>
-					Perma link
+					永久链接
 					<CheckIcon v-if="permalinkCopied" aria-hidden="true" />
 					<CopyIcon v-else aria-hidden="true" />
 				</Button>
@@ -133,7 +131,7 @@
 					class="!text-primary"
 					size="xs"
 				>
-					Analytics
+					分析
 					<ExternalIcon aria-hidden="true" />
 				</ButtonLink>
 			</dd>

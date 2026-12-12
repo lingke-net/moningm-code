@@ -34,7 +34,7 @@
 							:href="guidanceUrl"
 							target="_blank"
 							rel="noopener noreferrer"
-							aria-label="Open review guidance in new tab"
+							aria-label="在新标签页中打开审核指南"
 							class="flex text-secondary hover:text-contrast"
 						>
 							<InfoIcon class="size-4" aria-hidden="true" />
@@ -89,7 +89,7 @@
 						:href="guidanceUrl"
 						target="_blank"
 						rel="noopener noreferrer"
-						aria-label="Open review guidance in new tab"
+						aria-label="在新标签页中打开审核指南"
 						class="flex text-secondary hover:text-contrast"
 					>
 						<InfoIcon class="size-4" aria-hidden="true" />
@@ -107,7 +107,7 @@
 					@dropdown-close="setInlineDropdownOpen($event, false)"
 				/>
 			</template>
-			<p v-else class="m-0 text-secondary">No review actions available for this section</p>
+			<p v-else class="m-0 text-secondary">本节没有可用的审核操作</p>
 		</Highlight>
 	</component>
 </template>
@@ -221,7 +221,7 @@ onScopeDispose(
 const title = computed(() => panel.value?.title)
 const hint = computed(() => panel.value?.hint)
 const guidanceUrl = computed(() => panel.value?.guidanceUrl)
-const accessibleTitle = computed(() => `Review ${title.value ?? hint.value ?? ''}`)
+const accessibleTitle = computed(() => `审核 ${title.value ?? hint.value ?? ''}`)
 
 function setInlineDropdownOpen(key: string, open: boolean) {
 	const next = new Set(inlineDropdowns.value)

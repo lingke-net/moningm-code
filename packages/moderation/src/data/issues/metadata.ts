@@ -18,8 +18,8 @@ const environments = Object.keys(ENVIRONMENTS_COPY).filter(
 export const metadataEnvironmentIssue = issue({
 	id: 'metadata-environment',
 	locations: [issueLocation('versions')],
-	title: 'Incorrect environment',
-	category: 'Metadata',
+	title: '运行环境不正确',
+	category: '元数据',
 	message: ({ getSelectValue }) => {
 		const environment = getSelectValue('metadata-correct-environment')
 		const correction =
@@ -43,8 +43,8 @@ export const metadataEnvironmentIssue = issue({
 export const metadataGameVersionsIssue = issue({
 	id: 'metadata-game-versions',
 	locations: [issueLocation('versions')],
-	title: 'Incorrect game versions',
-	category: 'Metadata',
+	title: '游戏版本不正确',
+	category: '元数据',
 	message: gameVersionsMessage,
 	suggestedStatus: 'flagged',
 })
@@ -52,15 +52,15 @@ export const metadataGameVersionsIssue = issue({
 export const metadataLoadersIssue = issue({
 	id: 'metadata-loaders',
 	locations: [issueLocation('versions')],
-	title: 'Incorrect loaders',
-	category: 'Metadata',
+	title: '加载器不正确',
+	category: '元数据',
 	message: loadersMessage,
 	suggestedStatus: 'rejected',
 })
 
 export const metadataReviewPanel = panel({
-	title: 'Metadata',
-	hint: "Are there any issues with this project's metadata?",
+	title: '元数据',
+	hint: '项目的元数据是否存在问题？',
 	icon: DatabaseIcon,
 	maxWidth: '670px',
 	guidanceUrl:
@@ -69,18 +69,18 @@ export const metadataReviewPanel = panel({
 }).content(
 	toggle({
 		issue: metadataGameVersionsIssue,
-		label: 'Game Versions',
+		label: '游戏版本',
 	}),
 	toggle({
 		issue: metadataLoadersIssue,
-		label: 'Loaders',
+		label: '加载器',
 	}),
 	section({
 		shown: ({ projectV3 }) => requiresEnvironmentInfo(projectV3.project_types),
 	}).content(
 		toggle({
 			issue: metadataEnvironmentIssue,
-			label: 'Environment',
+			label: '运行环境',
 		}),
 		section({
 			shown: (ctx) => ctx.selected.issueIds.includes(metadataEnvironmentIssue.id),
@@ -88,14 +88,14 @@ export const metadataReviewPanel = panel({
 			select({
 				issue: metadataEnvironmentIssue,
 				id: 'metadata-correct-environment',
-				label: 'Correct Environment',
-				placeholder: 'Unknown',
+				label: '正确的运行环境',
+				placeholder: '未知',
 				options: [
 					...environments.map((value) => ({
 						value,
 						label: ENVIRONMENTS_COPY[value].title.defaultMessage ?? value,
 					})),
-					{ value: 'mixed', label: 'Mixed' },
+					{ value: 'mixed', label: '混合' },
 				],
 			}),
 		),

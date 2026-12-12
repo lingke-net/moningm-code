@@ -8,7 +8,7 @@ import repeatIp from '../messages/checklist/messages/summary/repeat-ip.md'
 import { issue, panel, section, textarea, toggle } from './component-builders/builders'
 import { issueTargets } from './component-builders/targets'
 
-const panelCategory = 'Summary'
+const panelCategory = '摘要'
 
 export const issueTargetModifySummaryWithOptionalSuggestion = issueTargets.modifySummary(
 	({ getTextValue }) => {
@@ -19,7 +19,7 @@ export const issueTargetModifySummaryWithOptionalSuggestion = issueTargets.modif
 
 export const insufficientSummaryIssue = issue({
 	id: 'summary-insufficient',
-	title: 'Insufficient summary',
+	title: '摘要不充分',
 	category: panelCategory,
 	actions: [issueTargetModifySummaryWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -29,7 +29,7 @@ export const insufficientSummaryIssue = issue({
 
 export const summaryFormattingIssue = issue({
 	id: 'summary-formatting',
-	title: 'Invalid summary formatting',
+	title: '摘要格式无效',
 	category: panelCategory,
 	actions: [issueTargetModifySummaryWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -39,7 +39,7 @@ export const summaryFormattingIssue = issue({
 
 export const nonEnglishSummaryIssue = issue({
 	id: 'summary-non-english',
-	title: 'Non-English summary',
+	title: '摘要非英文',
 	category: panelCategory,
 	actions: [issueTargetModifySummaryWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -49,7 +49,7 @@ export const nonEnglishSummaryIssue = issue({
 
 export const summaryRepeatsIpIssue = issue({
 	id: 'summary-repeat-ip',
-	title: 'Summary repeats the server address',
+	title: '摘要重复了服务器地址',
 	category: panelCategory,
 	actions: [issueTargetModifySummaryWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -59,29 +59,29 @@ export const summaryRepeatsIpIssue = issue({
 
 export const summaryReviewPanel = panel({
 	title: panelCategory,
-	hint: "Is the project's summary sufficient?",
+	hint: '项目的摘要是否充分？',
 	icon: AlignLeftIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf080bfb5e5c7c6211c693b',
 }).content(
 	section().content(
 		toggle({
-			label: 'Insufficient',
+			label: '不充分',
 			issue: insufficientSummaryIssue,
 		}),
 		toggle({
-			label: 'Formatting',
+			label: '格式',
 			issue: summaryFormattingIssue,
 		}),
 		toggle({
-			label: 'Non-english',
+			label: '非英文',
 			issue: nonEnglishSummaryIssue,
 			shown: (ctx) =>
 				!ctx.projectV3.minecraft_java_server ||
 				!!ctx.projectV3.minecraft_server?.languages?.includes('en'),
 		}),
 		toggle({
-			label: 'Repeat of IP',
+			label: '重复服务器地址',
 			issue: summaryRepeatsIpIssue,
 			shown: (ctx) => !!ctx.projectV3.minecraft_server,
 		}),
@@ -99,7 +99,7 @@ export const summaryReviewPanel = panel({
 	}).content(
 		textarea({
 			id: 'summary-suggestion',
-			label: 'Suggestion',
+			label: '建议',
 			maxlength: 256,
 			rows: 3,
 		}),

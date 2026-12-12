@@ -1,4 +1,4 @@
-## Missing Dependencies
+## 缺少依赖
 
-%R5.6%, it is important that relevant dependencies be listed in the dependencies section of your project. \
-Please ensure that all relevant dependencies are included in the Dependencies section of each version of your project.
+%R5.6%，在项目的依赖部分列出相关依赖很重要。\
+请确保项目每个版本的依赖部分都包含所有相关依赖。

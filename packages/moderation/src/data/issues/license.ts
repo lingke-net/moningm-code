@@ -11,8 +11,8 @@ import { issueTargets } from './component-builders/targets'
 
 export const licenseInvalidLinkIssue = issue({
 	id: 'license-invalid-link',
-	title: 'Invalid license link',
-	category: 'License',
+	title: '许可证链接无效',
+	category: '许可证',
 	actions: [issueTargets.modifyLicense()],
 	message: ({ selected }) =>
 		[
@@ -25,8 +25,8 @@ export const licenseInvalidLinkIssue = issue({
 export const licenseNoSourceIssue = issue({
 	id: 'license-no-source',
 	locations: [issueLocation('links'), issueLocation('versions'), issueLocation('license')],
-	title: 'Missing source code',
-	category: 'License',
+	title: '缺少源代码',
+	category: '许可证',
 	message: ({ selected }) =>
 		selected.toggleIds.includes('license-fork') ? noSourceForkMessage : noSourceMessage,
 	suggestedStatus: 'rejected',
@@ -34,37 +34,37 @@ export const licenseNoSourceIssue = issue({
 
 export const sourceRequiredToggle = toggle({
 	issue: licenseNoSourceIssue,
-	label: 'No Source',
+	label: '无源代码',
 	shown: (ctx) =>
 		!ctx.projectV3.minecraft_server &&
 		promptSourceRequired(ctx.projectV3.license.id, ctx.projectV3.project_types),
 })
 
 export const sourceRequiredExtrasSection = section({
-	label: 'Additional reason for source requirements?',
+	label: '源代码要求的其他原因？',
 	shown: (ctx) => ctx.selected.issueIds.includes(licenseNoSourceIssue.id),
 }).content(
 	toggle({
 		shown: (ctx) => !ctx.projectV3.minecraft_server,
 		issue: licenseNoSourceIssue,
-		label: 'No Source: Fork',
+		label: '无源代码：分支',
 		id: 'license-fork',
 		issueCardDisplay: {
-			label: 'No Source: Fork',
+			label: '无源代码：分支',
 		},
 	}),
 )
 
 export const licenseReviewPanel = panel({
-	title: 'License',
-	hint: 'Is this license and link valid?',
+	title: '许可证',
+	hint: '该许可证和链接是否有效？',
 	icon: BookTextIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf080f8805df7d012a8f770',
 }).content(
 	toggle({
 		issue: licenseInvalidLinkIssue,
-		label: 'Invalid Link',
+		label: '链接无效',
 		shown: (ctx) => !ctx.projectV3.minecraft_server && !!ctx.projectV3.license.url,
 	}),
 	toggle({
@@ -73,10 +73,10 @@ export const licenseReviewPanel = panel({
 			ctx.selected.issueIds.includes(licenseInvalidLinkIssue.id) &&
 			!!ctx.projectV3.license.url,
 		issue: licenseInvalidLinkIssue,
-		label: 'Invalid Link: Custom License',
+		label: '链接无效：自定义许可证',
 		id: 'license-custom-license',
 		issueCardDisplay: {
-			label: 'Invalid Link: Custom License',
+			label: '链接无效：自定义许可证',
 		},
 	}),
 	sourceRequiredToggle,

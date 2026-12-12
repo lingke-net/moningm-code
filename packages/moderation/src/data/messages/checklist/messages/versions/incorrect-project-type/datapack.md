@@ -1,3 +1,3 @@
-## Data Packs on Modrinth
+## Modrinth 上的数据包
 
-It looks like you've selected loaders for your Data Pack that are causing it to be marked as a different project type. Data Packs must only be uploaded with the "Data Pack" loader selected. Please re-upload all versions of your data pack and make sure to only select "Data Pack" as the loader.
+看起来你为数据包选择的加载器导致它被标记为其他项目类型。数据包上传时必须只选择“数据包”（Data Pack）加载器。请重新上传数据包的所有版本，并确保只选择“数据包”作为加载器。

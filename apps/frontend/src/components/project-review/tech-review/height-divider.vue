@@ -63,7 +63,7 @@ function keydown(event: KeyboardEvent) {
 		role="separator"
 		tabindex="0"
 		aria-orientation="horizontal"
-		aria-label="Resize traces height"
+		aria-label="调整追踪区域高度"
 		:aria-valuemin="0"
 		:aria-valuemax="maximum"
 		:aria-valuenow="Math.round(paneHeight)"

@@ -11,17 +11,17 @@ import { injectTechReviewDecisions } from '../use-tech-review-decisions'
 import RemainingMenu from './remaining-menu.vue'
 
 const REMAINING_LABELS = {
-	globalSafe: 'All remaining globally safe',
-	localSafe: 'All remaining safe',
-	localUnsafe: 'All remaining malware',
-	globalUnsafe: 'All remaining globally unsafe',
+	globalSafe: '其余全部全局安全',
+	localSafe: '其余全部安全',
+	localUnsafe: '其余全部恶意',
+	globalUnsafe: '其余全部全局不安全',
 } as const
 
 const TRACE_ARIA_LABELS = {
-	globalSafe: 'Global pass',
-	localSafe: 'Local pass',
-	localUnsafe: 'Local fail',
-	globalUnsafe: 'Global fail',
+	globalSafe: '全局通过',
+	localSafe: '本地通过',
+	localUnsafe: '本地不通过',
+	globalUnsafe: '全局不通过',
 } as const
 
 const props = defineProps<{
@@ -51,15 +51,15 @@ const {
 } = injectTechReviewDecisions()
 
 const groupAriaLabel = computed(() => {
-	if (props.variant === 'trace') return 'Trace verdict actions'
-	return props.jar ? 'Remaining JAR trace actions' : 'Remaining trace actions'
+	if (props.variant === 'trace') return '追踪判定操作'
+	return props.jar ? '剩余 JAR 追踪操作' : '剩余追踪操作'
 })
 
 const remainingLabel = computed(() =>
 	props.variant === 'remaining' && props.remainingCount != null
 		? props.remainingCount === 0
-			? 'All traces resolved'
-			: `${props.remainingCount} trace${props.remainingCount === 1 ? '' : 's'} remaining`
+			? '所有追踪均已解决'
+			: `${props.remainingCount} 条追踪待处理`
 		: undefined,
 )
 

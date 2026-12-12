@@ -1,1 +1,1 @@
-- [Functionality](%DISCLOSURES_FAQ_AI_FUNCTIONALITY_LINK%) that relies on or is designed by generative AI.
+- [依赖生成式 AI 或由其设计的功能](%DISCLOSURES_FAQ_AI_FUNCTIONALITY_LINK%)。

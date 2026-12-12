@@ -1,3 +1,3 @@
-Upon review, this project's metadata appears to be reasonably accurate.
+经过审核，此项目的元数据似乎相当准确。
 
-If you have reason to believe this project's information may be mislabeled in some way which makes its use or compatibility with Moningm services needlessly inconvenient, or that this project has been intentionally mislabeled, or otherwise violates [Modrinth's Content Rules](https://modrinth.com/legal/rules) we ask that you create a new report and provide the relevant information, thank you.
+如果你有理由认为此项目的信息可能在某些方面标注有误，导致其使用或与 Moningm 服务的兼容性产生不必要的麻烦，或者此项目被故意错误标注，或以其他方式违反了 [Modrinth 内容规则](https://modrinth.com/legal/rules)，我们要求你创建新的举报并提供相关信息，谢谢。

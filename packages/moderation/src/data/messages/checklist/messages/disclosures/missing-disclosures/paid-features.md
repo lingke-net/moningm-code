@@ -1,1 +1,1 @@
-- [Features locked behind a paywall](%DISCLOSURES_FAQ_PAID_LINK%), donation, or other monetary exchange.
+- [被付费墙、捐赠或其他金钱交易锁定的功能](%DISCLOSURES_FAQ_PAID_LINK%)。

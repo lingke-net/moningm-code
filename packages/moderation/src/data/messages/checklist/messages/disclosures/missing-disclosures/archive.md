@@ -1,1 +1,1 @@
-- [Being archived](%DISCLOSURES_FAQ_ARCHIVE_LINK%), or otherwise no longer receiving updates.
+- [项目已归档](%DISCLOSURES_FAQ_ARCHIVE_LINK%)，或以其他方式不再更新。

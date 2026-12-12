@@ -1,1 +1,1 @@
-- 1.9: Content giving a false impression of endorsement by Moningm or any other person or entity
+- 1.9：让人误以为获得 Moningm 或任何其他个人或实体认可的内容

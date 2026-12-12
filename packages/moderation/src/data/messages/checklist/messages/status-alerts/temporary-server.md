@@ -1,5 +1,5 @@
-## Unsupported Listing
+## 不受支持的项目
 
-Modrinth does not currently support the listing of servers hosted through temporary server hosting platforms or on domains with limited reliability. \
-However, this project can remain unlisted, allowing it to be shared with a direct link. \
-We appreciate your understanding and ask that you **do not resubmit**, thank you.
+Modrinth 目前不支持上架通过临时服务器托管平台托管、或使用可靠性有限的域名的服务器。\
+不过，此项目可以保持未上架状态，以便通过直接链接分享。\
+感谢你的理解，我们要求你 **不要重新提交**，谢谢。

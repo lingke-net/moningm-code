@@ -1,3 +1,3 @@
-Upon review, this project appears to accurately and fully disclose its potentially hazardous features, and we believe no action is necessary at this time.
+经过审核，此项目似乎已准确、完整地披露了其潜在危险功能，我们认为目前无需采取任何措施。
 
-If you have reason to believe a project on Moningm may include undisclosed and potentially hazardous functionality, we ask that you create a new report with significant evidence of malicious activity or of malicious code from the decompiled project.
+如果你有理由认为 Moningm 上的某个项目可能包含未披露的潜在危险功能，我们要求你创建新的举报，并提供明确的恶意活动证据或从反编译项目中获得的恶意代码证据。

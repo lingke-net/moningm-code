@@ -1,1 +1,1 @@
-The current Source link directs to a Page Not Found error, likely because your repository is private. Make sure to set your repository to public before resubmitting your project.
+当前的源代码链接指向了一个“页面未找到”错误，很可能是因为你的仓库是私有的。请确保在重新提交项目前将仓库设为公开。

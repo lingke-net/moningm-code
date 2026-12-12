@@ -4,18 +4,18 @@ import { normalizeProjectNagKind } from '@modrinth/moderation'
 export type LinkValidationWarning = { code: string; text: string }
 
 const fieldNames: Record<string, string> = {
-	issues: 'issue tracker',
-	source: 'source code',
-	wiki: 'wiki',
-	discord: 'Discord invite',
-	site: 'website',
-	store: 'store',
-	license: 'license',
-	description: 'description',
+	issues: '问题跟踪',
+	source: '源码',
+	wiki: 'Wiki',
+	discord: 'Discord 邀请',
+	site: '网站',
+	store: '商店',
+	license: '许可证',
+	description: '简介',
 	patreon: 'Patreon',
 	bmac: 'Buy Me a Coffee',
 	paypal: 'PayPal',
-	github: 'GitHub Sponsors',
+	github: 'GitHub 赞助',
 	kofi: 'Ko-fi',
 }
 
@@ -28,33 +28,33 @@ function warningText(details: Labrinth.Projects.v3.ProjectNag['details']) {
 		otherField === 'description'
 			? undefined
 			: fieldNames[otherField === 'ko-fi' ? 'kofi' : otherField]
-	const other = otherName ? otherName[0].toUpperCase() + otherName.slice(1) : 'another field'
+	const other = otherName ? otherName[0].toUpperCase() + otherName.slice(1) : '另一个字段'
 	if (details.reason === 'unverifiable' && field === 'issues') {
-		return 'Your issue tracker link could not be verified. Check that it is accessible and users are able to create issues.'
+		return '你的问题跟踪链接无法验证。请检查它是否可访问，以及用户能否在其中创建问题。'
 	}
 	switch (details.reason) {
 		case 'global_blocklist_match':
-			return `Your ${name} link uses a prohibited domain. Remove or replace this link.`
+			return `你的${name}链接使用了被禁止的域名。请移除或替换此链接。`
 		case 'external_blocklist_match':
-			return `Your ${field} link is not allowed. Please remove this link, or replace it with something appropriate for the ${field} link type.`
+			return `你的${field}链接不被允许。请移除此链接，或将其替换为适合${field}链接类型的内容。`
 		case 'wrong_field':
-			return `Your ${name} link is not correct for ${name} links. Remove or replace it with the correct link.`
+			return `你的${name}链接与该${name}链接类型不符。请移除或替换为正确的链接。`
 		case 'ip_address':
-			return `Your ${name} link uses an IP address. Use a URL with a domain name.`
+			return `你的${name}链接使用了 IP 地址。请使用带域名的 URL。`
 		case 'malformed':
-			return `Your ${name} link is invalid. Enter a complete HTTPS URL.`
+			return `你的${name}链接无效。请输入完整的 HTTPS URL。`
 		case 'not_in_allowlist':
-			return `Your ${name} link may not be appropriate for the link type. Please ensure that it is suitable for its intended purpose.`
+			return `你的${name}链接可能不适合该链接类型。请确保其符合预期用途。`
 		case 'duplicate':
-			return `Your ${name} link is also used in ${other}. Each link should be listed only once.`
+			return `你的${name}链接也用于${other}。每个链接只应列出一次。`
 		case 'download':
-			return 'Links that start a download are not allowed. Please remove any such links from your description.'
+			return '不允许使用会触发下载的链接。请从简介中移除此类链接。'
 		case 'discord_invite':
-			return 'Your Discord invite is invalid, expired, or does not invite users to a server. Replace it with an active server invite.'
+			return '你的 Discord 邀请无效、已过期，或不是指向服务器的邀请。请替换为有效的服务器邀请。'
 		case 'source_repository':
-			return 'Your source code link must lead to a repository on a supported host platform, or to a self-hosted Gitea/Forgejo service.'
+			return '你的源码链接必须指向受支持托管平台上的仓库，或自托管的 Gitea/Forgejo 服务。'
 		default:
-			return `Your ${name} link could not be verified. Check that it is online and accessible.`
+			return `你的${name}链接无法验证。请检查它是否在线且可访问。`
 	}
 }
 

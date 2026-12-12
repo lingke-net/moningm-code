@@ -1,1 +1,1 @@
-The current Discord invite is set to expire, we strongly recommend setting your public discord invite to be permanent and unlimited.
+当前的 Discord 邀请链接设置为会过期，我们强烈建议将公开的 Discord 邀请设置为永久有效且使用次数不限。

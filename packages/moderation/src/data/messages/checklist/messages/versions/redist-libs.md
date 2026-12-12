@@ -1,5 +1,5 @@
-## Unnecessary redistribution of dependencies
+## 不必要的依赖重新分发
 
-This project appears to include libs or dependencies, unnecessarily redistributing their entire contents.  
-This is often due to an error in project structure or compilation, and in some cases, may violate the copyrights or licensing agreements of these libraries.  
-We ask that you remove all unnecessary files, assets, and code from your project before resubmission.
+此项目似乎包含库或依赖，并多余地重新分发了它们的全部内容。\
+这通常是由于项目结构或编译错误导致的，在某些情况下还可能侵犯这些库的版权或许可协议。\
+我们要求你在重新提交前，从项目中移除所有不必要的文件、素材和代码。

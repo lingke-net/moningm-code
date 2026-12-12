@@ -1,7 +1,7 @@
-## Private Community
+## 私人社区
 
-Under normal circumstances, your server would be rejected due to the issues listed below. \
-However, since your server is intended for a private community, these requirements will be waived so your project can remain Unlisted.
+通常情况下，你的服务器会因下面列出的问题而被拒绝。\
+不过，由于你的服务器面向私人社区，这些要求将被豁免，以便项目可以保持未上架状态。
 
-If you're okay with this, or submitted your server to be unlisted, then no further action is necessary. \
-If you would like public modrinth users to see and connect to your server, please address all moderation concerns before resubmitting.
+如果你接受这一点，或者本来就是为了让服务器保持未上架而提交的，那么无需进一步操作。\
+如果你希望公开的 modrinth 用户能看到并连接你的服务器，请在重新提交前处理完所有审核问题。

@@ -85,7 +85,7 @@ pub async fn list_users(
     let rows = sqlx::query!(
         r#"
         SELECT id, username, email, email_verified, role, badges, avatar_url,
-            created, password IS NOT NULL AS "has_password!", totp_secret IS NOT NULL AS "has_totp!",
+            users.created, password IS NOT NULL AS "has_password!", totp_secret IS NOT NULL AS "has_totp!",
             ul.reason AS "lock_reason?"
         FROM users
         LEFT JOIN user_locks ul ON ul.user_id = users.id
@@ -121,7 +121,7 @@ pub async fn list_users(
         users: rows
             .into_iter()
             .map(|row| AdminUser {
-                id: crate::models::ids::UserId(row.id as u64).to_string(),
+                id: ariadne::ids::UserId(row.id as u64).to_string(),
                 username: row.username,
                 email: row.email,
                 email_verified: row.email_verified,
@@ -226,9 +226,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET username = $1 WHERE id = $2",
             username,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating username")?;
     }
@@ -249,9 +249,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET email = $1 WHERE id = $2",
             email,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating email")?;
     }
@@ -260,9 +260,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET email_verified = $1 WHERE id = $2",
             email_verified,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating email verification")?;
     }
@@ -282,9 +282,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET password = $1 WHERE id = $2",
             password_hash,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating password")?;
         DBSession::remove_all_for_user(target.id, &mut txn)
@@ -308,9 +308,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET avatar_url = $1, raw_avatar_url = NULL WHERE id = $2",
             avatar_url,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating avatar URL")?;
     }
@@ -322,9 +322,9 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET role = $1 WHERE id = $2",
             role,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating role")?;
     }
@@ -333,16 +333,16 @@ pub async fn edit_user(
         sqlx::query!(
             "UPDATE users SET badges = $1 WHERE id = $2",
             badges,
-            target.id,
+            target.id.0,
         )
-        .execute(&mut *txn)
+        .execute(&mut txn)
         .await
         .internal_context("updating badges")?;
     }
 
     if let Some(banned) = body.banned {
         if banned {
-            if DBUserLock::exists(target.id, &mut *txn)
+            if DBUserLock::exists(target.id, &mut txn)
                 .await
                 .internal_context("checking user lock")?
             {
@@ -353,7 +353,7 @@ pub async fn edit_user(
                     body.ban_reason
                         .as_deref()
                         .unwrap_or("No reason provided"),
-                    &mut *txn,
+                    &mut txn,
                 )
                 .await
                 .internal_context("locking user")?;
@@ -362,7 +362,7 @@ pub async fn edit_user(
                 .await
                 .internal_context("revoking banned user sessions")?;
         } else {
-            DBUserLock::delete(target.id, &mut *txn)
+            DBUserLock::delete(target.id, &mut txn)
                 .await
                 .internal_context("unlocking user")?;
         }
@@ -411,7 +411,7 @@ pub async fn set_role(
     sqlx::query!(
         "UPDATE users SET role = $1 WHERE id = $2",
         body.role,
-        target.id,
+        target.id.0,
     )
     .execute(&**pool)
     .await
@@ -461,7 +461,7 @@ pub async fn upload_avatar(
     )
     .await?;
 
-    let user_id = crate::models::ids::UserId(target.id.0 as u64);
+    let user_id = ariadne::ids::UserId(target.id.0 as u64);
     let upload_result = upload_image_optimized(
         &format!("data/{user_id}"),
         FileHostPublicity::Public,
@@ -478,7 +478,7 @@ pub async fn upload_avatar(
         "UPDATE users SET avatar_url = $1, raw_avatar_url = $2 WHERE id = $3",
         upload_result.url,
         upload_result.raw_url,
-        target.id,
+        target.id.0,
     )
     .execute(&**pool)
     .await
@@ -521,7 +521,7 @@ async fn require_admin(
 
 fn admin_user(user: DBUser) -> AdminUser {
     AdminUser {
-        id: crate::models::ids::UserId(user.id.0 as u64).to_string(),
+        id: ariadne::ids::UserId(user.id.0 as u64).to_string(),
         username: user.username,
         email: user.email,
         email_verified: user.email_verified,

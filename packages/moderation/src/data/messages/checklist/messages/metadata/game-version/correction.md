@@ -1,1 +1,1 @@
-This project should have the following game version(s) selected: %GAME_VERSIONS%.
+该项目应选择以下游戏版本：%GAME_VERSIONS%。

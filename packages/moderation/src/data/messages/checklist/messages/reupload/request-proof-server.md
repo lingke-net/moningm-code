@@ -1,7 +1,7 @@
-## Reuploads are forbidden
+## 禁止重新上传
 
-This server appears to have uploaded a Modpack by another creator.
+该服务器似乎上传了其他创作者的整合包。
 
-%R4%, we ask that you provide proof of your permission to distribute this pack on Modrinth. \
-Either implicit permission abiding by the terms of the content's license(s) or explicit permission from the original creator of the pack. \
-Please remember to appropriately credit all external content you've included or forked in your project's derivative content %PROJECT_CONTENT_DISCLOSURES_FLINK%.
+%R4%，我们要求你提供证明，说明你有权在 Modrinth 上分发此整合包。\
+可以是遵守内容许可证条款的默示许可，也可以是整合包原作者的明确许可。\
+请记得在项目的衍生内容%PROJECT_CONTENT_DISCLOSURES_FLINK%中适当署名你所包含或分支的所有外部内容。

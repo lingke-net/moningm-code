@@ -1,5 +1,5 @@
-## Unsupported Listing
+## 不受支持的项目
 
-Modrinth does not support the listing of servers that require players to pay for access or donate to be able to join.
+Modrinth 不支持上架要求玩家付费或捐赠才能加入的服务器。
 
-We ask that you remove such restrictions from your server before resubmission, ensuring that all Moningm users are able to enjoy your server as advertised for free.
+我们要求你在重新提交前移除服务器中的此类限制，确保所有 Moningm 用户都能按宣传免费体验你的服务器。

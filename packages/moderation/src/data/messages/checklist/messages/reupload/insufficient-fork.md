@@ -1,7 +1,7 @@
-## Insufficient Fork
+## 分支依据不足
 
-%R4%, it is important that your project your project abides by the license of and is significantly divergent from the source work.
+%R4%，项目必须遵守源作品的许可证，并且与源作品有显著差异，这一点很重要。
 
-Unfortunately, this project does not appear to meet these requirements. \
-For your project to be published, you can instead provide proof of your explicit permission to distribute this project from the creator(s) of the source work. \
-Remember to appropriately credit all external content you've included or forked in your project's derivative content %PROJECT_CONTENT_DISCLOSURES_FLINK%, this may be required by the license of the source work.
+遗憾的是，此项目似乎不满足这些要求。\
+要让你的项目得以发布，你可以改为提供源作品创作者出具的明确许可证明，证明你可以分发此项目。\
+请记得在项目的衍生内容%PROJECT_CONTENT_DISCLOSURES_FLINK%中适当署名你所包含或分支的所有外部内容，源作品的许可证可能要求这样做。

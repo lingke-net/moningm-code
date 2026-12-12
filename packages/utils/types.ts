@@ -25,6 +25,7 @@ export type ProjectType =
 	| 'shader'
 	| 'plugin'
 	| 'datapack'
+	| 'app'
 	| 'project'
 export type MonetizationStatus = 'monetized' | 'demonetized' | 'force-demonetized'
 

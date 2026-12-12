@@ -1,6 +1,6 @@
-## Minecraft Project Names
+## Minecraft 项目名称
 
-Projects must not use Minecraft's branding or include "Minecraft" as a significant part of the title. \
-Your project's current Name of `%PROJECT_TITLE%` may be confusingly similar to, or imply association with, the game Minecraft. We encourage you to change your project's [Name](%PROJECT_SETTINGS_LINK%) to avoid a potential violation of Minecraft's Usage Guidelines. \
-Abbreviations like "MC" or elaborate titles that do not make the name Minecraft a significant portion of the name are okay. \
-When editing your project's Name, remember to update its [URL](%PROJECT_SETTINGS_LINK%) to match.
+项目不得使用 Minecraft 的品牌，也不得将“Minecraft”作为标题的重要组成部分。\
+你项目当前的名称 `%PROJECT_TITLE%` 可能与游戏 Minecraft 令人混淆地相似，或暗示与 Minecraft 存在关联。我们建议你更改项目的[名称](%PROJECT_SETTINGS_LINK%)，以避免可能违反 Minecraft 使用准则。\
+像“MC”这样的缩写，或不会让 Minecraft 名称在标题中占据重要部分的精心设计的标题是可以的。\
+编辑项目名称时，请记得同步更新项目的[URL](%PROJECT_SETTINGS_LINK%)。

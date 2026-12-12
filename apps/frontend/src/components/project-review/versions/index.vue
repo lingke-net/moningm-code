@@ -33,7 +33,7 @@
 						class="flex flex-wrap items-center gap-x-6 gap-y-2 pl-2.5"
 					>
 						<h2 class="m-0 flex items-center gap-2 text-sm font-semibold text-secondary">
-							Versions
+							版本
 							<span class="text-contrast">{{ versions.length }}</span>
 						</h2>
 						<span class="flex items-center gap-2 text-sm font-semibold text-secondary">
@@ -41,7 +41,7 @@
 							<span class="text-contrast">{{ fileCount }}</span>
 						</span>
 						<span class="flex items-center gap-2 text-sm font-semibold text-secondary">
-							Withheld
+							已暂缓
 							<span :class="withheldCount ? 'text-orange' : 'text-contrast'">{{
 								withheldCount
 							}}</span>
@@ -58,19 +58,19 @@
 						>
 							<ListChevronsDownUpIcon v-if="allExpanded" aria-hidden="true" />
 							<ListChevronsUpDownIcon v-else aria-hidden="true" />
-							{{ allExpanded ? 'Collapse all' : 'Expand all' }}
+							{{ allExpanded ? '全部折叠' : '全部展开' }}
 						</Button>
 					</div>
 				</div>
-				<p v-if="!selection" class="m-0 text-secondary">No project selected</p>
+				<p v-if="!selection" class="m-0 text-secondary">未选择项目</p>
 				<div v-else-if="error || versionsQuery.isError.value" role="alert">
-					<p class="m-0">Could not load project data</p>
+					<p class="m-0">无法加载项目数据</p>
 					<Button @click="retry">Retry</Button>
 				</div>
 				<p v-else-if="isLoading || versionsQuery.isPending.value" role="status" class="m-0">
 					Loading...
 				</p>
-				<p v-else-if="!versions.length" class="m-0 text-secondary">No versions</p>
+				<p v-else-if="!versions.length" class="m-0 text-secondary">暂无版本</p>
 				<template v-else>
 					<VersionCard
 						v-for="version in versions"

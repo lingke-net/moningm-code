@@ -169,7 +169,7 @@ import {
 import CreateLimitAlert from './CreateLimitAlert.vue'
 import RestrictedActionAlert from './RestrictedActionAlert.vue'
 
-type ProjectTypes = 'server' | 'project'
+type ProjectTypes = 'server' | 'project' | 'app'
 interface VisibilityOption {
 	actual: Labrinth.Projects.v2.ProjectStatus
 	display: string
@@ -209,6 +209,10 @@ const messages = defineMessages({
 	typeServer: {
 		id: 'create.project.type-server',
 		defaultMessage: 'Server',
+	},
+	typeApp: {
+		id: 'create.project.type-app',
+		defaultMessage: '软件/程序',
 	},
 	ownerLabel: {
 		id: 'create.project.owner-label',
@@ -311,6 +315,10 @@ const projectTypeOptions = computed<ComboboxOption<ProjectTypes>[]>(() => [
 	{
 		value: 'server',
 		label: formatMessage(messages.typeServer),
+	},
+	{
+		value: 'app',
+		label: formatMessage(messages.typeApp),
 	},
 ])
 const ownerOptions = ref<ComboboxOption<string>[]>([])
@@ -454,7 +462,20 @@ async function createProject() {
 	try {
 		let createdProjectId: string | undefined
 
-		if (projectType.value === 'server') {
+		if (projectType.value === 'app') {
+			const result = await labrinth.projects_v3.createAppProject({
+				base: {
+					name: projectData.title,
+					slug: projectData.slug,
+					summary: projectData.description,
+					description: '',
+					requested_status: projectData.requested_status,
+					organization_id: owner.value !== 'self' ? owner.value : undefined,
+				},
+				app: {},
+			})
+			createdProjectId = result.id
+		} else if (projectType.value === 'server') {
 			const result = await labrinth.projects_v3.createServerProject({
 				base: {
 					name: projectData.title,
@@ -488,7 +509,8 @@ async function createProject() {
 		}
 
 		modal.value?.hide()
-		await router.push(`/project/${slug.value}/settings`)
+		const routeType = projectType.value === 'app' ? 'app' : 'project'
+		await router.push(`/${routeType}/${slug.value}/settings`)
 	} catch (err: unknown) {
 		const error = err as { data?: { description?: string } }
 		addNotification({

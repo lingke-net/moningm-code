@@ -1,7 +1,7 @@
 <template>
 	<section
 		class="project-review relative flex overflow-hidden bg-bg"
-		aria-label="Project Review"
+		aria-label="项目审核"
 		@dblclick="onDividerDoubleClick"
 	>
 		<div class="flex min-h-0 min-w-0 flex-1 flex-col">

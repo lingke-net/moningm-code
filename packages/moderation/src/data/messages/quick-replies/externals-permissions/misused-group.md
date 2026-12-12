@@ -1,2 +1,2 @@
-These files may not be grouped correctly.</br>
-Please ensure that this group only contains files from the same project and author that fall under the same licensing or permissions.
+这些文件的分组可能有误。</br>
+请确保该分组只包含来自同一项目和同一作者、且适用相同许可或权限要求的文件。

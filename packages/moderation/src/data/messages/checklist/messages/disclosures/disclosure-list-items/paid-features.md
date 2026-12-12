@@ -1,1 +1,1 @@
-- [Paid Features](%DISCLOSURES_FAQ_PAID_LINK%).
+- [付费功能](%DISCLOSURES_FAQ_PAID_LINK%)。

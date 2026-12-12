@@ -6,6 +6,7 @@ export const PROJECT_TYPE_ORDER = [
 	'modpack',
 	'plugin',
 	'server',
+	'app',
 	'collection',
 ] as const
 

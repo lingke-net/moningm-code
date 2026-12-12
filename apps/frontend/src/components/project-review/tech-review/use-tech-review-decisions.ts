@@ -160,17 +160,17 @@ export function useTechReviewDecisions(reports: MaybeRefOrGetter<FlattenedFileRe
 		scope: DetailDecisionScope,
 	): string {
 		const action = decision === 'safe' ? 'pass' : 'fail'
-		const scopeLabel = scope === 'global' ? 'Global' : 'Local'
+		const scopeLabel = scope === 'global' ? '全局' : '本地'
 
 		if (scope === 'global' && !canUpdateGlobalDetail(detail)) {
-			return 'Global verdict unavailable for generated trace keys'
+			return '生成的追踪键不支持全局判定'
 		}
 
 		if (isDetailActionSelected(detail, decision, scope)) {
-			return `Unset ${scopeLabel.toLowerCase()} ${action}`
+			return `取消${scopeLabel}${action === 'pass' ? '通过' : '不通过'}`
 		}
 
-		return `${scopeLabel} ${action}`
+		return `${scopeLabel}${action === 'pass' ? '通过' : '不通过'}`
 	}
 
 	async function updateIssueDetails(

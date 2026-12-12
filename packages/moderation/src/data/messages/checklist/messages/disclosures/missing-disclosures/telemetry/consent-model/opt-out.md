@@ -1,1 +1,1 @@
-    - [Consent model](%DISCLOSURES_FAQ_TELEMETRY_CONSENT_LINK%): Opt Out.
+    - [同意模式](%DISCLOSURES_FAQ_TELEMETRY_CONSENT_LINK%)：主动退出。

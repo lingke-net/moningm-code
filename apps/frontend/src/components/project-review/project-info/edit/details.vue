@@ -1,7 +1,7 @@
 <template>
 	<EditModal
 		ref="modal"
-		section="Details"
+		section="详情"
 		:saving="saving"
 		:can-save="canSave"
 		width="32rem"
@@ -11,7 +11,7 @@
 		<div class="flex flex-col gap-6">
 			<div class="flex flex-col gap-2">
 				<label id="project-review-visibility-label" class="font-semibold text-contrast">
-					Visibility
+					可见性
 				</label>
 				<Combobox
 					v-model="visibility"
@@ -23,7 +23,7 @@
 			</div>
 			<div v-if="!project?.minecraft_server" class="flex flex-col gap-2">
 				<label id="project-review-monetization-label" class="font-semibold text-contrast">
-					Monetization
+					盈利状态
 				</label>
 				<Combobox
 					v-model="monetization"
@@ -56,24 +56,24 @@ const currentVisibility = computed<Visibility>(() => project.value?.visibility ?
 const visibilityOptions = [
 	{
 		value: 'public',
-		label: 'Public',
-		subLabel: 'Visible via URL, on your profile, and in search.',
+		label: '公开',
+		subLabel: '可通过 URL、你的个人资料和搜索看到。',
 	},
 	{
 		value: 'unlisted',
-		label: 'Unlisted',
-		subLabel: 'Visible via URL only. Not shown on your profile or in search.',
+		label: '未列出',
+		subLabel: '仅可通过 URL 查看，不会显示在个人资料或搜索中。',
 	},
 	{
 		value: 'private',
-		label: 'Private',
-		subLabel: 'Not publicly visible. Only accessible to project members.',
+		label: '私密',
+		subLabel: '不公开可见，仅项目成员可访问。',
 	},
 ] satisfies { value: Visibility; label: string; subLabel: string }[]
 const monetizationOptions = [
-	{ value: 'monetized', label: 'Monetized' },
-	{ value: 'demonetized', label: 'Demonetized' },
-	{ value: 'force-demonetized', label: 'Force demonetized' },
+	{ value: 'monetized', label: '已盈利' },
+	{ value: 'demonetized', label: '已取消盈利' },
+	{ value: 'force-demonetized', label: '强制取消盈利' },
 ] satisfies { value: MonetizationStatus; label: string }[]
 const patch = computed<Labrinth.Projects.v3.EditProjectRequest>(() => {
 	const result: Labrinth.Projects.v3.EditProjectRequest = {}

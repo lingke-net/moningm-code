@@ -1,33 +1,33 @@
-## Obfuscation on Modrinth
+## Modrinth 上的代码混淆
 
-To ensure the safety of all Moningm users, projects may only be uploaded with obfuscated code under specific circumstances.</br>
+为确保所有 Moningm 用户的安全，项目只有在特定情况下才能上传含混淆代码的内容。</br>
 
-- Projects that use third-party code or assets required by law or licensing restrictions to remain obfuscated.
-- Projects where the obfuscation demonstrably benefits end users in a way critical to its functionality or safety.
-- Projects where obfuscation is required to prevent the bypass of critical authorization checks.
+- 因法律或许可限制而必须保持混淆的第三方代码或素材。
+- 混淆能明显为用户带来对其功能或安全至关重要的好处的项目。
+- 必须通过混淆来防止绕过关键授权检查的项目。
 
-### Uploading your project to Moningm without obfuscation
+### 在不使用混淆的情况下将项目上传到 Moningm
 
-If your project does NOT qualify for one of the above exemptions, we ask that you:
+如果你的项目不符合上述任何豁免条件，我们要求你：
 
-- Remove the use of obfuscation from your project.
-- Remove all versions containing obfuscated code from your project before resubmission.
+- 从项目中移除混淆的使用。
+- 在重新提交前，从项目中移除所有包含混淆代码的版本。
 
-### Uploading your qualifying project with obfuscation
+### 上传符合条件且使用混淆的项目
 
-If you believe your project should be permitted to use obfuscation, you must follow all steps when resubmitting your project:
+如果你认为你的项目应当被允许使用混淆，你在重新提交项目时必须完成以下所有步骤：
 
-- Provide sufficient evidence that your project falls into one of the allowed exemptions.
-- Ensure that our moderation team is able to verify the safety of your source code and that compiled outputs match provided sources.
+- 提供充分的证据，证明你的项目属于允许的豁免情形之一。
+- 请确保我们的审核团队能够验证你源代码的安全性，并确保编译输出与提供的源代码一致。
 
-We understand that you may not want to publish the source code for this project, so you are welcome to share it privately to the [Modrinth Content Moderation Team](https://github.com/ModrinthModeration) on GitHub.</br>
-Please be aware that you will be required to maintain up-to-date sources indefinitely, your project may be rejected without warning if our moderation team is unable to confirm that any version of your project originates from verifiably safe sources.
+我们理解你可能不想公开此项目的源代码，因此欢迎你私下分享给 GitHub 上的 [Modrinth 内容审核团队](https://github.com/ModrinthModeration)。</br>
+请注意，你将需要无限期地维护最新的源代码；如果我们的审核团队无法确认你的项目的任何版本来自可验证的安全来源，你的项目可能会在未提前通知的情况下被拒绝。
 
-We strongly recommend that you use an automated build system to ensure that your project's outputs verifiably originate from the provided source code and are always identical to the files uploaded to Modrinth.</br>
+我们强烈建议你使用自动化构建系统，以确保项目的输出可验证地来自所提供的源代码，并且始终与上传到 Modrinth 的文件一致。</br>
 
-Alternatively, please ensure your provided sources contain:
+或者，请确保你提供的源代码包含：
 
-- Instructions to reliably produce both non-obfuscated and obfuscated builds within a fresh environment.
-- No non-deterministic obfuscation methods.
+- 在全新环境中可靠地生成未混淆和已混淆构建的说明。
+- 不包含非确定性的混淆方法。
 
-Finally, please note that we broadly discourage the use of obfuscation and advise against it unless absolutely required, and that the review of your project will require significantly more time when obfuscation is used.
+最后请注意，我们总体上不鼓励使用混淆，除非绝对必要，否则不建议使用；而且当项目使用混淆时，审核将需要明显更多的时间。

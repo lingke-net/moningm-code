@@ -1,7 +1,7 @@
 <template>
 	<EditModal
 		ref="modal"
-		section="Links"
+		section="链接"
 		:saving="saving"
 		:can-save="canSave"
 		width="52rem"
@@ -17,14 +17,14 @@
 					<TeleportOverflowMenu
 						v-if="section.id === 'donations' && section.rows.length > 0"
 						:options="donationPlatformOptions"
-						label="Add link"
+						label="添加链接"
 						:disabled="saving || donationPlatformOptions.length === 0"
 						:icon-only="false"
 						type="outlined"
 						placement="bottom-end"
 					>
 						<PlusIcon aria-hidden="true" />
-						Add link
+						添加链接
 					</TeleportOverflowMenu>
 				</div>
 				<Table
@@ -37,14 +37,11 @@
 						<span class="ml-3.5">{{ column.label }}</span>
 					</template>
 					<template #empty-state>
-						<EmptyState
-							description="Add donation links for users to support you directly."
-							class="my-4"
-						>
+						<EmptyState description="添加捐赠链接，让用户可以直接支持你。" class="my-4">
 							<template #actions>
 								<TeleportOverflowMenu
 									:options="donationPlatformOptions"
-									label="Add link"
+									label="添加链接"
 									:disabled="saving || donationPlatformOptions.length === 0"
 									:icon-only="false"
 									type="outlined"
@@ -52,7 +49,7 @@
 									class="-mt-4"
 								>
 									<PlusIcon aria-hidden="true" />
-									Add link
+									添加链接
 								</TeleportOverflowMenu>
 							</template>
 						</EmptyState>
@@ -68,9 +65,7 @@
 								:id="row.inputId"
 								:model-value="row.value"
 								:type="row.donation?.mode === 'username' ? 'text' : 'url'"
-								:placeholder="
-									row.donation ? donationPlaceholder(row.donation) : 'Enter a valid URL'
-								"
+								:placeholder="row.donation ? donationPlaceholder(row.donation) : '请输入有效的 URL'"
 								:maxlength="2048"
 								:disabled="saving"
 								:aria-describedby="`${row.inputId}-help`"
@@ -91,10 +86,10 @@
 								@update:value="changeDonationMode(row.donation, $event)"
 							/>
 							<IconButton
-								v-tooltip="visitUrl(row.url) ? `Visit ${visitUrl(row.url)}` : null"
+								v-tooltip="visitUrl(row.url) ? `访问 ${visitUrl(row.url)}` : null"
 								type="base"
 								class="shrink-0"
-								:label="`Visit ${visitUrl(row.url)}`"
+								:label="`访问 ${visitUrl(row.url)}`"
 								:disabled="!visitUrl(row.url)"
 								@mousedown.stop
 								@click.stop="visitLink(row.url)"
@@ -103,10 +98,10 @@
 							</IconButton>
 							<IconButton
 								v-if="row.donation"
-								v-tooltip="'Remove donation link'"
+								v-tooltip="'移除捐赠链接'"
 								type="base"
 								class="shrink-0"
-								label="Remove donation link"
+								label="移除捐赠链接"
 								:disabled="saving"
 								@click.stop="removeDonation(row.donation)"
 							>
@@ -118,7 +113,7 @@
 				</Table>
 			</section>
 			<p v-if="!urlsValid" class="m-0 text-sm text-red" role="alert">
-				Enter valid HTTP or HTTPS URLs before saving.
+				保存前请输入有效的 HTTP 或 HTTPS URL。
 			</p>
 		</div>
 	</EditModal>
@@ -191,29 +186,29 @@ const visibleFields = computed<EditableLinkField[]>(() =>
 )
 const fieldMessages = computed(() => ({
 	issues: {
-		title: 'Issue tracker',
-		description: 'A place for users to report bugs, issues, and concerns about your project.',
+		title: '问题跟踪',
+		description: '供用户报告项目错误、问题和疑虑的地方。',
 	},
 	source: {
-		title: 'Source code',
-		description: 'A page/repository containing the source code for your project',
+		title: '源码',
+		description: '包含项目源码的页面或仓库',
 	},
 	wiki: {
-		title: 'Wiki page',
-		description: 'A page containing information, documentation, and help for the project.',
+		title: 'Wiki 页面',
+		description: '包含项目信息、文档和帮助的页面。',
 	},
 	discord: {
-		title: 'Discord invite',
-		description: 'An invitation link to your Discord server.',
+		title: 'Discord 邀请',
+		description: '指向你的 Discord 服务器的邀请链接。',
 	},
-	site: { title: 'Website', description: "Your server's official website." },
+	site: { title: '网站', description: '你的服务器的官方网站。' },
 	store: {
-		title: 'Store',
-		description: "A link to your server's store or shop.",
+		title: '商店',
+		description: '指向你的服务器商店或商铺的链接。',
 	},
 }))
 const donationModeTabs = computed(() => [
-	{ value: 'username', label: 'Username' },
+	{ value: 'username', label: '用户名' },
 	{ value: 'url', label: 'URL' },
 ])
 const donationPlatformOptions = computed(() =>
@@ -228,7 +223,7 @@ const donationPlatformOptions = computed(() =>
 const linkColumns = computed<TableColumn<'name' | 'url'>[]>(() => [
 	{
 		key: 'name',
-		label: 'Link type',
+		label: '链接类型',
 		width: '12rem',
 		cellClass: 'pr-3 py-3',
 	},
@@ -254,7 +249,7 @@ const linkRows = computed<LinkTableRow[]>(() => [
 				id: `donation-${donation.key}`,
 				inputId: `project-review-donation-${donation.key}`,
 				name: donationPlatformTitle(donation),
-				description: 'Add donation links for users to support you directly.',
+				description: '添加捐赠链接，让用户可以直接支持你。',
 				value: donation.input,
 				url: donation.url,
 				donation,
@@ -263,7 +258,7 @@ const linkRows = computed<LinkTableRow[]>(() => [
 const linkSections = computed(() => [
 	{
 		id: 'links',
-		title: 'Links',
+		title: '链接',
 		columns: linkColumns.value,
 		rows: linkRows.value.filter((row) => row.field),
 	},
@@ -272,10 +267,10 @@ const linkSections = computed(() => [
 		: [
 				{
 					id: 'donations',
-					title: 'Donation links',
+					title: '捐赠链接',
 					columns: linkColumns.value.map((column) => ({
 						...column,
-						label: column.key === 'name' ? 'Platform' : 'Link',
+						label: column.key === 'name' ? '平台' : '链接',
 					})),
 					rows: linkRows.value.filter((row) => row.donation),
 				},
@@ -332,8 +327,8 @@ function donationPlatformTitle(row: DonationRow) {
 }
 
 function donationPlaceholder(row: DonationRow) {
-	if (row.mode !== 'username') return 'Enter a valid URL'
-	return `Enter your ${donationPlatformTitle(row)} username`
+	if (row.mode !== 'username') return '请输入有效的 URL'
+	return `输入你的${donationPlatformTitle(row)}用户名`
 }
 
 function visitUrl(value: string) {

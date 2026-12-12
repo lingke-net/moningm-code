@@ -1,3 +1,3 @@
-The link provided does not direct to a publicly accessible forum, or our moderators are unable to review this proof.
+所提供的链接未指向可公开访问的论坛，或我们的审核人员无法查看此证明。
 
-Please provide other evidence, such as a screenshot or a link to publicly available information.
+请提供其他证据，例如截图或指向公开可查信息的链接。

@@ -22,22 +22,22 @@
 				<TagItem
 					v-if="withheld"
 					class="!border-orange-highlight !bg-orange-highlight font-semibold capitalize !text-orange"
-					>Withheld</TagItem
+					>已暂缓</TagItem
 				>
 				<TagItem v-if="version.status !== 'listed'">{{
-					versionLabels[version.status] ?? 'Unknown'
+					versionLabels[version.status] ?? '未知'
 				}}</TagItem>
 			</div>
 			<div class="ml-auto flex flex-wrap items-center justify-end gap-1.5 text-sm text-secondary">
 				<span>{{
 					version.dependencies.length === 1
-						? `${version.dependencies.length} dep`
-						: `${version.dependencies.length} deps`
+						? `${version.dependencies.length} 个依赖`
+						: `${version.dependencies.length} 个依赖`
 				}}</span>
 				<BulletDivider aria-hidden="true" />
 				<span
 					class="inline-flex items-center gap-1"
-					:title="`${'Downloads'}: ${formatNumber(version.downloads)}`"
+					:title="`下载量：${formatNumber(version.downloads)}`"
 				>
 					<DownloadIcon class="size-4" aria-hidden="true" />{{
 						formatCompactNumber(version.downloads)
@@ -51,8 +51,8 @@
 					<EditVersionMenu v-if="editable" color="default" size="sm" @edit="emit('edit', $event)" />
 					<Button
 						v-if="version.files.length"
-						v-tooltip="'Open files in Slicer'"
-						aria-label="Open files in Slicer"
+						v-tooltip="'在 Slicer 中打开文件'"
+						aria-label="在 Slicer 中打开文件"
 						:loading="loadingSlicerButton === 'version'"
 						type="quiet"
 						circular
@@ -68,9 +68,9 @@
 						<CoffeeIcon v-else aria-hidden="true" />
 					</Button>
 					<ButtonLink
-						v-tooltip="'View version'"
+						v-tooltip="'查看版本'"
 						:to="versionHref"
-						aria-label="View version"
+						aria-label="查看版本"
 						target="_blank"
 						type="quiet"
 						circular
@@ -97,7 +97,7 @@
 					</div>
 					<div class="flex flex-wrap items-center gap-0.5 text-sm text-secondary">
 						<span v-if="!file.primary" class="mr-1">{{
-							file.file_type && file.file_type !== 'unknown' ? fileTypes[file.file_type] : 'Unknown'
+							file.file_type && file.file_type !== 'unknown' ? fileTypes[file.file_type] : '未知'
 						}}</span>
 						<Button
 							v-if="archiveForFile(file)"
@@ -105,12 +105,12 @@
 							size="sm"
 							@click="openInTechReview(file)"
 						>
-							Open in tech review
+							在技术审核中打开
 						</Button>
 						<TeleportOverflowMenu
 							type="quiet"
 							size="sm"
-							label="More options"
+							label="更多选项"
 							:options="fileActions(file)"
 						>
 							<template #open-slicer="{ option }">
@@ -146,15 +146,15 @@
 						<dl
 							class="m-0 mt-1 grid min-w-0 grid-cols-[minmax(0,max-content)_minmax(0,1fr)] items-baseline gap-x-9 gap-y-2.5"
 						>
-							<dt class="font-medium text-secondary">Version Number</dt>
+							<dt class="font-medium text-secondary">版本号</dt>
 							<dd class="m-0 min-w-0 break-all">
 								{{ version.version_number }}
 							</dd>
-							<dt class="font-medium text-secondary">Version Subtitle</dt>
+							<dt class="font-medium text-secondary">版本副标题</dt>
 							<dd class="m-0 min-w-0 break-words">{{ version.name }}</dd>
-							<dt class="font-medium text-secondary">Version ID</dt>
+							<dt class="font-medium text-secondary">版本 ID</dt>
 							<dd class="m-0 min-w-0"><CopyCode :text="version.id" /></dd>
-							<dt class="self-center font-medium text-secondary">Published by</dt>
+							<dt class="self-center font-medium text-secondary">发布者</dt>
 							<dd class="m-0 min-w-0 self-center break-words">
 								<NuxtLink
 									:to="`/user/${version.author_id}`"
@@ -211,25 +211,23 @@
 										v-if="version.dependencies.length > 8"
 										v-model="dependencySearch"
 										:icon="SearchIcon"
-										placeholder="Search dependencies…"
-										aria-label="Search dependencies…"
+										placeholder="搜索依赖项……"
+										aria-label="搜索依赖项……"
 										wrapper-class="mb-2 mt-1 w-full"
 										clearable
 									/>
 									<div class="mb-2.5 max-h-[360px] overflow-y-auto">
-										<p v-if="!version.dependencies.length" class="m-0 text-secondary">
-											No dependencies
-										</p>
+										<p v-if="!version.dependencies.length" class="m-0 text-secondary">无依赖</p>
 										<p v-else-if="dependenciesQuery.isPending.value" role="status" class="m-0">
 											Loading...
 										</p>
 										<div v-else-if="dependenciesQuery.isError.value" role="alert">
-											<p class="m-0">Could not load project data</p>
+											<p class="m-0">无法加载项目数据</p>
 											<Button @click="dependenciesQuery.refetch()">Retry</Button>
 										</div>
 										<div v-else class="flex flex-col gap-1.5">
 											<p v-if="!filteredDependencies.length" class="m-0 text-secondary">
-												No matching dependencies
+												没有匹配的依赖
 											</p>
 											<div
 												v-for="(context, index) in filteredDependencies"
@@ -309,10 +307,10 @@
 							<h3 class="m-0 py-2 text-sm font-medium text-primary">Changelog</h3>
 							<p v-if="detailQuery.isPending.value" role="status" class="m-0">Loading...</p>
 							<div v-else-if="detailQuery.isError.value" role="alert">
-								<p class="m-0">Could not load project data</p>
+								<p class="m-0">无法加载项目数据</p>
 								<Button @click="detailQuery.refetch()">Retry</Button>
 							</div>
-							<p v-else class="m-0 text-secondary">No changelog</p>
+							<p v-else class="m-0 text-secondary">无更新日志</p>
 						</div>
 					</section>
 				</div>
@@ -382,27 +380,27 @@ import { injectProjectReviewContext } from '../layout/context'
 import { useReviewInteraction } from '../shortcuts'
 
 const versionLabels = {
-	listed: 'Listed',
-	archived: 'Archived',
-	draft: 'Draft',
-	unlisted: 'Unlisted',
-	scheduled: 'Scheduled',
-	unknown: 'Unknown',
-	required: 'Required',
-	optional: 'Optional',
-	incompatible: 'Incompatible',
-	embedded: 'Embedded',
+	listed: '已上架',
+	archived: '已归档',
+	draft: '草稿',
+	unlisted: '未列出',
+	scheduled: '已计划',
+	unknown: '未知',
+	required: '必需',
+	optional: '可选',
+	incompatible: '不兼容',
+	embedded: '内嵌',
 }
-const versionChannels = { release: 'Release', beta: 'Beta', alpha: 'Alpha' }
+const versionChannels = { release: '正式版', beta: 'Beta', alpha: 'Alpha' }
 const fileTypes = {
-	primary: 'Primary',
-	unknown: 'Other',
-	'required-resource-pack': 'Required resource pack',
-	'optional-resource-pack': 'Optional resource pack',
-	'sources-jar': 'Sources jar',
-	'dev-jar': 'Dev jar',
-	'javadoc-jar': 'Javadocs jar',
-	signature: 'Signature file',
+	primary: '主要',
+	unknown: '其他',
+	'required-resource-pack': '必需资源包',
+	'optional-resource-pack': '可选资源包',
+	'sources-jar': '源码 jar',
+	'dev-jar': '开发 jar',
+	'javadoc-jar': 'Javadoc jar',
+	signature: '签名文件',
 }
 const props = defineProps<{
 	version: Labrinth.Versions.v3.Version
@@ -590,18 +588,18 @@ function fileActions(file: VersionFile): ButtonMenuOption[] {
 	const options: ButtonMenuOption[] = [
 		{
 			id: 'view-c2pa-info',
-			label: 'View C2PA info',
+			label: '查看 C2PA 信息',
 			icon: ScanEyeIcon,
 			action: () => emit('scan-ai', file.url),
 		},
 		{
 			id: 'open-slicer',
-			label: 'Open in Slicer',
+			label: '在 Slicer 中打开',
 			icon: CoffeeIcon,
 			disabled: loadingSlicerButton.value === file.url,
 			action: () => openInSlicer([file.url], file.url),
 			trailingAction: {
-				label: 'Open in Slicer in a new tab',
+				label: '在新标签页中打开 Slicer',
 				icon: ExternalIcon,
 				action: (event) => {
 					const element = event.currentTarget as HTMLElement
@@ -619,7 +617,7 @@ function fileActions(file: VersionFile): ButtonMenuOption[] {
 		if (!hash) continue
 		options.push({
 			id: `copy-${algorithm}`,
-			label: `Copy ${algorithm === 'sha1' ? 'SHA-1' : 'SHA-512'}`,
+			label: `复制 ${algorithm === 'sha1' ? 'SHA-1' : 'SHA-512'}`,
 			icon: ClipboardCopyIcon,
 			action: () => navigator.clipboard.writeText(hash),
 		})
@@ -627,7 +625,7 @@ function fileActions(file: VersionFile): ButtonMenuOption[] {
 	options.push({
 		id: 'download',
 		type: 'link',
-		label: 'Download',
+		label: '下载',
 		icon: DownloadIcon,
 		href: file.url,
 		download: file.filename,

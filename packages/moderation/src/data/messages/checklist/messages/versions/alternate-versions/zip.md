@@ -1,5 +1,5 @@
-## Incorrect Additional Files
+## 附加文件不正确
 
-%R5.7%, the additional files section should only be used for specific designated purposes such as a `Sources.jar`. \
-Modrinth does not support the upload of modpacks in the `.zip` format, as this may cause issues for Moningm users or distribute copyrighted content without the proper permissions. \
-If you would like to upload a server-specific version of your modpack, consider creating a separate Modpack project.
+%R5.7%，附加文件部分只应用于特定指定用途，例如 `Sources.jar`。\
+Modrinth 不支持以 `.zip` 格式上传整合包，因为这可能给 Moningm 用户带来问题，或在没有适当权限的情况下分发受版权保护的内容。\
+如果你想上传整合包的服务器专用版本，请考虑创建一个单独的整合包项目。

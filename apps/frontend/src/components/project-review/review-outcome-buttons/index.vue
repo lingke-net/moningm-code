@@ -5,7 +5,7 @@
 	/>
 	<div v-else-if="project" class="flex shrink-0 flex-wrap gap-1.5">
 		<span v-if="sendIssuesAsThreadMessage" class="w-full text-xs text-secondary">
-			Send issues as thread message
+			将问题作为讨论消息发送
 		</span>
 		<Tooltip
 			v-for="action in actions"
@@ -50,11 +50,11 @@
 			class="flex grow basis-0"
 		>
 			<Button class="grow" :disabled="!actionAvailable('reject')" @click="failLater">
-				<span>Fail later</span>
+				<span>稍后判定失败</span>
 				<ChevronRightIcon class="-mr-2" aria-hidden="true" />
 			</Button>
 		</Tooltip>
-		<TeleportOverflowMenu label="More options" :options="overflowActions" :circular="false">
+		<TeleportOverflowMenu label="更多选项" :options="overflowActions" :circular="false">
 			<MoreHorizontalIcon aria-hidden="true" />
 		</TeleportOverflowMenu>
 	</div>
@@ -120,21 +120,21 @@ const advancingAction = ref<OutcomeAction | 'fail-later'>()
 const standardActions = computed(() => [
 	{
 		id: 'approve' as const,
-		label: 'Approve',
+		label: '批准',
 		keybind: 'approve-project',
 		type: 'colored' as const,
 		color: 'green' as const,
 	},
 	{
 		id: 'withhold' as const,
-		label: 'Withhold',
+		label: '暂缓',
 		keybind: 'withhold-project',
 		type: 'outlined' as const,
 		color: 'orange' as const,
 	},
 	{
 		id: 'reject' as const,
-		label: 'Reject',
+		label: '驳回',
 		keybind: 'reject-project',
 		type: 'outlined' as const,
 		color: 'red' as const,
@@ -145,13 +145,13 @@ const actions = computed(() =>
 		? [
 				{
 					id: 'tech-review-pass' as const,
-					label: 'Pass',
+					label: '通过',
 					type: 'colored' as const,
 					color: 'green' as const,
 				},
 				{
 					...standardActions.value[2],
-					label: 'Fail',
+					label: '不通过',
 					type: 'colored' as const,
 				},
 			]
@@ -159,9 +159,9 @@ const actions = computed(() =>
 )
 
 const busyDisabledReason = computed(() => {
-	if (heldBy.value) return 'This project is locked by another reviewer.'
-	if (generating.value) return 'Wait for issue messages to finish generating.'
-	if (advancingAction.value !== undefined) return 'Wait for the current review action to finish.'
+	if (heldBy.value) return '此项目已被其他审核员锁定。'
+	if (generating.value) return '请等待问题消息生成完成。'
+	if (advancingAction.value !== undefined) return '请等待当前审核操作完成。'
 	return undefined
 })
 
@@ -171,7 +171,7 @@ function actionTooltip(outcome: OutcomeAction) {
 	if (submissionDisabledReason.value) return submissionDisabledReason.value
 	if (outcome === 'tech-review-pass') return techReviewPassDisabledReason.value
 	if (outcome === 'reject' && techReviewMode.value) return techReviewRejectDisabledReason.value
-	if (alreadyInState(outcome)) return 'This project already has this outcome.'
+	if (alreadyInState(outcome)) return '此项目已具有该结果。'
 	if (outcome === 'approve') return approvalDisabledReason.value
 	return undefined
 }
@@ -181,7 +181,7 @@ const overflowActions = computed(() => [
 		? [
 				{
 					id: 'approve',
-					label: 'Approve',
+					label: '批准',
 					tone: 'green' as const,
 					icon: CheckIcon,
 					hoverFilled: true,
@@ -191,7 +191,7 @@ const overflowActions = computed(() => [
 				},
 				{
 					id: 'reject',
-					label: 'Reject',
+					label: '驳回',
 					tone: 'red' as const,
 					icon: XIcon,
 					hoverFilled: true,
@@ -203,7 +203,7 @@ const overflowActions = computed(() => [
 		: []),
 	{
 		id: 'add-issues',
-		label: sendIssuesAsThreadMessage.value ? 'Send issues thread message' : 'Add issues on project',
+		label: sendIssuesAsThreadMessage.value ? '发送问题讨论消息' : '在项目中添加问题',
 		tone: 'orange' as const,
 		icon: PlusIcon,
 		action: () => submitIssues(),
@@ -218,7 +218,7 @@ const overflowActions = computed(() => [
 	project.value?.in_review
 		? {
 				id: 'withdraw-from-review',
-				label: 'Withdraw from review',
+				label: '撤回审核',
 				tone: 'orange' as const,
 				icon: XCircleIcon,
 				hoverFilled: true,
@@ -228,7 +228,7 @@ const overflowActions = computed(() => [
 			}
 		: {
 				id: 'send-to-review',
-				label: 'Send to review',
+				label: '提交审核',
 				tone: 'orange' as const,
 				icon: ScaleIcon,
 				hoverFilled: true,

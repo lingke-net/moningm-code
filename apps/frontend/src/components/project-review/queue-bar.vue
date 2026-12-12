@@ -1,23 +1,21 @@
 <template>
 	<footer class="shrink-0 border-0 border-t border-solid border-divider text-sm">
-		<div v-if="navigationError" role="alert" class="px-3 py-2 text-red">
-			Could not change projects. Please try again
-		</div>
+		<div v-if="navigationError" role="alert" class="px-3 py-2 text-red">无法切换项目，请重试</div>
 		<nav
 			class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-2 pr-2.5 text-secondary"
-			aria-label="Review queue navigation"
+			aria-label="审核队列导航"
 			:aria-busy="busy"
 		>
 			<div class="flex items-center gap-3 font-medium" aria-live="polite">
 				<div class="flex">
 					<button
 						v-tooltip="{
-							text: 'Settings',
+							text: '设置',
 							delay: 500,
 						}"
 						type="button"
 						class="queue-action"
-						aria-label="Settings"
+						aria-label="设置"
 						@click="settingsModal?.show($event)"
 					>
 						<SettingsIcon aria-hidden="true" />
@@ -30,12 +28,12 @@
 					>
 						<button
 							v-tooltip="{
-								text: 'Panel layout',
+								text: '面板布局',
 								delay: 500,
 							}"
 							type="button"
 							class="queue-action"
-							aria-label="Panel layout"
+							aria-label="面板布局"
 							:aria-expanded="panelMenuOpen"
 						>
 							<LayoutPanelLeftIcon aria-hidden="true" />
@@ -49,7 +47,7 @@
 									@click="runPanelAction(resetPanelLayout, hide)"
 								>
 									<RotateCounterClockwiseIcon aria-hidden="true" />
-									Reset panel layout
+									重置面板布局
 								</Button>
 								<Button
 									v-if="hasPopouts"
@@ -58,19 +56,19 @@
 									@click="runPanelAction(closeExternalPanels, hide)"
 								>
 									<MonitorXIcon aria-hidden="true" />
-									Close popout windows
+									关闭弹出窗口
 								</Button>
 							</div>
 						</template>
 					</FloatingMenu>
 					<button
 						v-tooltip="{
-							text: 'Toggle tech review mode',
+							text: '切换技术审核模式',
 							delay: 500,
 						}"
 						type="button"
 						class="queue-action"
-						aria-label="Toggle tech review mode"
+						aria-label="切换技术审核模式"
 						:aria-pressed="techReviewMode"
 						@click="techReviewMode = !techReviewMode"
 					>
@@ -80,10 +78,10 @@
 					</button>
 					<button
 						v-if="maliciousFiles.length"
-						v-tooltip="{ text: 'Open malicious files summary', delay: 500 }"
+						v-tooltip="{ text: '打开恶意文件摘要', delay: 500 }"
 						type="button"
 						class="queue-action"
-						aria-label="Open malicious files summary"
+						aria-label="打开恶意文件摘要"
 						@click="showMaliciousSummary()"
 					>
 						<FileExclamationPointIcon aria-hidden="true" />
@@ -122,7 +120,7 @@
 			<div class="flex items-center gap-1">
 				<template v-if="settings.get(moderationSettings.General.ShowProjectReviewTimer)">
 					<span class="text-xs font-medium">
-						<span> Reviewing for </span>
+						<span> 已审核时长 </span>
 						<span
 							class="tabular-nums"
 							:class="
@@ -146,7 +144,7 @@
 							<KbdChip keybind="review-exit" tooltip-content />
 						</div>
 					</template>
-					<button type="button" class="queue-action" :disabled="busy" @click="exit">Exit</button>
+					<button type="button" class="queue-action" :disabled="busy" @click="exit">退出</button>
 				</Tooltip>
 				<span class="mx-1.5 h-5 w-px bg-divider" aria-hidden="true" />
 				<Tooltip :delay="750">
@@ -162,7 +160,7 @@
 						@click="back"
 					>
 						<LeftArrowIcon class="mb-px" />
-						Back
+						上一个
 					</button>
 				</Tooltip>
 				<Tooltip :delay="750">
@@ -177,17 +175,17 @@
 						:disabled="disabled || (!inQueue && !completed)"
 						@click="next"
 					>
-						{{ completed ? (remaining.length ? 'Next' : 'Finish') : 'Skip' }}
+						{{ completed ? (remaining.length ? '下一个' : '完成') : '跳过' }}
 						<RightArrowIcon class="mb-px" />
 					</button>
 				</Tooltip>
 			</div>
 		</nav>
 	</footer>
-	<TabbedModal ref="settingsModal" header="Settings" :tabs="settingsTabs" width="60rem">
+	<TabbedModal ref="settingsModal" header="设置" :tabs="settingsTabs" width="60rem">
 		<template v-if="!isLocal" #footer>
 			<p class="m-0 shrink-0 break-words text-xs text-secondary">
-				Based on
+				基于
 				<a
 					v-if="config.public.owner && config.public.branch"
 					class="hover:underline"
@@ -273,7 +271,7 @@ const settingsTabs: TabbedModalTab[] = [
 	{
 		name: {
 			id: 'moderation.project-review.generalSettings',
-			defaultMessage: 'General',
+			defaultMessage: '常规',
 		},
 		icon: SettingsIcon,
 		content: ModerationSettings,
@@ -281,7 +279,7 @@ const settingsTabs: TabbedModalTab[] = [
 	{
 		name: {
 			id: 'moderation.project-review.techReviewSettings',
-			defaultMessage: 'Tech review',
+			defaultMessage: '技术审核',
 		},
 		icon: LayoutPanelLeftIcon,
 		content: ModerationTechReview,
@@ -289,7 +287,7 @@ const settingsTabs: TabbedModalTab[] = [
 	{
 		name: {
 			id: 'moderation.project-review.appearanceSettings',
-			defaultMessage: 'Appearance',
+			defaultMessage: '外观',
 		},
 		icon: PaletteIcon,
 		content: ModerationAppearance,
@@ -297,7 +295,7 @@ const settingsTabs: TabbedModalTab[] = [
 	{
 		name: {
 			id: 'moderation.project-review.keybindsSettings',
-			defaultMessage: 'Keybinds',
+			defaultMessage: '快捷键',
 		},
 		icon: KeyboardIcon,
 		content: ModerationKeybinds,
@@ -323,32 +321,32 @@ const {
 
 const disabled = computed(() => busy.value || isLoading.value || !queue.hydrated)
 const queueSearches = ref<Record<string, string>>({
-	Complete: '',
-	Skipped: '',
-	Remaining: '',
+	已完成: '',
+	已跳过: '',
+	剩余: '',
 })
 const queueColumns = computed(() => {
 	const current = queue.currentQueue
 	const skippedIds = new Set(current.skipped)
 	return [
 		{
-			label: 'Complete',
-			heading: 'Completed projects',
-			empty: 'No completed projects yet',
+			label: '已完成',
+			heading: '已完成项目',
+			empty: '还没有已完成的项目',
 			count: current.completed.length,
 			projects: [...current.completed].reverse(),
 		},
 		{
-			label: 'Skipped',
-			heading: 'Skipped projects',
-			empty: 'No skipped projects',
+			label: '已跳过',
+			heading: '已跳过的项目',
+			empty: '没有已跳过的项目',
 			count: current.skipped.length,
 			projects: current.projectOrder.filter((id) => skippedIds.has(id)),
 		},
 		{
-			label: 'Remaining',
-			heading: 'Next 5 projects',
-			empty: 'No projects in the queue',
+			label: '剩余',
+			heading: '接下来的 5 个项目',
+			empty: '队列中没有项目',
 			count: current.items.length,
 			projects: remaining.value.slice(0, 5),
 		},

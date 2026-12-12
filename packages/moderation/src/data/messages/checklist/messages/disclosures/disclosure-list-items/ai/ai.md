@@ -1,1 +1,1 @@
-- [AI-generated content](%DISCLOSURES_FAQ_AI_CONTENT_LINK%).
+- [AI 生成内容](%DISCLOSURES_FAQ_AI_CONTENT_LINK%)。

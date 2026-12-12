@@ -1,1 +1,1 @@
-    - [AI-generated or assisted assets](%DISCLOSURES_FAQ_AI_ASSETS_LINK%).
+    - [AI 生成或辅助制作的素材](%DISCLOSURES_FAQ_AI_ASSETS_LINK%)。

@@ -1,3 +1,3 @@
-The reporting system is exclusively for reporting issues to Moningm staff; only violations of [Modrinth's Content Rules](https://modrinth.com/legal/rules) should be reported. The members of the project you're reporting do not see that you have submitted a report.
+举报系统仅用于向 Moningm 工作人员举报问题；只应举报违反 [Modrinth 内容规则](https://modrinth.com/legal/rules)的行为。你举报的项目成员不会看到你已提交举报。
 
-Please ensure you are using the reporting system appropriately, repeated misuse may result in account suspension.
+请确保你正确使用举报系统，反复滥用可能导致账号被封禁。

@@ -1,3 +1,3 @@
-In accordance with the above notice, this project will be temporarily %STATUS%.
+根据上述通知，本项目将被暂时%STATUS%。
 
-We ask that you resubmit this project once all moderation concerns have been addressed.
+我们要求你在处理完所有审核问题后重新提交此项目。

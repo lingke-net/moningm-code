@@ -1,7 +1,7 @@
-## Description Accessibility
+## 描述可访问性
 
-%R2.2%, your description must be plainly readable and accessible.
+%R2.2%，你的描述必须清晰易读且便于访问。
 
-Using non-standard text characters like Zalgo or "fancy text" in place of text anywhere in your project, including the Description, Summary, or Title can make your project pages inaccessible.
+在项目的任何位置（包括描述、摘要或标题）使用 Zalgo、花体字等非标准字符来代替普通文字，会导致项目页面无法正常访问。
 
-This is important for users who rely on Screen Readers and for search engines in order to provide relevant results to users. Please remove any instances of this type of text.
+这对依赖屏幕阅读器的用户以及需要为用户提供相关结果的搜索引擎都很重要。请移除所有此类文本。

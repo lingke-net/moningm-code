@@ -1,12 +1,12 @@
-## AI-generated Content
+## AI 生成内容
 
-%R6.2b%, this project is not suitable to be published publicly on Modrinth.
+%R6.2b%，此项目不适合在 Modrinth 上公开发布。
 
-If you believe this is incorrect, please provide significant evidence that your project consists of primarily non-AI-generated content. \
-Otherwise, we ask that you **do not resubmit**.
+如果你认为这一判断有误，请提供充分的证据，证明你的项目主要由非 AI 生成的内容构成。\
+否则，我们要求你 **不要重新提交**。
 
-%R4%, forks of existing content must be both license abiding and significantly divergent. \
-Keep in mind that usage of generative AI in producing this fork may be prohibited by the author of the original content or the source works licensing. \
-Additionally, content that is primarily or entirely the output of generative AI will not be considered as valid contributions to a forks divergence from the source work.
+%R4%，对现有内容的分支必须既遵守许可证，又与源作品有显著差异。\
+请注意，使用生成式 AI 制作此分支可能被原内容作者或源作品的许可所禁止。\
+此外，主要由或完全由生成式 AI 生成的内容，不会被视为分支相对于源作品的有效差异贡献。
 
-Please refer to our guidelines on %AI_USAGE_FLINK% for more information.
+更多信息请参阅我们的%AI_USAGE_FLINK%指南。

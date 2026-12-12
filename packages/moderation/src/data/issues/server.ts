@@ -15,8 +15,8 @@ import {
 
 export const serversExcessiveLanguagesIssue = issue({
 	id: 'servers-excessive-languages',
-	title: 'Excessive languages',
-	category: 'Server details',
+	title: '语言过多',
+	category: '服务器信息',
 	actions: [issueTargets.modifyServerLanguages()],
 	message: excessiveLanguagesMessage,
 	suggestedStatus: 'flagged',
@@ -24,35 +24,35 @@ export const serversExcessiveLanguagesIssue = issue({
 
 export const tempServerIssue = issue({
 	id: 'temp-server',
-	title: 'Temp server',
-	category: 'Server details',
+	title: '临时服务器',
+	category: '服务器信息',
 	message: temporaryServerMessage,
 	suggestedStatus: 'flagged',
 })
 
 export const serverReviewPanel = panel({
-	title: 'Server details',
-	hint: "Are there any issues with this project's server details?",
+	title: '服务器信息',
+	hint: '项目的服务器信息是否存在问题？',
 	icon: ServerIcon,
 	guidanceUrl: '',
 	shown: ({ projectV3 }) => !!projectV3.minecraft_server,
 }).content(
 	toggle({
 		issue: serversExcessiveLanguagesIssue,
-		label: 'Excessive languages',
+		label: '语言过多',
 		id: 'server-excessive-languages',
 	}),
 	toggle({
 		issue: reuploadIdentityVerificationServerIssue,
-		label: 'Verify Identity',
+		label: '验证身份',
 	}),
 	toggle({
 		issue: metadataGameVersionsIssue,
-		label: 'Game Versions',
+		label: '游戏版本',
 	}),
 	toggle({
 		issue: tempServerIssue,
-		label: 'Temporary Host',
+		label: '临时主机',
 		shown: ({ projectV3 }) =>
 			!!projectV3.minecraft_java_server &&
 			!!projectV3.minecraft_java_server.address &&
@@ -66,27 +66,27 @@ export const serverReviewPanel = panel({
 		text({
 			issue: reuploadIdentityVerificationServerIssue,
 			id: 'server-contact',
-			label: 'Known public contact method',
+			label: '已知的公开联系方式',
 			required: false,
 		}),
 	),
 	section({
-		label: 'Custom Modpack',
+		label: '自定义整合包',
 		shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 	}).content(
 		toggle({
 			issue: reuploadRequestProofServerIssue,
-			label: 'Reuploaded pack',
+			label: '重新上传的整合包',
 			shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 		}),
 		toggle({
 			issue: reuploadCustomPackProhibitedIssue,
-			label: 'Forbidden Overrides',
+			label: '禁止的覆盖项',
 			shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 		}),
 		toggle({
 			issue: reuploadCustomPackVerificationIssue,
-			label: 'Override verification',
+			label: '覆盖项验证',
 			shown: (ctx) => projectHasCustomServerModpack(ctx.projectV3),
 		}),
 		section({
@@ -97,7 +97,7 @@ export const serverReviewPanel = panel({
 			markdown({
 				issue: reuploadCustomPackProhibitedIssue,
 				id: 'server-overrides',
-				label: 'Forbidden overrides list',
+				label: '禁止的覆盖项列表',
 				required: true,
 			}),
 		),
@@ -108,10 +108,10 @@ export const serverReviewPanel = panel({
 		}).content(
 			toggle({
 				issue: reuploadCustomPackVerificationIssue,
-				label: 'List overrides?',
+				label: '列出覆盖项？',
 				id: 'server-list',
 				issueCardDisplay: {
-					label: 'Server details: List overrides?',
+					label: '服务器信息：列出覆盖项？',
 				},
 			}),
 			section({
@@ -120,7 +120,7 @@ export const serverReviewPanel = panel({
 				markdown({
 					issue: reuploadCustomPackVerificationIssue,
 					id: 'server-overrides',
-					label: 'Add list of overrides.',
+					label: '添加覆盖项列表。',
 					required: false,
 				}),
 			),

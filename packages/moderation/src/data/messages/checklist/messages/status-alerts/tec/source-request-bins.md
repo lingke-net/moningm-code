@@ -1,5 +1,5 @@
-## Source Code Requested
+## 要求提供源代码
 
-To ensure the safety of all Moningm users, we ask that you provide the source code for this project before resubmission so that it can be reviewed by our Moderation Team.
-We also ask that you provide the source for any included binary files, as well as detailed build instructions allowing us to verify that the compiled code you are distributing matches the provided source.
-We understand that you may not want to publish the source code for this project, so you are welcome to share it privately to the [Modrinth Content Moderation Team](https://github.com/ModrinthModeration) on GitHub.
+为确保所有 Moningm 用户的安全，我们要求你在重新提交前提供此项目的源代码，以便我们的审核团队进行审核。
+我们还要求你提供所有所含二进制文件的源代码，以及详细的构建说明，以便我们验证你分发的编译代码与所提供的源代码一致。
+我们理解你可能不想公开此项目的源代码，因此欢迎你私下分享给 GitHub 上的 [Modrinth 内容审核团队](https://github.com/ModrinthModeration)。

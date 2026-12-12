@@ -1,6 +1,6 @@
-## Safety Changes Requested
+## 要求进行安全更改
 
-The current functionality of this project may inadvertently endanger its players.
-To ensure the safety of Moningm users, we ask that you make the following changes to the functionality of your project:
+此项目当前的功能可能会在无意中危及玩家。
+为确保 Moningm 用户的安全，我们要求你对项目的功能进行以下更改：
 
 -

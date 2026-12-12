@@ -32,7 +32,7 @@
 				</template>
 				<EditButton
 					v-else-if="project && !isLoading && !error"
-					section="Description"
+					:section="t('project-review.description.section', '描述')"
 					:disabled="saving"
 					@click="startEditing"
 				/>

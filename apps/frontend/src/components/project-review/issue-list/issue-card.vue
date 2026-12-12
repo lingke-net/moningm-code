@@ -12,8 +12,8 @@
 					:aria-controls="contentId"
 					@click="expanded = !expanded"
 				>
-					<Tooltip v-if="previousIssue && previousIssue.verdict !== 'resolved'" text="Re-review">
-						<span class="flex shrink-0 items-center text-orange" role="img" aria-label="Re-review">
+					<Tooltip v-if="previousIssue && previousIssue.verdict !== 'resolved'" text="重新审核">
+						<span class="flex shrink-0 items-center text-orange" role="img" aria-label="重新审核">
 							<TagCategoryRefreshCcwIcon class="size-4" aria-hidden="true" />
 						</span>
 					</Tooltip>
@@ -25,20 +25,15 @@
 					/>
 				</button>
 				<div class="flex items-center gap-1">
-					<Tooltip
-						v-if="reviewMessages.hasIssueOverride(messageKey)"
-						text="Issue message has been edited"
-					>
-						<span class="text-xs">(Edited)</span>
+					<Tooltip v-if="reviewMessages.hasIssueOverride(messageKey)" text="问题消息已编辑">
+						<span class="text-xs">（已编辑）</span>
 					</Tooltip>
 					<p
 						v-if="!resolved && missingRequiredFieldCount"
 						class="m-0 text-sm text-red"
 						role="status"
 					>
-						{{
-							missingRequiredFieldCount === 1 ? 'Missing required field' : 'Missing required fields'
-						}}
+						{{ missingRequiredFieldCount === 1 ? '缺少必填字段' : '缺少必填字段' }}
 					</p>
 					<slot name="action">
 						<Button
@@ -47,20 +42,20 @@
 							type="quiet"
 							class="-my-1 -mb-2 -mr-1.5"
 							:disabled="pending || disabled"
-							:aria-label="`Add ${issueTitle}`"
+							:aria-label="`添加${issueTitle}`"
 							@click="restoreIssue()"
 						>
 							<PlusIcon aria-hidden="true" />
-							Not resolved
+							未解决
 						</Button>
-						<Tooltip v-else-if="!resolved" text="Remove issue">
+						<Tooltip v-else-if="!resolved" text="移除问题">
 							<Button
 								size="sm"
 								type="quiet"
 								circular
 								class="-my-1 -mb-2 -mr-1.5 size-8"
 								:disabled="pending || disabled"
-								aria-label="Remove issue"
+								aria-label="移除问题"
 								@click="removeIssue()"
 							>
 								<XIcon aria-hidden="true" />
@@ -79,7 +74,7 @@
 					:id="contentId"
 					class="issue-content"
 					role="group"
-					:aria-label="`Message for ${issueTitle}`"
+					:aria-label="`${issueTitle} 的消息`"
 				>
 					<div class="min-h-0 min-w-0">
 						<div class="flex flex-col gap-2">
@@ -97,34 +92,34 @@
 										:model-value="issue.custom.title"
 										required
 										:aria-invalid="customTitleMissing"
-										placeholder="Enter title..."
+										placeholder="输入标题……"
 										@update:model-value="
 											panels.updateCustomIssue(issue.id, { title: String($event ?? '') })
 										"
 									/>
 								</label>
 								<div class="flex min-w-0 flex-col gap-1">
-									<span>Priority</span>
+									<span>优先级</span>
 									<Combobox
 										:model-value="issue.custom.priority"
 										:options="priorityOptions"
-										aria-label="Priority"
+										aria-label="优先级"
 										:disabled="pending || disabled"
 										trigger-class="!text-primary pl-3.5"
 										@update:model-value="panels.updateCustomIssue(issue.id, { priority: $event })"
 									/>
 								</div>
 								<div class="flex min-w-0 flex-col gap-1">
-									<span>Actions</span>
+									<span>操作</span>
 									<MultiSelect
 										:model-value="issue.custom.facets"
 										:options="facetOptions"
 										searchable
 										:max-tag-rows="3"
-										search-placeholder="Search actions…"
+										search-placeholder="搜索操作……"
 										:disabled="pending || disabled"
-										placeholder="Mark as addressed"
-										aria-label="Actions"
+										placeholder="标记为已处理"
+										aria-label="操作"
 										@update:model-value="panels.updateCustomIssue(issue.id, { facets: $event })"
 									/>
 								</div>
@@ -150,7 +145,7 @@
 										:model-value="displayMessage"
 										:disabled="pending || disabled || generating"
 										:heading-buttons="false"
-										:placeholder="issue.custom ? 'Enter custom issue message...' : undefined"
+										:placeholder="issue.custom ? '输入自定义问题消息……' : undefined"
 										:hide-formatting-buttons="
 											settings.get(moderationSettings.General.HideMarkdownFormattingButtons)
 										"
@@ -172,7 +167,7 @@
 									>
 										<Tooltip
 											v-if="editingMessage && reviewMessages.hasIssueOverride(messageKey)"
-											text="Reset message"
+											text="重置消息"
 										>
 											<Button
 												size="sm"
@@ -180,7 +175,7 @@
 												circular
 												icon-only
 												class="!size-7"
-												aria-label="Reset message"
+												aria-label="重置消息"
 												:disabled="pending || disabled || generating"
 												@click="reviewMessages.resetIssueMessage(messageKey)"
 											>
@@ -193,12 +188,12 @@
 											:color="editingMessage ? 'brand' : undefined"
 											:circular="!editingMessage"
 											:icon-only="!editingMessage"
-											:aria-label="editingMessage ? 'Done' : 'Edit'"
+											:aria-label="editingMessage ? '完成' : '编辑'"
 											:disabled="pending || disabled || generating"
 											:class="editingMessage ? '!h-7' : ''"
 											@click="editingMessage = !editingMessage"
 										>
-											<template v-if="editingMessage">Done</template>
+											<template v-if="editingMessage">完成</template>
 											<EditIcon v-else aria-hidden="true" />
 										</Button>
 									</div>
@@ -215,7 +210,7 @@
 					size="xs"
 					type="quiet"
 					class="!h-auto !min-h-0 !rounded-full !bg-surface-3 !px-2.5 !py-1 !text-xs !font-medium hover:!bg-surface-4"
-					:aria-label="`Open ${binding.panel.title} review panel`"
+					:aria-label="`打开${binding.panel.title}审核面板`"
 					@click="revealPanel(binding.key)"
 				>
 					<PanelTopIcon
@@ -235,7 +230,7 @@
 		</div>
 		<IssueToggles v-if="!resolved" :issue="issue" :disabled="disabled" @remove="removeIssue" />
 		<p v-if="!resolved && needsToggle" class="m-0 text-xs text-orange" role="status">
-			Choose at least one option for this issue.
+			请为此问题至少选择一项。
 		</p>
 	</article>
 </template>
@@ -298,7 +293,7 @@ const previousIssue = computed(() => {
 const issue = computed(() =>
 	'controls' in props.issue ? props.issue : previousIssues.cardIssue(props.issue),
 )
-const issueTitle = computed(() => issue.value.title || 'Custom issue')
+const issueTitle = computed(() => issue.value.title || '自定义问题')
 const active = computed(() =>
 	panels.activeIssues.value.some((entry) => entry.id === issue.value.id),
 )
@@ -366,9 +361,9 @@ const facetOptions = computed(() =>
 			value,
 			label:
 				value === 'acknowledge_checkbox'
-					? 'Acknowledge checkbox'
+					? '确认勾选框'
 					: value === 'acknowledge_reply'
-						? 'Acknowledge reply'
+						? '确认回复'
 						: issueTargetLabels[value as keyof typeof issueTargetLabels],
 		})),
 )

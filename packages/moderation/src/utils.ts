@@ -71,22 +71,24 @@ export function promptSourceRequired(licenseId: string, projectTypes): boolean {
 }
 
 export function arrayOrNone(arr: string[]): string {
-	return arr.length > 0 ? arr.join(', ') : 'None'
+	return arr.length > 0 ? arr.join(', ') : '无'
 }
 
 export function formatProjectTypes(type: string, lower: boolean = false) {
 	let value = type
 	try {
 		value = value
-			.replaceAll('mod', 'Mod')
-			.replaceAll('resourcepack', 'Resource Pack')
-			.replaceAll('datapack', 'Data Pack')
-			.replaceAll('plugin', 'Plugin')
-			.replaceAll('shader', 'Shaders')
-			.replaceAll('minecraft_java_server', 'Server')
-			.replaceAll('minecraft_server', 'Server')
+			.replaceAll('modpack', '整合包')
+			.replaceAll('mod', '模组')
+			.replaceAll('app', '软件')
+			.replaceAll('resourcepack', '资源包')
+			.replaceAll('datapack', '数据包')
+			.replaceAll('plugin', '插件')
+			.replaceAll('shader', '光影')
+			.replaceAll('minecraft_java_server', '服务器')
+			.replaceAll('minecraft_server', '服务器')
 	} catch {
-		return 'No project type'
+		return '无项目类型'
 	}
 
 	if (lower === true) value = value.toLowerCase()
@@ -185,78 +187,75 @@ export function messageWithOptionalSuggestion(message, fieldType: string, sugges
 export function flattenStaticVariables(): Record<string, string> {
 	const vars: Record<string, string> = {}
 
-	vars[`RULES`] = `[Modrinth's Content Rules](https://modrinth.com/legal/rules)`
+	vars[`RULES`] = `[Modrinth 内容规则](https://modrinth.com/legal/rules)`
 	vars[`R1`] =
-		`Per section 1 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#prohibited-content)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-content) 第 1 节`
 	const rule1subs = 12
 	for (let n = 1; n <= rule1subs; n++) {
 		vars[`R1.${n}`] =
-			`Per section 1.${n} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#prohibited-content)`
+			`Per section 1.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-content)`
 	}
 	vars[`R2`] =
-		`Per section 2 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#clear-and-honest-function)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#clear-and-honest-function) 第 2 节`
 	vars[`R2.1`] =
-		`Per section 2.1 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#general-expectations)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#general-expectations) 第 2.1 节`
 	const rule2sub1subs = 3
 	for (let n = 1; n <= rule2sub1subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R2.1${l}`] =
-			`Per section 2.1${l} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#general-expectations)`
+			`Per section 2.1${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#general-expectations)`
 	}
 	vars[`R2.2`] =
-		`Per section 2.2 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#accessibility)`
-	vars[`R3`] =
-		`Per section 3 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#cheats-and-hacks)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#accessibility) 第 2.2 节`
+	vars[`R3`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks) 第 3 节`
 	const rule3subs = 3
 	for (let n = 1; n <= rule3subs; n++) {
 		vars[`R3.${n}`] =
-			`Per section 3.${n} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#cheats-and-hacks)`
+			`Per section 3.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks)`
 	}
 	const rule3sub3subs = 6
 	for (let n = 1; n <= rule3sub3subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R3.3${l}`] =
-			`Per section 3.3${l} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#cheats-and-hacks)`
+			`Per section 3.3${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks)`
 	}
 	vars[`R4`] =
-		`Per section 4 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#copyright-and-legality-of-content)`
-	vars[`R5`] =
-		`Per section 5 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#miscellaneous)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#copyright-and-legality-of-content) 第 4 节`
+	vars[`R5`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#miscellaneous) 第 5 节`
 	const rule5subs = 9
 	for (let n = 1; n <= rule5subs; n++) {
 		vars[`R5.${n}`] =
-			`Per section 5.${n} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#miscellaneous)`
+			`Per section 5.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#miscellaneous)`
 	}
-	vars[`R6`] =
-		`Per section 6 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#generative-ai)`
+	vars[`R6`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#generative-ai) 第 6 节`
 	vars[`R6.1`] =
-		`Per section 6.1 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content) 第 6.1 节`
 	const rule6sub1subs = 2
 	for (let n = 1; n <= rule6sub1subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R6.1${l}`] =
-			`Per section 6.1${l} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content)`
+			`Per section 6.1${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content)`
 	}
 	vars[`R6.2`] =
-		`Per section 6.2 of [Modrinth's Content Rules](https://modrinth.com/legal/rules#prohibited-usage-of-ai)`
+		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-usage-of-ai) 第 6.2 节`
 	const rule6sub2subs = 4
 	for (let n = 1; n <= rule6sub2subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R6.2${l}`] =
-			`Per section 6.2${l} of [Modrinth's Content Rules](https://modrinth.com/legal/rules#prohibited-usage-of-ai)`
+			`Per section 6.2${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-usage-of-ai)`
 	}
-	vars[`TOS`] = `[Terms of Use](https://modrinth.com/legal/terms)`
-	vars[`COPYRIGHT_POLICY`] = `[Copyright Policy](https://modrinth.com/legal/copyright)`
+	vars[`TOS`] = `[使用条款](https://modrinth.com/legal/terms)`
+	vars[`COPYRIGHT_POLICY`] = `[版权政策](https://modrinth.com/legal/copyright)`
 	vars[`SUPPORT`] =
-		`please visit the [Modrinth Help Center](https://support.modrinth.com/) and click the blue bubble to contact support.`
+		`请访问 [Modrinth 帮助中心](https://support.modrinth.com/) and click the blue bubble to contact support.`
 	vars[`MODPACK_PERMISSIONS_GUIDE`] =
-		`our guide to [Obtaining Modpack Permissions](https://support.modrinth.com/en/articles/8797527)`
+		`our guide to [获取整合包授权](https://support.modrinth.com/en/articles/8797527)`
 	vars[`MODPACKS_ON_MODRINTH`] =
-		`[Modpacks on Modrinth](https://support.modrinth.com/en/articles/8802250)`
+		`[Modrinth 上的整合包](https://support.modrinth.com/en/articles/8802250)`
 	vars[`ADVANCED_MARKDOWN`] =
-		`[Markdown Formatting Guide](https://support.modrinth.com/en/articles/8801962)`
+		`[Markdown 格式指南](https://support.modrinth.com/en/articles/8801962)`
 	vars[`DISCLOSURES_FAQ_FLINK`] =
-		`[Content Disclosures FAQ](https://support.modrinth.com/en/articles/16567675)`
+		`[内容披露常见问题](https://support.modrinth.com/en/articles/16567675)`
 	vars[`DISCLOSURES_FAQ_AI_CONTENT_LINK`] =
 		`https://support.modrinth.com/en/articles/16567675#h_ec72dfca13`
 	vars[`DISCLOSURES_FAQ_AI_CODE_LINK`] =
@@ -283,14 +282,13 @@ export function flattenStaticVariables(): Record<string, string> {
 		`https://support.modrinth.com/en/articles/16567675#h_4a6264f07c`
 	vars[`DISCLOSURES_FAQ_ARCHIVE_LINK`] =
 		`https://support.modrinth.com/en/articles/16567675#h_76b62c699c`
-	vars[`AI_USAGE_FLINK`] = `[AI Usage](https://support.modrinth.com/en/articles/16551575)`
+	vars[`AI_USAGE_FLINK`] = `[AI 使用](https://support.modrinth.com/en/articles/16551575)`
 	vars[`LICENSING_GUIDE`] =
-		`our guide to [Licensing your Mods](https://modrinth.com/news/article/licensing-guide)`
+		`our guide to [为你的模组选择许可证](https://modrinth.com/news/article/licensing-guide)`
 	vars[`NEW_ENVIRONMENTS_LINK`] = `https://modrinth.com/news/article/new-environments`
 	vars[`LEARN_MORE_ABOUT_SERVERS_FLINK`] =
-		`[learn more about server projects from our news feed](https://modrinth.com/news/article/introducing-server-projects/)`
-	vars[`SHARED_INSTANCES_FLINK`] =
-		`[Shared Instances](https://modrinth.com/news/article/shared-instances/)`
+		`[从新闻中了解更多服务器项目](https://modrinth.com/news/article/introducing-server-projects/)`
+	vars[`SHARED_INSTANCES_FLINK`] = `[共享实例](https://modrinth.com/news/article/shared-instances/)`
 
 	return vars
 }
@@ -311,10 +309,10 @@ export function flattenProjectVariables(
 	vars['PROJECT_BODY'] = project.body
 
 	vars['PROJECT_ICON_URL'] = project.icon_url || ''
-	vars['PROJECT_ISSUES_URL'] = project.issues_url || 'None'
-	vars['PROJECT_SOURCE_URL'] = project.source_url || 'None'
-	vars['PROJECT_WIKI_URL'] = project.wiki_url || 'None'
-	vars['PROJECT_DISCORD_URL'] = project.discord_url || 'None'
+	vars['PROJECT_ISSUES_URL'] = project.issues_url || '无'
+	vars['PROJECT_SOURCE_URL'] = project.source_url || '无'
+	vars['PROJECT_WIKI_URL'] = project.wiki_url || '无'
+	vars['PROJECT_DISCORD_URL'] = project.discord_url || '无'
 
 	vars['PROJECT_DOWNLOADS'] = project.downloads.toString()
 	vars['PROJECT_FOLLOWERS'] = project.followers.toString()
@@ -323,7 +321,7 @@ export function flattenProjectVariables(
 	vars['PROJECT_CLIENT_SIDE'] = project.client_side
 	vars['PROJECT_SERVER_SIDE'] = project.server_side
 
-	vars['PROJECT_TEAM'] = project.team || 'None'
+	vars['PROJECT_TEAM'] = project.team || '无'
 	vars['PROJECT_THREAD_ID'] = project.thread_id
 	vars['PROJECT_ORGANIZATION'] = project.organization
 
@@ -334,7 +332,7 @@ export function flattenProjectVariables(
 
 	vars['PROJECT_LICENSE_ID'] = project.license.id
 	vars['PROJECT_LICENSE_NAME'] = project.license.name
-	vars['PROJECT_LICENSE_URL'] = project.license.url || 'None'
+	vars['PROJECT_LICENSE_URL'] = project.license.url || '无'
 
 	vars['PROJECT_CATEGORIES'] = arrayOrNone(project.categories)
 	vars['PROJECT_ADDITIONAL_CATEGORIES'] = arrayOrNone(project.additional_categories)
@@ -365,51 +363,51 @@ export function flattenProjectVariables(
 	// Navigation related variables
 	vars[`PROJECT_PERMANENT_LINK`] = `https://moningm.com/project/${project.id}`
 	vars[`PROJECT_SETTINGS_LINK`] = `https://moningm.com/project/${project.id}/settings`
-	vars[`PROJECT_SETTINGS_FLINK`] = `[Settings](https://moningm.com/project/${project.id}/settings)`
-	vars[`PROJECT_ICON_FLINK`] = `[Icon](https://moningm.com/project/${project.id}/settings)`
-	vars[`PROJECT_TITLE_FLINK`] = `[Name](https://moningm.com/project/${project.id}/settings)`
-	vars[`PROJECT_SLUG_FLINK`] = `[URL](https://moningm.com/project/${project.id}/settings)`
-	vars[`PROJECT_SUMMARY_FLINK`] = `[Summary](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_SETTINGS_FLINK`] = `[设置](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_ICON_FLINK`] = `[图标](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_TITLE_FLINK`] = `[名称](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_SLUG_FLINK`] = `[链接](https://moningm.com/project/${project.id}/settings)`
+	vars[`PROJECT_SUMMARY_FLINK`] = `[简介](https://moningm.com/project/${project.id}/settings)`
 	vars[`PROJECT_ENVIRONMENT_FLINK`] =
-		`[Environment Information](https://moningm.com/project/${project.id}/settings/environment)` // Depreciated
+		`[环境信息](https://moningm.com/project/${project.id}/settings/environment)` // Depreciated
 	vars[`PROJECT_TAGS_LINK`] = `https://moningm.com/project/${project.id}/settings/tags`
-	vars[`PROJECT_TAGS_FLINK`] = `[Tags](https://moningm.com/project/${project.id}/settings/tags)`
+	vars[`PROJECT_TAGS_FLINK`] = `[标签](https://moningm.com/project/${project.id}/settings/tags)`
 	vars[`PROJECT_DESCRIPTION_LINK`] =
 		`https://moningm.com/project/${project.id}/settings/description`
 	vars[`PROJECT_DESCRIPTION_FLINK`] =
-		`[Description](https://moningm.com/project/${project.id}/settings/description)`
+		`[描述](https://moningm.com/project/${project.id}/settings/description)`
 	vars[`PROJECT_LICENSE_LINK`] = `https://moningm.com/project/${project.id}/settings/license`
 	vars[`PROJECT_LICENSE_FLINK`] =
-		`[License](https://moningm.com/project/${project.id}/settings/license)`
+		`[许可证](https://moningm.com/project/${project.id}/settings/license)`
 	vars[`PROJECT_LINKS_LINK`] = `https://moningm.com/project/${project.id}/settings/links`
 	vars[`PROJECT_LINKS_FLINK`] =
-		`[External Links](https://moningm.com/project/${project.id}/settings/links)`
+		`[外部链接](https://moningm.com/project/${project.id}/settings/links)`
 	vars[`PROJECT_GALLERY_LINK`] = `https://moningm.com/project/${project.id}/gallery`
 	vars[`PROJECT_GALLERY_FLINK`] =
-		`[Gallery](https://moningm.com/project/${project.id}/settings/gallery)`
+		`[相册](https://moningm.com/project/${project.id}/settings/gallery)`
 	vars[`PROJECT_VERSIONS_LINK`] = `https://moningm.com/project/${project.id}/versions`
 	vars[`PROJECT_VERSIONS_FLINK`] =
-		`[Versions](https://moningm.com/project/${project.id}/settings/versions)`
+		`[版本](https://moningm.com/project/${project.id}/settings/versions)`
 	vars[`PROJECT_MODERATION_LINK`] = `https://moningm.com/project/${project.id}/moderation`
 	vars[`PROJECT_MODERATION_FLINK`] =
-		`[moderation tab](https://moningm.com/project/${project.id}/moderation)`
+		`[审核面板](https://moningm.com/project/${project.id}/moderation)`
 	vars[`PROJECT_SERVER_SETTINGS`] = `https://moningm.com/project/${project.id}/settings/server`
 	vars[`PROJECT_SERVER_SETTINGS_FLINK`] =
-		`[Server Settings](https://moningm.com/project/${project.id}/settings/server)`
+		`[服务器设置](https://moningm.com/project/${project.id}/settings/server)`
 	vars[`PROJECT_LANGUAGE_SETTINGS`] = `https://moningm.com/project/${project.id}/settings/server`
 	vars[`PROJECT_LANGUAGE_SETTINGS_FLINK`] =
-		`[Language Settings](https://moningm.com/project/${project.id}/settings/server)`
+		`[语言设置](https://moningm.com/project/${project.id}/settings/server)`
 	vars[`PROJECT_PERMISSIONS_LINK`] =
 		`https://moningm.com/project/${project.id}/settings/permissions`
 	vars[`PROJECT_PERMISSIONS_FLINK`] =
-		`[Permissions settings](https://moningm.com/project/${project.id}/settings/permissions)`
+		`[权限设置](https://moningm.com/project/${project.id}/settings/permissions)`
 	vars[`PROJECT_MONETIZATION_SETTINGS_LINK`] = `https://moningm.com/project/${project.id}/settings`
 	vars[`PROJECT_MONETIZATION_SETTINGS_FLINK`] =
-		`[Monetization settings](https://moningm.com/project/${project.id}/settings)`
+		`[收益化设置](https://moningm.com/project/${project.id}/settings)`
 	vars[`PROJECT_CONTENT_DISCLOSURES_LINK`] =
 		`https://moningm.com/project/${project.id}/settings/disclosures`
 	vars[`PROJECT_CONTENT_DISCLOSURES_FLINK`] =
-		`[Content Disclosures](https://moningm.com/project/${project.id}/settings/disclosures)`
+		`[内容披露](https://moningm.com/project/${project.id}/settings/disclosures)`
 
 	return vars
 }
@@ -437,10 +435,10 @@ export function flattenProjectV3Variables(
 		true,
 	)
 
-	vars['PROJECT_SITE_URL'] = projectV3.link_urls?.site?.url || 'None'
-	vars['PROJECT_STORE_URL'] = projectV3.link_urls?.store?.url || 'None'
+	vars['PROJECT_SITE_URL'] = projectV3.link_urls?.site?.url || '无'
+	vars['PROJECT_STORE_URL'] = projectV3.link_urls?.store?.url || '无'
 
-	vars['PROJECT_LANGUAGES'] = projectV3.minecraft_server?.languages?.toString() || 'None'
+	vars['PROJECT_LANGUAGES'] = projectV3.minecraft_server?.languages?.toString() || '无'
 	vars['PROJECT_LANGUAGE_COUNT'] = (projectV3.minecraft_server?.languages?.length || 0).toString()
 
 	return vars

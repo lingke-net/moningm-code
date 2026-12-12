@@ -9,7 +9,7 @@ import uselessInfo from '../messages/checklist/messages/title-slug/title/useless
 import { issue, panel, section, text, toggle } from './component-builders/builders'
 import { issueTargets } from './component-builders/targets'
 
-const panelCategory = 'Title'
+const panelCategory = '标题'
 
 export const issueTargetModifyTitleWithOptionalSuggestion = issueTargets.modifyTitle(
 	({ getTextValue }) => {
@@ -20,7 +20,7 @@ export const issueTargetModifyTitleWithOptionalSuggestion = issueTargets.modifyT
 
 export const titleUselessInfoIssue = issue({
 	id: 'title-useless-info',
-	title: 'Unnecessary title information',
+	title: '标题含多余信息',
 	category: panelCategory,
 	actions: [issueTargetModifyTitleWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -30,7 +30,7 @@ export const titleUselessInfoIssue = issue({
 
 export const minecraftTitleIssue = issue({
 	id: 'title-minecraft-branding',
-	title: 'Minecraft branding in title',
+	title: '标题含 Minecraft 品牌',
 	category: panelCategory,
 	actions: [issueTargetModifyTitleWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -44,7 +44,7 @@ export const minecraftTitleIssue = issue({
 
 export const titleSimilaritiesIssue = issue({
 	id: 'title-similarities',
-	title: 'Misuse of project name',
+	title: '项目名称使用不当',
 	category: panelCategory,
 	actions: [issueTargetModifyTitleWithOptionalSuggestion],
 	suggestedStatus: 'flagged',
@@ -63,44 +63,44 @@ export const titleSimilaritiesIssue = issue({
 })
 
 export const titleReviewPanel = panel({
-	title: 'Title',
-	hint: "Is the project's name accurate and appropriate?",
+	title: '标题',
+	hint: '项目的名称是否准确且恰当？',
 	icon: BookOpenIcon,
 	guidanceUrl:
 		'https://www.notion.so/2e15ee711bf080e4a41df61bbab49892#2e15ee711bf0803c9660e90f0fead705',
 }).content(
 	section().content(
 		toggle({
-			label: 'Contains Useless Info',
+			label: '包含无用信息',
 			issue: titleUselessInfoIssue,
 		}),
 		toggle({
-			label: 'Minecraft Title',
+			label: 'Minecraft 标题',
 			issue: minecraftTitleIssue,
 		}),
 		toggle({
-			label: 'Title Similarities',
+			label: '标题相似',
 			issue: titleSimilaritiesIssue,
 		}),
 	),
 	section({
-		label: 'Similarities Additional Info',
+		label: '相似性附加信息',
 		shown: (ctx) => ctx.selected.issueIds.includes('title-similarities'),
 	}).content(
 		toggle({
-			label: 'Forked Project',
+			label: '分支项目',
 			id: 'title-similarities-fork',
 			issueCardDisplay: {
-				label: 'Forked Project',
+				label: '分支项目',
 			},
 			issue: titleSimilaritiesIssue,
 			shown: (ctx) => !ctx.projectV3.minecraft_server,
 		}),
 		toggle({
-			label: 'Modpack Named After Mod',
+			label: '整合包以模组命名',
 			id: 'title-similarities-modpack',
 			issueCardDisplay: {
-				label: 'Modpack Named After Mod',
+				label: '整合包以模组命名',
 			},
 			issue: titleSimilaritiesIssue,
 			shown: (ctx) => ctx.projectV3.project_types.includes('modpack'),
@@ -114,7 +114,7 @@ export const titleReviewPanel = panel({
 	}).content(
 		text({
 			id: 'title-suggestion',
-			label: 'Suggestion',
+			label: '建议',
 		}),
 	),
 )

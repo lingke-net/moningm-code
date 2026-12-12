@@ -1,9 +1,9 @@
-## Permission Verification
+## 权限验证
 
-It looks like the custom modpack for your server may be distributing content from outside of the Moningm ecosystem.
+看起来你服务器的自定义整合包可能在分发来自 Moningm 生态系统之外的内容。
 
-%R4%, we ask that you verify you are abiding by all licensing requirements and have permission to distribute the content included in your modpack.
+%R4%，我们要求你确认自己遵守所有许可要求，并拥有分发整合包中所含内容的权限。
 
-By resubmitting your server while including this content, you acknowledge that you have seen this notice and have all necessary rights and permissions to upload your custom server pack to Modrinth.
+在你保留这些内容并重新提交服务器时，即表示你已阅读本通知，并拥有将自定义服务器整合包上传到 Modrinth 所需的所有权利和权限。
 
-Keep in mind, if your server's custom modpack is found to be in violation of %RULES%, your listing may be temporarily or permanently removed from Moningm with or without warning.
+请注意，如果你服务器的自定义整合包被发现违反了%RULES%，你的项目可能会被暂时或永久地从 Moningm 移除，且可能不会提前通知。

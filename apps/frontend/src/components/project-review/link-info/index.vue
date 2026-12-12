@@ -51,19 +51,17 @@
 		<p v-if="!data?.profiles.length && match.name" class="m-0 break-words">
 			{{ match.name }}
 		</p>
-		<p v-if="isFetching" class="m-0 text-xs text-secondary">Loading link details…</p>
+		<p v-if="isFetching" class="m-0 text-xs text-secondary">正在加载链接详情……</p>
 		<p v-else-if="error" class="m-0 text-xs text-secondary">
 			{{
 				notFound
-					? 'This resource was not found. It may be private, deleted, or expired.'
-					: 'Additional details could not be loaded. The service may be unavailable, private, rate limited, or blocked by the browser.'
+					? '未找到此资源，它可能为私有、已删除或已过期。'
+					: '无法加载更多详情。该服务可能不可用、为私有、受到速率限制，或被浏览器拦截。'
 			}}
 		</p>
-		<p v-else-if="!match.load" class="m-0 text-xs text-secondary">
-			No additional public metadata is available for this link.
-		</p>
+		<p v-else-if="!match.load" class="m-0 text-xs text-secondary">此链接没有其他公开元数据。</p>
 		<details v-if="data?.links?.length" class="text-xs">
-			<summary class="cursor-pointer">External links on this page</summary>
+			<summary class="cursor-pointer">此页面上的外部链接</summary>
 			<ul class="m-0 mt-2 flex list-none flex-col gap-2 p-0">
 				<li v-for="link in data.links" :key="link.url">
 					<a :href="link.url" target="_blank" rel="noopener noreferrer" class="break-all">{{

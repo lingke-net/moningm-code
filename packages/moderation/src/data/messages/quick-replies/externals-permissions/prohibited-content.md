@@ -1,1 +1,1 @@
-Modrinth does not permit the distribution of external content that violates [Modrinth's Content Rules](https://modrinth.com/legal/rules).
+Modrinth 不允许分发违反 [Modrinth 内容规则](https://modrinth.com/legal/rules)的外部内容。

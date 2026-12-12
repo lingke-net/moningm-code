@@ -1,7 +1,7 @@
-## Description Clarity
+## 描述清晰度
 
-Per section 2 of [Modrinth's Content Rules](https://modrinth.com/legal/rules) It's important that your Description accurately and honestly represents the content of your project.</br>
-Currently, some elements in your Description may be confusing or misleading.</br>
-Please edit your description to ensure it accurately represents the current functionality of your project.</br>
-Avoid making hyperbolic claims that could misrepresent the facts of your project.</br>
-Ensure that your Description is accurate and not likely to confuse users.
+根据 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 2 节，你的描述必须准确、真实地反映项目内容，这一点很重要。</br>
+目前，描述中的部分内容可能令人困惑或具有误导性。</br>
+请修改描述，确保其准确反映项目当前的功能。</br>
+避免使用可能歪曲项目事实的夸张表述。</br>
+确保描述准确，且不会让用户产生误解。

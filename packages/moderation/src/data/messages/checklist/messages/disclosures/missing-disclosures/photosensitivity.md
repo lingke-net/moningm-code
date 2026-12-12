@@ -1,1 +1,1 @@
-- Content that [may be dangerous to users with photosensitive epilepsy](%DISCLOSURES_FAQ_PHOTOSENSITIVITY_LINK%).
+- [可能对光敏性癫痫用户造成危险的内容](%DISCLOSURES_FAQ_PHOTOSENSITIVITY_LINK%)。

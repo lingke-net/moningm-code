@@ -1,3 +1,3 @@
-Not all free or publicly accessible works permit redistribution.
+并非所有免费或可公开访问的作品都允许重新分发。
 
-Please provide accurate information on this file's origin and its ability to be redistributed in your Modpack.
+请提供关于此文件来源及其能否在你的整合包中重新分发的准确信息。

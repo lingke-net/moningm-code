@@ -1,3 +1,3 @@
-## Server-side opt-in required
+## 需要服务端主动加入
 
-%R3.3%, some of the features in this project must be prevented from use on multiplayer servers, unless the server has opted-in.
+%R3.3%，此项目的部分功能必须禁止在多人服务器上使用，除非该服务器已主动加入。

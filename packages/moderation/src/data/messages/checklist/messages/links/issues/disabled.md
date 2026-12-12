@@ -1,1 +1,1 @@
-The issues tab for your project's source repo appears to be disabled.
+你的项目源码仓库的问题反馈标签页似乎已被禁用。
