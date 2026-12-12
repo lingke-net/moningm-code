@@ -96,16 +96,17 @@ pub async fn list_projects(
 
     let rows = sqlx::query!(
         r#"
-        SELECT m.id, m.slug,
+        SELECT m.id AS "id!", m.slug,
             m.name::text AS "name!", m.summary::text AS "summary!",
             m.icon_url,
             m.visibility::text AS "visibility!",
             m.review_outcome::text AS "review_outcome!",
             m.monetization_status::text AS "monetization_status!",
-            m.team_id,
+            m.team_id AS "team_id!",
             owner.user_id AS "owner_id?", owner_username.username AS "owner_username?",
             sm.provider AS "provider?", sm.external_project_id AS "external_project_id?",
-            sm.external_project_url, sm.last_synced_at
+            sm.external_project_url,
+            sm.last_synced_at AS "last_synced_at?"
         FROM mods m
         LEFT JOIN sync_mappings sm ON sm.local_project_id = m.id
         LEFT JOIN team_members owner ON owner.team_id = m.team_id AND owner.is_owner = TRUE
@@ -197,16 +198,17 @@ pub async fn get_project(
     let id = path.into_inner();
     let row = sqlx::query!(
         r#"
-        SELECT m.id, m.slug,
+        SELECT m.id AS "id!", m.slug,
             m.name::text AS "name!", m.summary::text AS "summary!",
             m.icon_url,
             m.visibility::text AS "visibility!",
             m.review_outcome::text AS "review_outcome!",
             m.monetization_status::text AS "monetization_status!",
-            m.team_id,
+            m.team_id AS "team_id!",
             owner.user_id AS "owner_id?", owner_username.username AS "owner_username?",
             sm.provider AS "provider?", sm.external_project_id AS "external_project_id?",
-            sm.external_project_url, sm.last_synced_at
+            sm.external_project_url,
+            sm.last_synced_at AS "last_synced_at?"
         FROM mods m
         LEFT JOIN sync_mappings sm ON sm.local_project_id = m.id
         LEFT JOIN team_members owner ON owner.team_id = m.team_id AND owner.is_owner = TRUE

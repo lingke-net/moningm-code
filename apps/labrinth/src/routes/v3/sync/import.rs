@@ -569,7 +569,7 @@ async fn import_versions(
             local_project_id.0,
             version_id.0,
         )
-        .execute(txn)
+        .execute(&mut *txn)
         .await
         .context("upserting version mapping")?;
 
