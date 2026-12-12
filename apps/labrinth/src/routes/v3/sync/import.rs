@@ -414,7 +414,7 @@ async fn import_versions(
     author_id: DBUserId,
     redis: &RedisPool,
 ) -> Result<(i64, i64)> {
-    let loaders = Loader::list(txn, redis)
+    let loaders = Loader::list(&mut *txn, redis)
         .await
         .context("fetching loaders")?;
     let loaders_by_name = loaders
@@ -436,7 +436,7 @@ async fn import_versions(
             provider,
             version.id,
         )
-        .fetch_one(txn)
+        .fetch_one(&mut *txn)
         .await
         .context("checking imported version mapping")?
         {
@@ -595,7 +595,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(txn)
+            .fetch_optional(&mut *txn)
             .await
             .context("resolving imported dependency project")?
             .flatten()
@@ -612,7 +612,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(txn)
+            .fetch_optional(&mut *txn)
             .await
             .context("resolving imported dependency version")?
             .flatten()
@@ -641,7 +641,7 @@ async fn category_ids(
 ) -> Result<Vec<crate::database::models::ids::CategoryId>> {
     let mut ids = Vec::new();
     for name in names {
-        if let Some(category) = Category::get_ids(name, txn)
+        if let Some(category) = Category::get_ids(name, &mut *txn)
             .await
             .context("fetching category")?
             .into_values()
@@ -681,7 +681,7 @@ async fn unique_slug(
             "SELECT EXISTS(SELECT 1 FROM mods WHERE slug = $1) AS \"exists!\"",
             &candidate,
         )
-        .fetch_one(txn)
+        .fetch_one(&mut *txn)
         .await
         .context("checking project slug")?;
         if !exists {
