@@ -38,7 +38,9 @@ export function getProjectPagePath(
 	if (isProjectServer(project)) {
 		return `/server/${project.slug || project.id}`
 	}
-	return `/${getPrimaryProjectType(project)}/${project.slug || project.id}`
+	const projectType = getPrimaryProjectType(project)
+	const urlType = projectType === 'app' ? 'project' : projectType
+	return `/${urlType}/${project.slug || project.id}`
 }
 
 export function getServerModpackContent(

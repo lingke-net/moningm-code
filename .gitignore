@@ -101,3 +101,4 @@ apps/frontend/src/public/robots.txt
 
 packages/tooling-config/script-utils/import-sort.js
 references/
+docker-compose.labrinth.yml

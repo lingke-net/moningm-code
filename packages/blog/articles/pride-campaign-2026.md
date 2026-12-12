@@ -48,7 +48,7 @@ Donations of $5 (USD) or more will grant you with free [Modrinth+](https://modri
 
 ## Pride Collection 2026
 
-Alongside the fundraiser, we're also launching the [Modrinth Pride Collection!](https://modrinth.com/collection/qaP9MbF1)
+Alongside the fundraiser, we're also launching the [Modrinth Pride Collection!](https://modrinth.com/collection/qaP9MbFu)
 
 This collection highlights projects made by and for the queer community, including mods, resource packs, modpacks, plugins, and more across Modrinth.
 

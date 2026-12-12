@@ -509,8 +509,7 @@ async function createProject() {
 		}
 
 		modal.value?.hide()
-		const routeType = projectType.value === 'app' ? 'app' : 'project'
-		await router.push(`/${routeType}/${slug.value}/settings`)
+		await router.push(`/project/${slug.value}/settings`)
 	} catch (err: unknown) {
 		const error = err as { data?: { description?: string } }
 		addNotification({

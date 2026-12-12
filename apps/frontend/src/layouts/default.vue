@@ -962,7 +962,7 @@ const showTinMismatchBanner = computed(() => {
 	return !!auth.value.user && status === 'tin-mismatch'
 })
 
-const PRIDE_COLLECTION_ID = 'qaP9MbF1'
+const PRIDE_COLLECTION_ID = 'qaP9MbFu'
 const PRIDE_ARTICLE_SLUGS = ['pride-campaign-2025', 'pride-campaign-2026', 'proud-of-you-2026']
 
 const prideProjectIdSet = new Set(prideProjectIds)

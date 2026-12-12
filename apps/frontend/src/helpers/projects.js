@@ -4,6 +4,7 @@ export const getProjectTypeForUrl = (type, categories) => {
 
 export const getProjectTypeForUrlShorthand = (type, categories, overrideTags) => {
 	if (type === 'minecraft_java_server') return 'server'
+	if (type === 'app') return 'project'
 
 	const tags = overrideTags ?? useGeneratedState().value
 
