@@ -68,11 +68,6 @@
 				config.public.apiBaseUrl.startsWith('https://staging-api.modrinth.com')
 			"
 		/>
-		<GeneratedStateErrorsBanner
-			:errors="generatedStateErrors"
-			:api-url="config.public.apiBaseUrl"
-		/>
-
 		<ViewOnModrinthBanner />
 		<header
 			class="desktop-only relative z-[5] mx-auto grid max-w-[1280px] grid-cols-[1fr_auto] items-center gap-2 px-6 py-4 lg:grid-cols-[auto_1fr_auto]"
@@ -806,7 +801,6 @@ import {
 	HamburgerIcon,
 	HashIcon,
 	HomeIcon,
-	IssuesIcon,
 	LibraryIcon,
 	LogInIcon,
 	LogOutIcon,
@@ -824,12 +818,10 @@ import {
 	SearchIcon,
 	ServerIcon,
 	ServerPlusIcon,
-	ServerSearchIcon,
 	ServerStackIcon,
 	SettingsIcon,
 	SunIcon,
 	ToggleRightIcon,
-	TransferIcon,
 	UserIcon,
 	UserSearchIcon,
 	UserXIcon,
@@ -861,7 +853,6 @@ import { useQuery } from '@tanstack/vue-query'
 import { getTaxThreshold } from '@/providers/creator-withdraw.ts'
 import TextLogo from '~/components/brand/TextLogo.vue'
 import BatchCreditModal from '~/components/ui/admin/BatchCreditModal.vue'
-import GeneratedStateErrorsBanner from '~/components/ui/banner/GeneratedStateErrorsBanner.vue'
 import PreviewBanner from '~/components/ui/banner/PreviewBanner.vue'
 import RussiaBanner from '~/components/ui/banner/RussiaBanner.vue'
 import StagingBanner from '~/components/ui/banner/StagingBanner.vue'
@@ -884,11 +875,7 @@ import {
 import { getSignInRouteObj } from '~/composables/auth.ts'
 import { promptAuth } from '~/composables/auth-modal.ts'
 import { logout } from '~/composables/user.js'
-import {
-	errors as generatedStateErrors,
-	prideProjectIds,
-	taxComplianceThresholds,
-} from '~/generated/state.json'
+import { prideProjectIds, taxComplianceThresholds } from '~/generated/state.json'
 import { provideCurrentProjectId } from '~/providers/current-project.ts'
 import { getProjectTypeMessage } from '~/utils/i18n-project-type.ts'
 import { hasActiveMidas } from '~/utils/user-membership.ts'
