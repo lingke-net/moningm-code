@@ -1,8 +1,6 @@
 name: Crowdin（拉取）
 
 on:
-  schedule:
-    - cron: '0 7 * * MON' # 每周一早上 7 点
   workflow_dispatch:
 
 concurrency:

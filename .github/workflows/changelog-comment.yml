@@ -1,8 +1,6 @@
 name: 更新日志评论
 
 on:
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
-    types: [opened, reopened]
   workflow_dispatch:
     inputs:
       pr_number:

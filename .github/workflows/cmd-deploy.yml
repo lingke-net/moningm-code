@@ -4,8 +4,6 @@ run-name: 部署 PR #${{ github.event.client_payload.github.payload.issue.number
 on:
   repository_dispatch:
     types: [deploy-command]
-  pull_request:
-    types: [closed]
 
 permissions:
   contents: read
