@@ -62,7 +62,7 @@ const auth = await useAuth()
 const messages = defineMessages({
 	createAccountTitle: {
 		id: 'auth.create-account.page-title',
-		defaultMessage: 'Create Account',
+		defaultMessage: '创建账户',
 	},
 })
 

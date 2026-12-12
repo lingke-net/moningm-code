@@ -25,7 +25,7 @@ const permissionsValidation = useProjectNagMessages('permissions')
 const { formatMessage } = useVIntl()
 const openImageInNewTab = defineMessage({
 	id: 'project.settings.permissions.open-image-in-new-tab',
-	defaultMessage: 'Open image in new tab',
+	defaultMessage: '在新标签页中打开图片',
 })
 
 useProjectSettingsHeadTitle(commonProjectSettingsMessages.permissions)

@@ -214,58 +214,54 @@ type ModerationAdmonitionSection =
 const messages = defineMessages({
 	withdraw: {
 		id: 'project.moderation.withdraw.button',
-		defaultMessage: 'Withdraw from review',
+		defaultMessage: '撤回审核',
 	},
 	withdrawTitle: {
 		id: 'project.moderation.withdraw.title',
-		defaultMessage: 'Withdraw this project from review?',
+		defaultMessage: '确定要撤回此项目的审核吗？',
 	},
 	withdrawDescription: {
 		id: 'project.moderation.withdraw.description',
 		defaultMessage:
-			'If your project is not ready, or you no longer want it to be reviewed, you can withdraw it from the review queue. When you submit your project again, you will not retain your current position in the moderation queue.',
+			'如果你的项目尚未准备好，或你不再希望它接受审核，可以将其从审核队列中撤回。再次提交项目时，你将无法保留当前在审核队列中的位置。',
 	},
 	submissionWithdrawn: {
 		id: 'project-moderation-nags.submission-withdrawn',
-		defaultMessage: 'Your submission has been withdrawn.',
+		defaultMessage: '你的提交已撤回。',
 	},
 	projectChanged: {
 		id: 'project.moderation.project-changed',
-		defaultMessage: 'The selected project changed. Review it again.',
+		defaultMessage: '所选项目已变更，请重新检查。',
 	},
 	admonitionRejectedSpamNotice: {
 		id: 'project.moderation.admonition.rejected.spam-notice',
-		defaultMessage:
-			'Repeatedly submitting your project without addressing all moderation concerns first may result in account suspension.',
+		defaultMessage: '在未解决所有审核问题前反复提交项目，可能会导致账号被封禁。',
 	},
 	threadSectionTitle: {
 		id: 'project.moderation.thread.title',
-		defaultMessage: 'Moderation messages',
+		defaultMessage: '审核消息',
 	},
 	threadPrivateDescription: {
 		id: 'project.moderation.thread.private-description',
-		defaultMessage:
-			'This is a private conversation thread with the Moningm moderators. They may message you with issues concerning this project.',
+		defaultMessage: '这是与 Moningm 审核员的私密对话。他们可能会就此项目的问题与你联系。',
 	},
 	threadHelpCenterNote1: {
 		id: 'project.moderation.thread.help-center-note.1',
-		defaultMessage:
-			'Content moderators cannot provide support for most issues and messages to this thread do not notify staff.',
+		defaultMessage: '内容审核员无法为大多数问题提供支持，且发送到此对话的消息不会通知工作人员。',
 	},
 	threadHelpCenterNote2: {
 		id: 'project.moderation.thread.help-center-note.2',
 		defaultMessage:
-			'If you need assistance or have additional inquiries, please visit the <help-center-link>Modrinth Help Center</help-center-link> and click the blue bubble to contact support.',
+			'如果你需要帮助或有其他疑问，请访问 <help-center-link>Modrinth 帮助中心</help-center-link>，并点击蓝色气泡联系客服。',
 	},
 	threadApprovedWarning: {
 		id: 'project.moderation.thread.approved-warning',
-		defaultMessage:
-			'This thread is not actively monitored, but may be reviewed for information about your project if needed.',
+		defaultMessage: '此对话不会被主动监控，但如有需要，可能会被查看以了解你的项目信息。',
 	},
 	approvedProjectVisibilityMessage: {
 		id: 'project.moderation.admonition.approved.body.visibility-message',
 		defaultMessage:
-			"You can change the visibility of your project in your project's <visibility-settings-link>visibility settings</visibility-settings-link>.",
+			'你可以在项目的 <visibility-settings-link>可见性设置</visibility-settings-link> 中更改项目的可见性。',
 	},
 })
 
@@ -344,20 +340,18 @@ const approvedAdmonitionMessage = computed<MessageDescriptor | null>(() => {
 		case 'archived':
 			return defineMessage({
 				id: 'project.moderation.admonition.approved.body.public',
-				defaultMessage: 'Your project is published and discoverable on Modrinth.',
+				defaultMessage: '你的项目已发布，可在 Modrinth 上被发现。',
 			})
 		case 'unlisted':
 			return defineMessage({
 				id: 'project.moderation.admonition.approved.body.unlisted',
-				defaultMessage:
-					'Your project is unlisted, meaning it can only be accessed with a direct link and is not discoverable on Modrinth.',
+				defaultMessage: '你的项目处于未列出状态，只能通过直接链接访问，无法在 Modrinth 上被发现。',
 			})
 
 		case 'private':
 			return defineMessage({
 				id: 'project.moderation.admonition.approved.body.private',
-				defaultMessage:
-					'Your project is private, meaning it can only be accessed by you and people you invite.',
+				defaultMessage: '你的项目是私密的，只有你和你邀请的人可以访问。',
 			})
 		default:
 			return null
@@ -376,7 +370,7 @@ const moderationAdmonition = computed<{
 			type: 'info',
 			header: defineMessage({
 				id: 'project.moderation.admonition.draft.header',
-				defaultMessage: 'Draft project',
+				defaultMessage: '草稿项目',
 			}),
 			body: [
 				{
@@ -384,7 +378,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.draft.body',
 						defaultMessage:
-							"This is a draft project that cannot be seen by others until submitted for review and approved by Modrinth's moderation team.",
+							'这是一个草稿项目，在提交审核并获得 Modrinth 审核团队批准之前，其他人无法看到。',
 					}),
 				},
 				{
@@ -392,7 +386,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.draft.submit-for-review',
 						defaultMessage:
-							"Once you have completed all required steps and ensured your project complies with Modrinth's <rules-link>Content Rules</rules-link> you can submit your project for review.",
+							'完成所有必要步骤并确认你的项目符合 Modrinth 的 <rules-link>内容规则</rules-link> 后，即可提交项目进行审核。',
 					}),
 				},
 			],
@@ -404,7 +398,7 @@ const moderationAdmonition = computed<{
 			type: 'success',
 			header: defineMessage({
 				id: 'project.moderation.admonition.approved.header',
-				defaultMessage: 'Project approved',
+				defaultMessage: '项目已批准',
 			}),
 			body: [
 				{
@@ -424,15 +418,14 @@ const moderationAdmonition = computed<{
 			type: 'moderation',
 			header: defineMessage({
 				id: 'project.moderation.admonition.under-review.header',
-				defaultMessage: 'Project under review',
+				defaultMessage: '项目审核中',
 			}),
 			body: [
 				{
 					type: 'paragraph',
 					message: defineMessage({
 						id: 'project.moderation.admonition.under-review.body.1',
-						defaultMessage:
-							"Your project is in queue to be reviewed by Modrinth's moderation team.",
+						defaultMessage: '你的项目正在排队等待 Modrinth 审核团队审核。',
 					}),
 				},
 				{
@@ -441,18 +434,17 @@ const moderationAdmonition = computed<{
 						defineMessage({
 							id: 'project.moderation.admonition.under-review.body.2',
 							defaultMessage:
-								"Your project will be scanned and then reviewed by human moderators to ensure it meets Modrinth's <rules-link>Content Rules</rules-link> and <terms-link>Terms of Use</terms-link>.",
+								'你的项目将先经过扫描，然后由人工审核员审核，以确保其符合 Modrinth 的 <rules-link>内容规则</rules-link> 和 <terms-link>使用条款</terms-link>。',
 						}),
 						defineMessage({
 							id: 'project.moderation.admonition.under-review.body.3',
-							defaultMessage:
-								"You can still modify your project, it won't affect your position in the queue.",
+							defaultMessage: '你仍可以修改项目，这不会影响你在队列中的位置。',
 						}),
 						// temp moved 24-48 hr below to keep old translation for future
 						defineMessage({
 							id: 'project.moderation.admonition.under-review.body.4.alt-week',
 							defaultMessage:
-								'We aim to review submissions within a week, but some projects may face delays. This does not reflect an issue with your submission.',
+								'我们的目标是在一周内完成审核，但部分项目可能会有所延迟。这并不代表你的提交存在问题。',
 						}),
 					],
 				},
@@ -461,7 +453,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.under-review.body.5',
 						defaultMessage:
-							'<emphasis>We appreciate your patience while our moderators work hard to keep Moningm safe, and look forward to helping you share your content! 💚</emphasis>',
+							'<emphasis>感谢你的耐心等待，我们的审核员正努力保障 Moningm 的安全，也期待帮助你分享你的内容！💚</emphasis>',
 					}),
 				},
 			],
@@ -473,7 +465,7 @@ const moderationAdmonition = computed<{
 			type: 'warning',
 			header: defineMessage({
 				id: 'project.moderation.admonition.withheld.header',
-				defaultMessage: 'Unlisted by staff',
+				defaultMessage: '已被工作人员设为未列出',
 			}),
 			body: [
 				{
@@ -481,7 +473,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.withheld.body',
 						defaultMessage:
-							'Your project will not appear publicly and can only be accessed with a direct link.{requestedStatus, select, unlisted { Based on your selected <visibility-settings-link>visibility settings</visibility-settings-link>, most likely no action is necessary.} other { Please address all moderation concerns, including any issues listed in messages below before resubmitting this project.}}',
+							'你的项目不会公开显示，只能通过直接链接访问。{requestedStatus, select, unlisted { 根据你选择的 <visibility-settings-link>可见性设置</visibility-settings-link>，很可能无需采取任何操作。} other { 请先解决所有审核问题，包括下方消息中列出的所有事项，然后再重新提交此项目。}}',
 					}),
 				},
 				{
@@ -497,7 +489,7 @@ const moderationAdmonition = computed<{
 			type: 'critical',
 			header: defineMessage({
 				id: 'project.moderation.admonition.rejected.header',
-				defaultMessage: 'Changes requested',
+				defaultMessage: '需要修改',
 			}),
 			body: [
 				{
@@ -505,7 +497,7 @@ const moderationAdmonition = computed<{
 					message: defineMessage({
 						id: 'project.moderation.admonition.rejected.address-all-concerns',
 						defaultMessage:
-							'Please address all moderation concerns, including any issues listed in messages below, before resubmitting this project.',
+							'请先解决所有审核问题，包括下方消息中列出的所有事项，然后再重新提交此项目。',
 					}),
 				},
 				{
@@ -523,7 +515,7 @@ const moderationAdmonition = computed<{
 defineMessage({
 	id: 'project.moderation.admonition.under-review.body.4',
 	defaultMessage:
-		'We aim to review submissions in 24–48 hours, but some projects may face delays. This does not reflect an issue with your submission.',
+		'我们的目标是在 24–48 小时内完成审核，但部分项目可能会有所延迟。这并不代表你的提交存在问题。',
 })
 
 const moderatorSeeUserUi = computed<boolean>({
@@ -546,7 +538,7 @@ watch(
 				statusMessage: formatMessage(
 					defineMessage({
 						id: 'project.moderation.error.unauthorized',
-						defaultMessage: 'Unauthorized',
+						defaultMessage: '未授权',
 					}),
 				),
 			})

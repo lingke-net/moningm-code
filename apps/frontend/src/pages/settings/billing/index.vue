@@ -888,103 +888,102 @@ function getPaymentMethodLabel(key: string) {
 const deleteModalMessages = defineMessages({
 	title: {
 		id: 'settings.billing.modal.delete.title',
-		defaultMessage: 'Are you sure you want to remove this payment method?',
+		defaultMessage: '你确定要移除此支付方式吗？',
 	},
 	description: {
 		id: 'settings.billing.modal.delete.description',
-		defaultMessage: 'This will remove this payment method forever (like really forever).',
+		defaultMessage: '这将永久移除此支付方式（真的永久）。',
 	},
 	action: {
 		id: 'settings.billing.modal.delete.action',
-		defaultMessage: 'Remove this payment method',
+		defaultMessage: '移除此支付方式',
 	},
 })
 
 const cancelModalMessages = defineMessages({
 	title: {
 		id: 'settings.billing.modal.cancel.title',
-		defaultMessage: 'Are you sure you want to cancel your subscription?',
+		defaultMessage: '你确定要取消订阅吗？',
 	},
 	description: {
 		id: 'settings.billing.modal.cancel.description',
-		defaultMessage:
-			'This will cancel your subscription. You will retain your perks until the end of the current billing cycle.',
+		defaultMessage: '这将取消你的订阅。你仍可享受会员权益，直至当前结算周期结束。',
 	},
 	action: {
 		id: 'settings.billing.modal.cancel.action',
-		defaultMessage: 'Cancel subscription',
+		defaultMessage: '取消订阅',
 	},
 })
 
 const messages = defineMessages({
 	loadError: {
 		id: 'settings.billing.load-error',
-		defaultMessage: 'Some billing information could not be loaded.',
+		defaultMessage: '部分账单信息加载失败。',
 	},
-	retry: { id: 'settings.billing.retry', defaultMessage: 'Try again' },
+	retry: { id: 'settings.billing.retry', defaultMessage: '重试' },
 	subscriptionTitle: {
 		id: 'settings.billing.subscription.title',
-		defaultMessage: 'Subscriptions',
+		defaultMessage: '订阅',
 	},
 	subscriptionDescription: {
 		id: 'settings.billing.subscription.description',
-		defaultMessage: 'Manage your Moningm subscriptions.',
+		defaultMessage: '管理你的 Moningm 订阅。',
 	},
 	paymentMethodTitle: {
 		id: 'settings.billing.payment_method.title',
-		defaultMessage: 'Payment methods',
+		defaultMessage: '支付方式',
 	},
 	paymentMethodNone: {
 		id: 'settings.billing.payment_method.none',
-		defaultMessage: 'You have not added any payment methods.',
+		defaultMessage: '你尚未添加任何支付方式。',
 	},
 	upcomingChargesTitle: {
 		id: 'settings.billing.upcoming-charges.title',
-		defaultMessage: 'Upcoming charges',
+		defaultMessage: '即将产生的费用',
 	},
 	upcomingChargesNone: {
 		id: 'settings.billing.upcoming-charges.none',
-		defaultMessage: 'You have no upcoming charges.',
+		defaultMessage: '你没有即将产生的费用。',
 	},
 	viewAllCharges: {
 		id: 'settings.billing.charges.view-all',
-		defaultMessage: 'View all charges',
+		defaultMessage: '查看所有费用',
 	},
 	paymentMethodAdd: {
 		id: 'settings.billing.payment_method.action.add',
-		defaultMessage: 'Add payment method',
+		defaultMessage: '添加支付方式',
 	},
 	paymentMethodPrimary: {
 		id: 'settings.billing.payment_method.primary',
-		defaultMessage: 'Primary',
+		defaultMessage: '主要',
 	},
 	paymentMethodMakePrimary: {
 		id: 'settings.billing.payment_method.action.primary',
-		defaultMessage: 'Make primary',
+		defaultMessage: '设为主要',
 	},
 	paymentMethodCardExpiry: {
 		id: 'settings.billing.payment_method.card_expiry',
-		defaultMessage: 'Expires {month}/{year}',
+		defaultMessage: '有效期至 {month}/{year}',
 	},
 	pyroSubscriptionTitle: {
 		id: 'settings.billing.pyro_subscription.title',
-		defaultMessage: 'Modrinth Server Subscriptions',
+		defaultMessage: 'Modrinth 服务器订阅',
 	},
 	pyroSubscriptionDescription: {
 		id: 'settings.billing.pyro_subscription.description',
-		defaultMessage: 'Manage your Moningm Server subscriptions.',
+		defaultMessage: '管理你的 Moningm 服务器订阅。',
 	},
 	intervalMonth: {
 		id: 'settings.billing.interval.month',
-		defaultMessage: 'month',
+		defaultMessage: '月',
 	},
 	intervalYear: {
 		id: 'settings.billing.interval.year',
-		defaultMessage: 'year',
+		defaultMessage: '年',
 	},
 	intervalQuarter: {
 		id: 'settings.billing.interval.quarter',
-		defaultMessage: 'quarter',
+		defaultMessage: '季度',
 	},
 	pricePerInterval: {
 		id: 'settings.billing.price.per-interval',
@@ -992,116 +991,115 @@ const messages = defineMessages({
 	},
 	includesTax: {
 		id: 'settings.billing.price.includes-tax',
-		defaultMessage: 'Includes {amount} tax',
+		defaultMessage: '含 {amount} 税费',
 	},
 	nextLabel: {
 		id: 'settings.billing.next',
-		defaultMessage: 'Next:',
+		defaultMessage: '下次：',
 	},
 	midasStatusOpen: {
 		id: 'settings.billing.midas.status.open',
-		defaultMessage: "You're currently subscribed to:",
+		defaultMessage: '你当前订阅了：',
 	},
 	midasStatusProcessing: {
 		id: 'settings.billing.midas.status.processing',
-		defaultMessage:
-			'Your payment is being processed. Perks will activate once payment is complete.',
+		defaultMessage: '你的付款正在处理中。付款完成后，权益将自动激活。',
 	},
 	midasStatusCancelledLine1: {
 		id: 'settings.billing.midas.status.cancelled.line1',
-		defaultMessage: "You've cancelled your subscription.",
+		defaultMessage: '你已取消订阅。',
 	},
 	midasStatusCancelledLine2: {
 		id: 'settings.billing.midas.status.cancelled.line2',
-		defaultMessage: 'You will retain your perks until the end of the current billing cycle.',
+		defaultMessage: '你仍可享受会员权益，直至当前结算周期结束。',
 	},
 	midasStatusFailed: {
 		id: 'settings.billing.midas.status.failed',
-		defaultMessage: 'Your subscription payment failed. Please update your payment method.',
+		defaultMessage: '你的订阅付款失败，请更新支付方式。',
 	},
 	midasUpsell: {
 		id: 'settings.billing.midas.upsell',
-		defaultMessage: 'Become a subscriber to Moningm Plus!',
+		defaultMessage: '订阅 Moningm Plus，成为会员！',
 	},
 	midasBenefitsTitle: {
 		id: 'settings.billing.midas.benefits.title',
-		defaultMessage: 'Benefits',
+		defaultMessage: '会员权益',
 	},
 	midasBenefitAdFree: {
 		id: 'settings.billing.midas.benefits.ad-free',
-		defaultMessage: 'Ad-free browsing on modrinth.com and Moningm App',
+		defaultMessage: '在 modrinth.com 和 Moningm 应用上享受无广告浏览',
 	},
 	midasBenefitBadge: {
 		id: 'settings.billing.midas.benefits.badge',
-		defaultMessage: 'Modrinth+ badge on your profile',
+		defaultMessage: '个人资料上的 Modrinth+ 徽章',
 	},
 	midasBenefitSupport: {
 		id: 'settings.billing.midas.benefits.support',
-		defaultMessage: 'Support Moningm and creators directly',
+		defaultMessage: '直接支持 Moningm 和创作者',
 	},
 
 	sinceDate: {
 		id: 'settings.billing.since',
-		defaultMessage: 'Since {date}',
+		defaultMessage: '始于 {date}',
 	},
 	renewsDate: {
 		id: 'settings.billing.renews',
-		defaultMessage: 'Renews {date}',
+		defaultMessage: '续订于 {date}',
 	},
 	expiresDate: {
 		id: 'settings.billing.expires',
-		defaultMessage: 'Expires {date}',
+		defaultMessage: '到期于 {date}',
 	},
 	switchesToBillingOn: {
 		id: 'settings.billing.switches-to-billing-on',
 		defaultMessage:
-			'Switches to {interval, select, monthly {monthly} yearly {yearly} other {{interval}}} billing on {date}',
+			'将于 {date} 切换为{interval, select, monthly {按月} yearly {按年} other {{interval}}}计费',
 	},
 	orYearlySave: {
 		id: 'settings.billing.or-yearly-save',
-		defaultMessage: 'Or {price} / year (save {percent}%)!',
+		defaultMessage: '或 {price} / 年（节省 {percent}%）！',
 	},
 	updateMethod: {
 		id: 'settings.billing.update-method',
-		defaultMessage: 'Update method',
+		defaultMessage: '更新方式',
 	},
 
 	resubscribe: {
 		id: 'settings.billing.resubscribe',
-		defaultMessage: 'Resubscribe',
+		defaultMessage: '重新订阅',
 	},
 	subscribe: {
 		id: 'settings.billing.subscribe',
-		defaultMessage: 'Subscribe',
+		defaultMessage: '订阅',
 	},
 	upgrade: {
 		id: 'settings.billing.upgrade',
-		defaultMessage: 'Upgrade',
+		defaultMessage: '升级',
 	},
 	inactive: {
 		id: 'settings.billing.pyro.inactive',
-		defaultMessage: 'Inactive',
+		defaultMessage: '未激活',
 	},
 	pyroLinkedServerNotFound: {
 		id: 'settings.billing.pyro.linked-server.not-found',
 		defaultMessage:
-			"A linked server couldn't be found for this subscription. There are a few possible explanations for this. If you just purchased your server, this is normal. It could take up to an hour for your server to be provisioned. Otherwise, if you purchased this server a while ago, it has likely since been suspended. If this is not what you were expecting, please contact Moningm Support with the following information:",
+			'此订阅找不到关联的服务器。可能有以下几种原因：如果你刚购买服务器，这属于正常情况，服务器配置可能需要长达一小时。否则，如果你是在较早前购买的服务器，它很可能已被暂停。如果这不符合你的预期，请联系 Moningm 支持并提供以下信息：',
 	},
 	pyroServerIdLabel: {
 		id: 'settings.billing.pyro.linked-server.server-id',
-		defaultMessage: 'Server ID: {id}',
+		defaultMessage: '服务器 ID：{id}',
 	},
 	pyroStripeIdLabel: {
 		id: 'settings.billing.pyro.linked-server.stripe-id',
-		defaultMessage: 'Stripe ID: {id}',
+		defaultMessage: 'Stripe ID：{id}',
 	},
 	planTitle: {
 		id: 'settings.billing.plan.title',
-		defaultMessage: '{size} Plan',
+		defaultMessage: '{size} 套餐',
 	},
 	pyroCpuLine: {
 		id: 'settings.billing.pyro.cpu',
-		defaultMessage: '{shared} Shared CPUs (Bursts up to {bursts} CPUs)',
+		defaultMessage: '{shared} 个共享 CPU（可突发至 {bursts} 个 CPU）',
 	},
 	pyroRamLine: {
 		id: 'settings.billing.pyro.ram',
@@ -1117,34 +1115,31 @@ const messages = defineMessages({
 	},
 	pyroStatusProcessing: {
 		id: 'settings.billing.pyro.status.processing',
-		defaultMessage:
-			'Your payment is being processed. Your server will activate once payment is complete.',
+		defaultMessage: '你的付款正在处理中。付款完成后，服务器将自动激活。',
 	},
 	pyroStatusFailed: {
 		id: 'settings.billing.pyro.status.failed',
-		defaultMessage:
-			'Your subscription payment failed. Please update your payment method, then resubscribe.',
+		defaultMessage: '你的订阅付款失败，请更新支付方式后重新订阅。',
 	},
 	pyroResubscribeRequestSubmittedTitle: {
 		id: 'settings.billing.pyro.resubscribe.request-submitted.title',
-		defaultMessage: 'Resubscription request submitted',
+		defaultMessage: '重新订阅请求已提交',
 	},
 	pyroResubscribeRequestSubmittedText: {
 		id: 'settings.billing.pyro.resubscribe.request-submitted.text',
-		defaultMessage:
-			'If the server is currently cancelled, it may take 10-15 minutes to set up the server.',
+		defaultMessage: '如果服务器当前已取消，可能需要 10-15 分钟来重新配置服务器。',
 	},
 	pyroResubscribeSuccessText: {
 		id: 'settings.billing.pyro.resubscribe.success.text',
-		defaultMessage: 'Server subscription resubscribed successfully',
+		defaultMessage: '服务器订阅已重新订阅成功',
 	},
 	pyroResubscribeErrorTitle: {
 		id: 'settings.billing.pyro.resubscribe.error.title',
-		defaultMessage: 'Error resubscribing',
+		defaultMessage: '重新订阅时出错',
 	},
 	pyroResubscribeErrorText: {
 		id: 'settings.billing.pyro.resubscribe.error.text',
-		defaultMessage: 'An error occurred while resubscribing to your Moningm server.',
+		defaultMessage: '重新订阅你的 Moningm 服务器时发生错误。',
 	},
 })
 

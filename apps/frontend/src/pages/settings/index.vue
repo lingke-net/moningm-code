@@ -54,7 +54,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	headTitle: {
 		id: 'settings.head-title',
-		defaultMessage: 'Display settings',
+		defaultMessage: '显示设置',
 	},
 })
 
@@ -62,11 +62,11 @@ const developerModeBanner = defineMessages({
 	description: {
 		id: 'settings.display.banner.developer-mode.description',
 		defaultMessage:
-			"<strong>Developer mode</strong> is active. This will allow you to view the internal IDs of various things throughout Moningm that may be helpful if you're a developer using the Moningm API. Click on the Moningm logo at the bottom of the page 5 times to toggle developer mode.",
+			'<strong>开发者模式</strong>已启用。启用后你可以查看 Moningm 中各类内容的内部 ID，这对使用 Moningm API 的开发者可能很有帮助。连续点击页面底部的 Moningm 标志 5 次即可切换开发者模式。',
 	},
 	deactivate: {
 		id: 'settings.display.banner.developer-mode.button',
-		defaultMessage: 'Deactivate developer mode',
+		defaultMessage: '停用开发者模式',
 	},
 })
 
@@ -77,11 +77,11 @@ useHead({
 const notifications = defineMessages({
 	developerModeDeactivatedTitle: {
 		id: 'settings.display.notification.developer-mode-deactivated.title',
-		defaultMessage: 'Developer mode deactivated',
+		defaultMessage: '开发者模式已停用',
 	},
 	developerModeDeactivatedText: {
 		id: 'settings.display.notification.developer-mode-deactivated.text',
-		defaultMessage: 'Developer mode has been disabled',
+		defaultMessage: '开发者模式已关闭',
 	},
 })
 

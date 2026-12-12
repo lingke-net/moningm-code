@@ -268,75 +268,74 @@ const { formatMessage, locale } = useVIntl()
 const messages = defineMessages({
 	serverDetailsHeading: {
 		id: 'project.settings.server.details-heading',
-		defaultMessage: 'Server details',
+		defaultMessage: '服务器详情',
 	},
 	regionLabel: {
 		id: 'project.settings.server.region-label',
-		defaultMessage: 'Region',
+		defaultMessage: '地区',
 	},
 	selectRegionPlaceholder: {
 		id: 'project.settings.server.select-region-placeholder',
-		defaultMessage: 'Select region',
+		defaultMessage: '选择地区',
 	},
 	languagesLabel: {
 		id: 'project.settings.server.languages-label',
-		defaultMessage: 'Languages',
+		defaultMessage: '语言',
 	},
 	optionalLabel: {
 		id: 'project.settings.server.optional-label',
-		defaultMessage: 'optional',
+		defaultMessage: '可选',
 	},
 	selectLanguagesPlaceholder: {
 		id: 'project.settings.server.select-languages-placeholder',
-		defaultMessage: 'Select languages',
+		defaultMessage: '选择语言',
 	},
 	javaAddressLabel: {
 		id: 'project.settings.server.java-address-label',
-		defaultMessage: 'Java address',
+		defaultMessage: 'Java 地址',
 	},
 	enterAddressPlaceholder: {
 		id: 'project.settings.server.enter-address-placeholder',
-		defaultMessage: 'Enter address',
+		defaultMessage: '输入地址',
 	},
 	refreshPingTooltip: {
 		id: 'project.settings.server.refresh-ping-tooltip',
-		defaultMessage: 'Refresh ping',
+		defaultMessage: '刷新 ping',
 	},
 	serverOnline: {
 		id: 'project.settings.server.server-online',
-		defaultMessage: 'Server is online!',
+		defaultMessage: '服务器在线！',
 	},
 	latencyLabel: {
 		id: 'project.settings.server.latency-label',
-		defaultMessage: 'Latency: {latency}ms',
+		defaultMessage: '延迟：{latency}ms',
 	},
 	pingFailedMessage: {
 		id: 'project.settings.server.ping-failed-message',
 		defaultMessage:
-			"We couldn't ping this server. It may be blocked by your host so try refreshing a few times. If it still doesn't respond please <support-link>contact support</support-link>.",
+			'我们无法 ping 通此服务器。它可能被你的主机服务商屏蔽了，请多刷新几次试试。如果仍然没有响应，请<support-link>联系支持团队</support-link>。',
 	},
 	srvRecordsHint: {
 		id: 'project.settings.server.srv-records-hint',
 		defaultMessage:
-			"If you have <srv-tooltip>[SRV records]</srv-tooltip>, you do not need to add a port. Otherwise if you have a port which isn't 25565, you can include it as :12345",
+			'如果你有 <srv-tooltip>[SRV 记录]</srv-tooltip>，则无需再添加端口。否则，如果你的端口不是 25565，可以按 :12345 的格式填写',
 	},
 	srvRecordsTooltip: {
 		id: 'project.settings.server.srv-records-tooltip',
 		defaultMessage:
-			'The address you enter here may have DNS SRV records _minecraft._tcp.(your domain) which point to your Minecraft server address and port.',
+			'你在此处填写的地址可能带有 DNS SRV 记录 _minecraft._tcp.（你的域名），这些记录会指向你的 Minecraft 服务器地址和端口。',
 	},
 	bedrockAddressLabel: {
 		id: 'project.settings.server.bedrock-address-label',
-		defaultMessage: 'Bedrock address',
+		defaultMessage: 'Bedrock 地址',
 	},
 	cannotSaveTitle: {
 		id: 'project.settings.server.cannot-save-title',
-		defaultMessage: 'Cannot save',
+		defaultMessage: '无法保存',
 	},
 	cannotSaveText: {
 		id: 'project.settings.server.cannot-save-text',
-		defaultMessage:
-			'The Java server must be reachable before saving. Please ensure the ping succeeds.',
+		defaultMessage: '保存前必须确保 Java 服务器可以访问。请确认 ping 能够成功。',
 	},
 })
 

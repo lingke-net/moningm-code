@@ -73,16 +73,16 @@ const { projectV2: project, currentMember, patchProjectV3 } = injectProjectPageC
 const { addNotification } = injectNotificationManager()
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
-	title: { id: 'project.settings.description.title', defaultMessage: 'Description' },
+	title: { id: 'project.settings.description.title', defaultMessage: '描述' },
 	intro: {
 		id: 'project.settings.description.intro',
 		defaultMessage:
-			'You can type an extended description of your project here. The description must clearly and honestly describe the purpose and function of the project. See section 2.1 of the <rules>Content Rules</rules> for the full requirements.',
+			'你可以在这里填写项目的详细描述。描述必须清晰、如实地说明项目的目的和功能。完整要求请参阅<rules>内容规则</rules>第 2.1 节。',
 	},
-	updated: { id: 'project.settings.description.updated', defaultMessage: 'Description updated' },
+	updated: { id: 'project.settings.description.updated', defaultMessage: '描述已更新' },
 	updatedText: {
 		id: 'project.settings.description.updated-text',
-		defaultMessage: 'Your description has been updated.',
+		defaultMessage: '你的描述已更新。',
 	},
 })
 const aiImageWarningModal = useTemplateRef('aiImageWarningModal')

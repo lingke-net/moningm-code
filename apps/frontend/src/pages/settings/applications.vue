@@ -375,40 +375,39 @@ definePageMeta({
 const messages = defineMessages({
 	headTitle: {
 		id: 'settings.applications.head-title',
-		defaultMessage: 'Applications',
+		defaultMessage: '应用',
 	},
 	modalHeader: {
 		id: 'settings.applications.modal.header',
-		defaultMessage: 'Application information',
+		defaultMessage: '应用信息',
 	},
 	deleteConfirmTitle: {
 		id: 'settings.applications.delete.confirm.title',
-		defaultMessage: 'Are you sure you want to delete this application?',
+		defaultMessage: '确定要删除此应用吗？',
 	},
 	deleteConfirmDescription: {
 		id: 'settings.applications.delete.confirm.description',
-		defaultMessage:
-			'This will permanently delete this application and revoke all access tokens. (forever!)',
+		defaultMessage: '此操作将永久删除此应用并撤销所有访问令牌。（不可恢复！）',
 	},
 	deleteConfirmButton: {
 		id: 'settings.applications.delete.confirm.button',
-		defaultMessage: 'Delete this application',
+		defaultMessage: '删除此应用',
 	},
 	nameLabel: {
 		id: 'settings.applications.field.name',
-		defaultMessage: 'Name',
+		defaultMessage: '名称',
 	},
 	namePlaceholder: {
 		id: 'settings.applications.field.name.placeholder',
-		defaultMessage: "Enter the application's name...",
+		defaultMessage: '输入应用名称...',
 	},
 	iconLabel: {
 		id: 'settings.applications.field.icon',
-		defaultMessage: 'Icon',
+		defaultMessage: '图标',
 	},
 	uploadIcon: {
 		id: 'settings.applications.button.upload-icon',
-		defaultMessage: 'Upload icon',
+		defaultMessage: '上传图标',
 	},
 	urlLabel: {
 		id: 'settings.applications.field.url',
@@ -420,19 +419,19 @@ const messages = defineMessages({
 	},
 	descriptionLabel: {
 		id: 'settings.applications.field.description',
-		defaultMessage: 'Description',
+		defaultMessage: '描述',
 	},
 	descriptionPlaceholder: {
 		id: 'settings.applications.field.description.placeholder',
-		defaultMessage: "Enter the application's description...",
+		defaultMessage: '输入应用描述...',
 	},
 	scopesLabel: {
 		id: 'settings.applications.field.scopes',
-		defaultMessage: 'Scopes',
+		defaultMessage: '权限范围',
 	},
 	redirectUrisLabel: {
 		id: 'settings.applications.field.redirect-uris',
-		defaultMessage: 'Redirect URIs',
+		defaultMessage: '重定向 URI',
 	},
 	redirectUriPlaceholder: {
 		id: 'settings.applications.field.redirect-uri.placeholder',
@@ -440,68 +439,68 @@ const messages = defineMessages({
 	},
 	addMore: {
 		id: 'settings.applications.button.add-more',
-		defaultMessage: 'Add more',
+		defaultMessage: '添加更多',
 	},
 	addRedirectUri: {
 		id: 'settings.applications.button.add-redirect-uri',
-		defaultMessage: 'Add a redirect URI',
+		defaultMessage: '添加重定向 URI',
 	},
 	createApp: {
 		id: 'settings.applications.button.create',
-		defaultMessage: 'Create app',
+		defaultMessage: '创建应用',
 	},
 	newApplication: {
 		id: 'settings.applications.button.new',
-		defaultMessage: 'New application',
+		defaultMessage: '新建应用',
 	},
 	descriptionIntro: {
 		id: 'settings.applications.description.intro',
 		defaultMessage:
-			"Applications can be used to authenticate Modrinth's users with your products. For more information, see <docs-link>Modrinth's API documentation</docs-link>.",
+			'应用可用于通过你的产品验证 Modrinth 用户的身份。更多信息请参阅 <docs-link>Modrinth 的 API 文档</docs-link>。',
 	},
 	aboutLabel: {
 		id: 'settings.applications.about',
-		defaultMessage: 'About',
+		defaultMessage: '关于',
 	},
 	clientId: {
 		id: 'settings.applications.client-id',
-		defaultMessage: 'Client ID',
+		defaultMessage: '客户端 ID',
 	},
 	clientSecret: {
 		id: 'settings.applications.client-secret',
-		defaultMessage: 'Client secret',
+		defaultMessage: '客户端密钥',
 	},
 	secretDisclaimer: {
 		id: 'settings.applications.secret.disclaimer',
-		defaultMessage: 'Save your secret now, it will be hidden after you leave this page!',
+		defaultMessage: '请立即保存密钥，离开此页面后它将不再显示！',
 	},
 	createdOn: {
 		id: 'settings.applications.created-on',
-		defaultMessage: 'Created on {date}',
+		defaultMessage: '创建于 {date}',
 	},
 	delete: {
 		id: 'settings.applications.button.delete',
-		defaultMessage: 'Delete',
+		defaultMessage: '删除',
 	},
 	emptyStateHeading: {
 		id: 'settings.applications.empty-state.heading',
-		defaultMessage: 'No applications',
+		defaultMessage: '暂无应用',
 	},
 	emptyStateDescription: {
 		id: 'settings.applications.empty-state.description',
-		defaultMessage: 'Applications you create will appear here.',
+		defaultMessage: '你创建的应用将显示在这里。',
 	},
 	noScopes: {
 		id: 'settings.applications.no-scopes',
-		defaultMessage: 'No scopes',
+		defaultMessage: '无权限范围',
 	},
 	iconUpdatedTitle: {
 		id: 'settings.applications.notification.icon-updated.title',
-		defaultMessage: 'Icon updated',
+		defaultMessage: '图标已更新',
 	},
 	iconUpdatedDescription: {
 		id: 'settings.applications.notification.icon-updated.description',
-		defaultMessage: 'Your application icon has been updated.',
+		defaultMessage: '你的应用图标已更新。',
 	},
 })
 

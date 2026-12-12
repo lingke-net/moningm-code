@@ -7,7 +7,7 @@ use crate::queue::session::AuthQueue;
 use crate::routes::ApiError;
 use crate::routes::v3::sync;
 use crate::search::SearchState;
-use crate::util::error::{ApiContext as _, Context as _};
+use crate::util::error::Context as _;
 use actix_web::{HttpRequest, post, web};
 use anyhow::anyhow;
 use serde::{Deserialize, Serialize};

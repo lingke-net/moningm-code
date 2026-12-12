@@ -582,298 +582,297 @@ const removedScopes = computed(() => getRemovedScopes(auth.value.user?.restricti
 const messages = defineMessages({
 	accountStandingTitle: {
 		id: 'settings.account.standing.title',
-		defaultMessage: 'Account standing',
+		defaultMessage: '账号状态',
 	},
 	accountStandingGood: {
 		id: 'settings.account.standing.good',
-		defaultMessage: 'Your account is in good standing.',
+		defaultMessage: '你的账号状态良好。',
 	},
 	accountStandingRestrictedHeader: {
 		id: 'settings.account.standing.restricted.header',
-		defaultMessage: 'Your account has been restricted',
+		defaultMessage: '你的账号已被限制',
 	},
 	accountStandingRestrictedDescription: {
 		id: 'settings.account.standing.restricted.description',
-		defaultMessage: 'A moderator has removed the following permissions from your account:',
+		defaultMessage: '管理员已从你的账号中移除以下权限：',
 	},
 	accountStandingReasonLabel: {
 		id: 'settings.account.standing.reason-label',
-		defaultMessage: 'Reason:',
+		defaultMessage: '原因：',
 	},
 	deleteAccountConfirmTitle: {
 		id: 'settings.account.delete.confirm.title',
-		defaultMessage: 'Are you sure you want to delete your account?',
+		defaultMessage: '确定要删除你的账号吗？',
 	},
 	deleteAccountConfirmDescription: {
 		id: 'settings.account.delete.confirm.description',
 		defaultMessage:
-			'This will **immediately delete all of your user data and follows**. This will not delete your projects. Deleting your account cannot be reversed.<br><br>If you need help with your account, get support on the [Modrinth Discord](https://discord.modrinth.com).',
+			'这将**立即删除你的所有用户数据和关注**。这不会删除你的项目。删除账号后无法撤销。<br><br>如果你需要账号方面的帮助，请前往 [Modrinth Discord](https://discord.modrinth.com) 获取支持。',
 	},
 	deleteAccountConfirmProceed: {
 		id: 'settings.account.delete.confirm.proceed',
-		defaultMessage: 'Delete this account',
+		defaultMessage: '删除此账号',
 	},
 	changeEmailHeaderChange: {
 		id: 'settings.account.email.modal.header.change',
-		defaultMessage: 'Change email',
+		defaultMessage: '更改邮箱',
 	},
 	changeEmailHeaderAdd: {
 		id: 'settings.account.email.modal.header.add',
-		defaultMessage: 'Add email',
+		defaultMessage: '添加邮箱',
 	},
 	emailNotPublicNotice: {
 		id: 'settings.account.email.modal.notice',
-		defaultMessage: 'Your account information is not displayed publicly.',
+		defaultMessage: '你的账号信息不会公开展示。',
 	},
 	emailAddressLabel: {
 		id: 'settings.account.email.field.label',
-		defaultMessage: 'Email address',
+		defaultMessage: '邮箱地址',
 	},
 	emailAddressPlaceholder: {
 		id: 'settings.account.email.field.placeholder',
-		defaultMessage: 'Enter your email address...',
+		defaultMessage: '请输入你的邮箱地址...',
 	},
 	saveEmailButton: {
 		id: 'settings.account.email.action.save',
-		defaultMessage: 'Save email',
+		defaultMessage: '保存邮箱',
 	},
 	passwordHeaderRemove: {
 		id: 'settings.account.password.modal.header.remove',
-		defaultMessage: 'Remove password',
+		defaultMessage: '移除密码',
 	},
 	passwordHeaderChange: {
 		id: 'settings.account.password.modal.header.change',
-		defaultMessage: 'Change password',
+		defaultMessage: '更改密码',
 	},
 	passwordHeaderAdd: {
 		id: 'settings.account.password.modal.header.add',
-		defaultMessage: 'Add password',
+		defaultMessage: '添加密码',
 	},
 	passwordsDoNotMatchError: {
 		id: 'settings.account.password.error.mismatch',
-		defaultMessage: 'Input passwords do not match!',
+		defaultMessage: '输入的密码不一致！',
 	},
 	confirmPasswordLabel: {
 		id: 'settings.account.password.field.confirm-current.label',
-		defaultMessage: 'Confirm password',
+		defaultMessage: '确认密码',
 	},
 	confirmPasswordDescription: {
 		id: 'settings.account.password.field.confirm-current.description',
-		defaultMessage: 'Please enter your password to proceed.',
+		defaultMessage: '请输入你的密码以继续。',
 	},
 	oldPasswordLabel: {
 		id: 'settings.account.password.field.old.label',
-		defaultMessage: 'Old password',
+		defaultMessage: '旧密码',
 	},
 	confirmPasswordPlaceholder: {
 		id: 'settings.account.password.field.confirm-current.placeholder',
-		defaultMessage: 'Confirm password',
+		defaultMessage: '确认密码',
 	},
 	oldPasswordPlaceholder: {
 		id: 'settings.account.password.field.old.placeholder',
-		defaultMessage: 'Old password',
+		defaultMessage: '旧密码',
 	},
 	newPasswordLabel: {
 		id: 'settings.account.password.field.new.label',
-		defaultMessage: 'New password',
+		defaultMessage: '新密码',
 	},
 	newPasswordPlaceholder: {
 		id: 'settings.account.password.field.new.placeholder',
-		defaultMessage: 'New password',
+		defaultMessage: '新密码',
 	},
 	confirmNewPasswordLabel: {
 		id: 'settings.account.password.field.confirm-new.label',
-		defaultMessage: 'Confirm new password',
+		defaultMessage: '确认新密码',
 	},
 	confirmNewPasswordPlaceholder: {
 		id: 'settings.account.password.field.confirm-new.placeholder',
-		defaultMessage: 'Confirm new password',
+		defaultMessage: '确认新密码',
 	},
 	removePasswordButton: {
 		id: 'settings.account.password.action.remove',
-		defaultMessage: 'Remove password',
+		defaultMessage: '移除密码',
 	},
 	savePasswordButton: {
 		id: 'settings.account.password.action.save',
-		defaultMessage: 'Save password',
+		defaultMessage: '保存密码',
 	},
 	accountSecurityTitle: {
 		id: 'settings.account.security.title',
-		defaultMessage: 'Account security',
+		defaultMessage: '账号安全',
 	},
 	emailFieldTitle: {
 		id: 'settings.account.security.email.title',
-		defaultMessage: 'Email',
+		defaultMessage: '邮箱',
 	},
 	emailFieldDescription: {
 		id: 'settings.account.security.email.description',
-		defaultMessage: 'Changes the email associated with your account.',
+		defaultMessage: '更改与你的账号关联的邮箱。',
 	},
 	changeEmailButton: {
 		id: 'settings.account.security.email.action.change',
-		defaultMessage: 'Change email',
+		defaultMessage: '更改邮箱',
 	},
 	addEmailButton: {
 		id: 'settings.account.security.email.action.add',
-		defaultMessage: 'Add email',
+		defaultMessage: '添加邮箱',
 	},
 	passwordFieldTitle: {
 		id: 'settings.account.security.password.title',
-		defaultMessage: 'Password',
+		defaultMessage: '密码',
 	},
 	passwordDescriptionChange: {
 		id: 'settings.account.security.password.description.change',
-		defaultMessage: 'Change the password used to login to your account.',
+		defaultMessage: '更改用于登录你的账号的密码。',
 	},
 	passwordDescriptionChangeOrRemove: {
 		id: 'settings.account.security.password.description.change-or-remove',
-		defaultMessage: 'Change or remove the password used to login to your account.',
+		defaultMessage: '更改或移除用于登录你的账号的密码。',
 	},
 	passwordDescriptionSet: {
 		id: 'settings.account.security.password.description.set',
-		defaultMessage: 'Set a permanent password to login to your account.',
+		defaultMessage: '设置一个固定密码，用于登录你的账号。',
 	},
 	changePasswordButton: {
 		id: 'settings.account.security.password.action.change',
-		defaultMessage: 'Change password',
+		defaultMessage: '更改密码',
 	},
 	addPasswordButton: {
 		id: 'settings.account.security.password.action.add',
-		defaultMessage: 'Add password',
+		defaultMessage: '添加密码',
 	},
 	twoFactorFieldTitle: {
 		id: 'settings.account.security.two-factor.title',
-		defaultMessage: 'Two-factor authentication',
+		defaultMessage: '双重身份验证',
 	},
 	twoFactorFieldDescription: {
 		id: 'settings.account.security.two-factor.description',
-		defaultMessage: 'Add an additional layer of security to your account during login.',
+		defaultMessage: '在登录时为你的账号增加一层额外的安全保障。',
 	},
 	twoFactorSetupButton: {
 		id: 'settings.account.security.two-factor.action.setup',
-		defaultMessage: 'Setup 2FA',
+		defaultMessage: '设置双重验证',
 	},
 	twoFactorSetupModalHeader: {
 		id: 'settings.account.security.two-factor.modal.setup.header',
-		defaultMessage: 'Setup 2FA',
+		defaultMessage: '设置双重验证',
 	},
 	twoFactorEnterCodeLabel: {
 		id: 'settings.account.two-factor.field.code.label',
-		defaultMessage: 'Enter two-factor code',
+		defaultMessage: '输入双重验证代码',
 	},
 	twoFactorEnterCodeDescription: {
 		id: 'settings.account.two-factor.field.code.description',
-		defaultMessage: 'Enter a code from your authenticator app, or use one of your backup codes.',
+		defaultMessage: '输入身份验证器应用中的代码，或使用一个备用代码。',
 	},
 	twoFactorIncorrectError: {
 		id: 'settings.account.two-factor.error.incorrect-code',
-		defaultMessage: 'The code entered is incorrect!',
+		defaultMessage: '输入的代码不正确！',
 	},
 	twoFactorRemoveButton: {
 		id: 'settings.account.security.two-factor.action.remove',
-		defaultMessage: 'Remove 2FA',
+		defaultMessage: '移除双重验证',
 	},
 	twoFactorRemoveModalHeader: {
 		id: 'settings.account.security.two-factor.modal.remove.header',
-		defaultMessage: 'Remove 2FA',
+		defaultMessage: '移除双重验证',
 	},
 	twoFactorSetupIntro: {
 		id: 'settings.account.two-factor.setup.intro',
-		defaultMessage:
-			'Two-factor authentication keeps your account secure by requiring access to a second device in order to sign in.',
+		defaultMessage: '双重身份验证要求你在登录时使用第二台设备，从而保障账号安全。',
 	},
 	twoFactorSetupScan: {
 		id: 'settings.account.two-factor.setup.scan',
 		defaultMessage:
-			'Scan the QR code with <authy-link>Authy</authy-link>, <microsoft-authenticator-link>Microsoft Authenticator</microsoft-authenticator-link>, or any other 2FA app to begin.',
+			'使用 <authy-link>Authy</authy-link>、<microsoft-authenticator-link>Microsoft Authenticator</microsoft-authenticator-link> 或任何其他双重验证应用扫描二维码以开始。',
 	},
 	twoFactorManualSecretPrefix: {
 		id: 'settings.account.two-factor.setup.manual-secret',
-		defaultMessage: 'If the QR code does not scan, you can manually enter the secret:',
+		defaultMessage: '如果二维码无法扫描，你可以手动输入密钥：',
 	},
 	twoFactorVerifyCodeLabel: {
 		id: 'settings.account.two-factor.verify.label',
-		defaultMessage: 'Verify code',
+		defaultMessage: '验证代码',
 	},
 	twoFactorVerifyCodeDescription: {
 		id: 'settings.account.two-factor.verify.description',
-		defaultMessage: 'Enter the one-time code from authenticator to verify access.',
+		defaultMessage: '输入身份验证器中的一次性代码以验证访问权限。',
 	},
 	twoFactorBackupCodesIntro: {
 		id: 'settings.account.two-factor.backup.intro',
 		defaultMessage:
-			'Download and save these back-up codes in a safe place. You can use these in-place of a 2FA code if you ever lose access to your device! You should protect these codes like your password.',
+			'请下载这些备用代码，并将其保存在安全的地方。如果你无法访问自己的设备，可以用它们代替双重验证代码！请像保护密码一样保护这些代码。',
 	},
 	twoFactorBackupCodesSingleUse: {
 		id: 'settings.account.two-factor.backup.single-use',
-		defaultMessage: 'Backup codes can only be used once.',
+		defaultMessage: '备用代码只能使用一次。',
 	},
 	completeSetupButton: {
 		id: 'settings.account.button.complete-setup',
-		defaultMessage: 'Complete setup',
+		defaultMessage: '完成设置',
 	},
 	manageProvidersModalHeader: {
 		id: 'settings.account.providers.modal.header',
-		defaultMessage: 'Authentication providers',
+		defaultMessage: '身份验证方式',
 	},
 	providersTableProvider: {
 		id: 'settings.account.providers.table.provider',
-		defaultMessage: 'Provider',
+		defaultMessage: '提供商',
 	},
 	providersTableActions: {
 		id: 'settings.account.providers.table.actions',
-		defaultMessage: 'Actions',
+		defaultMessage: '操作',
 	},
 	providerAddButton: {
 		id: 'settings.account.providers.action.add',
-		defaultMessage: 'Add',
+		defaultMessage: '添加',
 	},
 	manageProvidersFieldTitle: {
 		id: 'settings.account.security.providers.title',
-		defaultMessage: 'Manage authentication providers',
+		defaultMessage: '管理身份验证方式',
 	},
 	manageProvidersFieldDescription: {
 		id: 'settings.account.security.providers.description',
 		defaultMessage:
-			'Add or remove sign-on methods from your account, including GitHub, GitLab, Microsoft, Discord, Steam, and Google.',
+			'在你的账号中添加或移除登录方式，包括 GitHub、GitLab、Microsoft、Discord、Steam 和 Google。',
 	},
 	manageProvidersButton: {
 		id: 'settings.account.security.providers.action.manage',
-		defaultMessage: 'Manage providers',
+		defaultMessage: '管理登录方式',
 	},
 	dataExportTitle: {
 		id: 'settings.account.data-export.title',
-		defaultMessage: 'Data export',
+		defaultMessage: '数据导出',
 	},
 	dataExportDescription: {
 		id: 'settings.account.data-export.description',
 		defaultMessage:
-			'Request a copy of all your personal data you have uploaded to Modrinth. This may take several minutes to complete.',
+			'申请获取你上传到 Modrinth 的所有个人数据的副本。此过程可能需要几分钟才能完成。',
 	},
 	downloadExportButton: {
 		id: 'settings.account.data-export.action.download',
-		defaultMessage: 'Download export',
+		defaultMessage: '下载导出文件',
 	},
 	generatingExportButton: {
 		id: 'settings.account.data-export.action.generating',
-		defaultMessage: 'Generating export...',
+		defaultMessage: '正在生成导出文件...',
 	},
 	generateExportButton: {
 		id: 'settings.account.data-export.action.generate',
-		defaultMessage: 'Generate export',
+		defaultMessage: '生成导出文件',
 	},
 	deleteAccountSectionTitle: {
 		id: 'settings.account.delete.section.title',
-		defaultMessage: 'Delete account',
+		defaultMessage: '删除账号',
 	},
 	deleteAccountSectionDescription: {
 		id: 'settings.account.delete.section.description',
 		defaultMessage:
-			'Once you delete your account, there is no going back. Deleting your account will remove all attached data, excluding projects, from our servers.',
+			'账号一旦删除便无法恢复。删除账号会从我们的服务器上移除所有关联数据（项目除外）。',
 	},
 	deleteAccountButton: {
 		id: 'settings.account.delete.section.action',
-		defaultMessage: 'Delete account',
+		defaultMessage: '删除账号',
 	},
 })
 

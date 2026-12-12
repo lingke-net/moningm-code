@@ -143,35 +143,35 @@ const messages = defineMessages({
 	appInfo: {
 		id: 'auth.authorize.app-info',
 		defaultMessage:
-			'<strong>{appName}</strong> by <creator-link>{creator}</creator-link> will be able to:',
+			'<strong>{appName}</strong>（作者 <creator-link>{creator}</creator-link>）将能够：',
 	},
 	authorize: {
 		id: 'auth.authorize.action.authorize',
-		defaultMessage: 'Authorize',
+		defaultMessage: '授权',
 	},
 	decline: {
 		id: 'auth.authorize.action.decline',
-		defaultMessage: 'Decline',
+		defaultMessage: '拒绝',
 	},
 	noRedirectUrlError: {
 		id: 'auth.authorize.error.no-redirect-url',
-		defaultMessage: 'No redirect location found in response',
+		defaultMessage: '响应中未找到重定向地址',
 	},
 	missingParametersError: {
 		id: 'auth.authorize.error.missing-parameters',
-		defaultMessage: 'Missing required OAuth query parameters.',
+		defaultMessage: '缺少必需的 OAuth 查询参数。',
 	},
 	redirectUrl: {
 		id: 'auth.authorize.redirect-url',
-		defaultMessage: 'You will be redirected to <redirect-url>{url}</redirect-url>',
+		defaultMessage: '你将被重定向到 <redirect-url>{url}</redirect-url>',
 	},
 	title: {
 		id: 'auth.authorize.authorize-app-name',
-		defaultMessage: 'Authorize {appName}',
+		defaultMessage: '授权 {appName}',
 	},
 	errorTitle: {
 		id: 'auth.authorize.errro-title',
-		defaultMessage: 'An Error Occured',
+		defaultMessage: '发生错误',
 	},
 })
 

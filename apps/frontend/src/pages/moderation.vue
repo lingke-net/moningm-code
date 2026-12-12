@@ -37,23 +37,23 @@ const router = useRouter()
 const messages = defineMessages({
 	projectsTitle: {
 		id: 'moderation.page.projects',
-		defaultMessage: 'Projects',
+		defaultMessage: '项目',
 	},
 	reportsTitle: {
 		id: 'moderation.page.reports',
-		defaultMessage: 'Reports',
+		defaultMessage: '举报',
 	},
 	externalFilesTitle: {
 		id: 'moderation.page.external-projects',
-		defaultMessage: 'External projects',
+		defaultMessage: '外部项目',
 	},
 	globalDetailTracesTitle: {
 		id: 'moderation.page.global-detail-traces',
-		defaultMessage: 'Global traces',
+		defaultMessage: '全局追踪',
 	},
 	delphiRulesTitle: {
 		id: 'moderation.page.delphi-rules',
-		defaultMessage: 'Delphi rules',
+		defaultMessage: 'Delphi 规则',
 	},
 })
 

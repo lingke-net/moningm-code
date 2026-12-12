@@ -70,23 +70,23 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	organizationsTitle: {
 		id: 'dashboard.organizations.title',
-		defaultMessage: 'Organizations',
+		defaultMessage: '组织',
 	},
 	createOrganization: {
 		id: 'dashboard.organizations.button.create',
-		defaultMessage: 'Create organization',
+		defaultMessage: '创建组织',
 	},
 	memberCount: {
 		id: 'dashboard.organizations.member-count',
-		defaultMessage: '{count} {count, plural, one {member} other {members}}',
+		defaultMessage: '{count} 位{count, plural, one {成员} other {成员}}',
 	},
 	makeOrganization: {
 		id: 'dashboard.organizations.empty.cta',
-		defaultMessage: 'Make an organization!',
+		defaultMessage: '创建一个组织吧！',
 	},
 	fetchOrganizationsFailed: {
 		id: 'dashboard.organizations.error.fetch',
-		defaultMessage: 'Failed to fetch organizations',
+		defaultMessage: '获取组织失败',
 	},
 })
 

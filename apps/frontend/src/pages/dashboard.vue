@@ -110,52 +110,52 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	dashboard: {
 		id: 'dashboard.sidebar.label.dashboard',
-		defaultMessage: 'Dashboard',
+		defaultMessage: '仪表盘',
 	},
 	overview: {
 		id: 'dashboard.sidebar.label.overview',
-		defaultMessage: 'Overview',
+		defaultMessage: '概览',
 	},
 	notifications: {
 		id: 'dashboard.sidebar.label.notifications',
-		defaultMessage: 'Notifications',
+		defaultMessage: '通知',
 	},
 	activeReports: {
 		id: 'dashboard.sidebar.label.activeReports',
-		defaultMessage: 'Active reports',
+		defaultMessage: '进行中的举报',
 	},
 	creators: {
 		id: 'dashboard.sidebar.label.creators',
-		defaultMessage: 'Creators',
+		defaultMessage: '创作者',
 	},
 	projects: {
 		id: 'dashboard.sidebar.label.projects',
-		defaultMessage: 'Projects',
+		defaultMessage: '项目',
 	},
 	organizations: {
 		id: 'dashboard.sidebar.label.organizations',
-		defaultMessage: 'Organizations',
+		defaultMessage: '组织',
 	},
 	analytics: {
 		id: 'dashboard.sidebar.label.analytics',
-		defaultMessage: 'Analytics',
+		defaultMessage: '分析',
 	},
 	revenue: {
 		id: 'dashboard.sidebar.label.revenue',
-		defaultMessage: 'Revenue',
+		defaultMessage: '收益',
 	},
 	discordRoleBannerTitle: {
 		id: 'dashboard.discord-roles.banner.title',
-		defaultMessage: 'Claim your Discord roles',
+		defaultMessage: '领取你的 Discord 角色',
 	},
 	discordRoleBannerBody: {
 		id: 'dashboard.discord-roles.banner.body',
 		defaultMessage:
-			"You're eligible for the {roles} {count, plural, one {role} other {roles}} on Discord. Link your Discord account through Moningm and we'll sync {count, plural, one {it} other {them}} automatically.",
+			'你有资格在 Discord 上获得 {roles} {count, plural, one {角色} other {角色}}。通过 Moningm 关联你的 Discord 账号，我们会自动同步{count, plural, one {它} other {它们}}。',
 	},
 	discordRoleBannerCta: {
 		id: 'dashboard.discord-roles.banner.cta',
-		defaultMessage: 'Link Discord',
+		defaultMessage: '关联 Discord',
 	},
 	discordRolePride: {
 		id: 'dashboard.discord-roles.role.pride',
@@ -163,11 +163,11 @@ const messages = defineMessages({
 	},
 	discordRoleCreator: {
 		id: 'dashboard.discord-roles.role.creator',
-		defaultMessage: 'Creator',
+		defaultMessage: '创作者',
 	},
 	discordRoleBigCreator: {
 		id: 'dashboard.discord-roles.role.big-creator',
-		defaultMessage: '1M+ Downloads',
+		defaultMessage: '100 万+ 下载',
 	},
 })
 

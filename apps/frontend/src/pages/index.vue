@@ -23,7 +23,8 @@
 				</IntlFormatted>
 			</h1>
 			<h2>
-				在开源的平台上，探索、畅玩并分享 Minecraft 的无限可能。Moningm 只为提供更加稳定的本地化方案。
+				在开源的平台上，探索、畅玩并分享 Minecraft 的无限可能。Moningm
+				只为提供更加稳定的本地化方案。
 			</h2>
 			<div class="mx-auto mb-20 flex w-fit flex-wrap justify-center gap-5">
 				<ButtonLink type="colored" color="brand" size="xl" to="/discover/mods">
@@ -90,7 +91,8 @@
 					<div class="blob-text">
 						<h3>{{ formatMessage(messages.playWithLauncherHeading) }}</h3>
 						<p>
-							Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们合作的启动器，以及 PCL2、Koring Launcher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。
+							Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们合作的启动器，以及
+							PCL2、Koring Launcher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。
 						</p>
 					</div>
 					<div class="blob-demonstration gradient-border">
@@ -400,101 +402,96 @@ if (searchProjects.value.length === 0) {
 const messages = defineMessages({
 	thePlaceForMinecraft: {
 		id: 'landing.heading.the-place-for-minecraft',
-		defaultMessage: 'The place for Minecraft {content}',
+		defaultMessage: 'Minecraft {content} 的聚集地',
 	},
 	discoverHeading: {
 		id: 'landing.subheading',
-		defaultMessage:
-			'Discover, play, and share Minecraft content through our open-source platform built for the community.',
+		defaultMessage: '通过我们为社区打造的开源平台，发现、游玩并分享 Minecraft 内容。',
 	},
 	discoverMods: {
 		id: 'landing.button.discover-mods',
-		defaultMessage: 'Discover mods',
+		defaultMessage: '发现模组',
 	},
 	goToDashboard: {
 		id: 'landing.button.go-to-dashboard',
-		defaultMessage: 'Go to dashboard',
+		defaultMessage: '前往仪表盘',
 	},
 	failedToLoadRandomProjects: {
 		id: 'landing.error.failedToLoadRandomProjects',
-		defaultMessage: 'Failed to load random projects :(',
+		defaultMessage: '加载随机项目失败 :(',
 	},
 	noResults: {
 		id: 'messages.noResults',
-		defaultMessage: 'No results found for your query!',
+		defaultMessage: '未找到符合你查询的结果！',
 	},
 	forPlayersLabel: {
 		id: 'landing.section.for-players.label',
-		defaultMessage: 'For Players',
+		defaultMessage: '面向玩家',
 	},
 	forCreatorsLabel: {
 		id: 'landing.section.for-creators.label',
-		defaultMessage: 'For Creators',
+		defaultMessage: '面向创作者',
 	},
 	discoverCreationsTagline: {
 		id: 'landing.section.for-players.tagline',
-		defaultMessage: 'Discover over {count, number} creations',
+		defaultMessage: '探索超过 {count, number} 个作品',
 	},
 	shareContentTagline: {
 		id: 'landing.section.for-creators.tagline',
-		defaultMessage: 'Share your content with the world',
+		defaultMessage: '与世界分享你的内容',
 	},
 	playersDescription: {
 		id: 'landing.section.for-players.description',
-		defaultMessage:
-			'From magical biomes to cursed dungeons, you can be sure to find content to bring your gameplay to the next level.',
+		defaultMessage: '从奇幻的生物群系到被诅咒的地牢，你一定能找到让游戏体验更上一层楼的内容。',
 	},
 	creatorsDescription: {
 		id: 'landing.section.for-creators.description',
-		defaultMessage:
-			'Give an online home to your creations and reach a massive audience of dedicated players.',
+		defaultMessage: '为你的作品安一个线上之家，触达海量忠实的玩家。',
 	},
 	findWhatYouWantHeading: {
 		id: 'landing.feature.search.heading',
-		defaultMessage: 'Find what you want, quickly and easily',
+		defaultMessage: '快速轻松地找到你想要的',
 	},
 	findWhatYouWantDescription: {
 		id: 'landing.feature.search.description',
-		defaultMessage:
-			"Modrinth's lightning-fast search and powerful filters let you find what you want as you type.",
+		defaultMessage: 'Modrinth 闪电般的搜索和强大的筛选功能，让你在输入时就能找到所需内容。',
 	},
 	followProjectsHeading: {
 		id: 'landing.feature.follow.heading',
-		defaultMessage: 'Follow projects you love',
+		defaultMessage: '关注你喜爱的项目',
 	},
 	followProjectsDescription: {
 		id: 'landing.feature.follow.description',
-		defaultMessage: 'Get notified every time your favorite projects update and stay in the loop.',
+		defaultMessage: '每当喜爱的项目更新时都会收到通知，随时掌握最新动态。',
 	},
 	playWithLauncherHeading: {
 		id: 'landing.feature.launcher.heading',
-		defaultMessage: 'Play with your favorite launcher',
+		defaultMessage: '用你喜爱的启动器畅玩',
 	},
 	playWithLauncherDescription: {
 		id: 'landing.feature.launcher.description',
 		defaultMessage:
-			"Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们的应用程序，以及 ATLauncher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。",
+			'Moningm 的开源 API 允许启动器深度集成于Moningm 。通过我们的应用程序，以及 ATLauncher、MultiMC、Prism Launcher 等高人气启动器，均可直接访问 Moningm。',
 	},
 	notificationsHeading: {
 		id: 'landing.notifications.heading',
-		defaultMessage: 'Notifications',
+		defaultMessage: '通知',
 	},
 	hasBeenUpdated: {
 		id: 'landing.notifications.has-been-updated',
-		defaultMessage: '{title} has been updated!',
+		defaultMessage: '{title} 已更新！',
 	},
 	versionReleased: {
 		id: 'landing.notifications.version-released',
-		defaultMessage: 'Version {version} has been released for {gameVersion}',
+		defaultMessage: '版本 {version} 已针对 {gameVersion} 发布',
 	},
 	receivedTime: {
 		id: 'landing.notifications.received-time',
-		defaultMessage: 'Received {time}',
+		defaultMessage: '收到于 {time}',
 	},
 	launcherGraphicAlt: {
 		id: 'landing.launcher.graphic-alt',
-		defaultMessage:
-			'A simplified representation of a Minecraft window, with the Mojang Studios logo in Moningm green.',
+		defaultMessage: '一个简化的 Minecraft 窗口示意图，其中的 Mojang Studios 标志为 Moningm 绿色。',
 	},
 	prismLauncherLabel: {
 		id: 'landing.launcher.prism-launcher-label',
@@ -513,86 +510,83 @@ const messages = defineMessages({
 const contentTypeMessages = defineMessages({
 	mods: {
 		id: 'landing.heading.the-place-for-minecraft.mods',
-		defaultMessage: 'mods',
+		defaultMessage: '模组',
 	},
 	resourcePacks: {
 		id: 'landing.heading.the-place-for-minecraft.resource-packs',
-		defaultMessage: 'resource packs',
+		defaultMessage: '资源包',
 	},
 	dataPacks: {
 		id: 'landing.heading.the-place-for-minecraft.data-packs',
-		defaultMessage: 'data packs',
+		defaultMessage: '数据包',
 	},
 	shaders: {
 		id: 'landing.heading.the-place-for-minecraft.shaders',
-		defaultMessage: 'shaders',
+		defaultMessage: '光影',
 	},
 	modpacks: {
 		id: 'landing.heading.the-place-for-minecraft.modpacks',
-		defaultMessage: 'modpacks',
+		defaultMessage: '整合包',
 	},
 	plugins: {
 		id: 'landing.heading.the-place-for-minecraft.plugins',
-		defaultMessage: 'plugins',
+		defaultMessage: '插件',
 	},
 	servers: {
 		id: 'landing.heading.the-place-for-minecraft.servers',
-		defaultMessage: 'servers',
+		defaultMessage: '服务器',
 	},
 })
 
 const creatorFeatureMessages = defineMessages({
 	discoveryTitle: {
 		id: 'landing.creator.feature.discovery.title',
-		defaultMessage: 'Discovery',
+		defaultMessage: '发现',
 	},
 	discoveryDescription: {
 		id: 'landing.creator.feature.discovery.description',
 		defaultMessage:
-			'Get your project discovered by thousands of users through search, our home page, Discord server, and more ways to come in the future!',
+			'通过搜索、我们的首页、Discord 服务器以及未来更多渠道，让成千上万的用户发现你的项目！',
 	},
 	teamManagementTitle: {
 		id: 'landing.creator.feature.team-management.title',
-		defaultMessage: 'Team Management',
+		defaultMessage: '团队管理',
 	},
 	teamManagementDescription: {
 		id: 'landing.creator.feature.team-management.description',
-		defaultMessage: 'Invite your teammates and manage roles and permissions with ease',
+		defaultMessage: '轻松邀请团队成员并管理角色与权限',
 	},
 	monetizationTitle: {
 		id: 'landing.creator.feature.monetization.title',
-		defaultMessage: 'Monetization',
+		defaultMessage: '变现',
 	},
 	monetizationDescription: {
 		id: 'landing.creator.feature.monetization.description',
-		defaultMessage:
-			'Get paid ad revenue from your project pages and withdraw your funds at any time',
+		defaultMessage: '从项目页面获得广告收入，并可随时提现',
 	},
 	diverseEcosystemTitle: {
 		id: 'landing.creator.feature.diverse-ecosystem.title',
-		defaultMessage: 'Diverse Ecosystem',
+		defaultMessage: '多元生态',
 	},
 	diverseEcosystemDescription: {
 		id: 'landing.creator.feature.diverse-ecosystem.description',
-		defaultMessage:
-			'Integrate with your build tools through Minotaur for automatic uploads right when you release a new version',
+		defaultMessage: '通过 Minotaur 与你的构建工具集成，发布新版本时自动上传',
 	},
 	dataStatisticsTitle: {
 		id: 'landing.creator.feature.data-statistics.title',
-		defaultMessage: 'Data and Statistics',
+		defaultMessage: '数据与统计',
 	},
 	dataStatisticsDescription: {
 		id: 'landing.creator.feature.data-statistics.description',
-		defaultMessage: 'Get detailed reports on page views, download counts, and revenue',
+		defaultMessage: '获取页面浏览量、下载次数和收入的详细报告',
 	},
 	constantlyEvolvingTitle: {
 		id: 'landing.creator.feature.constantly-evolving.title',
-		defaultMessage: 'Constantly Evolving',
+		defaultMessage: '持续进化',
 	},
 	constantlyEvolvingDescription: {
 		id: 'landing.creator.feature.constantly-evolving.description',
-		defaultMessage:
-			'Get the best modding experience possible with constant updates from the Moningm team',
+		defaultMessage: 'Moningm 团队持续更新，为你带来最佳的模组体验',
 	},
 })
 </script>

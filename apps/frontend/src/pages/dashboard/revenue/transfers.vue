@@ -118,47 +118,47 @@ const client = injectModrinthClient()
 const messages = defineMessages({
 	transactionsHeader: {
 		id: 'dashboard.revenue.transactions.header',
-		defaultMessage: 'Transactions',
+		defaultMessage: '交易记录',
 	},
 	headTitle: {
 		id: 'dashboard.revenue.transactions.head-title',
-		defaultMessage: 'Transaction history',
+		defaultMessage: '交易历史',
 	},
 	received: {
 		id: 'dashboard.revenue.stats.received',
-		defaultMessage: 'Received',
+		defaultMessage: '已收到',
 	},
 	withdrawn: {
 		id: 'dashboard.revenue.stats.withdrawn',
-		defaultMessage: 'Withdrawn',
+		defaultMessage: '已提现',
 	},
 	transactions: {
 		id: 'dashboard.revenue.stats.transactions',
-		defaultMessage: 'Transactions',
+		defaultMessage: '交易',
 	},
 	noTransactions: {
 		id: 'dashboard.revenue.transactions.none',
-		defaultMessage: 'No transactions',
+		defaultMessage: '暂无交易记录',
 	},
 	noTransactionsDesc: {
 		id: 'dashboard.revenue.transactions.none.desc',
-		defaultMessage: 'Your payouts and withdrawals will appear here.',
+		defaultMessage: '你的付款和提现将显示在这里。',
 	},
 	downloadCsv: {
 		id: 'dashboard.revenue.transactions.btn.download-csv',
-		defaultMessage: 'Download as CSV',
+		defaultMessage: '下载为 CSV',
 	},
 	allYears: {
 		id: 'dashboard.revenue.transactions.year.all',
-		defaultMessage: 'All years',
+		defaultMessage: '所有年份',
 	},
 	thisMonth: {
 		id: 'dashboard.revenue.transactions.period.this-month',
-		defaultMessage: 'This month',
+		defaultMessage: '本月',
 	},
 	lastMonth: {
 		id: 'dashboard.revenue.transactions.period.last-month',
-		defaultMessage: 'Last month',
+		defaultMessage: '上个月',
 	},
 })
 

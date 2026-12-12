@@ -154,43 +154,43 @@ const formatMonth = useFormatDateTime({ year: 'numeric', month: 'long' })
 const messages = defineMessages({
 	backToBilling: {
 		id: 'settings.billing.charges.back-to-billing',
-		defaultMessage: 'Back to billing settings',
+		defaultMessage: '返回账单设置',
 	},
 	title: {
 		id: 'settings.billing.charges.title',
-		defaultMessage: 'Charges',
+		defaultMessage: '费用',
 	},
 	loading: {
 		id: 'settings.billing.charges.loading',
-		defaultMessage: 'Loading charges...',
+		defaultMessage: '正在加载费用...',
 	},
 	loadError: {
 		id: 'settings.billing.charges.load-error',
-		defaultMessage: 'Could not load your charges.',
+		defaultMessage: '无法加载你的费用。',
 	},
 	retry: {
 		id: 'settings.billing.charges.retry',
-		defaultMessage: 'Try again',
+		defaultMessage: '重试',
 	},
 	allYears: {
 		id: 'settings.billing.charges.year.all',
-		defaultMessage: 'All years',
+		defaultMessage: '全部年份',
 	},
 	thisMonth: {
 		id: 'settings.billing.charges.period.this-month',
-		defaultMessage: 'This month',
+		defaultMessage: '本月',
 	},
 	lastMonth: {
 		id: 'settings.billing.charges.period.last-month',
-		defaultMessage: 'Last month',
+		defaultMessage: '上个月',
 	},
 	noCharges: {
 		id: 'settings.billing.charges.none',
-		defaultMessage: 'No charges',
+		defaultMessage: '暂无费用',
 	},
 	noChargesDescription: {
 		id: 'settings.billing.charges.none.description',
-		defaultMessage: 'Your charges for the selected year will appear here.',
+		defaultMessage: '所选年份的费用将显示在此处。',
 	},
 })
 

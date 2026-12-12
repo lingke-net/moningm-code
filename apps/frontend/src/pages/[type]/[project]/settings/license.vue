@@ -240,84 +240,83 @@ const { labrinth } = injectModrinthClient()
 const { addNotification } = injectNotificationManager()
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
-	custom: { id: 'project.settings.license.custom', defaultMessage: 'Custom' },
+	custom: { id: 'project.settings.license.custom', defaultMessage: '自定义' },
 	allRights: {
 		id: 'project.settings.license.all-rights',
-		defaultMessage: 'All Rights Reserved/No License',
+		defaultMessage: '保留所有权利/无许可证',
 	},
-	title: { id: 'project.settings.license.title', defaultMessage: 'License' },
+	title: { id: 'project.settings.license.title', defaultMessage: '许可证' },
 	intro: {
 		id: 'project.settings.license.intro',
 		defaultMessage:
-			'It is important to choose a proper license for your {type}. You may choose one from our list or provide a custom license. You may also provide a custom URL to your chosen license; otherwise, the license text will be displayed. See our <guide>licensing guide</guide> for more information.',
+			'为你的 {type} 选择合适的许可证很重要。你可以从我们的列表中选择，也可以提供自定义许可证。你还可以为你选择的许可证提供自定义 URL；否则将显示许可证正文。更多信息请参阅我们的<guide>许可证指南</guide>。',
 	},
 	select: {
 		id: 'project.settings.license.select',
-		defaultMessage: 'License',
+		defaultMessage: '许可证',
 	},
 	selectPlaceholder: {
 		id: 'project.settings.license.select-placeholder',
-		defaultMessage: 'Search licenses...',
+		defaultMessage: '搜索许可证...',
 	},
 	later: {
 		id: 'project.settings.license.later',
-		defaultMessage: 'Later editions',
+		defaultMessage: '后续版本',
 	},
 	laterDescription: {
 		id: 'project.settings.license.later-description',
 		defaultMessage:
-			'The license you selected has an "or later" clause. If you check this box, users may use your project under later editions of the license.',
+			'你选择的许可证包含“或更高版本”条款。勾选此框后，用户可以在该许可证的后续版本下使用你的项目。',
 	},
 	allowLater: {
 		id: 'project.settings.license.allow-later',
-		defaultMessage: 'Allow later editions',
+		defaultMessage: '允许后续版本',
 	},
-	url: { id: 'project.settings.license.url', defaultMessage: 'License URL' },
+	url: { id: 'project.settings.license.url', defaultMessage: '许可证 URL' },
 	urlPlaceholder: {
 		id: 'project.settings.license.url-placeholder',
-		defaultMessage: 'License URL',
+		defaultMessage: '许可证 URL',
 	},
 	optionalLabel: {
 		id: 'project.settings.license.optional-label',
-		defaultMessage: 'optional',
+		defaultMessage: '可选',
 	},
 	urlDescription: {
 		id: 'project.settings.license.url-description',
-		defaultMessage:
-			"The web location of the full license text. If you don't provide a link, the license text will be displayed instead.",
+		defaultMessage: '许可证完整文本的网页地址。如果你不提供链接，将改为显示许可证正文。',
 	},
 	customUrlDescription: {
 		id: 'project.settings.license.custom-url-description',
-		defaultMessage: 'The web location of the full license text.',
+		defaultMessage: '许可证完整文本的网页地址。',
 	},
-	name: { id: 'project.settings.license.name', defaultMessage: 'License name' },
+	name: { id: 'project.settings.license.name', defaultMessage: '许可证名称' },
 	namePlaceholder: {
 		id: 'project.settings.license.name-placeholder',
-		defaultMessage: 'License name',
+		defaultMessage: '许可证名称',
 	},
 	nameDescription: {
 		id: 'project.settings.license.name-description',
-		defaultMessage: 'The full name of the custom license.',
+		defaultMessage: '自定义许可证的完整名称。',
 	},
 	missingName: {
 		id: 'project.settings.license.custom-name-required',
-		defaultMessage: 'Enter a name for your custom license.',
+		defaultMessage: '请输入自定义许可证的名称。',
 	},
 	invalidName: {
 		id: 'project.settings.license.custom-name-invalid',
-		defaultMessage: 'Custom license names can only contain letters, numbers, periods, and hyphens.',
+		defaultMessage: '自定义许可证名称只能包含字母、数字、句点和连字符。',
 	},
 	missingUrl: {
 		id: 'project.settings.license.missing-url',
-		defaultMessage: 'Enter a URL to the full text of your custom license.',
+		defaultMessage: '请输入指向自定义许可证完整文本的 URL。',
 	},
 	updated: {
 		id: 'project.settings.license.updated',
-		defaultMessage: 'License updated',
+		defaultMessage: '许可证已更新',
 	},
 	updatedText: {
 		id: 'project.settings.license.updated-text',
-		defaultMessage: 'Your license has been updated.',
+		defaultMessage: '你的许可证已更新。',
 	},
 })
 useProjectSettingsHeadTitle(commonProjectSettingsMessages.license)

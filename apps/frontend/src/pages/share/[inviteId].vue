@@ -171,41 +171,40 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	loadingInvite: {
 		id: 'shared-instance.invite.loading',
-		defaultMessage: 'Loading invite…',
+		defaultMessage: '正在加载邀请…',
 	},
 	unavailableTitle: {
 		id: 'shared-instance.invite.unavailable.title',
-		defaultMessage: "This invite isn't available",
+		defaultMessage: '此邀请不可用',
 	},
 	unavailableDescription: {
 		id: 'shared-instance.invite.unavailable.description',
-		defaultMessage:
-			'It may have expired, reached its use limit, or been removed by the person who shared it.',
+		defaultMessage: '它可能已过期、已达到使用次数上限，或已被分享者删除。',
 	},
 	invitationTitle: {
 		id: 'shared-instance.invite.title',
-		defaultMessage: '{name} has invited you to play',
+		defaultMessage: '{name} 邀请你一起游玩',
 	},
 	unknownInviter: {
 		id: 'shared-instance.invite.inviter.unknown',
-		defaultMessage: 'A Moningm user',
+		defaultMessage: '一位 Moningm 用户',
 	},
 	joinedCount: {
 		id: 'shared-instance.invite.joined-count',
-		defaultMessage: '{count, plural, one {# person has} other {# people have}} already joined',
+		defaultMessage: '{count, plural, one {已有 # 人} other {已有 # 人}}加入',
 	},
 	acceptInvite: {
 		id: 'shared-instance.invite.accept',
-		defaultMessage: 'Accept invite',
+		defaultMessage: '接受邀请',
 	},
 	knowThisUser: {
 		id: 'shared-instance.invite.trust.heading',
-		defaultMessage: 'Do you know this user?',
+		defaultMessage: '你认识这位用户吗？',
 	},
 	trustWarning: {
 		id: 'shared-instance.invite.trust.description',
 		defaultMessage:
-			'This invite was created by another Moningm user, not Modrinth. Only accept invites from people you trust.',
+			'此邀请由另一位 Moningm 用户创建，而非 Modrinth。请只接受你信任的人发来的邀请。',
 	},
 })
 

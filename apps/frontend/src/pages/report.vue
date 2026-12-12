@@ -542,100 +542,98 @@ const onImageUpload = async (file: File) => {
 const messages = defineMessages({
 	reportContent: {
 		id: 'report.report-content',
-		defaultMessage: 'Report content to moderators',
+		defaultMessage: '向审核员举报内容',
 	},
 	reportItem: {
 		id: 'report.report-item',
-		defaultMessage: 'Report {title} to moderators',
+		defaultMessage: '向审核员举报 {title}',
 	},
 	alreadyReportedItem: {
 		id: 'report.already-reported',
-		defaultMessage: "You've already reported {title}",
+		defaultMessage: '你已举报过 {title}',
 	},
 	alreadyReportedDescription: {
 		id: 'report.already-reported-description',
 		defaultMessage:
-			'You have an open report for this {item} already. You can add more details to your report if you have more information to add.',
+			'你已有一个针对此 {item} 的未处理举报。如果你有更多信息，可以为举报补充更多细节。',
 	},
 	backToItem: {
 		id: 'report.back-to-item',
-		defaultMessage: 'Back to {item}',
+		defaultMessage: '返回 {item}',
 	},
 	goToReport: {
 		id: 'report.go-to-report',
-		defaultMessage: 'Go to report',
+		defaultMessage: '前往举报',
 	},
 	pleaseReport: {
 		id: 'report.please-report',
-		defaultMessage: 'Please report:',
+		defaultMessage: '请举报：',
 	},
 	formNotFor: {
 		id: 'report.form-not-for',
-		defaultMessage: 'This form is not for:',
+		defaultMessage: '此表单不适用于：',
 	},
 	violation: {
 		id: 'report.for.violation',
 		defaultMessage:
-			'Violation of Moningm <rules-link>Rules</rules-link> or <terms-link>Terms of Use</terms-link>',
+			'违反 Moningm <rules-link>规则</rules-link> 或 <terms-link>使用条款</terms-link>',
 	},
 	violationDescription: {
 		id: 'report.for.violation.description',
-		defaultMessage:
-			'Examples include malicious, spam, offensive, deceptive, misleading, and illegal content.',
+		defaultMessage: '包括恶意、垃圾信息、冒犯性、欺骗性、误导性及违法内容。',
 	},
 	bugReports: {
 		id: 'report.not-for.bug-reports',
-		defaultMessage: 'Bug reports',
+		defaultMessage: '错误报告',
 	},
 	bugReportsDescription: {
 		id: 'report.not-for.bug-reports.description',
-		defaultMessage: 'You can report bugs to their <issues-link>issue tracker</issues-link>.',
+		defaultMessage: '你可以在其 <issues-link>问题追踪器</issues-link> 中报告错误。',
 	},
 	dmcaTakedown: {
 		id: 'report.not-for.dmca',
-		defaultMessage: 'DMCA takedowns',
+		defaultMessage: 'DMCA 下架请求',
 	},
 	dmcaTakedownDescription: {
 		id: 'report.not-for.dmca.description',
-		defaultMessage: 'See our <policy-link>Copyright Policy</policy-link>.',
+		defaultMessage: '请参阅我们的 <policy-link>版权政策</policy-link>。',
 	},
 	whatContentType: {
 		id: 'report.question.content-type',
-		defaultMessage: 'What type of content are you reporting?',
+		defaultMessage: '你要举报什么类型的内容？',
 	},
 	whatContentId: {
 		id: 'report.question.content-id',
-		defaultMessage: 'What is the ID of the {item}?',
+		defaultMessage: '该 {item} 的 ID 是什么？',
 	},
 	whatReportReason: {
 		id: 'report.question.report-reason',
-		defaultMessage: "Which of Modrinth's rules is this {item} violating?",
+		defaultMessage: '此 {item} 违反了 Modrinth 的哪条规则？',
 	},
 	checking: {
 		id: 'report.checking',
-		defaultMessage: 'Checking {item}...',
+		defaultMessage: '正在检查 {item}...',
 	},
 	couldNotFind: {
 		id: 'report.could-not-find',
-		defaultMessage: 'Could not find {item}',
+		defaultMessage: '未找到 {item}',
 	},
 	reportBodyTitle: {
 		id: 'report.body.title',
-		defaultMessage: 'Please provide additional context about your report',
+		defaultMessage: '请为你的举报提供更多背景信息',
 	},
 	reportBodyDescription: {
 		id: 'report.body.description',
-		defaultMessage:
-			'Include links and images if possible and relevant. Empty or insufficient reports will be closed and ignored.',
+		defaultMessage: '如有可能且相关，请附上链接和图片。内容为空或信息不足的举报将被关闭并忽略。',
 	},
 	submitReport: {
 		id: 'report.submit',
-		defaultMessage: 'Submit report',
+		defaultMessage: '提交举报',
 	},
 	checkBackLater: {
 		id: 'report.note.check-back-later.b',
 		defaultMessage:
-			'We hope to begin accepting them in the near future! Thank you for your patience and help trying to make Moningm safer and better!',
+			'我们希望能在不久的将来开始接受此类举报！感谢你的耐心，以及为让 Moningm 更安全、更完善所做的努力！',
 	},
 })
 
@@ -643,45 +641,43 @@ const warnings: Record<string, MessageDescriptor[]> = {
 	copyright: [
 		defineMessage({
 			id: 'report.note.copyright.1',
-			defaultMessage:
-				'Please note that you are *not* submitting a DMCA takedown request, but rather a report of reuploaded content.',
+			defaultMessage: '请注意，你提交的 *不是* DMCA 下架请求，而是关于内容被重新上传的举报。',
 		}),
 		defineMessage({
 			id: 'report.note.copyright.2',
 			defaultMessage:
-				'If you meant to file a DMCA takedown request (which is a legal action) instead, please see our <copyright-policy-link>Copyright Policy</copyright-policy-link>.',
+				'如果你想改为提交 DMCA 下架请求（这属于法律行动），请参阅我们的 <copyright-policy-link>版权政策</copyright-policy-link>。',
 		}),
 	],
 	malicious: [
 		defineMessage({
 			id: 'report.note.malicious.1',
-			defaultMessage:
-				'Reports for malicious or deceptive content must include substantial evidence of the behavior, such as code samples.',
+			defaultMessage: '针对恶意或欺骗性内容的举报必须包含该行为的有力证据，例如代码示例。',
 		}),
 		defineMessage({
 			id: 'report.note.malicious.2',
 			defaultMessage:
-				'Summaries from Microsoft Defender, VirusTotal, or AI malware detection are not sufficient forms of evidence and will not be accepted.',
+				'来自 Microsoft Defender、VirusTotal 或 AI 恶意软件检测的摘要不足以作为证据，将不被接受。',
 		}),
 	],
 	'missing-disclosure': [
 		defineMessage({
 			id: 'report.note.missing-disclosure.1b',
-			defaultMessage: `We're not yet accepting reports for missing disclosures as we're currently rebuilding our moderation tooling to better handle reports.`,
+			defaultMessage: `我们目前暂不接受关于缺少披露信息的举报，因为我们正在重建审核工具，以更好地处理举报。`,
 		}),
 		messages.checkBackLater,
 	],
 	'ai-images': [
 		defineMessage({
 			id: 'report.note.ai-images.1b',
-			defaultMessage: `We're not yet accepting reports for AI-generated images as we're currently rebuilding our moderation tooling to better handle reports.`,
+			defaultMessage: `我们目前暂不接受关于 AI 生成图像的举报，因为我们正在重建审核工具，以更好地处理举报。`,
 		}),
 		messages.checkBackLater,
 	],
 	'fully-ai-generated': [
 		defineMessage({
 			id: 'report.note.fully-ai-generated.1b',
-			defaultMessage: `We're not yet accepting reports for fully AI-generated projects as we're currently rebuilding our moderation tooling to better handle reports.`,
+			defaultMessage: `我们目前暂不接受关于完全由 AI 生成的项目举报，因为我们正在重建审核工具，以更好地处理举报。`,
 		}),
 		messages.checkBackLater,
 	],

@@ -80,33 +80,32 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	headTitle: {
 		id: 'settings.authorizations.head-title',
-		defaultMessage: 'Authorizations',
+		defaultMessage: '授权',
 	},
 	description: {
 		id: 'settings.authorizations.description',
 		defaultMessage:
-			'When you authorize an application with your Moningm account, you grant it access to your account. You can manage and review access to your account here at any time.',
+			'当你使用 Moningm 账户授权某个应用时，即授予其访问你账户的权限。你可以随时在此管理和查看账户访问权限。',
 	},
 	emptyStateHeading: {
 		id: 'settings.authorizations.empty-state.heading',
-		defaultMessage: 'No authorized apps',
+		defaultMessage: '暂无已授权的应用',
 	},
 	emptyStateDescription: {
 		id: 'settings.authorizations.empty-state.description',
-		defaultMessage: 'Applications you authorize will appear here.',
+		defaultMessage: '你授权的应用将显示在此处。',
 	},
 	revokeConfirmTitle: {
 		id: 'settings.authorizations.revoke.confirm.title',
-		defaultMessage: 'Are you sure you want to revoke this application?',
+		defaultMessage: '你确定要撤销此应用的授权吗？',
 	},
 	revokeConfirmDescription: {
 		id: 'settings.authorizations.revoke.confirm.description',
-		defaultMessage:
-			"This will revoke the application's access to your account. You can always re-authorize it later.",
+		defaultMessage: '这将撤销该应用对你账户的访问权限。你随时可以重新授权。',
 	},
 	revokeAction: {
 		id: 'settings.authorizations.revoke.action',
-		defaultMessage: 'Revoke',
+		defaultMessage: '撤销',
 	},
 })
 

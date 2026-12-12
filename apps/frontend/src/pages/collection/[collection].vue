@@ -442,83 +442,83 @@ async function fetchFollowedProjects(userId) {
 const messages = defineMessages({
 	collectionDescription: {
 		id: 'collection.description',
-		defaultMessage: '{description} - View the collection {name} by {username} on Modrinth',
+		defaultMessage: '{description} - 在 Modrinth 上查看 {username} 创建的收藏集 {name}',
 	},
 	collectionTitle: {
 		id: 'collection.title',
-		defaultMessage: '{name} - Collection',
+		defaultMessage: '{name} - 收藏集',
 	},
 	removeIconButton: {
 		id: 'collection.button.remove-icon',
-		defaultMessage: 'Remove icon',
+		defaultMessage: '移除图标',
 	},
 	iconLabel: {
 		id: 'collection.icon-label',
-		defaultMessage: 'Icon',
+		defaultMessage: '图标',
 	},
 	editCollection: {
 		id: 'collection.edit',
-		defaultMessage: 'Edit collection',
+		defaultMessage: '编辑收藏集',
 	},
 	namePlaceholder: {
 		id: 'collection.name-placeholder',
-		defaultMessage: 'Enter collection name...',
+		defaultMessage: '输入收藏集名称...',
 	},
 	descriptionPlaceholder: {
 		id: 'collection.description-placeholder',
-		defaultMessage: 'This is a collection of...',
+		defaultMessage: '这是一个收藏集，包含...',
 	},
 	createdAtLabel: {
 		id: 'collection.label.created-at',
-		defaultMessage: 'Created {ago}',
+		defaultMessage: '创建于 {ago}',
 	},
 	collectionNotFoundError: {
 		id: 'collection.error.not-found',
-		defaultMessage: 'Collection not found',
+		defaultMessage: '未找到收藏集',
 	},
 	curatedByLabel: {
 		id: 'collection.label.curated-by',
-		defaultMessage: 'Curated by',
+		defaultMessage: '策划者',
 	},
 	deleteModalDescription: {
 		id: 'collection.delete-modal.description',
-		defaultMessage: 'This will permanently delete this collection. This action cannot be undone.',
+		defaultMessage: '此操作将永久删除该收藏集，且无法撤销。',
 	},
 	deleteModalTitle: {
 		id: 'collection.delete-modal.title',
-		defaultMessage: 'Are you sure you want to delete this collection?',
+		defaultMessage: '确定要删除此收藏集吗？',
 	},
 	followingCollectionDescription: {
 		id: 'collection.description.following',
-		defaultMessage: "Auto-generated collection of all the projects you're following.",
+		defaultMessage: '自动生成的收藏集，包含你关注的所有项目。',
 	},
 	noProjectsLabel: {
 		id: 'collection.label.no-projects',
-		defaultMessage: 'No projects in collection yet',
+		defaultMessage: '收藏集中还没有项目',
 	},
 	discoverModsButton: {
 		id: 'collection.button.discover-mods',
-		defaultMessage: 'Discover mods',
+		defaultMessage: '发现模组',
 	},
 	uploadIconAriaLabel: {
 		id: 'collection.aria-label.upload-icon',
-		defaultMessage: 'Upload icon',
+		defaultMessage: '上传图标',
 	},
 	projectsCountLabel: {
 		id: 'collection.label.projects-count',
-		defaultMessage: '{count, plural, =0 {No projects yet} other {<stat>{count}</stat> {type}}}',
+		defaultMessage: '{count, plural, =0 {暂无项目} other {<stat>{count}</stat> {type}}}',
 	},
 	removeProjectButton: {
 		id: 'collection.button.remove-project',
-		defaultMessage: 'Remove project',
+		defaultMessage: '移除项目',
 	},
 	unfollowProjectButton: {
 		id: 'collection.button.unfollow-project',
-		defaultMessage: 'Unfollow project',
+		defaultMessage: '取消关注项目',
 	},
 	updatedAtLabel: {
 		id: 'collection.label.updated-at',
-		defaultMessage: 'Updated {ago}',
+		defaultMessage: '更新于 {ago}',
 	},
 })
 
@@ -529,7 +529,7 @@ const returnLink = computed(() => {
 			link: from,
 			message: defineMessage({
 				id: 'collection.return-link.dashboard-collections',
-				defaultMessage: 'Your collections',
+				defaultMessage: '你的收藏集',
 			}),
 		}
 	} else if (from?.startsWith('/user/')) {
@@ -537,7 +537,7 @@ const returnLink = computed(() => {
 			link: from,
 			message: defineMessage({
 				id: 'collection.return-link.user',
-				defaultMessage: `{user}'s profile`,
+				defaultMessage: `{user} 的个人主页`,
 			}),
 		}
 	}

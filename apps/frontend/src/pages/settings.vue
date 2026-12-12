@@ -142,15 +142,15 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	display: {
 		id: 'settings.sidebar.label.display',
-		defaultMessage: 'Display',
+		defaultMessage: '显示',
 	},
 	account: {
 		id: 'settings.sidebar.label.account',
-		defaultMessage: 'Account',
+		defaultMessage: '账户',
 	},
 	developer: {
 		id: 'settings.sidebar.label.developer',
-		defaultMessage: 'Developer',
+		defaultMessage: '开发者',
 	},
 })
 

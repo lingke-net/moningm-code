@@ -17,11 +17,11 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	activeReportsTitle: {
 		id: 'dashboard.reports.active-title',
-		defaultMessage: 'Active reports',
+		defaultMessage: '进行中的举报',
 	},
 	reportTitle: {
 		id: 'dashboard.report.title',
-		defaultMessage: 'Report {id}',
+		defaultMessage: '举报 {id}',
 	},
 })
 

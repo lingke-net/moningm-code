@@ -1006,154 +1006,152 @@ async function downloadVersionFiles() {
 const messages = defineMessages({
 	downloadWithDependencies: {
 		id: 'project.download.download-with-dependencies',
-		defaultMessage: 'Download with deps',
+		defaultMessage: '下载并包含依赖',
 	},
 	moreDownloadOptions: {
 		id: 'version.download.more-options',
-		defaultMessage: 'More download options',
+		defaultMessage: '更多下载选项',
 	},
 	noPrimaryFile: {
 		id: 'version.download.no-primary-file',
-		defaultMessage: 'Error: No primary file found',
+		defaultMessage: '错误：未找到主文件',
 	},
 	versionDeletedTitle: {
 		id: 'version.notification.deleted-title',
-		defaultMessage: 'Version deleted',
+		defaultMessage: '版本已删除',
 	},
 	versionDeletedText: {
 		id: 'version.notification.deleted-text',
-		defaultMessage: 'The version has been successfully deleted.',
+		defaultMessage: '该版本已成功删除。',
 	},
 	packagingSuccessTitle: {
 		id: 'version.notification.packaging-success-title',
-		defaultMessage: 'Packaging Success',
+		defaultMessage: '打包成功',
 	},
 	packagingSuccessText: {
 		id: 'version.notification.packaging-success-text',
-		defaultMessage:
-			'Your data pack was successfully packaged as a mod! Make sure to playtest to check for errors.',
+		defaultMessage: '你的数据包已成功打包为模组！请进行试玩以检查是否有错误。',
 	},
 	downloadVersion: {
 		id: 'version.download.version',
-		defaultMessage: 'Download {version} ({size})',
+		defaultMessage: '下载 {version}（{size}）',
 	},
 	edit: {
 		id: 'version.edit.button',
-		defaultMessage: 'Edit',
+		defaultMessage: '编辑',
 	},
 	editMetadata: {
 		id: 'version.edit.metadata',
-		defaultMessage: 'Edit metadata',
+		defaultMessage: '编辑元数据',
 	},
 	editDetails: {
 		id: 'version.edit.details',
-		defaultMessage: 'Edit details',
+		defaultMessage: '编辑详情',
 	},
 	editFiles: {
 		id: 'version.edit.files',
-		defaultMessage: 'Edit files',
+		defaultMessage: '编辑文件',
 	},
 	packageAsMod: {
 		id: 'version.package-as-mod.button',
-		defaultMessage: 'Package as mod',
+		defaultMessage: '打包为模组',
 	},
 	copySha1: {
 		id: 'version.supplementary-resources.copy-hash-sha1',
-		defaultMessage: 'Copy SHA-1',
+		defaultMessage: '复制 SHA-1',
 	},
 	copySha512: {
 		id: 'version.supplementary-resources.copy-hash-sha512',
-		defaultMessage: 'Copy SHA-512',
+		defaultMessage: '复制 SHA-512',
 	},
 	allVersions: {
 		id: 'version.all-versions',
-		defaultMessage: 'All versions',
+		defaultMessage: '所有版本',
 	},
 	unknownEmbeddedContent: {
 		id: 'version.unknown-embedded-content.title',
-		defaultMessage: 'Withheld due to unknown embedded content',
+		defaultMessage: '因包含未知嵌入内容而暂缓发布',
 	},
 	unknownEmbeddedContentDescription: {
 		id: 'version.unknown-embedded-content.description',
-		defaultMessage: `This version is currently withheld and not publicly listed. Please provide proof that you have permission to redistribute certain files included.`,
+		defaultMessage: `该版本目前已被暂缓发布，未公开列出。请提供证据，证明你有权重新分发其中包含的某些文件。`,
 	},
 	viewProject: {
 		id: 'version.dependency.view-project',
-		defaultMessage: `View project`,
+		defaultMessage: `查看项目`,
 	},
 	viewVersion: {
 		id: 'version.dependency.view-version',
-		defaultMessage: `View version`,
+		defaultMessage: `查看版本`,
 	},
 	downloadProject: {
 		id: 'version.download.download-dependency',
-		defaultMessage: 'Select a version to download',
+		defaultMessage: '选择一个版本下载',
 	},
 	requiredResourcePack: {
 		id: 'version.download.required-resource-pack',
-		defaultMessage: 'Required resource pack',
+		defaultMessage: '必需资源包',
 	},
 	optionalResourcePack: {
 		id: 'version.download.optional-resource-pack',
-		defaultMessage: 'Optional resource pack',
+		defaultMessage: '可选资源包',
 	},
 	packageDataPack: {
 		id: 'version.package-as-mod.submit-button',
-		defaultMessage: 'Package data pack',
+		defaultMessage: '打包数据包',
 	},
 	packageDataPackHeader: {
 		id: 'version.package-as-mod.header',
-		defaultMessage: 'Package data pack as mod',
+		defaultMessage: '将数据包打包为模组',
 	},
 	packageDataPackDescription: {
 		id: 'version.package-as-mod.description',
-		defaultMessage:
-			'This will create a new version with support for the selected mod loaders. You will be redirected to the new version and can edit it to your liking.',
+		defaultMessage: '这将创建一个支持所选模组加载器的新版本。你将被重定向到新版本，并可随意编辑。',
 	},
 	modLoadersLabel: {
 		id: 'version.package-as-mod.mod-loaders',
-		defaultMessage: 'Mod loaders',
+		defaultMessage: '模组加载器',
 	},
 	modLoadersDescription: {
 		id: 'version.package-as-mod.mod-loaders.description',
-		defaultMessage: 'The mod loaders you would like to package your data pack for.',
+		defaultMessage: '你希望为数据包打包的模组加载器。',
 	},
 	modLoadersPlaceholder: {
 		id: 'version.package-as-mod.mod-loaders.placeholder',
-		defaultMessage: 'Choose mod loaders...',
+		defaultMessage: '选择模组加载器...',
 	},
 	confirmTitle: {
 		id: 'version.confirm-delete.title',
-		defaultMessage: 'Are you sure you want to delete this version?',
+		defaultMessage: '确定要删除此版本吗？',
 	},
 	confirmDescription: {
 		id: 'version.confirm-delete.description',
-		defaultMessage: 'This version will be permanently deleted. This action cannot be undone.',
+		defaultMessage: '此版本将被永久删除。此操作无法撤销。',
 	},
 	proceedDeletion: {
 		id: 'version.confirm-delete.proceed',
-		defaultMessage: 'Delete version',
+		defaultMessage: '删除版本',
 	},
 	devInfo: {
 		id: 'version.section.content.dev-info',
-		defaultMessage: 'Developer information',
+		defaultMessage: '开发者信息',
 	},
 	mavenDescription: {
 		id: 'version.section.content.dev-info.maven-description',
 		defaultMessage:
-			'Projects on Moningm are automatically available through a Maven repository for use with JVM build tools such as <gradle-link>Gradle</gradle-link>. To learn more about the Moningm Maven API, <article-link>click here</article-link>.',
+			'Moningm 上的项目会自动通过 Maven 仓库提供，可用于 JVM 构建工具，例如 <gradle-link>Gradle</gradle-link>。如需了解更多关于 Moningm Maven API 的信息，<article-link>请点击此处</article-link>。',
 	},
 	mavenNote: {
 		id: 'version.section.content.dev-info.maven-note',
-		defaultMessage: `Note: When available, you should use the creator's maven repo instead as it will have transitive dependency information that the Moningm Maven API does not. You may also end up with duplicate dependencies if you use a mix of Moningm and non-Modrinth Maven repositories for your dependencies, because the group identifier will be different when served through the Moningm Maven API.`,
+		defaultMessage: `注意：如有可用，建议优先使用创作者自己的 Maven 仓库，因为它包含 Moningm Maven API 所没有的传递依赖信息。此外，如果你混合使用 Moningm 和非 Modrinth 的 Maven 仓库来管理依赖，可能会出现重复依赖，因为通过 Moningm Maven API 提供时组标识符会有所不同。`,
 	},
 	mavenCoordinates: {
 		id: 'version.section.content.dev-info.maven-coordinates',
-		defaultMessage: `Maven coordinates:`,
+		defaultMessage: `Maven 坐标：`,
 	},
 	versionId: {
 		id: 'version.section.content.dev-info.version-id',
-		defaultMessage: `Version ID:`,
+		defaultMessage: `版本 ID：`,
 	},
 	gradleSnippet: {
 		id: 'version.section.content.dev-info.gradle-snippet',

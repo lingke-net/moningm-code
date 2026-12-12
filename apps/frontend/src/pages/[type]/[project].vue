@@ -762,130 +762,130 @@ function handlePlayServerProject() {
 const messages = defineMessages({
 	backToAllProjects: {
 		id: 'project.settings.back-to-all-projects',
-		defaultMessage: 'Back to all projects',
+		defaultMessage: '返回所有项目',
 	},
 	backToDiscover: {
 		id: 'project.install-context.back-to-discover',
-		defaultMessage: 'Back to discover',
+		defaultMessage: '返回发现页',
 	},
 	backToProjectPage: {
 		id: 'project.settings.back-to-project-page',
-		defaultMessage: 'Back to project page',
+		defaultMessage: '返回项目页面',
 	},
 	changelogTab: {
 		id: 'project.navigation.changelog',
-		defaultMessage: 'Changelog',
+		defaultMessage: '更新日志',
 	},
 	createServer: {
 		id: 'project.actions.create-server',
-		defaultMessage: 'Create a server',
+		defaultMessage: '创建服务器',
 	},
 	createServerTooltip: {
 		id: 'project.actions.create-server-tooltip',
-		defaultMessage: 'Create a server',
+		defaultMessage: '创建服务器',
 	},
 	createNewCollection: {
 		id: 'project.collections.create-new',
-		defaultMessage: 'Create new collection',
+		defaultMessage: '新建收藏集',
 	},
 	descriptionTab: {
 		id: 'project.description.title',
-		defaultMessage: 'Description',
+		defaultMessage: '描述',
 	},
 	dontShowAgain: {
 		id: 'project.actions.dont-show-again',
-		defaultMessage: "Don't show again",
+		defaultMessage: '不再显示',
 	},
 	editProject: {
 		id: 'project.actions.edit-project',
-		defaultMessage: 'Edit project',
+		defaultMessage: '编辑项目',
 	},
 	errorLoadingProject: {
 		id: 'project.error.loading',
-		defaultMessage: 'Error loading project data{message}',
+		defaultMessage: '加载项目数据时出错{message}',
 	},
 	environmentMigrationMessage: {
 		id: 'project.environment.migration.message',
 		defaultMessage:
-			"We've just overhauled the Environments system on Moningm and new options are now available. Please verify that the metadata is correct.",
+			'我们刚刚全面升级了 Moningm 的环境系统，并新增了若干选项。请确认元数据是否正确。',
 	},
 	environmentMigrationTitle: {
 		id: 'project.environment.migration.title',
-		defaultMessage: 'Please review environment metadata',
+		defaultMessage: '请检查环境元数据',
 	},
 	environmentMigrationNoPermissionMessage: {
 		id: 'project.environment.migration-no-permission.message',
 		defaultMessage:
-			"We've just overhauled the Environments system on Moningm and new options are now available. You don't have permission to modify these settings, but please let another member of the project know that the environment metadata needs to be verified.",
+			'我们刚刚全面升级了 Moningm 的环境系统，并新增了若干选项。你没有修改这些设置的权限，但请告知项目中的其他成员，需要验证环境元数据。',
 	},
 	environmentMigrationNoPermissionTitle: {
 		id: 'project.environment.migration-no-permission.title',
-		defaultMessage: 'Environment metadata needs to be reviewed',
+		defaultMessage: '环境元数据需要审核',
 	},
 	environmentMigrationLink: {
 		id: 'project.environment.migration.learn-more',
-		defaultMessage: 'Learn more about this change',
+		defaultMessage: '了解此变更的更多信息',
 	},
 	galleryTab: {
 		id: 'project.gallery.title',
-		defaultMessage: 'Gallery',
+		defaultMessage: '画廊',
 	},
 	moderationTab: {
 		id: 'project.moderation.title',
-		defaultMessage: 'Moderation',
+		defaultMessage: '审核',
 	},
 	noCollectionsFound: {
 		id: 'project.collections.none-found',
-		defaultMessage: 'No collections found.',
+		defaultMessage: '未找到收藏集。',
 	},
 	pageNotFound: {
 		id: 'project.error.page-not-found',
-		defaultMessage: 'The page could not be found',
+		defaultMessage: '找不到该页面',
 	},
 	projectIconUpdated: {
 		id: 'project.notification.icon-updated.title',
-		defaultMessage: 'Project icon updated',
+		defaultMessage: '项目图标已更新',
 	},
 	projectIconUpdatedMessage: {
 		id: 'project.notification.icon-updated.message',
-		defaultMessage: "Your project's icon has been updated.",
+		defaultMessage: '你的项目图标已更新。',
 	},
 	projectNotFound: {
 		id: 'project.error.project-not-found',
-		defaultMessage: 'Project not found',
+		defaultMessage: '未找到项目',
 	},
 	projectSubmitted: {
 		id: 'project-moderation-nags.project-submitted-for-review',
-		defaultMessage: 'Your project has been submitted for review!',
+		defaultMessage: '你的项目已提交审核！',
 	},
 	projectApproved: {
 		id: 'project.review.approved',
 		defaultMessage:
-			'Your project has been approved{status, select, unlisted { as unlisted} private { as private} other {}}.',
+			'你的项目已通过审核{status, select, unlisted {（不公开）} private {（私密）} other {}}。',
 	},
 	projectUpdated: {
 		id: 'project.notification.updated.title',
-		defaultMessage: 'Project updated',
+		defaultMessage: '项目已更新',
 	},
 	projectUpdatedMessage: {
 		id: 'project.notification.updated.message',
-		defaultMessage: 'Your project has been updated.',
+		defaultMessage: '你的项目已更新。',
 	},
 	projectReviewSaveFailed: {
 		id: 'project.notification.review-save-failed.title',
-		defaultMessage: 'Failed to save project in review',
+		defaultMessage: '审核中的项目保存失败',
 	},
 	projectReviewSaveFailedDescription: {
 		id: 'project.notification.review-save-failed.description',
-		defaultMessage: 'You cannot save edits to your project which result in failing validation.',
+		defaultMessage: '如果编辑会导致验证失败，你将无法保存项目。',
 	},
 	reviewEnvironmentSettings: {
 		id: 'project.environment.migration.review-button',
-		defaultMessage: 'Review environment settings',
+		defaultMessage: '检查环境设置',
 	},
 	projectPage: {
 		id: 'project.actions.project-page',
-		defaultMessage: 'Project page',
+		defaultMessage: '项目页面',
 	},
 	openInModview: {
 		id: 'project.actions.open-in-modview',
@@ -893,72 +893,72 @@ const messages = defineMessages({
 	},
 	viewDependents: {
 		id: 'project.actions.view-dependents',
-		defaultMessage: 'View dependents',
+		defaultMessage: '查看依赖项',
 	},
 	viewProjectTypeDependents: {
 		id: 'project.actions.view-project-type-dependents',
-		defaultMessage: 'View {projectType} dependents',
+		defaultMessage: '查看 {projectType} 依赖项',
 	},
 	viewModpacks: {
 		id: 'project.actions.view-modpacks',
-		defaultMessage: 'View modpacks',
+		defaultMessage: '查看整合包',
 	},
 	rescanModpack: {
 		id: 'project.actions.rescan-modpack',
-		defaultMessage: 'Rescan modpack',
+		defaultMessage: '重新扫描整合包',
 	},
 	checkModpackArchives: {
 		id: 'project.actions.check-modpack-archives',
-		defaultMessage: 'Check modpack unzip',
+		defaultMessage: '检查整合包解压情况',
 	},
 	checkingModpackArchives: {
 		id: 'project.actions.checking-modpack-archives',
-		defaultMessage: 'Checking...',
+		defaultMessage: '检查中...',
 	},
 	checkModpackArchivesSuccess: {
 		id: 'project.notification.check-modpack-archives.success',
 		defaultMessage:
-			'{count, plural, one {The modpack file can be unzipped.} other {All # modpack files can be unzipped.}}',
+			'{count, plural, one {该整合包文件可以正常解压。} other {全部 # 个整合包文件都可以正常解压。}}',
 	},
 	checkModpackArchivesFailed: {
 		id: 'project.notification.check-modpack-archives.failed',
-		defaultMessage: 'Some modpack files could not be unzipped',
+		defaultMessage: '部分整合包文件无法解压',
 	},
 	checkModpackArchivesNoFiles: {
 		id: 'project.notification.check-modpack-archives.no-files',
-		defaultMessage: 'No .mrpack files were found for this project.',
+		defaultMessage: '未找到该项目的 .mrpack 文件。',
 	},
 	modpackArchiveWarningTitle: {
 		id: 'project.modpack-archive-warning.title',
-		defaultMessage: 'This modpack was published during export bug',
+		defaultMessage: '该整合包发布于导出功能故障期间',
 	},
 	modpackArchiveWarningDescription: {
 		id: 'project.modpack-archive-warning.description',
-		defaultMessage: 'Importing this .mrpack might be broken.',
+		defaultMessage: '导入此 .mrpack 文件可能会失败。',
 	},
 	serversPromoDescription: {
 		id: 'project.actions.servers-promo.description',
-		defaultMessage: 'Modrinth Hosting is the easiest way to play with your friends without hassle!',
+		defaultMessage: 'Modrinth Hosting 是与你朋友轻松畅玩的最简单方式！',
 	},
 	serversPromoPricing: {
 		id: 'project.actions.servers-promo.pricing',
-		defaultMessage: 'Starting at {price}<small> / month</small>',
+		defaultMessage: '低至 {price}<small> / 月</small>',
 	},
 	serversPromoTitle: {
 		id: 'project.actions.servers-promo.title',
-		defaultMessage: 'Create a server',
+		defaultMessage: '创建服务器',
 	},
 	versionsTab: {
 		id: 'project.versions.title',
-		defaultMessage: 'Versions',
+		defaultMessage: '版本',
 	},
 	editingProject: {
 		id: 'project.settings.editing-project',
-		defaultMessage: 'Editing {projectType} project',
+		defaultMessage: '正在编辑 {projectType} 项目',
 	},
 	editingGenericProject: {
 		id: 'project.settings.editing-generic-project',
-		defaultMessage: 'Editing project',
+		defaultMessage: '正在编辑项目',
 	},
 })
 

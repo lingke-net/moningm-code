@@ -335,43 +335,42 @@ const formatDateTime = useFormatDateTime({
 const createModalMessages = defineMessages({
 	createTitle: {
 		id: 'settings.pats.modal.create.title',
-		defaultMessage: 'Create personal access token',
+		defaultMessage: '创建个人访问令牌',
 	},
 	editTitle: {
 		id: 'settings.pats.modal.edit.title',
-		defaultMessage: 'Edit personal access token',
+		defaultMessage: '编辑个人访问令牌',
 	},
 	nameLabel: {
 		id: 'settings.pats.modal.create.name.label',
-		defaultMessage: 'Name',
+		defaultMessage: '名称',
 	},
 	namePlaceholder: {
 		id: 'settings.pats.modal.create.name.placeholder',
-		defaultMessage: "Enter the PAT's name...",
+		defaultMessage: '输入 PAT 的名称...',
 	},
 	expiresLabel: {
 		id: 'settings.pats.modal.create.expires.label',
-		defaultMessage: 'Expires',
+		defaultMessage: '有效期',
 	},
 	action: {
 		id: 'settings.pats.modal.create.action',
-		defaultMessage: 'Create PAT',
+		defaultMessage: '创建 PAT',
 	},
 })
 
 const deleteModalMessages = defineMessages({
 	title: {
 		id: 'settings.pats.modal.revoke.title',
-		defaultMessage: 'Are you sure you want to revoke this token?',
+		defaultMessage: '确定要吊销此令牌吗？',
 	},
 	description: {
 		id: 'settings.pats.modal.revoke.description',
-		defaultMessage:
-			'This token will immediately be invalidated and anything you have set up using it will stop working. This action cannot be undone.',
+		defaultMessage: '此令牌将立即失效，你使用它设置的所有功能都将停止工作。此操作无法撤销。',
 	},
 	action: {
 		id: 'settings.pats.modal.revoke.action',
-		defaultMessage: 'Revoke this token',
+		defaultMessage: '吊销此令牌',
 	},
 })
 
@@ -379,58 +378,58 @@ const messages = defineMessages({
 	description: {
 		id: 'settings.pats.description',
 		defaultMessage:
-			"PATs can be used to access Modrinth's API. They can be created and revoked at any time. For more information, see <doc-link>Modrinth's API documentation</doc-link>.",
+			'PAT 可用于访问 Modrinth 的 API，可随时创建和吊销。更多信息请参阅 <doc-link>Modrinth 的 API 文档</doc-link>。',
 	},
 	create: {
 		id: 'settings.pats.action.create',
-		defaultMessage: 'Create a PAT',
+		defaultMessage: '创建 PAT',
 	},
 	emptyStateHeading: {
 		id: 'settings.pats.empty-state.heading',
-		defaultMessage: 'No personal access tokens',
+		defaultMessage: '没有个人访问令牌',
 	},
 	emptyStateDescription: {
 		id: 'settings.pats.empty-state.description',
-		defaultMessage: 'Tokens you create will appear here.',
+		defaultMessage: '你创建的令牌将显示在这里。',
 	},
 })
 
 const tokenMessages = defineMessages({
 	edit: {
 		id: 'settings.pats.token.action.edit',
-		defaultMessage: 'Edit token',
+		defaultMessage: '编辑令牌',
 	},
 	revoke: {
 		id: 'settings.pats.token.action.revoke',
-		defaultMessage: 'Revoke token',
+		defaultMessage: '吊销令牌',
 	},
 	lastUsed: {
 		id: 'settings.pats.token.last-used',
-		defaultMessage: 'Last used {ago}',
+		defaultMessage: '上次使用于 {ago}',
 	},
 	neverUsed: {
 		id: 'settings.pats.token.never-used',
-		defaultMessage: 'Never used',
+		defaultMessage: '从未使用',
 	},
 	expiresIn: {
 		id: 'settings.pats.token.expires-in',
-		defaultMessage: 'Expires {inTime}',
+		defaultMessage: '{inTime} 后过期',
 	},
 	expiredAgo: {
 		id: 'settings.pats.token.expired-ago',
-		defaultMessage: 'Expired {ago}',
+		defaultMessage: '已于 {ago} 过期',
 	},
 	accessToken: {
 		id: 'settings.pats.token.access-token',
-		defaultMessage: 'Access token',
+		defaultMessage: '访问令牌',
 	},
 	tokenDisclaimer: {
 		id: 'settings.pats.token.disclaimer',
-		defaultMessage: `Save this token now. You will only be able to view it once. When you leave this page, you won't be able to see it again.`,
+		defaultMessage: `请立即保存此令牌。你只能查看它一次。离开此页面后，你将无法再次看到它。`,
 	},
 	noPermissions: {
 		id: 'settings.pats.token.no-permissions',
-		defaultMessage: 'No permissions',
+		defaultMessage: '无权限',
 	},
 })
 

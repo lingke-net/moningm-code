@@ -54,90 +54,86 @@ const { formatMessage, locale } = useVIntl()
 const messages = defineMessages({
 	title: {
 		id: 'project.settings.tags.title',
-		defaultMessage: 'Tags',
+		defaultMessage: '标签',
 	},
 	uploadVersionFirstHeading: {
 		id: 'project.settings.tags.upload-version-first.heading',
-		defaultMessage: 'Upload versions before adding tags',
+		defaultMessage: '请先上传版本，再添加标签',
 	},
 	categoriesDescription: {
 		id: 'project.settings.tags.categories-description',
-		defaultMessage: 'Select all categories that reflect the themes or function of your {type}.',
+		defaultMessage: '选择所有能体现你的 {type} 主题或功能的分类。',
 	},
 	featuresDescription: {
 		id: 'project.settings.tags.features-description',
-		defaultMessage: 'Select all of the features that your {type} makes use of.',
+		defaultMessage: '选择你的 {type} 用到的所有特性。',
 	},
 	resolutionsDescription: {
 		id: 'project.settings.tags.resolutions-description',
-		defaultMessage: 'Select the resolution(s) of textures in your {type}.',
+		defaultMessage: '选择你的 {type} 中纹理的分辨率。',
 	},
 	performanceImpactDescription: {
 		id: 'project.settings.tags.performance-impact-description',
 		defaultMessage:
-			'Select the realistic performance impact of your {type}. Select multiple if the {type} is configurable to different levels of performance impact.',
+			'选择你的 {type} 实际的性能影响。如果你的 {type} 可配置为不同的性能影响等级，请多选。',
 	},
 	featuredTags: {
 		id: 'project.settings.tags.featured-tags',
-		defaultMessage: 'Featured tags',
+		defaultMessage: '精选标签',
 	},
 	featuredTagsDescription: {
 		id: 'project.settings.tags.featured-tags-select-description',
-		defaultMessage:
-			'Select your most relevant tags. These are displayed before the rest of your tags.',
+		defaultMessage: '选择你最相关的标签。这些标签会显示在其他标签之前。',
 	},
 	selectAtLeastOneCategory: {
 		id: 'project.settings.tags.select-at-least-one-category',
-		defaultMessage: 'Select at least one category in order to feature a category.',
+		defaultMessage: '至少选择一个分类才能设置精选分类。',
 	},
 	featuredTagsRequired: {
 		id: 'project.settings.tags.featured-tags-required',
-		defaultMessage: 'You must have at least one featured tag.',
+		defaultMessage: '你必须至少有一个精选标签。',
 	},
 	tooManyTagsServerHardWarning: {
 		id: 'project.settings.tags.too-many-tags-server-hard-warning',
 		defaultMessage:
-			"You've selected {count} tags. Please reduce to 18 or fewer to keep your server focused and easier to discover.",
+			'你已选择 {count} 个标签。请减少到 18 个或更少，以让你的服务器更聚焦、更容易被发现。',
 	},
 	tooManyTagsServerSoftWarning: {
 		id: 'project.settings.tags.too-many-tags-server-soft-warning',
 		defaultMessage:
-			"You've selected {count} tags. Consider reducing to 12 or fewer to keep your server focused and easier to discover.",
+			'你已选择 {count} 个标签。建议减少到 12 个或更少，以让你的服务器更聚焦、更容易被发现。',
 	},
 	tooManyTagsProjectWarning: {
 		id: 'project.settings.tags.too-many-tags-project-warning',
 		defaultMessage:
-			"You've selected {count} tags. Consider reducing to 8 or fewer to keep your project focused and easier to discover.",
+			'你已选择 {count} 个标签。建议减少到 8 个或更少，以让你的项目更聚焦、更容易被发现。',
 	},
 	multipleResolutionTagsWarning: {
 		id: 'project.settings.tags.multiple-resolution-tags-warning',
-		defaultMessage:
-			"You've selected {count} resolution tags ({tags}). Resource packs should typically only have one resolution tag.",
+		defaultMessage: '你已选择 {count} 个分辨率标签（{tags}）。资源包通常只应有一个分辨率标签。',
 	},
 	allTagsSelectedWarning: {
 		id: 'project.settings.tags.all-tags-selected-warning',
-		defaultMessage:
-			"You've selected all {count} available tags. Please select only the tags that truly apply to your project.",
+		defaultMessage: '你已选择全部 {count} 个可用标签。请只选择真正适用于你项目的标签。',
 	},
 })
 
 const groupTitleMessages: Record<string, MessageDescriptor> = defineMessages({
 	categories: {
 		id: 'project.settings.tags.group-title.categories',
-		defaultMessage: '{showType, select, yes {{types} categories} other {Categories}}',
+		defaultMessage: '{showType, select, yes {{types} 个分类} other {分类}}',
 	},
 	features: {
 		id: 'project.settings.tags.group-title.features',
-		defaultMessage: '{showType, select, yes {{types} features} other {Features}}',
+		defaultMessage: '{showType, select, yes {{types} 个特性} other {特性}}',
 	},
 	resolutions: {
 		id: 'project.settings.tags.group-title.resolutions',
-		defaultMessage: '{showType, select, yes {{types} resolutions} other {Resolutions}}',
+		defaultMessage: '{showType, select, yes {{types} 个分辨率} other {分辨率}}',
 	},
 	'performance impact': {
 		id: 'project.settings.tags.group-title.performance-impact',
-		defaultMessage:
-			'{showType, select, yes {{types} performance impact} other {Performance impact}}',
+		defaultMessage: '{showType, select, yes {{types} 性能影响} other {性能影响}}',
 	},
 })
 

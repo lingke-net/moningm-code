@@ -2,7 +2,7 @@ use std::collections::HashMap;
 
 use crate::env::ENV;
 use crate::routes::ApiError;
-use crate::util::error::{ApiContext as _, Context as _};
+use crate::util::error::Context as _;
 use crate::util::http::HTTP_CLIENT;
 use crate::util::sync_crypto::decrypt_sync_token;
 use anyhow::anyhow;

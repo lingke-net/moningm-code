@@ -825,49 +825,48 @@ const deleteIcon = async () => {
 const messages = defineMessages({
 	dangerZone: {
 		id: 'project.settings.danger-zone',
-		defaultMessage: 'Danger zone',
+		defaultMessage: '危险区域',
 	},
 	monetizationTitle: {
 		id: 'project.settings.monetization.title',
-		defaultMessage: 'Monetization',
+		defaultMessage: '变现',
 	},
 	monetizationDescription: {
 		id: 'project.settings.monetization.description',
-		defaultMessage: `Projects on Moningm are automatically enrolled in the <rewards-program-link>Rewards Program</rewards-program-link>. If you don't want to (or can't for legal reasons) earn revenue from this project, you can turn it off here.`,
+		defaultMessage: `Moningm 上的项目会自动加入<rewards-program-link>奖励计划</rewards-program-link>。如果你不想（或因法律原因无法）通过此项目获得收益，可以在此处关闭。`,
 	},
 	monetizationDisabledDescription: {
 		id: 'project.settings.monetization.disabled-description',
-		defaultMessage: `This project is not eligible for monetization. If you think this is a mistake, please <contact-support-link>contact support</contact-support-link>.`,
+		defaultMessage: `此项目不符合变现条件。如果你认为这是错误，请<contact-support-link>联系支持团队</contact-support-link>。`,
 	},
 	deleteProjectTitle: {
 		id: 'project.settings.delete-project.title',
-		defaultMessage: 'Delete project',
+		defaultMessage: '删除项目',
 	},
 	deleteProjectButton: {
 		id: 'project.settings.delete-project.button',
-		defaultMessage: 'Delete project',
+		defaultMessage: '删除项目',
 	},
 	deleteProjectDescription1: {
 		id: 'project.settings.delete-project.description.1',
 		defaultMessage:
-			'Permanently deletes this project from Modrinth. Deleted projects <emphasis>cannot be recovered</emphasis> by Moningm staff or support.',
+			'从 Modrinth 永久删除此项目。已删除的项目<emphasis>无法恢复</emphasis>，Moningm 员工或支持团队也无法恢复。',
 	},
 	deleteProjectDescription2: {
 		id: 'project.settings.delete-project.description.2',
-		defaultMessage:
-			'Files uploaded to this project that are actively used in Modpacks hosted on Moningm may continue to exist.',
+		defaultMessage: '上传到此项目、且正被 Moningm 上托管的整合包使用的文件可能会继续存在。',
 	},
 	deleteConfirmationTitle: {
 		id: 'project.settings.delete-project.confirmation.title',
-		defaultMessage: 'Are you sure you want to delete this project?',
+		defaultMessage: '确定要删除此项目吗？',
 	},
 	deleteConfirmationDescription: {
 		id: 'project.settings.delete-project.confirmation.description',
-		defaultMessage: `If you proceed, all of this project's information and all of its versions will be immediately deleted from our database. None of it is recoverable later if you change your mind. Consider just setting your project to be Private for a less permanent option.`,
+		defaultMessage: `如果继续，此项目的所有信息及其所有版本将立即从我们的数据库中删除。之后即使你改变主意，也无法恢复。如果不想永久删除，可以考虑先将项目设为私有。`,
 	},
 	deleteConfirmationProceedText: {
 		id: 'project.settings.delete-project.confirmation.proceed-text',
-		defaultMessage: 'Permanently delete project',
+		defaultMessage: '永久删除项目',
 	},
 })
 </script>

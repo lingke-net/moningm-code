@@ -1,4 +1,4 @@
-use std::collections::{HashMap, HashSet};
+use std::collections::HashMap;
 
 use crate::database::models::categories::Category;
 use crate::database::models::ids::DBProjectId;
@@ -18,8 +18,7 @@ use crate::file_hosting::FileHost;
 use crate::models::exp;
 use crate::models::link_platform::LinkPlatform;
 use crate::models::projects::{
-    FileSource, MonetizationStatus, ProjectVisibility, ReviewOutcome,
-    SideTypesMigrationReviewStatus, VersionStatus,
+    MonetizationStatus, ProjectVisibility, ReviewOutcome, VersionStatus,
 };
 use crate::models::teams::{
     DEFAULT_ROLE, ProjectPermissions,

@@ -255,102 +255,101 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	downloadModrinthApp: {
 		id: 'app-marketing.hero.download-modrinth-app',
-		defaultMessage: 'Download Moningm App',
+		defaultMessage: '下载 Moningm App',
 	},
 	downloadModrinthAppForOs: {
 		id: 'app-marketing.hero.download-modrinth-app-for-os',
-		defaultMessage: 'Download Moningm App for {os}',
+		defaultMessage: '下载适用于 {os} 的 Moningm App',
 	},
 	description: {
 		id: 'app-marketing.hero.description',
 		defaultMessage:
-			'Modrinth App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.',
+			'Modrinth App 是一款独特的开源启动器，让你畅玩喜爱的模组并保持更新，一切尽在一个简洁的小包中。',
 	},
 	downloadModrinthAppButton: {
 		id: 'app-marketing.hero.download-button',
-		defaultMessage: 'Download Moningm App',
+		defaultMessage: '下载 Moningm App',
 	},
 	moreDownloadOptions: {
 		id: 'app-marketing.hero.more-download-options',
-		defaultMessage: 'More Download Options',
+		defaultMessage: '更多下载选项',
 	},
 	unlikeAnyLauncher: {
 		id: 'app-marketing.features.unlike-any-launcher',
-		defaultMessage: 'Unlike any launcher',
+		defaultMessage: '与众不同的启动器',
 	},
 	youveUsedBefore: {
 		id: 'app-marketing.features.youve-used-before',
-		defaultMessage: "you've used before",
+		defaultMessage: '你从未体验过',
 	},
 	installedMods: {
 		id: 'app-marketing.features.mod-management.installed-mods',
-		defaultMessage: 'Installed mods',
+		defaultMessage: '已安装的模组',
 	},
 	searchMods: {
 		id: 'app-marketing.features.mod-management.search-mods',
-		defaultMessage: 'Search mods',
+		defaultMessage: '搜索模组',
 	},
 	name: {
 		id: 'app-marketing.features.mod-management.name',
-		defaultMessage: 'Name',
+		defaultMessage: '名称',
 	},
 	version: {
 		id: 'app-marketing.features.mod-management.version',
-		defaultMessage: 'Version',
+		defaultMessage: '版本',
 	},
 	actions: {
 		id: 'app-marketing.features.mod-management.actions',
-		defaultMessage: 'Actions',
+		defaultMessage: '操作',
 	},
 	byAuthor: {
 		id: 'app-marketing.features.mod-management.byAuthor',
-		defaultMessage: 'by {author}',
+		defaultMessage: '作者：{author}',
 	},
 	modManagement: {
 		id: 'app-marketing.features.mod-management.title',
-		defaultMessage: 'Mod management',
+		defaultMessage: '模组管理',
 	},
 	modManagementDescription: {
 		id: 'app-marketing.features.mod-management.description',
 		defaultMessage:
-			'Modrinth makes it easy to manage all your mods in one place. You can install, uninstall, and update mods with a single click.',
+			'Modrinth 让你可以在一个地方轻松管理所有模组。只需点击一次，即可安装、卸载和更新模组。',
 	},
 	playWithFavoriteMods: {
 		id: 'app-marketing.features.play.title',
-		defaultMessage: 'Play with your favorite mods',
+		defaultMessage: '畅玩你喜爱的模组',
 	},
 	playWithFavoriteModsDescription: {
 		id: 'app-marketing.features.play.description',
-		defaultMessage: 'Use Moningm App to download and play with your favorite mods and modpacks.',
+		defaultMessage: '使用 Moningm App 下载并畅玩你喜爱的模组和整合包。',
 	},
 	shareModpacks: {
 		id: 'app-marketing.features.sharing.title',
-		defaultMessage: 'Share modpacks',
+		defaultMessage: '分享整合包',
 	},
 	shareModpacksDescription: {
 		id: 'app-marketing.features.sharing.description',
-		defaultMessage:
-			'Build, share, and play modpacks with any of the thousands of mods and modpacks hosted here on Modrinth.',
+		defaultMessage: '使用 Modrinth 上托管的数千个模组和整合包，构建、分享并游玩整合包。',
 	},
 	share: {
 		id: 'app-marketing.features.sharing.share-button',
-		defaultMessage: 'Share',
+		defaultMessage: '分享',
 	},
 	modpack: {
 		id: 'app-marketing.features.sharing.modpack',
-		defaultMessage: 'Modpack',
+		defaultMessage: '整合包',
 	},
 	activityMonitor: {
 		id: 'app-marketing.features.performance.activity-monitor',
-		defaultMessage: 'Activity monitor',
+		defaultMessage: '活动监视器',
 	},
 	goodPerformance: {
 		id: 'app-marketing.features.performance.good-performance',
-		defaultMessage: 'Good performance',
+		defaultMessage: '性能良好',
 	},
 	processName: {
 		id: 'app-marketing.features.performance.process-name',
-		defaultMessage: 'Process name',
+		defaultMessage: '进程名',
 	},
 	cpuPercent: {
 		id: 'app-marketing.features.performance.cpu-percent',
@@ -366,7 +365,7 @@ const messages = defineMessages({
 	},
 	small: {
 		id: 'app-marketing.features.performance.small',
-		defaultMessage: 'Small',
+		defaultMessage: '较小',
 	},
 	googleChrome: {
 		id: 'app-marketing.features.performance.google-chrome',
@@ -378,71 +377,68 @@ const messages = defineMessages({
 	},
 	oneBillionPercent: {
 		id: 'app-marketing.features.performance.one-billion-percent',
-		defaultMessage: '1 billion %',
+		defaultMessage: '10 亿 %',
 	},
 	performant: {
 		id: 'app-marketing.features.performance.title',
-		defaultMessage: 'Performant',
+		defaultMessage: '高性能',
 	},
 	performantDescription: {
 		id: 'app-marketing.features.performance.description',
-		defaultMessage: 'Modrinth App performs better than many of the leading mod managers!',
+		defaultMessage: 'Modrinth App 的性能优于许多主流模组管理器！',
 	},
 	websiteIntegration: {
 		id: 'app-marketing.features.website.title',
-		defaultMessage: 'Website integration',
+		defaultMessage: '网站集成',
 	},
 	websiteIntegrationDescription: {
 		id: 'app-marketing.features.website.description',
-		defaultMessage:
-			'Modrinth App is fully integrated with the website, so you can access all your favorite projects from the app!',
+		defaultMessage: 'Modrinth App 与网站完全集成，你可以在应用内访问所有喜爱的项目！',
 	},
 	profileImporting: {
 		id: 'app-marketing.features.importing.title',
-		defaultMessage: 'Instance importing',
+		defaultMessage: '实例导入',
 	},
 	profileImportingDescription: {
 		id: 'app-marketing.features.importing.description',
-		defaultMessage:
-			'Import all your existing game instances from the launcher you were using before, and get started with Moningm App in seconds!',
+		defaultMessage: '从你之前使用的启动器导入所有现有游戏实例，几秒钟即可开始使用 Moningm App！',
 	},
 	openSource: {
 		id: 'app-marketing.features.open-source.title',
-		defaultMessage: 'Open source',
+		defaultMessage: '开源',
 	},
 	openSourceDescription: {
 		id: 'app-marketing.features.open-source.description',
 		defaultMessage:
-			'Modrinth App is fully open source. You can view the source code on our <github-link>GitHub</github-link>!',
+			'Modrinth App 完全开源。你可以在我们的 <github-link>GitHub</github-link> 上查看源代码！',
 	},
 	settingsSync: {
 		id: 'app-marketing.features.settings-sync.title',
-		defaultMessage: 'Sync your settings',
+		defaultMessage: '同步你的设置',
 	},
 	settingsSyncDescription: {
 		id: 'app-marketing.features.settings-sync.description',
-		defaultMessage: 'Use the same options, resource packs, and more across all your instances.',
+		defaultMessage: '在所有实例中使用相同的选项、资源包等。',
 	},
 	manageSkins: {
 		id: 'app-marketing.features.manage-skins.title',
-		defaultMessage: 'Skin selector',
+		defaultMessage: '皮肤选择器',
 	},
 	manageSkinsDescription: {
 		id: 'app-marketing.features.manage-skins.description',
-		defaultMessage: 'Switch between all of your Minecraft skins right from the app.',
+		defaultMessage: '直接在应用中切换你的所有 Minecraft 皮肤。',
 	},
 	downloadOptions: {
 		id: 'app-marketing.download.options-title',
-		defaultMessage: 'Download options',
+		defaultMessage: '下载选项',
 	},
 	downloadModrinthAppBeta: {
 		id: 'app-marketing.download.title',
-		defaultMessage: 'Download Moningm App (Beta)',
+		defaultMessage: '下载 Moningm App（Beta）',
 	},
 	downloadDescription: {
 		id: 'app-marketing.download.description',
-		defaultMessage:
-			'Our desktop app is available across all platforms, choose your desired version.',
+		defaultMessage: '我们的桌面应用支持所有平台，请选择你需要的版本。',
 	},
 	windows: {
 		id: 'app-marketing.download.windows',
@@ -458,65 +454,65 @@ const messages = defineMessages({
 	},
 	downloadTheBeta: {
 		id: 'app-marketing.download.download-beta',
-		defaultMessage: 'Download the beta',
+		defaultMessage: '下载 Beta 版',
 	},
 	getItOnFlathub: {
 		id: 'app-marketing.download.flathub',
-		defaultMessage: 'Get it on Flathub',
+		defaultMessage: '从 Flathub 获取',
 	},
 	showOtherPackages: {
 		id: 'app-marketing.show-other-packages',
-		defaultMessage: 'Show other packages',
+		defaultMessage: '显示其他软件包',
 	},
 	hideOtherPackages: {
 		id: 'app-marketing.hide-other-packages',
-		defaultMessage: 'Hide other packages',
+		defaultMessage: '隐藏其他软件包',
 	},
 	notRecommended: {
 		id: 'app-marketing.not-recommended',
-		defaultMessage: `We don't recommend you use these unless you know what you're doing.`,
+		defaultMessage: `除非你清楚自己在做什么，否则不建议使用这些。`,
 	},
 	downloadTheAppImage: {
 		id: 'app-marketing.download.download-appimage',
-		defaultMessage: 'Download the AppImage',
+		defaultMessage: '下载 AppImage',
 	},
 	downloadTheDEB: {
 		id: 'app-marketing.download.download-deb',
-		defaultMessage: 'Download the DEB',
+		defaultMessage: '下载 DEB',
 	},
 	downloadTheRPM: {
 		id: 'app-marketing.download.download-rpm',
-		defaultMessage: 'Download the RPM',
+		defaultMessage: '下载 RPM',
 	},
 	downloadTheAppImageArm64: {
 		id: 'app-marketing.download.download-appimage-arm64',
-		defaultMessage: 'Download the AppImage (ARM64)',
+		defaultMessage: '下载 AppImage（ARM64）',
 	},
 	downloadTheDEBArm64: {
 		id: 'app-marketing.download.download-deb-arm64',
-		defaultMessage: 'Download the DEB (ARM64)',
+		defaultMessage: '下载 DEB（ARM64）',
 	},
 	downloadTheRPMArm64: {
 		id: 'app-marketing.download.download-rpm-arm64',
-		defaultMessage: 'Download the RPM (ARM64)',
+		defaultMessage: '下载 RPM（ARM64）',
 	},
 	downloadTerms: {
 		id: 'app-marketing.download.terms',
 		defaultMessage:
-			'By downloading Moningm App, you agree to our <terms-link>Terms</terms-link> and <privacy-link>Privacy Policy</privacy-link>.',
+			'下载 Moningm App 即表示你同意我们的 <terms-link>服务条款</terms-link> 和 <privacy-link>隐私政策</privacy-link>。',
 	},
 	linuxDisclaimer: {
 		id: 'app-marketing.download.linux-disclaimer',
 		defaultMessage:
-			'The Linux versions of Moningm App are <issues-link>known to have issues</issues-link> on certain systems and configurations. If Moningm App is unstable on your system, we encourage you to try other apps like <prism-link>Prism Launcher</prism-link> to easily install Moningm content.',
+			'Moningm App 的 Linux 版本在某些系统和配置上<issues-link>存在已知问题</issues-link>。如果 Moningm App 在你的系统上不稳定，我们建议你尝试 <prism-link>Prism Launcher</prism-link> 等其他应用，以便轻松安装 Moningm 内容。',
 	},
 	appScreenshotAlt: {
 		id: 'app-marketing.hero.app-screenshot-alt',
-		defaultMessage: `Screenshot of Moningm App with a Cobblemon instance opened to the 'Content' page.`,
+		defaultMessage: `Moningm App 的截图，其中打开了一个 Cobblemon 实例的“内容”页面。`,
 	},
 	minecraftScreenshotAlt: {
 		id: 'app-marketing.hero.minecraft-screenshot-alt',
-		defaultMessage: `Screenshot of the Cobblemon instance's main menu screen.`,
+		defaultMessage: `Cobblemon 实例主菜单界面的截图。`,
 	},
 	gdlauncherAlt: {
 		id: 'app-marketing.features.importing.gdlauncher-alt',

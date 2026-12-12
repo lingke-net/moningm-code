@@ -97,20 +97,19 @@ function reset() {
 const messages = defineMessages({
 	nameTitle: {
 		id: 'project.settings.general.name.title',
-		defaultMessage: 'Name',
+		defaultMessage: '名称',
 	},
 	nameDescription: {
 		id: 'project.settings.general.name.description',
-		defaultMessage:
-			"Avoid prefixes, suffixes, parentheticals, or added descriptions—just the project's actual name.",
+		defaultMessage: '请勿添加前缀、后缀、括号说明或其他描述——只填项目本身的名称。',
 	},
 	taglineTitle: {
 		id: 'project.settings.general.tagline.title',
-		defaultMessage: 'Tagline',
+		defaultMessage: '一句话简介',
 	},
 	taglineDescription: {
 		id: 'project.settings.general.tagline.description',
-		defaultMessage: 'Summarize your project in no more than one sentence.',
+		defaultMessage: '用不超过一句话概括你的项目。',
 	},
 	urlTitle: {
 		id: 'project.settings.general.url.title',
@@ -122,52 +121,51 @@ const placeholders: { name: MessageDescriptor; tagline: MessageDescriptor }[] = 
 	defineMessages({
 		name: {
 			id: 'project.settings.general.name.placeholder.1',
-			defaultMessage: 'e.g. Nether Overhaul 2',
+			defaultMessage: '例如：下界大改 2',
 		},
 		tagline: {
 			id: 'project.settings.general.tagline.placeholder.1',
-			defaultMessage: 'e.g. Overhauls game progression to revolve around the Nether.',
+			defaultMessage: '例如：围绕下界全面重做游戏进程。',
 		},
 	}),
 	defineMessages({
 		name: {
 			id: 'project.settings.general.name.placeholder.2',
-			defaultMessage: 'e.g. Construction Equipment',
+			defaultMessage: '例如：建造装备',
 		},
 		tagline: {
 			id: 'project.settings.general.tagline.placeholder.2',
-			defaultMessage: 'e.g. Adds wearable construction gear.',
+			defaultMessage: '例如：添加可穿戴的建造装备。',
 		},
 	}),
 	defineMessages({
 		name: {
 			id: 'project.settings.general.name.placeholder.3',
-			defaultMessage: 'e.g. Better than Caving',
+			defaultMessage: '例如：胜过挖矿',
 		},
 		tagline: {
 			id: 'project.settings.general.tagline.placeholder.3',
-			defaultMessage: 'e.g. Adds realistic mineshaft-building mechanics.',
+			defaultMessage: '例如：添加逼真的矿井建造机制。',
 		},
 	}),
 	defineMessages({
 		name: {
 			id: 'project.settings.general.name.placeholder.4',
-			defaultMessage: 'e.g. Enhanced Portals',
+			defaultMessage: '例如：增强传送门',
 		},
 		tagline: {
 			id: 'project.settings.general.tagline.placeholder.4',
-			defaultMessage: 'e.g. Improves how Nether portals link to each other.',
+			defaultMessage: '例如：改进下界传送门之间的连接方式。',
 		},
 	}),
 	defineMessages({
 		name: {
 			id: 'project.settings.general.name.placeholder.5',
-			defaultMessage: 'e.g. Dangerous Mobs',
+			defaultMessage: '例如：危险的生物',
 		},
 		tagline: {
 			id: 'project.settings.general.tagline.placeholder.5',
-			defaultMessage:
-				'e.g. Adds powerful boss versions of the normal mobs to encounter in the night.',
+			defaultMessage: '例如：为夜间遇到的普通生物添加强大的 Boss 版本。',
 		},
 	}),
 ]

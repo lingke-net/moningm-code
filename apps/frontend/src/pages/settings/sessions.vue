@@ -141,40 +141,40 @@ const formatDateTime = useFormatDateTime({
 const messages = defineMessages({
 	currentSessionLabel: {
 		id: 'settings.sessions.current-session',
-		defaultMessage: 'Current session',
+		defaultMessage: '当前会话',
 	},
 	revokeSessionButton: {
 		id: 'settings.sessions.action.revoke-session',
-		defaultMessage: 'Revoke session',
+		defaultMessage: '撤销会话',
 	},
 	createdAgoLabel: {
 		id: 'settings.sessions.created-ago',
-		defaultMessage: 'Signed in {ago}',
+		defaultMessage: '登录于 {ago}',
 	},
 	sessionsDescription: {
 		id: 'settings.sessions.description.1',
-		defaultMessage: `These are all the devices currently signed in with your Moningm account. You can sign out of each one individually by revoking their session. If you don't recognize a device, sign out of that device and change your Moningm account password immediately.`,
+		defaultMessage: `这里列出了当前使用你的 Moningm 账号登录的所有设备。你可以逐个撤销会话以退出对应设备。如果你不认识某台设备，请退出该设备并立即更改你的 Moningm 账号密码。`,
 	},
 	sessionsDescription2: {
 		id: 'settings.sessions.description.2',
 		defaultMessage:
-			'Locations listed may be approximate since they are based on the IP address. VPNs and some internet service providers may obscure the actual location.',
+			'显示的位置可能只是大致位置，因为它们基于 IP 地址。VPN 和部分互联网服务提供商可能会掩盖真实位置。',
 	},
 	lastAccessedAgoLabel: {
 		id: 'settings.sessions.last-accessed-ago',
-		defaultMessage: 'Last accessed {ago}',
+		defaultMessage: '上次访问 {ago}',
 	},
 	ipLabel: {
 		id: 'settings.sessions.ip',
-		defaultMessage: 'IP address: {ip}',
+		defaultMessage: 'IP 地址：{ip}',
 	},
 	unknownOsLabel: {
 		id: 'settings.sessions.unknown-os',
-		defaultMessage: 'Unknown OS',
+		defaultMessage: '未知操作系统',
 	},
 	unknownPlatformLabel: {
 		id: 'settings.sessions.unknown-platform',
-		defaultMessage: 'Unknown platform',
+		defaultMessage: '未知平台',
 	},
 	modrinthAppLabel: {
 		id: 'settings.sessions.modrinth-app',
@@ -182,11 +182,11 @@ const messages = defineMessages({
 	},
 	emptyStateHeading: {
 		id: 'settings.sessions.empty-state.heading',
-		defaultMessage: 'No active sessions',
+		defaultMessage: '没有活跃会话',
 	},
 	emptyStateDescription: {
 		id: 'settings.sessions.empty-state.description',
-		defaultMessage: 'Devices signed in to your account will appear here.',
+		defaultMessage: '登录你的账号的设备将显示在这里。',
 	},
 })
 

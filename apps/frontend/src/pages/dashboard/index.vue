@@ -79,36 +79,35 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	headTitle: {
 		id: 'dashboard.head-title',
-		defaultMessage: 'Dashboard',
+		defaultMessage: '仪表盘',
 	},
 	seeAll: {
 		id: 'dashboard.notifications.link.see-all',
-		defaultMessage: 'See all',
+		defaultMessage: '查看全部',
 	},
 	viewMore: {
 		id: 'dashboard.notifications.link.view-more',
-		defaultMessage:
-			'View {extraNotifs} more {extraNotifs, plural, one {notification} other {notifications}}',
+		defaultMessage: '查看另外 {extraNotifs} 条{extraNotifs, plural, one {通知} other {通知}}',
 	},
 	noUnreadNotifications: {
 		id: 'dashboard.notifications.empty.no-unread',
-		defaultMessage: 'You have no unread notifications.',
+		defaultMessage: '你没有未读通知。',
 	},
 	viewNotificationHistory: {
 		id: 'dashboard.notifications.link.view-history',
-		defaultMessage: 'View notification history',
+		defaultMessage: '查看通知历史',
 	},
 	totalDownloads: {
 		id: 'dashboard.analytics.total-downloads',
-		defaultMessage: 'Total downloads',
+		defaultMessage: '总下载量',
 	},
 	totalFollowers: {
 		id: 'dashboard.analytics.total-followers',
-		defaultMessage: 'Total followers',
+		defaultMessage: '总关注者',
 	},
 	fromProjects: {
 		id: 'dashboard.analytics.from-projects',
-		defaultMessage: 'from {count} {count, plural, one {project} other {projects}}',
+		defaultMessage: '来自 {count} 个{count, plural, one {项目} other {项目}}',
 	},
 })
 

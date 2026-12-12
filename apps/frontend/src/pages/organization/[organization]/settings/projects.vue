@@ -381,97 +381,97 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	headTitle: {
 		id: 'dashboard.projects.head-title',
-		defaultMessage: 'Projects',
+		defaultMessage: '项目',
 	},
 	editLinksButton: {
 		id: 'dashboard.projects.links.button.edit',
-		defaultMessage: 'Edit links',
+		defaultMessage: '编辑链接',
 	},
 	selectedProjectsCount: {
 		id: 'dashboard.projects.selection-bar.selected-count',
-		defaultMessage: '{count, plural, one {# project selected} other {# projects selected}}',
+		defaultMessage: '{count, plural, one {已选择 # 个项目} other {已选择 # 个项目}}',
 	},
 	selectionActionBarAriaLabel: {
 		id: 'dashboard.projects.selection-bar.aria-label',
-		defaultMessage: 'Selected projects actions',
+		defaultMessage: '已选项目操作',
 	},
 	editLinksHeader: {
 		id: 'dashboard.projects.links.header.edit',
-		defaultMessage: 'Edit links',
+		defaultMessage: '编辑链接',
 	},
 	editLinksDescription: {
 		id: 'dashboard.projects.links.description',
 		defaultMessage:
-			'Any links you specify below will be overwritten on each of the selected projects. Any you leave blank will be ignored. You can clear a link from all selected projects using the trash can button.',
+			'你在下方填写的链接将覆盖所选项目的对应链接。留空的链接会被忽略。你可以使用垃圾桶按钮清除所有所选项目的某条链接。',
 	},
 	issueTrackerLabel: {
 		id: 'dashboard.projects.links.issue-tracker.label',
-		defaultMessage: 'Issue tracker',
+		defaultMessage: '问题追踪器',
 	},
 	issueTrackerDescription: {
 		id: 'dashboard.projects.links.issue-tracker.description',
-		defaultMessage: 'A place for users to report bugs, issues, and concerns about your project.',
+		defaultMessage: '供用户报告项目缺陷、问题和疑虑的地方。',
 	},
 	sourceCodeLabel: {
 		id: 'dashboard.projects.links.source-code.label',
-		defaultMessage: 'Source code',
+		defaultMessage: '源代码',
 	},
 	sourceCodeDescription: {
 		id: 'dashboard.projects.links.source-code.description',
-		defaultMessage: 'A page/repository containing the source code for your project',
+		defaultMessage: '包含项目源代码的页面或仓库',
 	},
 	wikiPageLabel: {
 		id: 'dashboard.projects.links.wiki-page.label',
-		defaultMessage: 'Wiki page',
+		defaultMessage: 'Wiki 页面',
 	},
 	wikiPageDescription: {
 		id: 'dashboard.projects.links.wiki-page.description',
-		defaultMessage: 'A page containing information, documentation, and help for the project',
+		defaultMessage: '包含项目信息、文档和帮助的页面',
 	},
 	discordInviteLabel: {
 		id: 'dashboard.projects.links.discord-invite.label',
-		defaultMessage: 'Discord invite',
+		defaultMessage: 'Discord 邀请',
 	},
 	discordInviteDescription: {
 		id: 'dashboard.projects.links.discord-invite.description',
-		defaultMessage: 'An invitation link to your Discord server.',
+		defaultMessage: '指向你的 Discord 服务器的邀请链接。',
 	},
 	existingLinkWillBeCleared: {
 		id: 'dashboard.projects.links.placeholder.cleared',
-		defaultMessage: 'Existing link will be cleared',
+		defaultMessage: '现有链接将被清除',
 	},
 	enterValidUrl: {
 		id: 'dashboard.projects.links.placeholder.valid-url',
-		defaultMessage: 'Enter a valid URL',
+		defaultMessage: '请输入有效的 URL',
 	},
 	enterValidDiscordInviteUrl: {
 		id: 'dashboard.projects.links.placeholder.valid-discord-url',
-		defaultMessage: 'Enter a valid Discord invite URL',
+		defaultMessage: '请输入有效的 Discord 邀请 URL',
 	},
 	clearLinkLabel: {
 		id: 'dashboard.projects.links.button.clear-link',
-		defaultMessage: 'Clear link',
+		defaultMessage: '清除链接',
 	},
 	changesAppliedTo: {
 		id: 'dashboard.projects.links.changes-applied',
 		defaultMessage:
-			'Changes will be applied to <strong>{count}</strong> {count, plural, one {project} other {projects}}.',
+			'更改将应用于 <strong>{count}</strong> 个{count, plural, one {项目} other {项目}}。',
 	},
 	andMore: {
 		id: 'dashboard.projects.links.and-more',
-		defaultMessage: 'and {count} more...',
+		defaultMessage: '以及另外 {count} 个…',
 	},
 	showAllProjects: {
 		id: 'dashboard.projects.links.show-all-projects',
-		defaultMessage: 'Show all projects',
+		defaultMessage: '显示所有项目',
 	},
 	noProjectsYet: {
 		id: 'dashboard.projects.empty',
-		defaultMessage: "You don't have any projects yet. Click the green button above to begin.",
+		defaultMessage: '你还没有任何项目。点击上方的绿色按钮开始。',
 	},
 	nameHeader: {
 		id: 'dashboard.projects.table.name',
-		defaultMessage: 'Name',
+		defaultMessage: '名称',
 	},
 	idHeader: {
 		id: 'dashboard.projects.table.id',
@@ -479,35 +479,35 @@ const messages = defineMessages({
 	},
 	typeHeader: {
 		id: 'dashboard.projects.table.type',
-		defaultMessage: 'Type',
+		defaultMessage: '类型',
 	},
 	statusHeader: {
 		id: 'dashboard.projects.table.status',
-		defaultMessage: 'Status',
+		defaultMessage: '状态',
 	},
 	selectAllBulkEditableProjects: {
 		id: 'dashboard.projects.table.select-all-bulk-editable',
-		defaultMessage: 'Select all projects that support bulk editing',
+		defaultMessage: '选择所有支持批量编辑的项目',
 	},
 	projectIconAlt: {
 		id: 'dashboard.projects.project.icon-alt',
-		defaultMessage: 'Icon for {title}',
+		defaultMessage: '{title} 的图标',
 	},
 	projectModeratorMessageAriaLabel: {
 		id: 'dashboard.projects.project.moderator-message-aria',
-		defaultMessage: 'Project has a message from the moderators. View the project to see more.',
+		defaultMessage: '该项目有来自管理人员的消息。查看项目以了解更多。',
 	},
 	reviewEnvironmentMetadata: {
 		id: 'dashboard.projects.project.review-environment-metadata',
-		defaultMessage: 'Please review environment metadata',
+		defaultMessage: '请检查环境元数据',
 	},
 	serverBulkEditDisabled: {
 		id: 'dashboard.projects.bulk-edit.server-disabled',
-		defaultMessage: 'Server projects do not support bulk editing',
+		defaultMessage: '服务器项目不支持批量编辑',
 	},
 	bulkEditSuccessText: {
 		id: 'dashboard.projects.notification.bulk-edit-success',
-		defaultMessage: "Bulk edited selected project's links.",
+		defaultMessage: '已批量编辑所选项目的链接。',
 	},
 })
 

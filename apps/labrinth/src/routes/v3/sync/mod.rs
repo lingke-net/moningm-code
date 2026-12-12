@@ -11,14 +11,12 @@ use crate::env::ENV;
 use crate::models::pats::Scopes;
 use crate::queue::session::AuthQueue;
 use crate::routes::ApiError;
-use crate::util::error::{ApiContext as _, Context as _};
-use crate::util::http::HTTP_CLIENT;
+use crate::util::error::Context as _;
 use crate::util::sync_crypto::encrypt_sync_token;
 use actix_web::{HttpRequest, HttpResponse, delete, get, post, web};
 use anyhow::anyhow;
 use chrono::{DateTime, Duration, Utc};
 use serde::{Deserialize, Serialize};
-use sqlx::types::Json;
 use uuid::Uuid;
 use xredis::RedisPool;
 
@@ -638,8 +636,6 @@ async fn load_job(
 fn row_user_id(id: i64) -> u64 {
     id as u64
 }
-
-pub(crate) use modrinth::ModrinthUser;
 
 /// Used by the admin CurseForge sync endpoint.
 pub(crate) async fn create_admin_job(

@@ -427,37 +427,36 @@ function getCardActions(
 const messages = defineMessages({
 	gameVersionProvidedByServer: {
 		id: 'search.filter.locked.server-game-version.title',
-		defaultMessage: 'Game version is provided by the server',
+		defaultMessage: '游戏版本由服务器提供',
 	},
 	modLoaderProvidedByServer: {
 		id: 'search.filter.locked.server-loader.title',
-		defaultMessage: 'Loader is provided by the server',
+		defaultMessage: '加载器由服务器提供',
 	},
 	providedByServer: {
 		id: 'search.filter.locked.server',
-		defaultMessage: 'Provided by the server',
+		defaultMessage: '由服务器提供',
 	},
 	syncFilterButton: {
 		id: 'search.filter.locked.server.sync',
-		defaultMessage: 'Sync with server',
+		defaultMessage: '与服务器同步',
 	},
 	seoTitle: {
 		id: 'discover.seo.title',
-		defaultMessage: 'Search {projectType}',
+		defaultMessage: '搜索 {projectType}',
 	},
 	seoTitleWithQuery: {
 		id: 'discover.seo.title-with-query',
-		defaultMessage: 'Search {projectType} | {query}',
+		defaultMessage: '搜索 {projectType} | {query}',
 	},
 	seoDescription: {
 		id: 'discover.seo.description',
 		defaultMessage:
-			'Search and browse thousands of Minecraft {projectType} on Moningm with instant, accurate search results. Our filters help you quickly find the best Minecraft {projectType}.',
+			'在 Moningm 上搜索和浏览数千个 Minecraft {projectType}，享受即时、准确的搜索结果。我们的筛选功能可以帮助你快速找到最合适的 Minecraft {projectType}。',
 	},
 	gameVersionShaderMessage: {
 		id: 'search.filter.game-version-shader-message',
-		defaultMessage:
-			'Shader packs for older versions most likely work on newer versions with only minor issues.',
+		defaultMessage: '适用于旧版本的光影包通常也能在新版本上运行，只会出现一些轻微问题。',
 	},
 })
 

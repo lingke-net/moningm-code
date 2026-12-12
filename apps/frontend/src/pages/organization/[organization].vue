@@ -215,12 +215,11 @@ const { formatMessage } = vintl
 const messages = defineMessages({
 	noProjects: {
 		id: 'organization.projects.none',
-		defaultMessage: "This organization doesn't have any projects yet.",
+		defaultMessage: '该组织还没有任何项目。',
 	},
 	noProjectsWithCreatePrompt: {
 		id: 'organization.projects.none-with-create-prompt',
-		defaultMessage:
-			"This organization doesn't have any projects yet. Would you like to <create-link>create one</create-link>?",
+		defaultMessage: '该组织还没有任何项目。你想<create-link>创建一个</create-link>吗？',
 	},
 })
 

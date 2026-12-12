@@ -11,7 +11,7 @@ use crate::models::teams::{
 };
 use crate::queue::session::AuthQueue;
 use crate::routes::ApiError;
-use crate::util::error::{ApiContext as _, Context as _};
+use crate::util::error::Context as _;
 use actix_web::{HttpRequest, get, patch, web};
 use anyhow::anyhow;
 use chrono::{DateTime, Utc};

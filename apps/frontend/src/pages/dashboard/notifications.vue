@@ -91,31 +91,31 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	historyLabel: {
 		id: 'dashboard.overview.notifications.history.label',
-		defaultMessage: 'History',
+		defaultMessage: '历史记录',
 	},
 	notificationHistoryTitle: {
 		id: 'dashboard.overview.notifications.history.title',
-		defaultMessage: 'Notification history',
+		defaultMessage: '通知历史',
 	},
 	viewHistory: {
 		id: 'dashboard.overview.notifications.button.view-history',
-		defaultMessage: 'View history',
+		defaultMessage: '查看历史',
 	},
 	markAllAsRead: {
 		id: 'dashboard.overview.notifications.button.mark-all-as-read',
-		defaultMessage: 'Mark all as read',
+		defaultMessage: '全部标记为已读',
 	},
 	loadingNotifications: {
 		id: 'dashboard.overview.notifications.loading',
-		defaultMessage: 'Loading notifications...',
+		defaultMessage: '正在加载通知...',
 	},
 	errorLoadingNotifications: {
 		id: 'dashboard.overview.notifications.error.loading',
-		defaultMessage: 'Error loading notifications:',
+		defaultMessage: '加载通知时出错：',
 	},
 	noUnreadNotifications: {
 		id: 'dashboard.overview.notifications.empty.no-unread',
-		defaultMessage: "You don't have any unread notifications.",
+		defaultMessage: '你没有未读通知。',
 	},
 })
 

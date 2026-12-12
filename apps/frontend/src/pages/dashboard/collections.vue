@@ -166,55 +166,55 @@ const { formatCompactNumber, formatCompactNumberPlural } = useCompactNumber()
 const messages = defineMessages({
 	createNewButton: {
 		id: 'dashboard.collections.button.create-new',
-		defaultMessage: 'Create new',
+		defaultMessage: '新建',
 	},
 	collectionsLongTitle: {
 		id: 'dashboard.collections.long-title',
-		defaultMessage: 'Your collections',
+		defaultMessage: '你的收藏夹',
 	},
 	followingCollectionDescription: {
 		id: 'collection.description.following',
-		defaultMessage: "Auto-generated collection of all the projects you're following.",
+		defaultMessage: '自动生成，包含你关注的所有项目。',
 	},
 	projectsCountLabel: {
 		id: 'dashboard.collections.label.projects-count',
-		defaultMessage: '{count} {countPlural, plural, one {project} other {projects}}',
+		defaultMessage: '{count} {countPlural, plural, one {个项目} other {个项目}}',
 	},
 	searchInputLabel: {
 		id: 'dashboard.collections.label.search-input',
-		defaultMessage: 'Search your collections',
+		defaultMessage: '搜索你的收藏夹',
 	},
 	searchCollectionsPlaceholder: {
 		id: 'dashboard.collections.placeholder.search',
-		defaultMessage: 'Search collections...',
+		defaultMessage: '搜索收藏夹...',
 	},
 	sortRecentlyUpdated: {
 		id: 'dashboard.collections.sort.recently-updated',
-		defaultMessage: 'Recently Updated',
+		defaultMessage: '最近更新',
 	},
 	sortRecentlyCreated: {
 		id: 'dashboard.collections.sort.recently-created',
-		defaultMessage: 'Recently Created',
+		defaultMessage: '最近创建',
 	},
 	sortNameAscending: {
 		id: 'dashboard.collections.sort.name-ascending',
-		defaultMessage: 'Name (A-Z)',
+		defaultMessage: '名称（A-Z）',
 	},
 	emptyNoMatch: {
 		id: 'dashboard.collections.empty.no-match',
-		defaultMessage: 'No collections match your search',
+		defaultMessage: '没有与搜索匹配的收藏夹',
 	},
 	emptyNoCollections: {
 		id: 'dashboard.collections.empty.no-collections',
-		defaultMessage: "You don't have any collections yet",
+		defaultMessage: '你还没有任何收藏夹',
 	},
 	emptyNoMatchHint: {
 		id: 'dashboard.collections.empty.no-match-hint',
-		defaultMessage: 'Try adjusting your filters or search terms.',
+		defaultMessage: '试试调整筛选条件或搜索关键词。',
 	},
 	emptyGetStartedHint: {
 		id: 'dashboard.collections.empty.get-started-hint',
-		defaultMessage: 'Create your first collection to get started!',
+		defaultMessage: '创建你的第一个收藏夹，开始使用吧！',
 	},
 })
 

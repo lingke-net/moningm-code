@@ -665,303 +665,296 @@ const formatPrice = useFormatPrice()
 const messages = defineMessages({
 	errorFetchingPaymentDataTitle: {
 		id: 'hosting-marketing.notification.error-fetching-payment-data-title',
-		defaultMessage: 'Error fetching payment data',
+		defaultMessage: '获取支付数据时出错',
 	},
 	unexpectedErrorText: {
 		id: 'hosting-marketing.notification.unexpected-error-text',
-		defaultMessage: 'An unexpected error occurred',
+		defaultMessage: '发生了意外错误',
 	},
 	serverCapacityFullTitle: {
 		id: 'hosting-marketing.notification.server-capacity-full-title',
-		defaultMessage: 'Server Capacity Full',
+		defaultMessage: '服务器容量已满',
 	},
 	serverCapacityFullText: {
 		id: 'hosting-marketing.notification.server-capacity-full-text',
-		defaultMessage: 'We are currently at capacity. Please try again later.',
+		defaultMessage: '我们目前已满负荷，请稍后再试。',
 	},
 	invalidProductTitle: {
 		id: 'hosting-marketing.notification.invalid-product-title',
-		defaultMessage: 'Invalid product',
+		defaultMessage: '商品无效',
 	},
 	invalidProductText: {
 		id: 'hosting-marketing.notification.invalid-product-text',
-		defaultMessage:
-			'The selected product was found but lacks necessary data. Please contact support.',
+		defaultMessage: '已找到所选商品，但缺少必要数据。请联系客服。',
 	},
 	hostWithModrinth: {
 		id: 'hosting-marketing.hero.host-with-modrinth',
-		defaultMessage: 'Host your next server with Moningm Hosting',
+		defaultMessage: '用 Moningm Hosting 托管你的下一个服务器',
 	},
 	hostingDescription: {
 		id: 'hosting-marketing.hero.hosting-description',
 		defaultMessage:
-			'Modrinth Hosting is the easiest way to host your own Minecraft: Java Edition server. Seamlessly install and play your favorite mods and modpacks, all within the Moningm platform.',
+			'Modrinth Hosting 是托管你自己的 Minecraft: Java Edition 服务器最简单的方式。在 Moningm 平台内即可无缝安装并游玩你喜欢的模组和整合包。',
 	},
 	startANewServer: {
 		id: 'hosting-marketing.hero.button.start-a-new-server',
-		defaultMessage: 'Start a new server',
+		defaultMessage: '创建新服务器',
 	},
 	startYourServer: {
 		id: 'hosting-marketing.hero.button.start-your-server',
-		defaultMessage: 'Start your server',
+		defaultMessage: '启动你的服务器',
 	},
 	manageYourServers: {
 		id: 'hosting-marketing.hero.button.manage-your-servers',
-		defaultMessage: 'Manage your servers',
+		defaultMessage: '管理你的服务器',
 	},
 	whyModrinthHosting: {
 		id: 'hosting-marketing.why.why-modrinth-hosting',
-		defaultMessage: 'Why Moningm Hosting?',
+		defaultMessage: '为什么选择 Moningm Hosting？',
 	},
 	whyHeading: {
 		id: 'hosting-marketing.why.heading',
-		defaultMessage: "Find a modpack. Now it's a server.",
+		defaultMessage: '找个整合包，现在它就是服务器了。',
 	},
 	whyDescription: {
 		id: 'hosting-marketing.why.description',
 		defaultMessage:
-			"Choose from the thousands of modpacks on Moningm or create your own. Invite your friends when you're ready to play.",
+			'从 Moningm 上数千个整合包中挑选，或创建你自己的。准备好游玩时，邀请你的朋友加入。',
 	},
 	whereModsAre: {
 		id: 'hosting-marketing.why.where-mods-are',
-		defaultMessage: 'Play where your mods are',
+		defaultMessage: '在你的模组所在之处游玩',
 	},
 	whereModsAreDescription: {
 		id: 'hosting-marketing.why.where-mods-are.description',
-		defaultMessage:
-			'Modrinth Hosting seamlessly integrates the mod and modpack installation process into your server.',
+		defaultMessage: 'Modrinth Hosting 将模组和整合包的安装流程无缝集成到你的服务器中。',
 	},
 	yourFavoriteMods: {
 		id: 'hosting-marketing.why.your-favorite-mods',
-		defaultMessage: 'All your favorite mods',
+		defaultMessage: '你喜爱的所有模组',
 	},
 	yourFavoriteModsDescription: {
 		id: 'hosting-marketing.why.your-favorite-mods.description',
 		defaultMessage:
-			"Choose between Vanilla, Fabric, Forge, Quilt and NeoForge. If it's on Modrinth, it can run on your server.",
+			'可在 Vanilla、Fabric、Forge、Quilt 和 NeoForge 之间选择。只要在 Modrinth 上，就能在你的服务器上运行。',
 	},
 	allOnModrinth: {
 		id: 'hosting-marketing.why.all-on-modrinth',
-		defaultMessage: 'Manage it all on Modrinth',
+		defaultMessage: '在 Modrinth 上统一管理',
 	},
 	allOnModrinthDescription: {
 		id: 'hosting-marketing.why.all-on-modrinth.description',
-		defaultMessage:
-			'Your server, mods, players, and more are all on Modrinth. No need to switch between platforms.',
+		defaultMessage: '你的服务器、模组、玩家等全都在 Modrinth 上，无需在多个平台之间切换。',
 	},
 	modernReliableHosting: {
 		id: 'hosting-marketing.why.modern-reliable-hosting',
-		defaultMessage: 'Experience modern, reliable hosting',
+		defaultMessage: '体验现代、可靠的托管服务',
 	},
 	modernReliableHostingDescription: {
 		id: 'hosting-marketing.why.modern-reliable-hosting.description',
 		defaultMessage:
-			'Modrinth Hosting servers are hosted on <contrast>high-performance AMD CPUs with DDR5 RAM</contrast>, running on custom-built software to ensure your server performs smoothly.',
+			'Modrinth Hosting 服务器运行在<contrast>配备 DDR5 内存的高性能 AMD CPU</contrast>上，采用定制软件，确保你的服务器运行流畅。',
 	},
 	consistentlyFast: {
 		id: 'hosting-marketing.why.consistently-fast',
-		defaultMessage: 'Consistently fast',
+		defaultMessage: '始终快速',
 	},
 	consistentlyFastDescription: {
 		id: 'hosting-marketing.why.consistently-fast.description',
-		defaultMessage:
-			'Our infrastructure is never overloaded, meaning each server hosted with Moningm always runs at its full performance.',
+		defaultMessage: '我们的基础设施从不过载，因此每台通过 Moningm 托管的服务器始终以完整性能运行。',
 	},
 	includedWithYourServer: {
 		id: 'hosting-marketing.included.with-your-server',
-		defaultMessage: 'Included with your server',
+		defaultMessage: '服务器自带功能',
 	},
 	includedHeading: {
 		id: 'hosting-marketing.included.heading',
-		defaultMessage: 'Comes with all the features you need.',
+		defaultMessage: '配备你所需的全部功能。',
 	},
 	includedDescription: {
 		id: 'hosting-marketing.included.description',
-		defaultMessage:
-			'Included with every server is a suite of features designed to provide a hosting experience that only Moningm can offer.',
+		defaultMessage: '每台服务器都附带一套功能，旨在提供只有 Moningm 才能带来的托管体验。',
 	},
 	customUrl: {
 		id: 'hosting-marketing.included.custom-url',
-		defaultMessage: 'Custom URL',
+		defaultMessage: '自定义 URL',
 	},
 	customUrlDescription: {
 		id: 'hosting-marketing.included.custom-url.description',
-		defaultMessage: 'Share your server with a custom <contrast>modrinth.gg</contrast> URL.',
+		defaultMessage: '用自定义的 <contrast>modrinth.gg</contrast> URL 分享你的服务器。',
 	},
 	backupsIncluded: {
 		id: 'hosting-marketing.included.backups-included',
-		defaultMessage: 'Backups included',
+		defaultMessage: '包含备份',
 	},
 	backupsIncludedDescription: {
 		id: 'hosting-marketing.included.backups-included.description',
-		defaultMessage: 'Every server comes with 15 backups stored securely off-site.',
+		defaultMessage: '每台服务器都包含 15 份备份，安全存储在异地。',
 	},
 	fileManager: {
 		id: 'hosting-marketing.included.file-manager',
-		defaultMessage: 'Easy to use file manager',
+		defaultMessage: '易用的文件管理器',
 	},
 	fileManagerDescription: {
 		id: 'hosting-marketing.included.file-manager.description',
-		defaultMessage: 'Search, manage, edit, and upload files directly to your server with ease.',
+		defaultMessage: '轻松搜索、管理、编辑文件，并直接上传到你的服务器。',
 	},
 	powerfulConsole: {
 		id: 'hosting-marketing.included.powerful-console',
-		defaultMessage: 'A powerful console, server properties manager, and more',
+		defaultMessage: '强大的控制台、服务器属性管理器等',
 	},
 	powerfulConsoleDescription: {
 		id: 'hosting-marketing.included.powerful-console.description',
-		defaultMessage: 'Modrinth Hosting comes with powerful tools to manage your server.',
+		defaultMessage: 'Modrinth Hosting 提供强大的工具来管理你的服务器。',
 	},
 	help: {
 		id: 'hosting-marketing.included.help',
-		defaultMessage: 'Help when you need it',
+		defaultMessage: '需要时随时获得帮助',
 	},
 	helpDescription: {
 		id: 'hosting-marketing.included.help.description',
-		defaultMessage: 'Reach out to the Moningm team for help with your server at any time.',
+		defaultMessage: '随时联系 Moningm 团队获取服务器帮助。',
 	},
 	sftpAccess: {
 		id: 'hosting-marketing.included.sftp-access',
-		defaultMessage: 'SFTP access',
+		defaultMessage: 'SFTP 访问',
 	},
 	sftpAccessDescription: {
 		id: 'hosting-marketing.included.sftp-access.description',
-		defaultMessage: "Access your server's files directly with SFTP built into Moningm Hosting.",
+		defaultMessage: '通过 Moningm Hosting 内置的 SFTP 直接访问你的服务器文件。',
 	},
 	advancedNetworking: {
 		id: 'hosting-marketing.included.advanced-networking',
-		defaultMessage: 'Advanced networking management',
+		defaultMessage: '高级网络管理',
 	},
 	advancedNetworkingDescription: {
 		id: 'hosting-marketing.included.advanced-networking.description',
-		defaultMessage:
-			'Add your own domain to your server, reserve up to 15 ports for mods that require them, and more.',
+		defaultMessage: '为服务器添加你自己的域名，为需要端口的模组预留最多 15 个端口，以及更多功能。',
 	},
 	faqHeading: {
 		id: 'hosting-marketing.faq.heading',
-		defaultMessage: 'Frequently Asked Questions',
+		defaultMessage: '常见问题',
 	},
 	faqCpuKind: {
 		id: 'hosting-marketing.faq.cpu-kind',
-		defaultMessage: 'What kind of CPUs do Moningm Hosting servers run on?',
+		defaultMessage: 'Moningm Hosting 服务器使用什么样的 CPU？',
 	},
 	faqCpuKindAnswer: {
 		id: 'hosting-marketing.faq.cpu-kind.answer',
 		defaultMessage:
-			'Modrinth Hosting servers are powered by AMD Ryzen 7950X or 9950X equivalent, paired with DDR5 memory.',
+			'Modrinth Hosting 服务器采用 AMD Ryzen 7950X 或 9950X 级别的处理器，并搭配 DDR5 内存。',
 	},
 	faqBurstThreads: {
 		id: 'hosting-marketing.faq.burst-threads',
-		defaultMessage: 'How do CPU burst threads work?',
+		defaultMessage: 'CPU 突发线程是如何工作的？',
 	},
 	faqBurstThreadsAnswer: {
 		id: 'hosting-marketing.faq.burst-threads.answer',
 		defaultMessage:
-			'When your server is under heavy load, we temporarily give it access to additional CPU threads to help mitigate lag spikes and instability. This helps prevent the TPS from going below 20, ensuring the smoothest experience possible. Since those extra CPU threads are only shortly available during high load periods, they might not show up in Spark reports or other profiling tools.',
+			'当你的服务器承受高负载时，我们会临时允许它使用额外的 CPU 线程，以帮助缓解卡顿峰值和不稳定问题。这有助于防止 TPS 低于 20，尽可能提供最流畅的体验。由于这些额外的 CPU 线程仅在负载高峰期间短暂可用，它们可能不会出现在 Spark 报告或其他性能分析工具中。',
 	},
 	faqDDOSProtection: {
 		id: 'hosting-marketing.faq.ddos-protection',
-		defaultMessage: 'Do Moningm Hosting servers have DDoS protection?',
+		defaultMessage: 'Moningm Hosting 服务器有 DDoS 防护吗？',
 	},
 	faqDDOSProtectionAnswer: {
 		id: 'hosting-marketing.faq.ddos-protection.answer',
 		defaultMessage:
-			'Yes. All Moningm Hosting servers come with DDoS protection, with up to 17 Tbps capacity in some locations.',
+			'有的。所有 Moningm Hosting 服务器都提供 DDoS 防护，部分地区容量最高可达 17 Tbps。',
 	},
 	faqLocation: {
 		id: 'hosting-marketing.faq.location',
-		defaultMessage: 'Where are Moningm Hosting servers located? Can I choose a region?',
+		defaultMessage: 'Moningm Hosting 的服务器位于哪里？我可以选择区域吗？',
 	},
 	faqLocationAnswer: {
 		id: 'hosting-marketing.faq.location.answer',
 		defaultMessage:
-			"We have servers available across North America, Europe, Southeast Asia, and Australia at the moment that you can choose upon purchase. More regions to come in the future! If you'd like to switch your region, please contact support.",
+			'目前我们在北美洲、欧洲、东南亚和澳大利亚提供服务器，你可在购买时选择。未来还会增加更多地区！如果你想切换区域，请联系客服。',
 	},
 	faqIncreaseStorage: {
 		id: 'hosting-marketing.faq.increase-storage',
-		defaultMessage: 'Can I increase the storage on my server?',
+		defaultMessage: '我可以增加服务器的存储空间吗？',
 	},
 	faqIncreaseStorageAnswer: {
 		id: 'hosting-marketing.faq.increase-storage.answer',
 		defaultMessage:
-			'Yes, storage can be increased on your server at no additional cost. If you need more storage, reach out to Moningm Support.',
+			'可以，服务器存储空间可免费增加。如果你需要更多存储空间，请联系 Moningm 支持团队。',
 	},
 	faqHowFast: {
 		id: 'hosting-marketing.faq.how-fast',
-		defaultMessage: 'How fast are Moningm Hosting servers?',
+		defaultMessage: 'Moningm Hosting 服务器有多快？',
 	},
 	faqHowFastAnswer: {
 		id: 'hosting-marketing.faq.how-fast.answer.one',
 		defaultMessage:
-			"Modrinth Hosting servers are hosted on very modern high-performance hardware, but it's tough to say how exactly that will translate into how fast your server will run because there are so many factors that affect it, such as the mods, data packs, or plugins you're running on your server, and even user behavior.",
+			'Modrinth Hosting 服务器运行在非常现代的高性能硬件上，但很难确切地说这会让你的服务器跑多快，因为影响因素太多，例如你服务器上运行的模组、数据包或插件，甚至用户行为。',
 	},
 	faqHowFastAnswerTwo: {
 		id: 'hosting-marketing.faq.how-fast.answer.two',
 		defaultMessage:
-			"Most performance issues that arise tend to be the fault of an unoptimized modpack, mod, data pack, or plugin that causes the server to lag. Since our servers are very high-end, you shouldn't run into much trouble as long as you pick an appropriate plan for the content you're running on the server.",
+			'大多数出现的性能问题往往源于未优化的整合包、模组、数据包或插件，它们会导致服务器卡顿。由于我们的服务器配置非常高，只要你为服务器上运行的内容选择合适的方案，就不太会遇到什么问题。',
 	},
 	faqCurrency: {
 		id: 'hosting-marketing.faq.currency',
-		defaultMessage: 'What currency are the prices in?',
+		defaultMessage: '价格使用什么货币？',
 	},
 	faqCurrencyAnswer: {
 		id: 'hosting-marketing.faq.currency.answer',
-		defaultMessage: 'All prices are listed in United States Dollars (USD).',
+		defaultMessage: '所有价格均以美元（USD）计价。',
 	},
 	faqVersionsLoaders: {
 		id: 'hosting-marketing.faq.versions-loaders',
-		defaultMessage: 'What Minecraft versions and loaders can be used?',
+		defaultMessage: '可以使用哪些 Minecraft 版本和加载器？',
 	},
 	faqVersionsLoadersAnswer: {
 		id: 'hosting-marketing.faq.versions-loaders.answer.one',
 		defaultMessage:
-			'Modrinth Hosting servers can run any version of Minecraft: Java Edition going all the way back to version 1.2.5, including snapshot versions.',
+			'Modrinth Hosting 服务器可运行 Minecraft: Java Edition 的任何版本，最早可追溯到 1.2.5 版本，包括快照版本。',
 	},
 	faqVersionsLoadersAnswerTwo: {
 		id: 'hosting-marketing.faq.versions-loaders.answer.two',
 		defaultMessage:
-			'We also support a wide range of mod and plugin loaders, including Fabric, Quilt, Forge, and NeoForge for mods, as well as Paper and Purpur for plugins. Availability depends on whether the mod or plugin loader supports the selected Minecraft version.',
+			'我们也支持多种模组和插件加载器，包括用于模组的 Fabric、Quilt、Forge 和 NeoForge，以及用于插件的 Paper 和 Purpur。可用性取决于该模组或插件加载器是否支持所选的 Minecraft 版本。',
 	},
 	serverForEveryone: {
 		id: 'hosting-marketing.server-for-everyone',
-		defaultMessage: "There's a server for everyone",
+		defaultMessage: '每个人都能找到合适的服务器',
 	},
 	availableLocations: {
 		id: 'hosting-marketing.available-locations',
-		defaultMessage:
-			'Available in North America, Europe, Southeast Asia, and Australia for wide coverage.',
+		defaultMessage: '覆盖北美、欧洲、东南亚和澳大利亚，覆盖面广。',
 	},
 	payMonthly: {
 		id: 'hosting-marketing.billing.monthly',
-		defaultMessage: 'Pay monthly',
+		defaultMessage: '按月付费',
 	},
 	payQuarterly: {
 		id: 'hosting-marketing.billing.quarterly',
-		defaultMessage: 'Pay quarterly',
+		defaultMessage: '按季付费',
 	},
 	payYearly: {
 		id: 'hosting-marketing.billing.yearly',
-		defaultMessage: 'Pay yearly',
+		defaultMessage: '按年付费',
 	},
 	saveWithQuarterly: {
 		id: 'hosting-marketing.billing.save-with-quarterly',
-		defaultMessage: 'Save 16% with quarterly billing!',
+		defaultMessage: '按季付费可节省 16%！',
 	},
 	knowWhatYouNeed: {
 		id: 'hosting-marketing.know-what-you-need',
-		defaultMessage: 'Know exactly what you need?',
+		defaultMessage: '清楚自己需要什么？',
 	},
 	pickCustomizedPlan: {
 		id: 'hosting-marketing.pick-customized-plan',
-		defaultMessage: 'Pick a customized plan with just the specs you need.',
+		defaultMessage: '选择只包含所需配置的自定义方案。',
 	},
 	getStartedButton: {
 		id: 'hosting-marketing.get-started',
-		defaultMessage: 'Get started',
+		defaultMessage: '开始使用',
 	},
 	startingAtPrice: {
 		id: 'hosting-marketing.billing.starting-at',
-		defaultMessage: 'Starting at {price} / month',
+		defaultMessage: '每月 {price} 起',
 	},
 })
 

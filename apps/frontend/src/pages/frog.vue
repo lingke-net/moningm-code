@@ -7,15 +7,15 @@ const { formatMessage } = vintl
 const messages = defineMessages({
 	frogTitle: {
 		id: 'frog.title',
-		defaultMessage: 'Frog',
+		defaultMessage: '青蛙',
 	},
 	frogDescription: {
 		id: 'frog',
-		defaultMessage: "You've been frogged! 🐸",
+		defaultMessage: '你被青蛙附身了！🐸',
 	},
 	frogAltText: {
 		id: 'frog.altText',
-		defaultMessage: 'A photorealistic painting of a frog labyrinth',
+		defaultMessage: '一幅逼真的青蛙迷宫画作',
 	},
 })
 

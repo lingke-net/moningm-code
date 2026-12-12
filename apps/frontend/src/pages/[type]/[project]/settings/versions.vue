@@ -459,64 +459,64 @@ const messages = defineMessages({
 	withheldVersionsWarningTitle: {
 		id: 'project.versions.withheld-versions-warning.title',
 		defaultMessage:
-			'{count, plural, one {Version {version_name}} other {Versions}} withheld due to unknown embedded content',
+			'{count, plural, one {版本 {version_name}} other {版本}}因包含未知的嵌入内容而被暂缓发布',
 	},
 	withheldVersionsWarningDescription: {
 		id: 'project.versions.withheld-versions-warning.description',
 		defaultMessage:
-			'{count, plural, one {This version is} other {These versions are}} currently withheld and not publicly listed. Please provide proof that you have permission to redistribute certain files included in the modpack {count, plural, one {version} other {versions}}.',
+			'{count, plural, one {此版本} other {这些版本}}目前已被暂缓发布，未公开列出。请提供证明，说明你有权重新分发整合包 {count, plural, one {版本} other {版本}}中包含的某些文件。',
 	},
 	deleteVersionConfirmTitle: {
 		id: 'project.versions.delete-confirm.title',
-		defaultMessage: 'Are you sure you want to delete this version?',
+		defaultMessage: '确定要删除此版本吗？',
 	},
 	deleteVersionConfirmDescription: {
 		id: 'project.versions.delete-confirm.description',
-		defaultMessage: 'This will remove this version forever (like really forever).',
+		defaultMessage: '此版本将被永久删除（真的是永久）。',
 	},
 	deleteButton: {
 		id: 'project.versions.delete-button',
-		defaultMessage: 'Delete',
+		defaultMessage: '删除',
 	},
 	editFilesOption: {
 		id: 'project.versions.edit-files-option',
-		defaultMessage: 'Edit files',
+		defaultMessage: '编辑文件',
 	},
 	editDetailsOption: {
 		id: 'project.versions.edit-details-option',
-		defaultMessage: 'Edit details',
+		defaultMessage: '编辑详情',
 	},
 	editMetadataOption: {
 		id: 'project.versions.edit-metadata-option',
-		defaultMessage: 'Edit metadata',
+		defaultMessage: '编辑元数据',
 	},
 	openInNewTabOption: {
 		id: 'project.versions.open-in-new-tab-option',
-		defaultMessage: 'Open in new tab',
+		defaultMessage: '在新标签页中打开',
 	},
 	copyLinkOption: {
 		id: 'project.versions.copy-link-option',
-		defaultMessage: 'Copy link',
+		defaultMessage: '复制链接',
 	},
 	shareOption: {
 		id: 'project.versions.share-option',
-		defaultMessage: 'Share',
+		defaultMessage: '分享',
 	},
 	copyIdOption: {
 		id: 'project.versions.copy-id-option',
-		defaultMessage: 'Copy ID',
+		defaultMessage: '复制 ID',
 	},
 	copyMavenCoordinatesOption: {
 		id: 'project.versions.copy-maven-coordinates-option',
-		defaultMessage: 'Copy Maven coordinates',
+		defaultMessage: '复制 Maven 坐标',
 	},
 	versionDeletedTitle: {
 		id: 'project.versions.version-deleted-title',
-		defaultMessage: 'Version deleted',
+		defaultMessage: '版本已删除',
 	},
 	versionDeletedText: {
 		id: 'project.versions.version-deleted-text',
-		defaultMessage: 'The version has been successfully deleted.',
+		defaultMessage: '该版本已成功删除。',
 	},
 })
 </script>

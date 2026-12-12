@@ -305,70 +305,69 @@ async function openWithdrawModal() {
 const messages = defineMessages({
 	balanceLabel: {
 		id: 'dashboard.revenue.balance',
-		defaultMessage: 'Balance',
+		defaultMessage: '余额',
 	},
 	availableNow: {
 		id: 'dashboard.revenue.available-now',
-		defaultMessage: 'Available now',
+		defaultMessage: '当前可用',
 	},
 	estimatedWithDate: {
 		id: 'dashboard.revenue.estimated-with-date',
-		defaultMessage: 'Estimated {date}',
+		defaultMessage: '预计 {date}',
 	},
 	estimatedTooltip1: {
 		id: 'dashboard.revenue.estimated-tooltip.msg1',
-		defaultMessage: 'Estimated revenue may be subject to change until it is made available.',
+		defaultMessage: '在可用之前，预计收益可能会有变动。',
 	},
 	estimatedTooltip2: {
 		id: 'dashboard.revenue.estimated-tooltip.msg2',
-		defaultMessage: 'Click to read about how Moningm handles your revenue.',
+		defaultMessage: '点击了解 Moningm 如何处理你的收益。',
 	},
 	processing: {
 		id: 'dashboard.revenue.processing',
-		defaultMessage: 'Processing',
+		defaultMessage: '处理中',
 	},
 	processingTooltip: {
 		id: 'dashboard.revenue.processing.tooltip',
-		defaultMessage:
-			'Revenue stays in processing until the end of the month, then becomes available 60 days later.',
+		defaultMessage: '收益会一直处于处理中状态直到当月结束，之后还需再过 60 天才会变为可用。',
 	},
 	withdrawHeader: {
 		id: 'dashboard.revenue.withdraw.header',
-		defaultMessage: 'Withdraw',
+		defaultMessage: '提现',
 	},
 	withdrawCardTitle: {
 		id: 'dashboard.revenue.withdraw.card.title',
-		defaultMessage: 'Withdraw',
+		defaultMessage: '提现',
 	},
 	withdrawCardDescription: {
 		id: 'dashboard.revenue.withdraw.card.description',
-		defaultMessage: 'Withdraw from your available balance to any payout method.',
+		defaultMessage: '将可用余额提现到任意收款方式。',
 	},
 	withdrawBlockedTinMismatch: {
 		id: 'dashboard.revenue.withdraw.blocked-tin-mismatch',
 		defaultMessage:
-			"Your withdrawals are temporarily locked because your TIN or SSN didn't match IRS records. Please contact support to reset and resubmit your tax form.",
+			'由于你的 TIN 或 SSN 与 IRS 记录不匹配，提现功能已被暂时锁定。请联系支持团队以重置并重新提交你的税务表格。',
 	},
 	tosLabel: {
 		id: 'dashboard.revenue.tos',
 		defaultMessage:
-			'By uploading projects to Moningm and withdrawing money from your account, you agree to our <terms-link>Rewards Program Terms</terms-link>. Learn more about the <info-link>Reward Program</info-link>.',
+			'将项目上传到 Moningm 并从账户中提现，即表示你同意我们的<terms-link>奖励计划条款</terms-link>。了解更多关于<info-link>奖励计划</info-link>的信息。',
 	},
 	transactionsHeader: {
 		id: 'dashboard.revenue.transactions.header',
-		defaultMessage: 'Transactions',
+		defaultMessage: '交易记录',
 	},
 	seeAll: {
 		id: 'dashboard.revenue.transactions.see-all',
-		defaultMessage: 'See all',
+		defaultMessage: '查看全部',
 	},
 	noTransactions: {
 		id: 'dashboard.revenue.transactions.none',
-		defaultMessage: 'No transactions',
+		defaultMessage: '暂无交易记录',
 	},
 	noTransactionsDesc: {
 		id: 'dashboard.revenue.transactions.none.desc',
-		defaultMessage: 'Your payouts and withdrawals will appear here.',
+		defaultMessage: '你的付款和提现将显示在这里。',
 	},
 })
 
