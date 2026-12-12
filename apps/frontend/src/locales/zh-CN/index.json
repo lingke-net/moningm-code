@@ -5403,7 +5403,7 @@
     "message": "你确定要删除该应用程序吗？"
   },
   "settings.applications.description.intro": {
-    "message": "应用程序可用于通过你的产品验证 Moningm 用户身份。更多信息请参阅<docs-link> Moningm 的 API 文档</docs-link>。"
+    "message": "应用程序可用于通过你的产品验证 Moningm 用户身份。"
   },
   "settings.applications.empty-state.description": {
     "message": "你创建的应用将显示在这里。"
@@ -5682,7 +5682,7 @@
     "message": "创建个人访问令牌"
   },
   "settings.pats.description": {
-    "message": "个人访问令牌PAT可用于访问 Moningm 的 API。这些令牌可随时创建和撤销。更多信息，请参阅 <doc-link>Moningm API 文档</doc-link>。"
+    "message": "个人访问令牌PAT可用于访问 Moningm 的 API。这些令牌可随时创建和撤销。"
   },
   "settings.pats.empty-state.description": {
     "message": "您创建的令牌将显示在这里。"

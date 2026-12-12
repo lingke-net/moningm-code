@@ -187,65 +187,65 @@ export function messageWithOptionalSuggestion(message, fieldType: string, sugges
 export function flattenStaticVariables(): Record<string, string> {
 	const vars: Record<string, string> = {}
 
-	vars[`RULES`] = `[Modrinth 内容规则](https://modrinth.com/legal/rules)`
+	vars[`RULES`] = `[Moningm 内容规则](https://moningm.com/legal/rules)`
 	vars[`R1`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-content) 第 1 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#prohibited-content) 第 1 节`
 	const rule1subs = 12
 	for (let n = 1; n <= rule1subs; n++) {
 		vars[`R1.${n}`] =
-			`Per section 1.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-content)`
+			`Per section 1.${n} of [Moningm 内容规则](https://moningm.com/legal/rules#prohibited-content)`
 	}
 	vars[`R2`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#clear-and-honest-function) 第 2 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#clear-and-honest-function) 第 2 节`
 	vars[`R2.1`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#general-expectations) 第 2.1 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#general-expectations) 第 2.1 节`
 	const rule2sub1subs = 3
 	for (let n = 1; n <= rule2sub1subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R2.1${l}`] =
-			`Per section 2.1${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#general-expectations)`
+			`Per section 2.1${l} of [Moningm 内容规则](https://moningm.com/legal/rules#general-expectations)`
 	}
 	vars[`R2.2`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#accessibility) 第 2.2 节`
-	vars[`R3`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks) 第 3 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#accessibility) 第 2.2 节`
+	vars[`R3`] = `根据 [Moningm 内容规则](https://moningm.com/legal/rules#cheats-and-hacks) 第 3 节`
 	const rule3subs = 3
 	for (let n = 1; n <= rule3subs; n++) {
 		vars[`R3.${n}`] =
-			`Per section 3.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks)`
+			`Per section 3.${n} of [Moningm 内容规则](https://moningm.com/legal/rules#cheats-and-hacks)`
 	}
 	const rule3sub3subs = 6
 	for (let n = 1; n <= rule3sub3subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R3.3${l}`] =
-			`Per section 3.3${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#cheats-and-hacks)`
+			`Per section 3.3${l} of [Moningm 内容规则](https://moningm.com/legal/rules#cheats-and-hacks)`
 	}
 	vars[`R4`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#copyright-and-legality-of-content) 第 4 节`
-	vars[`R5`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#miscellaneous) 第 5 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#copyright-and-legality-of-content) 第 4 节`
+	vars[`R5`] = `根据 [Moningm 内容规则](https://moningm.com/legal/rules#miscellaneous) 第 5 节`
 	const rule5subs = 9
 	for (let n = 1; n <= rule5subs; n++) {
 		vars[`R5.${n}`] =
-			`Per section 5.${n} of [Modrinth 内容规则](https://modrinth.com/legal/rules#miscellaneous)`
+			`Per section 5.${n} of [Moningm 内容规则](https://moningm.com/legal/rules#miscellaneous)`
 	}
-	vars[`R6`] = `根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#generative-ai) 第 6 节`
+	vars[`R6`] = `根据 [Moningm 内容规则](https://moningm.com/legal/rules#generative-ai) 第 6 节`
 	vars[`R6.1`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content) 第 6.1 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#disclosure-of-ai-generated-content) 第 6.1 节`
 	const rule6sub1subs = 2
 	for (let n = 1; n <= rule6sub1subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R6.1${l}`] =
-			`Per section 6.1${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#disclosure-of-ai-generated-content)`
+			`Per section 6.1${l} of [Moningm 内容规则](https://moningm.com/legal/rules#disclosure-of-ai-generated-content)`
 	}
 	vars[`R6.2`] =
-		`根据 [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-usage-of-ai) 第 6.2 节`
+		`根据 [Moningm 内容规则](https://moningm.com/legal/rules#prohibited-usage-of-ai) 第 6.2 节`
 	const rule6sub2subs = 4
 	for (let n = 1; n <= rule6sub2subs; n++) {
 		const l = String.fromCharCode(96 + n)
 		vars[`R6.2${l}`] =
-			`Per section 6.2${l} of [Modrinth 内容规则](https://modrinth.com/legal/rules#prohibited-usage-of-ai)`
+			`Per section 6.2${l} of [Moningm 内容规则](https://moningm.com/legal/rules#prohibited-usage-of-ai)`
 	}
-	vars[`TOS`] = `[使用条款](https://modrinth.com/legal/terms)`
-	vars[`COPYRIGHT_POLICY`] = `[版权政策](https://modrinth.com/legal/copyright)`
+	vars[`TOS`] = `[使用条款](https://moningm.com/legal/terms)`
+	vars[`COPYRIGHT_POLICY`] = `[版权政策](https://moningm.com/legal/copyright)`
 	vars[`SUPPORT`] =
 		`请访问 [Modrinth 帮助中心](https://support.modrinth.com/) and click the blue bubble to contact support.`
 	vars[`MODPACK_PERMISSIONS_GUIDE`] =

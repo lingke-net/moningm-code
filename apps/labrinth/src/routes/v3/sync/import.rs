@@ -138,7 +138,7 @@ async fn run_modrinth_job(
                 versions_imported += versions;
                 files_imported += files;
                 DBProject::clear_cache(
-                    local_project_id.0,
+                    local_project_id,
                     project.slug.clone(),
                     Some(true),
                     redis,
@@ -280,7 +280,7 @@ async fn create_project(
             ordering: 0,
         }],
     }
-    .insert(&mut txn)
+    .insert(txn)
     .await
     .context("creating team for imported project")?;
 
@@ -289,14 +289,14 @@ async fn create_project(
         .context("generating imported project id")?;
 
     let categories = category_ids(
-        &mut txn,
+        txn,
         &project.categories,
         redis,
         false,
     )
     .await?;
     let additional_categories = category_ids(
-        &mut txn,
+        txn,
         &project.additional_categories,
         redis,
         true,
@@ -304,7 +304,7 @@ async fn create_project(
     .await?;
 
     let slug = unique_slug(
-        &mut txn,
+        txn,
         project.slug.as_deref().unwrap_or(project.id.as_str()),
         &project.id,
     )
@@ -385,7 +385,7 @@ async fn create_project(
         },
     }
     .insert(
-        &mut txn,
+        txn,
         redis,
         &crate::file_hosting::MockHost::new(),
         &mut Vec::new(),
@@ -399,7 +399,7 @@ async fn create_project(
         project_id: Some(project_id),
         report_id: None,
     }
-    .insert(&mut txn)
+    .insert(txn)
     .await
     .context("creating thread for imported project")?;
 
@@ -415,7 +415,7 @@ async fn import_versions(
     author_id: DBUserId,
     redis: &RedisPool,
 ) -> Result<(i64, i64)> {
-    let loaders = Loader::list(&mut txn, redis)
+    let loaders = Loader::list(txn, redis)
         .await
         .context("fetching loaders")?;
     let loaders_by_name = loaders
@@ -437,7 +437,7 @@ async fn import_versions(
             provider,
             version.id,
         )
-        .fetch_one(&mut txn)
+        .fetch_one(txn)
         .await
         .context("checking imported version mapping")?
         {
@@ -477,7 +477,7 @@ async fn import_versions(
 
         let dependencies = dependency_builders(
             provider,
-            &mut txn,
+            txn,
             &version.dependencies,
         )
         .await?;
@@ -544,7 +544,7 @@ async fn import_versions(
             },
         }
         .insert(
-            &mut txn,
+            txn,
             redis,
             &crate::file_hosting::MockHost::new(),
             &mut Vec::new(),
@@ -567,10 +567,10 @@ async fn import_versions(
             provider,
             project.id,
             version.id,
-            local_project_id,
-            version_id,
+            local_project_id.0,
+            version_id.0,
         )
-        .execute(&mut txn)
+        .execute(txn)
         .await
         .context("upserting version mapping")?;
 
@@ -596,7 +596,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(&mut txn)
+            .fetch_optional(txn)
             .await
             .context("resolving imported dependency project")?
             .flatten()
@@ -613,7 +613,7 @@ async fn dependency_builders(
                 provider,
                 remote_id,
             )
-            .fetch_optional(&mut txn)
+            .fetch_optional(txn)
             .await
             .context("resolving imported dependency version")?
             .flatten()
@@ -642,7 +642,7 @@ async fn category_ids(
 ) -> Result<Vec<crate::database::models::ids::CategoryId>> {
     let mut ids = Vec::new();
     for name in names {
-        if let Some(category) = Category::get_ids(name, &mut txn)
+        if let Some(category) = Category::get_ids(name, txn)
             .await
             .context("fetching category")?
             .into_values()
@@ -682,7 +682,7 @@ async fn unique_slug(
             "SELECT EXISTS(SELECT 1 FROM mods WHERE slug = $1) AS \"exists!\"",
             &candidate,
         )
-        .fetch_one(&mut txn)
+        .fetch_one(txn)
         .await
         .context("checking project slug")?;
         if !exists {

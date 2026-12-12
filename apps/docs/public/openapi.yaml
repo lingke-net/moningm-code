@@ -3,7 +3,7 @@ openapi: '3.0.0'
 info:
   version: v2.7.0/366f528
   title: Labrinth
-  termsOfService: https://modrinth.com/legal/terms
+  termsOfService: https://moningm.com/legal/terms
   contact:
     name: Moningm Support
     url: https://support.modrinth.com

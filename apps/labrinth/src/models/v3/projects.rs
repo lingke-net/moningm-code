@@ -252,10 +252,7 @@ impl Project {
             })
             .collect::<Vec<_>>();
         if !device_systems.is_empty() {
-            fields.insert(
-                "device_systems".to_owned(),
-                serde_json::Value::Array(device_systems),
-            );
+            fields.insert("device_systems".to_owned(), device_systems);
         }
         if let Some(metadata) = &data.minecraft_mod_metadata {
             fields.insert(
@@ -1270,7 +1267,10 @@ impl From<VersionQueryResult> for Version {
             })
             .collect::<Vec<_>>();
         if !device_systems.is_empty() {
-            fields.insert("device_systems".to_owned(), device_systems);
+            fields.insert(
+                "device_systems".to_owned(),
+                serde_json::Value::Array(device_systems),
+            );
         }
         let v = data.inner;
         let games = minecraft_games(

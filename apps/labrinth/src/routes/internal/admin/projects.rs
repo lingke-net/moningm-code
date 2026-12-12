@@ -201,7 +201,7 @@ pub async fn get_project(
         LEFT JOIN sync_mappings sm ON sm.local_project_id = m.id
         LEFT JOIN team_members owner ON owner.team_id = m.team_id AND owner.is_owner = TRUE
         LEFT JOIN users owner_username ON owner_username.id = owner.user_id
-        WHERE m.id = $1 OR m.slug = $1
+        WHERE m.id::text = $1 OR m.slug = $1
         "#,
         id,
     )
@@ -308,7 +308,7 @@ pub async fn change_owner(
             &mut txn,
         )
         .await
-        .context("adding new owner to team")?;
+        .internal_context("adding new owner to team")?;
     }
 
     let members = DBTeamMember::get_from_team_full(team_id, &**pool, &redis)

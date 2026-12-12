@@ -43,7 +43,7 @@ Thanks to [Namespace](https://namespace.so/github-actions/?utm_source=oss&utm_ca
 
 ## Security
 
-If you discover a security vulnerability within our codebase, please follow our [responsible disclosure guidelines](https://modrinth.com/legal/security).
+If you discover a security vulnerability within our codebase, please follow our [responsible disclosure guidelines](https://moningm.com/legal/security).
 
 ## Support
 

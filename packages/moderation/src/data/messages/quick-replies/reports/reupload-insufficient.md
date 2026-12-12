@@ -1,4 +1,4 @@
-如果你有理由认为 Moningm 上的某个项目未经许可重新上传了代码或素材，或以其他方式违反了 [Modrinth 内容规则](https://modrinth.com/legal/rules)第 4 节，我们要求你创建新的举报并提供必要的详细信息，以便我们的审核团队采取相应措施。
+如果你有理由认为 Moningm 上的某个项目未经许可重新上传了代码或素材，或以其他方式违反了 [Moningm 内容规则](https://moningm.com/legal/rules)第 4 节，我们要求你创建新的举报并提供必要的详细信息，以便我们的审核团队采取相应措施。
 
 我们要求你提供可能复制自原创作品的相同或显著衍生的代码或素材示例。</br>
 请务必包含：
@@ -7,5 +7,5 @@
 - 侵权作品与源作品中相同类或素材的相对文件路径。
 - 说明有合理理由认为该内容复制自所提供的源作品，而非可能同源或来自其他来源。
 
-请注意，我们的审核团队只执行 [Modrinth 内容规则](https://modrinth.com/legal/rules)，无法裁决版权纠纷。</br>
-更多信息请阅读我们的[版权政策](https://modrinth.com/legal/copyright)。
+请注意，我们的审核团队只执行 [Moningm 内容规则](https://moningm.com/legal/rules)，无法裁决版权纠纷。</br>
+更多信息请阅读我们的[版权政策](https://moningm.com/legal/copyright)。

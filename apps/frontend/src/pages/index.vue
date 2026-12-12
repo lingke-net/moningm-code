@@ -86,59 +86,6 @@
 					</p>
 				</div>
 
-				<div class="feature-blob reverse">
-					<div class="blob-text">
-						<h3>{{ formatMessage(messages.followProjectsHeading) }}</h3>
-						<p>{{ formatMessage(messages.followProjectsDescription) }}</p>
-					</div>
-					<div class="blob-demonstration gradient-border">
-						<div class="notifs-demo">
-							<h3>{{ formatMessage(commonMessages.notificationsLabel) }}</h3>
-							<div class="notifications">
-								<nuxt-link
-									v-for="notification in notifications"
-									:key="notification.version.id"
-									:to="`/${notification.project.project_type}/${notification.project.slug}`"
-									:title="notification.project.title"
-									class="notification gradient-border"
-								>
-									<Avatar
-										size="md"
-										:src="notification.project.icon_url"
-										:alt="notification.project.title"
-									/>
-									<div>
-										<span class="notif-header">
-											{{
-												formatMessage(messages.hasBeenUpdated, {
-													title: notification.project.title,
-												})
-											}}
-										</span>
-										<p class="notif-desc">
-											{{
-												formatMessage(messages.versionReleased, {
-													version: notification.version.version_number,
-													gameVersion: notification.gameVersion,
-												})
-											}}
-										</p>
-										<div class="date">
-											<CalendarIcon aria-hidden="true" />
-											<span>
-												{{
-													formatMessage(messages.receivedTime, {
-														time: formatRelativeTime(notification.version.date_published),
-													})
-												}}
-											</span>
-										</div>
-									</div>
-								</nuxt-link>
-							</div>
-						</div>
-					</div>
-				</div>
 				<div class="feature-blob">
 					<div class="blob-text">
 						<h3>{{ formatMessage(messages.playWithLauncherHeading) }}</h3>
@@ -358,9 +305,6 @@
 					</p>
 				</div>
 			</div>
-		</div>
-		<div class="bg-[var(--landing-raw-bg)]">
-			<LatestNewsRow />
 		</div>
 	</div>
 </template>
