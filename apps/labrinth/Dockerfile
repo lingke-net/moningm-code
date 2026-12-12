@@ -2,9 +2,9 @@
 
 FROM debian:trixie-slim
 
-LABEL org.opencontainers.image.source=https://github.com/modrinth/code
+LABEL org.opencontainers.image.source=https://github.com/lingke-net/moningm-code
 LABEL org.opencontainers.image.title=labrinth
-LABEL org.opencontainers.image.description="Modrinth API"
+LABEL org.opencontainers.image.description="Moningm API"
 LABEL org.opencontainers.image.licenses=AGPL-3.0-only
 
 RUN apt-get update \

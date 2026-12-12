@@ -55,7 +55,7 @@ fn default_requested_status() -> VersionStatus {
 pub struct InitialVersionData {
     #[serde(alias = "mod_id")]
     pub project_id: Option<ProjectId>,
-    #[validate(length(min = 1, max = 256))]
+    #[validate(length(max = 256))]
     pub file_parts: Vec<String>,
     #[validate(
         length(min = 1, max = 32),
@@ -78,7 +78,7 @@ pub struct InitialVersionData {
     pub dependencies: Vec<Dependency>,
     #[serde(alias = "version_type")]
     pub release_channel: VersionType,
-    #[validate(length(min = 1))]
+    #[validate(length(max = 256))]
     pub loaders: Vec<Loader>,
     pub featured: bool,
     pub primary_file: Option<String>,
@@ -96,6 +96,14 @@ pub struct InitialVersionData {
     #[serde(default)]
     pub minecraft_mod: Option<crate::models::exp::minecraft::ModVersion>,
 
+    #[serde(default)]
+    pub app: Option<exp::app::AppVersion>,
+
+    #[serde(default)]
+    pub external_files: Vec<
+        crate::util::external_file::ExternalVersionFile,
+    >,
+
     // Flattened loader fields
     // All other fields are Minecraft compatibility fields
     // These are flattened during serialization
@@ -108,6 +116,10 @@ pub struct InitialVersionData {
 struct InitialFileData {
     #[serde(default = "HashMap::new")]
     pub file_types: HashMap<String, Option<FileType>>,
+    #[serde(default)]
+    pub external_files: Vec<
+        crate::util::external_file::ExternalVersionFile,
+    >,
 }
 
 // under `/api/v1/version`
@@ -301,14 +313,18 @@ async fn version_create_inner(
                 let project_id: models::DBProjectId = version_create_data.project_id.unwrap().into();
 
                 // Ensure that the project this version is being added to exists
-                if models::DBProject::get_id(project_id, &mut *transaction, redis)
-                    .await?
-                    .is_none()
-                {
-                    return Err(CreateError::InvalidInput(
+                let project = models::DBProject::get_id(
+                    project_id,
+                    &mut *transaction,
+                    redis,
+                )
+                .await?
+                .ok_or_else(|| {
+                    CreateError::InvalidInput(
                         "An invalid project id was supplied".to_string(),
-                    ));
-                }
+                    )
+                })?;
+                let is_app_project = project.inner.components.app.is_some();
 
                 // Check that the user creating this version is a team member
                 // of the project the version is being added to.
@@ -373,6 +389,76 @@ async fn version_create_inner(
                     return Err(CreateError::DailyVersionLimitReached);
                 }
 
+                if is_app_project {
+                    let app = version_create_data.app.as_ref().ok_or_else(|| {
+                        CreateError::InvalidInput(
+                            "app versions must include an `app` component"
+                                .to_string(),
+                        )
+                    })?;
+                    if app.device_systems.is_empty() {
+                        return Err(CreateError::InvalidInput(
+                            "app versions must support at least one device system"
+                                .to_string(),
+                        ));
+                    }
+                    if !version_create_data.loaders.is_empty() {
+                        return Err(CreateError::InvalidInput(
+                            "app versions cannot specify loaders".to_string(),
+                        ));
+                    }
+                    if version_create_data.minecraft_mod.is_some()
+                        || !version_create_data.fields.is_empty()
+                    {
+                        return Err(CreateError::InvalidInput(
+                            "app versions cannot specify Minecraft fields"
+                                .to_string(),
+                        ));
+                    }
+                } else {
+                    if version_create_data.app.is_some() {
+                        return Err(CreateError::InvalidInput(
+                            "only app projects can specify an `app` component"
+                                .to_string(),
+                        ));
+                    }
+                    if version_create_data.loaders.is_empty() {
+                        return Err(CreateError::InvalidInput(
+                            "versions must specify at least one loader"
+                                .to_string(),
+                        ));
+                    }
+                }
+
+                let mut app = version_create_data.app.clone();
+                if let Some(app) = &mut app {
+                    app.device_systems.sort();
+                    app.device_systems.dedup();
+                }
+
+                let mut external_files = Vec::new();
+                for external_file in &version_create_data.external_files {
+                    let mut file =
+                        crate::util::external_file::validate_external_file(
+                            external_file,
+                        )
+                        .await
+                        .map_err(|err| {
+                            CreateError::InvalidInput(format!(
+                                "{err:#}"
+                            ))
+                        })?;
+                    if let Some(file_type) = version_create_data
+                        .file_types
+                        .get(&file.filename)
+                        .copied()
+                        .flatten()
+                    {
+                        file.file_type = Some(file_type);
+                    }
+                    external_files.push(file);
+                }
+
                 let version_id: VersionId = models::generate_version_id(transaction).await?.into();
 
                 let all_loaders =
@@ -416,7 +502,7 @@ async fn version_create_inner(
                     name: version_create_data.version_title.clone(),
                     version_number: version_create_data.version_number.clone(),
                     changelog: version_create_data.version_body.clone().unwrap_or_default(),
-                    files: Vec::new(),
+                    files: external_files,
                     dependencies,
                     loaders: loader_ids,
                     version_type: version_create_data.release_channel.to_string(),
@@ -426,6 +512,7 @@ async fn version_create_inner(
                     ordering: version_create_data.ordering,
                     components: exp::VersionSerial {
                         minecraft_mod: component,
+                        app,
                         ..Default::default()
                     },
                 });
@@ -491,7 +578,7 @@ async fn version_create_inner(
     let version_data = initial_version_data.ok_or_else(|| {
         CreateError::InvalidInput("`data` field is required".to_string())
     })?;
-    let builder = version_builder.ok_or_else(|| {
+    let mut builder = version_builder.ok_or_else(|| {
         CreateError::InvalidInput("`data` field is required".to_string())
     })?;
 
@@ -500,6 +587,8 @@ async fn version_create_inner(
             "Versions must have at least one file uploaded to them".to_string(),
         ));
     }
+
+    normalize_primary_file(&mut builder.files);
 
     use futures::stream::TryStreamExt;
 
@@ -529,10 +618,14 @@ async fn version_create_inner(
     .await?;
 
     let loader_structs = selected_loaders.unwrap_or_default();
-    let all_project_types = loader_structs
-        .iter()
-        .flat_map(|loader| loader.supported_project_types.clone())
-        .collect();
+    let all_project_types = if builder.components.app.is_some() {
+        vec!["app".to_owned()]
+    } else {
+        loader_structs
+            .iter()
+            .flat_map(|loader| loader.supported_project_types.clone())
+            .collect()
+    };
     let all_games = if loader_structs.is_empty() {
         Vec::new()
     } else {
@@ -579,6 +672,7 @@ async fn version_create_inner(
                 primary: file.primary,
                 size: file.size,
                 file_type: file.file_type,
+                source: file.source,
             })
             .collect::<Vec<_>>(),
         dependencies: version_data.dependencies,
@@ -586,6 +680,7 @@ async fn version_create_inner(
         fields: version_data.fields,
         components: exp::VersionQuery {
             minecraft_mod: builder.components.minecraft_mod.clone(),
+            app: builder.components.app.clone(),
             ..Default::default()
         },
         files_missing_attribution: Vec::new(),
@@ -966,6 +1061,39 @@ async fn upload_file_to_version_inner(
         return Err(error);
     }
 
+    if let Some(file_data) = &initial_file_data {
+        let mut seen_names = version
+            .files
+            .iter()
+            .chain(file_builders.iter())
+            .map(|file| file.filename.clone())
+            .collect::<std::collections::HashSet<_>>();
+        for external_file in &file_data.external_files {
+            let mut file =
+                crate::util::external_file::validate_external_file(
+                    external_file,
+                )
+                .await
+                .map_err(|err| {
+                    CreateError::InvalidInput(format!("{err:#}"))
+                })?;
+            if !seen_names.insert(file.filename.clone()) {
+                return Err(CreateError::InvalidInput(
+                    "Duplicate files are not allowed to be uploaded to Modrinth!"
+                        .to_string(),
+                ));
+            }
+            if let Some(file_type) =
+                file_data.file_types.get(&file.filename).copied().flatten()
+            {
+                file.file_type = Some(file_type);
+            }
+            file_builders.push(file);
+        }
+    }
+
+    normalize_primary_file(&mut file_builders);
+
     if file_builders.is_empty() {
         return Err(CreateError::InvalidInput(
             "At least one file must be specified".to_string(),
@@ -1209,6 +1337,7 @@ pub async fn upload_file(
         primary,
         size: upload_data.content_length,
         file_type,
+        source: crate::models::projects::FileSource::Local,
     });
 
     Ok(())
@@ -1257,6 +1386,25 @@ pub async fn validate_minecraft_component(
         .validate_minecraft_versions(&component.game_versions)
         .await
         .context("validating minecraft game versions")
+}
+
+pub fn normalize_primary_file(files: &mut [VersionFileBuilder]) {
+    let mut primary_seen = false;
+    for file in files.iter_mut() {
+        if !file.primary {
+            continue;
+        }
+        if primary_seen {
+            file.primary = false;
+        } else {
+            primary_seen = true;
+        }
+    }
+    if !primary_seen
+        && let Some(file) = files.first_mut()
+    {
+        file.primary = true;
+    }
 }
 
 pub async fn create_minecraft_component(

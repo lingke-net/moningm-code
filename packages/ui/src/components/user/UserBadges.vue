@@ -86,12 +86,12 @@ const BADGES = [
 		icon: StaffBadge,
 		name: defineMessage({
 			id: 'user.profile.badge.staff.name',
-			defaultMessage: 'Modrinth Team',
+			defaultMessage: 'Moningm Team',
 		}),
 		about: [
 			defineMessage({
 				id: 'user.profile.badge.staff.about.1',
-				defaultMessage: `This user works for Modrinth.`,
+				defaultMessage: `This user works for Moningm.`,
 			}),
 		],
 		criteria: [
@@ -170,7 +170,7 @@ const BADGES = [
 			},
 		],
 		link: {
-			href: 'https://modrinth.com/news/article/modrinth-beta/',
+			href: 'https://moningm.com/news/article/modrinth-beta/',
 			message: defineMessage({
 				id: 'user.profile.badge.beta.link',
 				defaultMessage: `Click to read about the launch of Moningm Beta.`,
@@ -199,7 +199,7 @@ const BADGES = [
 			},
 		],
 		link: {
-			href: 'https://modrinth.com/plus',
+			href: 'https://moningm.com/plus',
 			message: defineMessage({
 				id: 'user.profile.badge.plus.link',
 				defaultMessage: `Click to learn more about how you can become a member.`,
@@ -224,7 +224,7 @@ const BADGES = [
 			},
 		],
 		link: {
-			href: 'https://modrinth.com/pride?from=badge',
+			href: 'https://moningm.com/pride?from=badge',
 			message: defineMessage({
 				id: 'user.profile.badge.pride.link',
 				defaultMessage: `Click to visit our latest Pride fundraiser.`,

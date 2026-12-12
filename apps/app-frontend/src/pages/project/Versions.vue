@@ -61,7 +61,7 @@
 				<ButtonLink
 					v-tooltip="formatMessage(commonMessages.openInBrowserButton)"
 					type="quiet"
-					:href="`https://modrinth.com/${project.project_type}/${project.slug}/version/${version.id}`"
+					:href="`https://moningm.com/${project.project_type}/${project.slug}/version/${version.id}`"
 					target="_blank"
 					class="!w-9 !px-0 !rounded-full"
 				>

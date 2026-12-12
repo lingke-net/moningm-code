@@ -56,7 +56,7 @@
 			<label class="text-md font-semibold text-contrast">{{
 				formatMessage(messages.securityCheckLabel)
 			}}</label>
-			<Turnstile v-if="globals?.captcha_enabled" :ref="onSetCaptchaRef" v-model="tokenModel" />
+			<Geetest v-if="globals?.captcha_enabled" :ref="onSetCaptchaRef" v-model="tokenModel" />
 		</section>
 
 		<div
@@ -110,7 +110,7 @@ import {
 import { computed, ref } from 'vue'
 
 import AuthCard from '@/components/ui/auth/AuthCard.vue'
-import Turnstile from '@/components/ui/auth/Turnstile.vue'
+import Geetest, { type GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 
 interface AuthGlobals {
 	captcha_enabled?: boolean
@@ -136,7 +136,7 @@ const SOURCE_CODE_URL =
 
 const dateOfBirthModel = defineModel<string | null>('dateOfBirth', { default: '' })
 const usernameModel = defineModel<string>('username', { default: '' })
-const tokenModel = defineModel<string>('token', { default: '' })
+const tokenModel = defineModel<GeetestValidate | null>('token', { default: null })
 const subscribeModel = defineModel<boolean>('subscribe', { default: false })
 const accountConsent = ref(false)
 

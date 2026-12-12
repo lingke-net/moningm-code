@@ -3099,7 +3099,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth-teamet"
+    "defaultMessage": "Moningm-teamet"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Väntar"
@@ -7101,16 +7101,16 @@
     "defaultMessage": "Stödjer Pride-insamlingen"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Den här användaren arbetar för Modrinth."
+    "defaultMessage": "Den här användaren arbetar för Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth-team"
+    "defaultMessage": "Moningm-team"
   },
   "user.role.moderator": {
     "defaultMessage": "Innehållsmoderator"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth-team"
+    "defaultMessage": "Moningm-team"
   },
   "version.content.name": {
     "defaultMessage": "Namn"

@@ -1,4 +1,4 @@
-name: Changelog Comment
+name: 更新日志评论
 
 on:
   pull_request_target: # zizmor: ignore[dangerous-triggers]
@@ -6,19 +6,19 @@ on:
   workflow_dispatch:
     inputs:
       pr_number:
-        description: 'PR number to post the changelog comment on (for testing)'
+        description: '要发布更新日志评论的 PR 编号（用于测试）'
         required: true
         type: number
 
 jobs:
   comment:
-    name: Post changelog comment
+    name: 发布更新日志评论
     runs-on: namespace-profile-tiny-arm64
     permissions:
       pull-requests: write
 
     steps:
-      - name: Post or update changelog comment
+      - name: 发布或更新更新日志评论
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           github-token: ${{ github.token }}
@@ -43,16 +43,16 @@ jobs:
               productBlock('Hosting'),
             ].join('\n');
 
-            // Resolve PR number from event or workflow_dispatch input
+            // 从事件或 workflow_dispatch 输入中解析 PR 编号
             const prNumber = context.payload.pull_request?.number
               ?? parseInt(context.payload.inputs?.pr_number, 10);
 
             if (!prNumber || isNaN(prNumber)) {
-              core.setFailed('Could not determine PR number');
+              core.setFailed('无法确定 PR 编号');
               return;
             }
 
-            // Check if bot comment already exists
+            // 检查机器人评论是否已存在
             const { data: comments } = await github.rest.issues.listComments({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -61,11 +61,11 @@ jobs:
 
             const existingComment = comments.find(c => c.body.includes(marker));
             if (existingComment) {
-              core.info('Changelog comment already exists, skipping');
+              core.info('更新日志评论已存在，跳过');
               return;
             }
 
-            // Post the template comment
+            // 发布模板评论
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -73,4 +73,4 @@ jobs:
               body: template,
             });
 
-            core.info(`Posted changelog comment on PR #${prNumber}`);
+            core.info(`已在 PR #${prNumber} 上发布更新日志评论`);

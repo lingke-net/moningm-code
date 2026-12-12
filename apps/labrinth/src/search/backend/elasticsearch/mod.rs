@@ -675,6 +675,12 @@ impl Elasticsearch {
                     "license": {"type": "keyword"},
                     "environment": {"type": "keyword"},
                     "game_versions": {"type": "keyword"},
+                    "device_systems": {"type": "keyword"},
+                    "app": {
+                        "properties": {
+                            "device_systems": {"type": "keyword"}
+                        }
+                    },
                     "client_side": {"type": "keyword"},
                     "server_side": {"type": "keyword"},
                     "dependency_project_ids": {"type": "keyword"},

@@ -9,7 +9,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		title="You've been invited to a project"
 		:manual-links="[
 			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
-			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
+			{ link: 'https://moningm.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
 	>
@@ -29,7 +29,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		<Text class="text-base">
 			Modrinth user
 			<b
-				><VLink href="https://modrinth.com/user/{inviter.name}" class="text-green underline">
+				><VLink href="https://moningm.com/user/{inviter.name}" class="text-green underline">
 					{inviter.name}
 				</VLink></b
 			>
@@ -51,7 +51,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		</Section>
 
 		<Button
-			href="https://modrinth.com/dashboard/notifications"
+			href="https://moningm.com/dashboard/notifications"
 			target="_blank"
 			class="text-accentContrast inline-block rounded-[12px] bg-brand pb-3 pl-4 pr-4 pt-3 text-[14px] font-bold"
 		>

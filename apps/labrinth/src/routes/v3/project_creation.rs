@@ -883,13 +883,19 @@ async fn project_create_inner(
         for (version_data, builder) in project_create_data
             .initial_versions
             .iter()
-            .zip(versions.iter())
+            .zip(versions.iter_mut())
         {
-            if version_data.file_parts.len() != builder.files.len() {
+            if version_data.file_parts.len()
+                + version_data.external_files.len()
+                != builder.files.len()
+            {
                 return Err(CreateError::InvalidInput(String::from(
                     "Some files were specified in initial_versions but not uploaded",
                 )));
             }
+            crate::routes::v3::version_creation::normalize_primary_file(
+                &mut builder.files,
+            );
         }
 
         // Convert the list of category names to actual categories
@@ -1217,6 +1223,12 @@ async fn create_initial_version(
         CreateError::ValidationError(validation_errors_to_string(err, None))
     })?;
 
+    if version_data.loaders.is_empty() {
+        return Err(CreateError::InvalidInput(
+            "versions must specify at least one loader".to_string(),
+        ));
+    }
+
     // Randomly generate a new id to be used for the version
     let version_id: VersionId =
         models::generate_version_id(transaction).await?.into();
@@ -1257,6 +1269,24 @@ async fn create_initial_version(
         })
         .collect::<Vec<_>>();
 
+    let mut external_files = Vec::new();
+    for external_file in &version_data.external_files {
+        let mut file = crate::util::external_file::validate_external_file(
+            external_file,
+        )
+        .await
+        .map_err(|err| CreateError::InvalidInput(format!("{err:#}")))?;
+        if let Some(file_type) = version_data
+            .file_types
+            .get(&file.filename)
+            .copied()
+            .flatten()
+        {
+            file.file_type = Some(file_type);
+        }
+        external_files.push(file);
+    }
+
     let version = models::version_item::VersionBuilder {
         version_id: version_id.into(),
         project_id: project_id.into(),
@@ -1264,7 +1294,7 @@ async fn create_initial_version(
         name: version_data.version_title.clone(),
         version_number: version_data.version_number.clone(),
         changelog: version_data.version_body.clone().unwrap_or_default(),
-        files: Vec::new(),
+        files: external_files,
         dependencies,
         loaders,
         featured: version_data.featured,

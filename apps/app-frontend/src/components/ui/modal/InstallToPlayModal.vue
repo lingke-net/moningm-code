@@ -302,7 +302,7 @@ function handleDecline() {
 
 function handleReport() {
 	if (project.value?.id) {
-		openUrl(`https://modrinth.com/report?item=project&itemID=${project.value.id}`)
+		openUrl(`https://moningm.com/report?item=project&itemID=${project.value.id}`)
 	}
 }
 

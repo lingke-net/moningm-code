@@ -20,7 +20,7 @@ const props = defineProps<{ role?: string; avatar?: boolean }>()
 
 const { formatMessage } = useVIntl()
 const messages = defineMessages({
-	team: { id: 'thread.message.modrinth-team', defaultMessage: 'Modrinth Team' },
+	team: { id: 'thread.message.modrinth-team', defaultMessage: 'Moningm Team' },
 	moderator: { id: 'thread.message.moderator', defaultMessage: 'Moderator' },
 	system: { id: 'thread.message.system', defaultMessage: 'Modrinth' },
 })

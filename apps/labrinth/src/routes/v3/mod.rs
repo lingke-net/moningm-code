@@ -20,6 +20,7 @@ pub mod project_creation;
 pub mod projects;
 pub mod reports;
 pub mod statistics;
+pub mod sync;
 pub mod tags;
 pub mod teams;
 pub mod threads;
@@ -63,6 +64,7 @@ pub fn config(cfg: &mut web::ServiceConfig) {
             .configure(projects::config)
             .configure(reports::config)
             .configure(statistics::config)
+            .configure(sync::config)
             .configure(tags::config)
             .configure(teams::config)
             .configure(threads::config)

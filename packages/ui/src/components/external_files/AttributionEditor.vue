@@ -512,7 +512,7 @@ function cancelEditing() {
 			/>
 			<span
 				v-if="
-					linkInput.startsWith('https://modrinth.com/') ||
+					linkInput.startsWith('https://moningm.com/') ||
 					linkInput.startsWith('https://www.modrinth.com/')
 				"
 				class="flex text-orange gap-2 font-medium mt-2"

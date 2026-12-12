@@ -2,79 +2,50 @@
 	<div>
 		<NormalPage sidebar="left">
 			<template #header>
-				<h1 class="m-0 text-3xl font-semibold">Admin</h1>
+				<h1 class="m-0 text-3xl font-semibold">管理中心</h1>
 			</template>
 			<template #sidebar>
 				<NavStack
 					aria-label="Admin navigation"
 					:items="[
-						{ type: 'heading', label: 'Lookup' },
+						{ type: 'heading', label: '查询' },
 						{
 							link: '/admin/file_lookup',
-							label: 'File lookup',
+							label: '文件核查',
 							icon: FileSearchCornerIcon,
 						},
 						{
 							link: '/admin/user_lookup',
-							label: 'User lookup',
+							label: '用户核查',
 							icon: UserSearchIcon,
 							shown: admin,
 						},
 						{
 							type: 'heading',
-							label: 'Hosting',
-							shown: admin,
-						},
-						{
-							link: '/admin/servers/lookup',
-							label: 'Server lookup',
-							icon: ServerSearchIcon,
-							shown: admin,
-						},
-						{
-							link: '/admin/servers/notices',
-							label: 'Server notices',
-							icon: IssuesIcon,
-							shown: admin,
-						},
-						{
-							link: '/admin/servers/transfers',
-							label: 'Server transfers',
-							icon: TransferIcon,
-							shown: admin,
-						},
-						{
-							link: '/admin/servers/locks',
-							label: 'Server locks',
-							icon: LockIcon,
-							shown: admin,
-						},
-						{
-							type: 'heading',
-							label: 'Management',
+							label: '管理',
 							shown: admin,
 						},
 						{
 							link: '/admin/analytics/events',
-							label: 'Analytics events',
+							label: '分析事件',
 							icon: ChartIcon,
 							shown: admin,
 						},
 						{
 							link: '/admin/copyright-archives',
-							label: 'Copyright archives',
+							label: '版权档案',
 							icon: FileSearchCornerIcon,
 							shown: admin,
 						},
-						{ type: 'heading', label: 'Templates' },
+						{ type: 'heading', label: '模板' },
 						{
 							link: '/admin/emails',
-							label: 'Email templates',
+							label: '邮件模板',
 							icon: MailIcon,
 						},
 						{
 							link: '/admin/docs',
-							label: 'Document templates',
+							label: '文档模板',
 							icon: BookOpenIcon,
 						},
 					]"

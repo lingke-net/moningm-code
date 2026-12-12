@@ -1,4 +1,4 @@
-name: Deploy frontend
+name: 部署前端
 
 on:
   push:
@@ -20,19 +20,19 @@ on:
       preview:
         required: false
         type: boolean
-        description: 'Whether this is a preview deployment'
+        description: '是否为预览部署'
       head_sha:
         required: false
         type: string
-        description: 'The commit SHA to deploy (defaults to github.sha)'
+        description: '要部署的提交 SHA（默认为 github.sha）'
       head_ref:
         required: false
         type: string
-        description: 'The branch name to deploy (defaults to github.ref_name)'
+        description: '要部署的分支名（默认为 github.ref_name）'
       branch_alias:
         required: false
         type: string
-        description: 'The persistent preview alias for the branch'
+        description: '该分支的持久预览别名'
     secrets:
       CF_API_TOKEN:
         required: true
@@ -55,13 +55,13 @@ jobs:
       deployments: write
       pull-requests: write
     steps:
-      - name: Checkout code
+      - name: 检出代码
         uses: namespacelabs/nscloud-checkout-action@66f2dc6f6c42a8ac6c4e53473c4840006822831e # v9.0.1
         with:
           fetch-depth: 0
           dissociate: true
 
-      - name: Configure environment
+      - name: 配置环境
         id: meta
         env:
           PREVIEW_INPUT: ${{ inputs.preview }}
@@ -83,21 +83,21 @@ jobs:
             echo "url=https://staging.modrinth.com" >> $GITHUB_OUTPUT
 
           else
-            # Production env (no preview)
+            # 生产环境（无预览）
             echo "env=production" >> $GITHUB_OUTPUT
             echo "url=https://modrinth.com" >> $GITHUB_OUTPUT
           fi
 
-      - name: Setup Node
+      - name: 安装 Node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
 
-      - name: Enable Corepack
+      - name: 启用 Corepack
         run: corepack enable
 
-      - name: Set up caches
+      - name: 设置缓存
         uses: namespacelabs/nscloud-cache-action@1124a6f3ce44e5cf84cc22111530961f4d2a15f9 # v1.7.0
         with:
           cache: |
@@ -105,27 +105,27 @@ jobs:
             pnpm
             apt
 
-      - name: Set up Turborepo caching
+      - name: 设置 Turborepo 缓存
         uses: namespace-actions/setup-turbocache@3b82149ffb545cab670093f13bc0bad156917e18 # v0.0.4
 
-      - name: Inject build variables
+      - name: 注入构建变量
         working-directory: ./apps/frontend
         env:
           DEPLOY_ENV: ${{ steps.meta.outputs.env }}
         run: |
           if [ "$DEPLOY_ENV" == "staging" ]; then
-            echo "Injecting staging variables from wrangler.jsonc..."
+            echo "正在从 wrangler.jsonc 注入 staging 变量..."
             jq -r '.env.staging.vars | to_entries[] | "\(.key)=\(.value)"' wrangler.jsonc >> $GITHUB_ENV
           else
-            echo "Injecting production variables from wrangler.jsonc..."
+            echo "正在从 wrangler.jsonc 注入生产变量..."
             jq -r '.vars | to_entries[] | "\(.key)=\(.value)"' wrangler.jsonc >> $GITHUB_ENV
           fi
 
-      - name: Install dependencies
+      - name: 安装依赖
         working-directory: ./apps/frontend
         run: pnpm install
 
-      - name: Build frontend
+      - name: 构建前端
         run: pnpm web:build
         env:
           CF_PAGES_BRANCH: ${{ inputs.head_ref || github.ref_name }}
@@ -134,7 +134,7 @@ jobs:
           BUILD_ENV: ${{ steps.meta.outputs.env }}
           PREVIEW: ${{ inputs.preview && 'true' || 'false' }}
 
-      - name: Install Wrangler CLI
+      - name: 安装 Wrangler CLI
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
           apiToken: ${{ secrets.CF_API_TOKEN }}
@@ -145,7 +145,7 @@ jobs:
           command: --version
 
       - parallel:
-          - name: Deploy Cloudflare Worker
+          - name: 部署 Cloudflare Worker
             id: wrangler
             uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
             env:
@@ -157,7 +157,7 @@ jobs:
               workingDirectory: ./apps/frontend
               command: ${{ steps.meta.outputs.cmd }}
 
-          - name: Deploy staging Cloudflare Worker preview
+          - name: 部署 staging Cloudflare Worker 预览
             if: ${{ inputs.preview }}
             uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
             env:
@@ -168,21 +168,21 @@ jobs:
               workingDirectory: ./apps/frontend
               command: ${{ steps.meta.outputs.staging_cmd }}
 
-      - name: Write deployment URLs to files
+      - name: 将部署 URL 写入文件
         if: ${{ inputs.preview }}
         run: |
           jq -r 'select(.type == "preview") | .deployment_urls[0]' "$RUNNER_TEMP/wrangler-production.json" > deployment-url-production.txt
           jq -r 'select(.type == "preview") | .deployment_urls[0]' "$RUNNER_TEMP/wrangler-staging.json" > deployment-url-staging.txt
 
       - parallel:
-          - name: Upload production deployment URL
+          - name: 上传生产部署 URL
             if: ${{ inputs.preview }}
             uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
             with:
               name: deployment-url-production
               path: deployment-url-production.txt
 
-          - name: Upload staging deployment URL
+          - name: 上传 staging 部署 URL
             if: ${{ inputs.preview }}
             uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
             with:

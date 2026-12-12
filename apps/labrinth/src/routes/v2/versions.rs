@@ -735,6 +735,7 @@ pub async fn version_edit(
         }),
         ordering: None,
         minecraft_mod: Some(component),
+        app: None,
         fields: HashMap::new(),
     };
 

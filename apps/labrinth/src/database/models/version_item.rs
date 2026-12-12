@@ -5,7 +5,7 @@ use crate::file_hosting::FileHost;
 use crate::models::exp;
 use xredis::RedisPool;
 
-use crate::models::projects::{FileType, VersionStatus};
+use crate::models::projects::{FileSource, FileType, VersionStatus};
 use crate::queue::file_scan::scan_file;
 use anyhow::{Context, Result};
 use chrono::{DateTime, Utc};
@@ -18,8 +18,8 @@ use std::cmp::Ordering;
 use std::collections::HashMap;
 use tracing::error;
 
-pub const VERSIONS_NAMESPACE: &str = "versions:v8";
-const VERSION_FILES_NAMESPACE: &str = "versions_files:v4";
+pub const VERSIONS_NAMESPACE: &str = "versions:v10";
+const VERSION_FILES_NAMESPACE: &str = "versions_files:v5";
 
 pub async fn cleanup_unused_attribution_files_and_groups(
     transaction: &mut PgTransaction<'_>,
@@ -169,6 +169,7 @@ pub struct VersionFileBuilder {
     pub primary: bool,
     pub size: u32,
     pub file_type: Option<FileType>,
+    pub source: FileSource,
 }
 
 impl VersionFileBuilder {
@@ -187,8 +188,8 @@ impl VersionFileBuilder {
 
         sqlx::query!(
             "
-            INSERT INTO files (id, version_id, url, filename, is_primary, size, file_type)
-            VALUES ($1, $2, $3, $4, $5, $6, $7)
+            INSERT INTO files (id, version_id, url, filename, is_primary, size, file_type, source)
+            VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
             ",
             file_id as DBFileId,
             version_id as DBVersionId,
@@ -197,6 +198,7 @@ impl VersionFileBuilder {
             self.primary,
             self.size as i32,
             self.file_type.map(|x| x.as_str()),
+            self.source.as_str(),
         )
         .execute(&mut *transaction)
         .await
@@ -217,38 +219,40 @@ impl VersionFileBuilder {
             .context("inserting file hash")?;
         }
 
-        let attribution_scan = sqlx::query!(
-            "
-            INSERT INTO file_scans (file_id)
-            SELECT $1
-            WHERE EXISTS (
-                SELECT 1
-                FROM attribution_enforced_versions
-                WHERE id = $2
+        if self.source == FileSource::Local {
+            let attribution_scan = sqlx::query!(
+                "
+                INSERT INTO file_scans (file_id)
+                SELECT $1
+                WHERE EXISTS (
+                    SELECT 1
+                    FROM attribution_enforced_versions
+                    WHERE id = $2
+                )
+                ",
+                file_id as DBFileId,
+                version_id as DBVersionId,
             )
-            ",
-            file_id as DBFileId,
-            version_id as DBVersionId,
-        )
-        .execute(&mut *transaction)
-        .await
-        .context("creating attribution file scan")?;
-
-        if attribution_scan.rows_affected() > 0
-            && let Err(err) = scan_file(
-                &mut *transaction,
-                redis,
-                file_host,
-                project_id,
-                file_id,
-                &self.url,
-            )
+            .execute(&mut *transaction)
             .await
-        {
-            error!("Error scanning new file {file_id:?}: {err:?}");
-        }
+            .context("creating attribution file scan")?;
 
-        delphi_scan_files.push(file_id);
+            if attribution_scan.rows_affected() > 0
+                && let Err(err) = scan_file(
+                    &mut *transaction,
+                    redis,
+                    file_host,
+                    project_id,
+                    file_id,
+                    &self.url,
+                )
+                .await
+            {
+                error!("Error scanning new file {file_id:?}: {err:?}");
+            }
+
+            delphi_scan_files.push(file_id);
+        }
 
         Ok(file_id)
     }
@@ -696,13 +700,14 @@ impl DBVersion {
                     pub primary: bool,
                     pub size: u32,
                     pub file_type: Option<FileType>,
+                    pub source: FileSource,
                 }
 
                 let file_ids = DashSet::new();
                 let reverse_file_map = DashMap::new();
                 let files : DashMap<DBVersionId, Vec<File>> = sqlx::query!(
                     "
-                    SELECT DISTINCT version_id, f.id, f.url, f.filename, f.is_primary, f.size, f.file_type
+                    SELECT DISTINCT version_id, f.id, f.url, f.filename, f.is_primary, f.size, f.file_type, f.source
                     FROM files f
                     WHERE f.version_id = ANY($1)
                     ",
@@ -717,6 +722,7 @@ impl DBVersion {
                             primary: m.is_primary,
                             size: m.size as u32,
                             file_type: m.file_type.map(|x| FileType::from_string(&x)),
+                            source: FileSource::from_string(&m.source),
                         };
 
                         file_ids.insert(DBFileId(m.id));
@@ -891,6 +897,7 @@ impl DBVersion {
                                         primary: x.primary,
                                         size: x.size,
                                         file_type: x.file_type,
+                                        source: x.source,
                                     }
                                 }).collect::<Vec<_>>();
 
@@ -962,7 +969,7 @@ impl DBVersion {
             |file_ids| async move {
                 let files = sqlx::query!(
                     "
-                    SELECT f.id, f.version_id, v.mod_id, f.url, f.filename, f.is_primary, f.size, f.file_type,
+                    SELECT f.id, f.version_id, v.mod_id, f.url, f.filename, f.is_primary, f.size, f.file_type, f.source,
                     JSONB_AGG(DISTINCT jsonb_build_object('algorithm', h.algorithm, 'hash', encode(h.hash, 'escape'))) filter (where h.hash is not null) hashes
                     FROM files f
                     INNER JOIN versions v on v.id = f.version_id
@@ -1003,6 +1010,7 @@ impl DBVersion {
                                 primary: f.is_primary,
                                 size: f.size as u32,
                                 file_type: f.file_type.map(|x| FileType::from_string(&x)),
+                                source: FileSource::from_string(&f.source),
                             };
 
                             acc.insert(key, file);
@@ -1102,6 +1110,7 @@ pub struct FileQueryResult {
     pub primary: bool,
     pub size: u32,
     pub file_type: Option<FileType>,
+    pub source: FileSource,
 }
 
 #[derive(Clone, Deserialize, Serialize)]
@@ -1115,6 +1124,7 @@ pub struct DBFile {
     pub primary: bool,
     pub size: u32,
     pub file_type: Option<FileType>,
+    pub source: FileSource,
 }
 
 impl std::cmp::Ord for VersionQueryResult {

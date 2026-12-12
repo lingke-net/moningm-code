@@ -2976,7 +2976,7 @@
     "defaultMessage": "Kiểm duyệt viên"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Đội Ngũ Modrinth"
+    "defaultMessage": "Đội Ngũ Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Đang chờ"
@@ -6915,16 +6915,16 @@
     "defaultMessage": "Người ủng hộ quỹ LGBT"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Người dùng này là cộng tác viên Modrinth."
+    "defaultMessage": "Người dùng này là cộng tác viên Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Đội ngũ Modrinth"
+    "defaultMessage": "Đội ngũ Moningm"
   },
   "user.role.moderator": {
     "defaultMessage": "Kiểm duyệt viên nội dung"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Đội ngũ Modrinth"
+    "defaultMessage": "Đội ngũ Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Tên"

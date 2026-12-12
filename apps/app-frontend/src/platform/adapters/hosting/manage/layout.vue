@@ -8,9 +8,9 @@
 			:show-copy-id-action="appSettings.devMode"
 			:site-url="config.siteUrl"
 			:auth-user="authUser"
-			:navigate-to-billing="() => openUrl('https://modrinth.com/settings/billing')"
+			:navigate-to-billing="() => openUrl('https://moningm.com/settings/billing')"
 			:navigate-to-admin-billing="
-				(ownerId: string) => openUrl(`https://modrinth.com/admin/billing/${ownerId}`)
+				(ownerId: string) => openUrl(`https://moningm.com/admin/billing/${ownerId}`)
 			"
 			:navigate-to-servers="() => router.push('/hosting/manage')"
 			:browse-modpacks="

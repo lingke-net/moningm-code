@@ -3660,7 +3660,7 @@
     "defaultMessage": "モデレーター"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth チーム"
+    "defaultMessage": "Moningm チーム"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "保留中"
@@ -8604,16 +8604,16 @@
     "defaultMessage": "プライド募金サポーター"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Modrinthのスタッフです。"
+    "defaultMessage": "Moningmのスタッフです。"
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth Team"
+    "defaultMessage": "Moningm Team"
   },
   "user.role.moderator": {
     "defaultMessage": "コンテンツモデレーター"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth チーム"
+    "defaultMessage": "Moningm チーム"
   },
   "version.content.name": {
     "defaultMessage": "名前"

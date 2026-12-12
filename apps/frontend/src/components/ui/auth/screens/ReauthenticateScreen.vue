@@ -147,7 +147,7 @@
 						@keyup.enter="beginPasswordSignIn"
 					/>
 
-					<Turnstile
+					<Geetest
 						v-if="globals.captcha_enabled && password"
 						:ref="setCaptchaRef"
 						v-model="captchaToken"
@@ -201,8 +201,8 @@ import {
 import { useQueryClient } from '@tanstack/vue-query'
 
 import AuthCard from '@/components/ui/auth/AuthCard.vue'
+import Geetest, { type GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 import OpeningAuthProvider from '@/components/ui/auth/OpeningAuthProvider.vue'
-import Turnstile from '@/components/ui/auth/Turnstile.vue'
 import TwoFactorAuthCodeInput from '@/components/ui/auth/TwoFactorAuthCodeInput.vue'
 import {
 	hydrateStoredAccounts,
@@ -328,7 +328,7 @@ function signInAnotherWay() {
 }
 
 const password = ref('')
-const captchaToken = ref('')
+const captchaToken = ref<GeetestValidate | null>(null)
 const twoFactorCode = ref('')
 const twoFactorPending = ref(false)
 const twoFactorError = ref(false)
@@ -412,7 +412,7 @@ async function beginPasswordSignIn() {
 		const res = await client.labrinth.auth_v2.login({
 			username: loginIdentifier.value,
 			password: password.value,
-			challenge: captchaToken.value,
+			captcha: captchaToken.value,
 		})
 
 		if (res.flow) {

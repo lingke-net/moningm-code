@@ -3660,7 +3660,7 @@
     "defaultMessage": "Moderador"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Equipe do Modrinth"
+    "defaultMessage": "Equipe do Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Pendente"
@@ -8613,16 +8613,16 @@
     "defaultMessage": "Apoiador da campanha de arrecadação do Orgulho LGBTQIA+"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Este usuário trabalha para o Modrinth."
+    "defaultMessage": "Este usuário trabalha para o Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Equipe do Modrinth"
+    "defaultMessage": "Equipe do Moningm"
   },
   "user.role.moderator": {
     "defaultMessage": "Moderador de Conteúdo"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Equipe do Modrinth"
+    "defaultMessage": "Equipe do Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Nome"

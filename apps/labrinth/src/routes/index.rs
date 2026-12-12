@@ -5,10 +5,10 @@ use serde_json::json;
 
 fn build_info() -> serde_json::Value {
     json!({
-        "name": "modrinth-labrinth",
+        "name": "moningm-lab",
         "version": env!("LABRINTH_VERSION"),
-        "documentation": "https://docs.modrinth.com",
-        "about": "Welcome traveler!",
+        "documentation": "https://docs.moningm.com",
+        "about": "Welcome to use moningm Lab,this is fork from Modrinth!",
 
         "build_info": {
             "comp_date": env!("COMPILATION_DATE"),

@@ -3651,7 +3651,7 @@
     "defaultMessage": "관리자"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth 팀"
+    "defaultMessage": "Moningm 팀"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "대기중"
@@ -8556,16 +8556,16 @@
     "defaultMessage": "프라이드 모금 행사 후원자"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "이 사용자는 Modrinth에서 근무하고 있습니다."
+    "defaultMessage": "이 사용자는 Moningm에서 근무하고 있습니다."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth 팀"
+    "defaultMessage": "Moningm 팀"
   },
   "user.role.moderator": {
     "defaultMessage": "콘텐츠 관리자"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth 팀"
+    "defaultMessage": "Moningm 팀"
   },
   "version.content.name": {
     "defaultMessage": "이름"

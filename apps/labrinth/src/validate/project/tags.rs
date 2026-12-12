@@ -23,7 +23,10 @@ pub(super) fn validate(
     let project_type =
         LegacyProject::get_project_type(&project.project_types).0;
 
-    if !project.versions.is_empty() && project.categories.is_empty() {
+    if !project.versions.is_empty()
+        && project.categories.is_empty()
+        && project.additional_categories.is_empty()
+    {
         nags.push(ProjectNag::new(
             ProjectNagKind::SelectTags,
             ProjectNagSeverity::Suggestion,
@@ -78,7 +81,10 @@ pub(super) fn validate(
                 .map(String::as_str),
             available_categories
                 .iter()
-                .filter(|category| category.project_type == project_type)
+                .filter(|category| {
+                    category.project_type == project_type
+                        && category.header != "device_system"
+                })
                 .map(|category| category.category.as_str()),
         )
     {

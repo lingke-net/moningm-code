@@ -19,12 +19,12 @@ use itertools::Itertools;
 use minecraft_meta_model::model::MinecraftVersionName;
 use serde::{Deserialize, Serialize};
 use serde_binhum::serde_binhum;
-use std::collections::HashSet;
+use std::collections::{BTreeSet, HashMap, HashSet};
 use std::fmt::{Debug, Display};
 use std::hash::Hash;
 use xredis::RedisPool;
 
-pub const PROJECTS_NAMESPACE: &str = "projects:v11";
+pub const PROJECTS_NAMESPACE: &str = "projects:v12";
 pub const PROJECTS_SLUGS_NAMESPACE: &str = "projects_slugs:v6";
 const PROJECTS_DEPENDENCIES_NAMESPACE: &str = "projects_dependencies:v4";
 
@@ -780,6 +780,10 @@ impl DBProject {
                     .collect::<Vec<_>>();
 
                 let all_version_ids = DashSet::new();
+                let app_device_systems: DashMap<
+                    DBProjectId,
+                    BTreeSet<exp::app::DeviceSystem>,
+                > = DashMap::new();
                 let minecraft_mod_metadata: DashMap<DBProjectId, MinecraftModMetadataBuilder> = DashMap::new();
                 let versions: DashMap<DBProjectId, Vec<(DBVersionId, DateTime<Utc>)>> = sqlx::query!(
                     r#"
@@ -805,6 +809,12 @@ impl DBProject {
                             let version_id = DBVersionId(m.id);
                             let date_published = m.date_published;
                             all_version_ids.insert(version_id);
+                            if let Some(app) = m.components.0.app.as_ref() {
+                                app_device_systems
+                                    .entry(DBProjectId(m.mod_id))
+                                    .or_default()
+                                    .extend(app.device_systems.iter().copied());
+                            }
                             if let Some(component) = m.components.0.minecraft_mod {
                                 minecraft_mod_metadata.entry(DBProjectId(m.mod_id)).or_default()
                                     .extend(component);
@@ -819,6 +829,18 @@ impl DBProject {
                     )
                     .await
                     .context("fetching project versions")?;
+
+                let app_device_systems = app_device_systems
+                    .into_iter()
+                    .map(|(project_id, device_systems)| {
+                        (
+                            ProjectId::from(project_id),
+                            device_systems.into_iter().collect::<Vec<_>>(),
+                        )
+                    })
+                    .collect::<
+                        HashMap<ProjectId, Vec<exp::app::DeviceSystem>>,
+                    >();
 
                 let mods_gallery: DashMap<DBProjectId, Vec<DBGalleryItem>> = sqlx::query!(
                     "
@@ -953,13 +975,15 @@ impl DBProject {
                         )
                     })
                     .collect::<Vec<_>>();
-                let project_query_context = exp::project::fetch_query_context(
-                    &project_components,
-                    &mut exec,
-                    redis,
-                )
-                .await
-                .context("failed to fetch project query context")?;
+                let mut project_query_context =
+                    exp::project::fetch_query_context(
+                        &project_components,
+                        &mut exec,
+                        redis,
+                    )
+                    .await
+                    .context("failed to fetch project query context")?;
+                project_query_context.app_device_systems = app_device_systems;
 
                 let projects = project_rows
                     .into_iter()

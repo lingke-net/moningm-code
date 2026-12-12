@@ -1572,7 +1572,7 @@ async function handleShareItems(
 		case 'urls':
 			text = source
 				.filter((x) => x.project?.slug)
-				.map((x) => `https://modrinth.com/${x.project_type}/${x.project?.slug}`)
+				.map((x) => `https://moningm.com/${x.project_type}/${x.project?.slug}`)
 				.join('\n')
 			break
 		case 'markdown':
@@ -1580,7 +1580,7 @@ async function handleShareItems(
 				.map((x) => {
 					const name = x.project?.title ?? x.file_name
 					if (x.project?.slug) {
-						return `[${name}](https://modrinth.com/${x.project_type}/${x.project.slug})`
+						return `[${name}](https://moningm.com/${x.project_type}/${x.project.slug})`
 					}
 					return name
 				})
@@ -1612,7 +1612,7 @@ function getOverflowOptions(item: ContentItem): ButtonMenuOption[] {
 			icon: ClipboardCopyIcon,
 			action: async () => {
 				await navigator.clipboard.writeText(
-					`https://modrinth.com/${item.project_type}/${item.project?.slug}`,
+					`https://moningm.com/${item.project_type}/${item.project?.slug}`,
 				)
 			},
 		})

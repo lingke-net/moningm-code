@@ -252,6 +252,7 @@ pub async fn project_create(
                             uploaded_images: v.uploaded_images,
                             ordering: v.ordering,
                             minecraft_mod: Some(component),
+                            app: None,
                             fields: HashMap::new(),
                     })
                     })

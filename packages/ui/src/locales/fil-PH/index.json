@@ -1029,7 +1029,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Koponan ng Modrinth"
+    "defaultMessage": "Koponan ng Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Nakabinbin"
@@ -2643,7 +2643,7 @@
     "defaultMessage": "Ang tagagamit na ito ay nakilahok sa piniliang alpha test ng Moningm Hosting bago pa inilunsad ang Beta ng Moningm Hosting ng Nobyembre 2024."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Koponan ng Modrinth"
+    "defaultMessage": "Koponan ng Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Pangalan"

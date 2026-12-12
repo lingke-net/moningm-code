@@ -24,11 +24,19 @@ pub fn get_image_ext(content_type: &str) -> Option<&'static str> {
 
 pub fn project_file_type(ext: &str) -> Option<&str> {
     // Notify #mr-devops before adding new filetype.
-    match ext {
+    match ext.to_ascii_lowercase().as_str() {
         "jar" => Some("application/java-archive"),
         "zip" | "litemod" => Some("application/zip"),
         "mrpack" => Some(MRPACK_MIME_TYPE),
         "asc" | "gpg" | "sig" => Some("application/pgp-signature"),
+        "exe" => Some("application/vnd.microsoft.portable-executable"),
+        "msi" => Some("application/x-msi"),
+        "dmg" => Some("application/x-apple-diskimage"),
+        "pkg" | "appimage" => Some("application/octet-stream"),
+        "deb" => Some("application/vnd.debian.binary-package"),
+        "rpm" => Some("application/x-rpm"),
+        "tar" => Some("application/x-tar"),
+        "gz" => Some("application/gzip"),
         _ => None,
     }
 }

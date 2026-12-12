@@ -438,6 +438,7 @@ mod tests {
                 minecraft_server: None,
                 minecraft_java_server: None,
                 minecraft_bedrock_server: None,
+                app: None,
             },
         }
     }

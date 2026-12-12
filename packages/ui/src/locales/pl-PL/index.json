@@ -3648,7 +3648,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Zespół Modrinth"
+    "defaultMessage": "Zespół Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Oczekujący"
@@ -8589,16 +8589,16 @@
     "defaultMessage": "Wsparcie zbiórki na miesiąc dumy"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Ten użytkownik pracuje w Modrinth."
+    "defaultMessage": "Ten użytkownik pracuje w Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Zespół Modrinth"
+    "defaultMessage": "Zespół Moningm"
   },
   "user.role.moderator": {
     "defaultMessage": "Moderator treści"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Zespół Modrinth"
+    "defaultMessage": "Zespół Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Nazwa"

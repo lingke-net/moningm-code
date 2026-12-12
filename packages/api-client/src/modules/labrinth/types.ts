@@ -869,10 +869,17 @@ export namespace Labrinth {
 		}
 
 		export namespace v2 {
+			export type GeetestCaptcha = {
+				lot_number: string
+				captcha_output: string
+				pass_token: string
+				gen_time: string
+			}
+
 			export type LoginRequest = {
 				username: string
 				password: string
-				challenge: string
+				captcha?: GeetestCaptcha | null
 				app_session?: boolean
 			}
 
@@ -894,7 +901,7 @@ export namespace Labrinth {
 				username: string
 				password: string
 				email: string
-				challenge: string
+				captcha?: GeetestCaptcha | null
 				sign_up_newsletter?: boolean
 				account_consent?: boolean
 				app_session?: boolean
@@ -911,7 +918,7 @@ export namespace Labrinth {
 			export type CreateOAuthAccountRequest = {
 				username: string
 				state: string
-				challenge: string
+				captcha?: GeetestCaptcha | null
 				sign_up_newsletter: boolean
 				account_consent?: boolean
 				app_session?: boolean
@@ -933,7 +940,7 @@ export namespace Labrinth {
 
 			export type ResetPasswordRequest = {
 				username: string
-				challenge: string
+				captcha?: GeetestCaptcha | null
 			}
 
 			export type ChangePasswordRequest = {
@@ -982,6 +989,7 @@ export namespace Labrinth {
 			export type Globals = {
 				tax_compliance_thresholds: Record<string, number>
 				captcha_enabled: boolean
+				captcha_id: string
 				max_project_icon_size: number
 				max_user_icon_size: number
 				max_organization_icon_size: number
@@ -1732,6 +1740,8 @@ export namespace Labrinth {
 				sha1: string
 			}
 
+			export type FileSource = 'local' | 'modrinth' | 'curseforge' | 'external'
+
 			export type VersionFile = {
 				id?: string
 				hashes: VersionFileHash
@@ -1739,6 +1749,16 @@ export namespace Labrinth {
 				filename: string
 				primary: boolean
 				size: number
+				file_type?: FileType
+				source?: FileSource
+			}
+
+			export type ExternalVersionFile = {
+				filename: string
+				url: string
+				size: number
+				hashes: Record<string, string>
+				primary?: boolean
 				file_type?: FileType
 			}
 
@@ -1854,6 +1874,17 @@ export namespace Labrinth {
 				[key in FileHashType]: string
 			}
 
+			export type FileSource = 'local' | 'modrinth' | 'curseforge' | 'external'
+
+			export type ExternalVersionFile = {
+				filename: string
+				url: string
+				size: number
+				hashes: Record<string, string>
+				primary?: boolean
+				file_type?: FileType
+			}
+
 			export interface VersionFile {
 				id?: string
 				hashes: VersionFileHash
@@ -1862,6 +1893,7 @@ export namespace Labrinth {
 				primary: boolean
 				size: number
 				file_type?: FileType
+				source?: FileSource
 			}
 
 			interface JavaServerVersion {
@@ -1930,6 +1962,7 @@ export namespace Labrinth {
 				file_types?: Record<string, Labrinth.Versions.v3.FileType | null>
 				environment?: Labrinth.Projects.v3.Environment
 				mrpack_loaders?: string[]
+				external_files?: Labrinth.Versions.v3.ExternalVersionFile[]
 			}
 
 			export type ModifyVersionRequest = Partial<
@@ -1945,6 +1978,7 @@ export namespace Labrinth {
 			export type AddFilesToVersionRequest = {
 				file_parts: string[]
 				file_types?: Record<string, Labrinth.Versions.v3.FileType | null>
+				external_files?: Labrinth.Versions.v3.ExternalVersionFile[]
 			}
 		}
 	}
@@ -3496,6 +3530,142 @@ export namespace Labrinth {
 				country: string | null
 				ip: string
 				current: boolean
+			}
+		}
+	}
+
+	export namespace Sync {
+		export namespace v3 {
+			export type SyncConnection = {
+				connected: boolean
+				provider: string
+				external_user_id: string | null
+				external_username: string | null
+				external_avatar_url: string | null
+				connected_at: string | null
+				token_expires_at: string | null
+				needs_reconnect: boolean
+				last_synced_at: string | null
+				synced_projects: number
+				synced_versions: number
+			}
+
+			export type ModrinthConnectResponse = {
+				url: string
+			}
+
+			export type RemoteProjectSummary = {
+				id: string
+				slug: string | null
+				title: string
+				project_type: string
+				icon_url: string | null
+			}
+
+			export type StartModrinthSyncRequest = {
+				project_ids?: string[]
+				dry_run?: boolean
+			}
+
+			export type StartSyncResponse = {
+				job_id: string
+			}
+
+			export type SyncJobError = {
+				external_project_id: string | null
+				message: string
+				created_at: string
+			}
+
+			export type SyncJob = {
+				id: string
+				provider: string
+				status: 'queued' | 'running' | 'completed' | 'partial' | 'failed'
+				stats: Record<string, unknown>
+				error: string | null
+				created_at: string
+				started_at: string | null
+				finished_at: string | null
+				errors: SyncJobError[]
+			}
+		}
+
+		export namespace Internal {
+			export type StartCurseForgeSyncRequest = {
+				owner_user_id?: string
+				project_ids?: number[]
+				author_ids?: number[]
+				primary_author_ids?: number[]
+			}
+
+			export type StartSyncResponse = {
+				job_id: string
+			}
+		}
+	}
+
+	export namespace Admin {
+		export namespace Users {
+			export type AdminUser = {
+				id: string
+				username: string
+				email: string | null
+				email_verified: boolean
+				role: 'developer' | 'moderator' | 'admin'
+				badges: number
+				avatar_url: string | null
+				created: string
+				has_password: boolean
+				has_totp: boolean
+				locked: boolean
+				lock_reason: string | null
+			}
+
+			export type UserListResponse = {
+				users: AdminUser[]
+				total: number
+			}
+
+			export type EditAdminUserRequest = {
+				username?: string
+				email?: string
+				email_verified?: boolean
+				password?: string
+				avatar_url?: string
+				role?: 'developer' | 'moderator' | 'admin'
+				badges?: number
+				banned?: boolean
+				ban_reason?: string
+			}
+		}
+
+		export namespace Projects {
+			export type AdminProject = {
+				id: string
+				slug: string | null
+				name: string
+				summary: string
+				icon_url: string | null
+				visibility: Labrinth.Projects.v3.ProjectVisibility
+				review_outcome: Labrinth.Projects.v3.ReviewOutcome
+				monetization_status: Labrinth.Projects.v2.MonetizationStatus
+				team_id: string
+				owner_id: string | null
+				owner_username: string | null
+				provider: string | null
+				external_project_id: string | null
+				external_project_url: string | null
+				last_synced_at: string | null
+			}
+
+			export type ProjectListResponse = {
+				projects: AdminProject[]
+				total: number
+			}
+
+			export type ChangeOwnerRequest = {
+				owner_user_id: string
+				remove_previous_owner?: boolean
 			}
 		}
 	}

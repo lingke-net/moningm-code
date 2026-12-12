@@ -3558,7 +3558,7 @@
     "defaultMessage": "管理員"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth 團隊"
+    "defaultMessage": "Moningm 團隊"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "待處理"
@@ -8166,16 +8166,16 @@
     "defaultMessage": "驕傲月籌款活動捐款者"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "這個使用者任職於 Modrinth。"
+    "defaultMessage": "這個使用者任職於 Moningm。"
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth 團隊"
+    "defaultMessage": "Moningm 團隊"
   },
   "user.role.moderator": {
     "defaultMessage": "內容管理員"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth 團隊"
+    "defaultMessage": "Moningm 團隊"
   },
   "version.content.name": {
     "defaultMessage": "名稱"

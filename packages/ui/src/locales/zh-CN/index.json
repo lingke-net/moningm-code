@@ -3660,7 +3660,7 @@
     "defaultMessage": "管理员"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth 团队"
+    "defaultMessage": "Moningm 团队"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "待确认"
@@ -8619,13 +8619,13 @@
     "defaultMessage": "该用户任职于 Moningm 。"
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth 团队"
+    "defaultMessage": "Moningm 团队"
   },
   "user.role.moderator": {
     "defaultMessage": "内容审核员"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modtinth 团队"
+    "defaultMessage": "Moningm 团队"
   },
   "version.content.name": {
     "defaultMessage": "名称"

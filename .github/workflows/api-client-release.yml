@@ -1,4 +1,4 @@
-name: API client release
+name: API 客户端发布
 
 on:
   push:
@@ -21,7 +21,7 @@ env:
 jobs:
   release:
     if: github.repository_owner == 'modrinth' && github.ref == 'refs/heads/main'
-    # npm Trusted Publishing requires a GitHub-hosted runner.
+    # npm 的受信任发布（Trusted Publishing）需要 GitHub 托管的运行器。
     runs-on: ubuntu-latest
     env:
       FORCE_COLOR: 3
@@ -29,13 +29,13 @@ jobs:
       PACKAGE_NAME: '@modrinth/api-client'
       BUMP_TYPE: minor
     steps:
-      - name: Check out code
+      - name: 检出代码
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Check for api-client changes
+      - name: 检查 api-client 是否有变更
         id: changes
         run: |
           if [ "${{ github.event.before }}" = "0000000000000000000000000000000000000000" ]; then
@@ -49,7 +49,7 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Setup Node
+      - name: 安装 Node
         if: steps.changes.outputs.changed == 'true'
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -57,16 +57,16 @@ jobs:
           package-manager-cache: false
           registry-url: https://registry.npmjs.org
 
-      - name: Enable Corepack
+      - name: 启用 Corepack
         if: steps.changes.outputs.changed == 'true'
         run: corepack enable
 
-      - name: Get pnpm store path
+      - name: 获取 pnpm 存储路径
         if: steps.changes.outputs.changed == 'true'
         id: pnpm-store
         run: echo "store-path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
 
-      - name: Restore pnpm cache
+      - name: 恢复 pnpm 缓存
         if: steps.changes.outputs.changed == 'true'
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -75,11 +75,11 @@ jobs:
           restore-keys: |
             pnpm-cache-
 
-      - name: Install dependencies
+      - name: 安装依赖
         if: steps.changes.outputs.changed == 'true'
         run: pnpm install --frozen-lockfile --filter @modrinth/api-client...
 
-      - name: Resolve release version
+      - name: 解析发布版本
         if: steps.changes.outputs.changed == 'true'
         id: version
         run: |
@@ -115,16 +115,16 @@ jobs:
           echo "published_version=$CURRENT_VERSION" >> "$GITHUB_OUTPUT"
           echo "version=$NEXT_VERSION" >> "$GITHUB_OUTPUT"
 
-      - name: Build api-client
+      - name: 构建 api-client
         if: steps.changes.outputs.changed == 'true'
         run: pnpm --filter @modrinth/api-client build
 
-      - name: Check package contents
+      - name: 检查包内容
         if: steps.changes.outputs.changed == 'true'
         working-directory: packages/api-client
         run: pnpm pack --dry-run
 
-      - name: Publish api-client
+      - name: 发布 api-client
         if: steps.changes.outputs.changed == 'true'
         working-directory: packages/api-client
         run: pnpm publish --access public --provenance --no-git-checks

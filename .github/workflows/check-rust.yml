@@ -1,3 +1,5 @@
+name: Rust 检查
+
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]

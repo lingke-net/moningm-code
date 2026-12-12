@@ -58,6 +58,7 @@ color-thief = { workspace = true }
 component-derive = { workspace = true }
 const_format = { workspace = true }
 dashmap = { workspace = true }
+aes-gcm = { workspace = true }
 derive_more = { workspace = true, features = ["deref", "deref_mut", "display"] }
 dioxus-devtools = { workspace = true }
 dotenvy = { workspace = true }
@@ -68,6 +69,7 @@ futures-util = { workspace = true }
 heck = { workspace = true }
 hex = { workspace = true, features = ["serde"] }
 hmac = { workspace = true }
+html2md = { workspace = true }
 humansize = { workspace = true }
 hyper-rustls = { workspace = true }
 hyper-util = { workspace = true }

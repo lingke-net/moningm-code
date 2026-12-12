@@ -21,7 +21,9 @@ use crate::queue::email::EmailQueue;
 use crate::queue::session::AuthQueue;
 use crate::routes::ApiError;
 use crate::routes::internal::session::{AuthSession, issue_auth_sessions};
-use crate::util::captcha::check_turnstile;
+use crate::util::captcha::{
+    GeetestCaptcha, captcha_enabled, check_captcha,
+};
 use crate::util::error::ApiContext as _;
 use crate::util::error::Context;
 use crate::util::ext::get_image_ext;
@@ -1846,7 +1848,8 @@ struct NewOAuthAccount {
     #[validate(length(min = 1, max = 39), regex(path = *crate::util::validate::RE_URL_SAFE))]
     pub username: String,
     pub state: String,
-    pub challenge: String,
+    #[serde(default)]
+    pub captcha: Option<GeetestCaptcha>,
     pub sign_up_newsletter: bool,
     #[serde(default)]
     pub account_consent: bool,
@@ -1927,10 +1930,13 @@ pub async fn create_oauth_account(
     validate_account_consent(new_account.account_consent)
         .api_context("validating account consent")?;
 
-    if !check_turnstile(&req, &new_account.challenge, &redis)
-        .await
-        .api_context("checking captcha response")?
-    {
+    let captcha_passed = match &new_account.captcha {
+        Some(captcha) => check_captcha(&req, captcha, &redis)
+            .await
+            .api_context("checking captcha response")?,
+        None => !captcha_enabled(),
+    };
+    if !captcha_passed {
         return Err(
             ApiError::Request(anyhow!("captcha validation failed")).into()
         );
@@ -2228,7 +2234,7 @@ pub struct NewAccount {
     pub username: String,
     pub password: String,
     pub email: String,
-    pub challenge: Option<String>,
+    pub captcha: Option<GeetestCaptcha>,
     pub sign_up_newsletter: Option<bool>,
     #[serde(default)]
     pub account_consent: bool,
@@ -2563,14 +2569,13 @@ pub async fn create_account_with_password(
     validate_account_consent(new_account.account_consent)
         .api_context("validating account consent")?;
 
-    if !check_turnstile(
-        &req,
-        new_account.challenge.as_deref().unwrap_or(""),
-        &redis,
-    )
-    .await
-    .api_context("checking captcha response")?
-    {
+    let captcha_passed = match &new_account.captcha {
+        Some(captcha) => check_captcha(&req, captcha, &redis)
+            .await
+            .api_context("checking captcha response")?,
+        None => !captcha_enabled(),
+    };
+    if !captcha_passed {
         return Err(
             ApiError::Request(anyhow!("captcha validation failed")).into()
         );
@@ -2605,7 +2610,8 @@ pub struct Login {
     #[serde(rename = "username")]
     pub username_or_email: String,
     pub password: String,
-    pub challenge: String,
+    #[serde(default)]
+    pub captcha: Option<GeetestCaptcha>,
     #[serde(default)]
     pub app_session: bool,
 }
@@ -2628,10 +2634,13 @@ pub async fn login_password(
     redis: Data<RedisPool>,
     login: web::Json<Login>,
 ) -> Result<HttpResponse, ApiError> {
-    if !check_turnstile(&req, &login.challenge, &redis)
-        .await
-        .api_context("checking captcha response")?
-    {
+    let captcha_passed = match &login.captcha {
+        Some(captcha) => check_captcha(&req, captcha, &redis)
+            .await
+            .api_context("checking captcha response")?,
+        None => !captcha_enabled(),
+    };
+    if !captcha_passed {
         return Err(ApiError::Request(anyhow!("captcha validation failed")));
     }
 
@@ -3175,7 +3184,8 @@ pub async fn remove_2fa(
 pub struct ResetPassword {
     #[serde(rename = "username")]
     pub username_or_email: String,
-    pub challenge: String,
+    #[serde(default)]
+    pub captcha: Option<GeetestCaptcha>,
 }
 
 /// Start password reset.
@@ -3197,10 +3207,13 @@ pub async fn reset_password_begin(
     reset_password: web::Json<ResetPassword>,
     email: web::Data<EmailQueue>,
 ) -> Result<HttpResponse, ApiError> {
-    if !check_turnstile(&req, &reset_password.challenge, &redis)
-        .await
-        .api_context("checking captcha response")?
-    {
+    let captcha_passed = match &reset_password.captcha {
+        Some(captcha) => check_captcha(&req, captcha, &redis)
+            .await
+            .api_context("checking captcha response")?,
+        None => !captcha_enabled(),
+    };
+    if !captcha_passed {
         return Err(ApiError::Request(anyhow!("captcha validation failed")));
     }
 

@@ -202,6 +202,11 @@ vars! {
         "github.com".into(),
         "raw.githubusercontent.com".into(),
     ]);
+    EXTERNAL_FILE_DOMAINS: Json<Vec<String>> = Json(vec![
+        "cdn.modrinth.com".into(),
+        "edge.forgecdn.net".into(),
+        "media.forgecdn.net".into(),
+    ]);
     ALLOWED_CALLBACK_URLS: Json<Vec<String>> = Json(vec![
         "localhost".into(),
         ".modrinth.com".into(),
@@ -265,7 +270,10 @@ vars! {
     PAYPAL_CLIENT_ID: String = "none";
     PAYPAL_CLIENT_SECRET: String = "none";
 
-    TURNSTILE_SECRET: String = "none";
+    GEETEST_CAPTCHA_ID: String = "";
+    GEETEST_CAPTCHA_KEY: String = "none";
+    GEETEST_API_SERVER: String = "https://gcaptcha4.geetest.com";
+    GEETEST_FAIL_OPEN: bool = false;
 
     SMTP_USERNAME: String = "";
     SMTP_PASSWORD: String = "";
@@ -301,6 +309,17 @@ vars! {
     CLICKHOUSE_DATABASE: String = "staging_ariadne";
 
     FLAME_ANVIL_URL: String = "none";
+
+    MODRINTH_API_URL: String = "https://api.modrinth.com/v2";
+    MODRINTH_OAUTH_CLIENT_ID: String = "";
+    MODRINTH_OAUTH_CLIENT_SECRET: String = "";
+    MODRINTH_OAUTH_REDIRECT_URI: String = "";
+    SYNC_TOKEN_ENCRYPTION_KEY: String = "";
+    SYNC_MAX_PROJECTS_PER_JOB: u64 = 500;
+    CURSEFORGE_API_KEY: String = "";
+    CURSEFORGE_API_URL: String = "https://api.curseforge.com";
+    CURSEFORGE_GAME_ID: i32 = 432;
+    CURSEFORGE_SYNC_OWNER_USER_ID: String = "";
 
     GOTENBERG_URL: String = "http://localhost:13000";
     GOTENBERG_CALLBACK_BASE: String = "http://host.docker.internal:8000/_internal/gotenberg";

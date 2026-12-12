@@ -1,5 +1,5 @@
-name: Deploy Command
-run-name: Deploy PR #${{ github.event.client_payload.github.payload.issue.number || github.event.pull_request.number }}
+name: 部署命令
+run-name: 部署 PR #${{ github.event.client_payload.github.payload.issue.number || github.event.pull_request.number }}
 
 on:
   repository_dispatch:

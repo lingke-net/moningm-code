@@ -239,6 +239,21 @@ impl Project {
         let mut fields: HashMap<String, Vec<serde_json::Value>> =
             HashMap::new();
         let mrpack = data.inner.loaders.iter().any(|loader| loader == "mrpack");
+        let app_device_systems = data
+            .components
+            .app
+            .as_ref()
+            .map(|app| app.device_systems.clone())
+            .unwrap_or_default();
+        let device_systems = app_device_systems
+            .iter()
+            .map(|device_system| {
+                serde_json::Value::String(device_system.as_str().to_owned())
+            })
+            .collect::<Vec<_>>();
+        if !device_systems.is_empty() {
+            fields.insert("device_systems".to_owned(), device_systems);
+        }
         if let Some(metadata) = &data.minecraft_mod_metadata {
             fields.insert(
                 "game_versions".to_owned(),
@@ -336,7 +351,16 @@ impl Project {
             downloads: m.downloads as u32,
             followers: m.follows as u32,
             categories: data.categories,
-            additional_categories: data.additional_categories,
+            additional_categories: {
+                let mut categories = data.additional_categories;
+                for device_system in &app_device_systems {
+                    let name = device_system.as_str().to_owned();
+                    if !categories.contains(&name) {
+                        categories.push(name);
+                    }
+                }
+                categories
+            },
             loaders: m.loaders,
             versions: data.versions.into_iter().map(|v| v.into()).collect(),
             icon_url: m.icon_url,
@@ -1218,7 +1242,7 @@ where
 
 impl From<VersionQueryResult> for Version {
     fn from(data: VersionQueryResult) -> Version {
-        let fields = data
+        let mut fields = data
             .inner
             .components
             .minecraft_mod
@@ -1230,6 +1254,21 @@ impl From<VersionQueryResult> for Version {
                 )
             })
             .unwrap_or_default();
+        let app_device_systems = data
+            .components
+            .app
+            .as_ref()
+            .map(|app| app.device_systems.clone())
+            .unwrap_or_default();
+        let device_systems = app_device_systems
+            .iter()
+            .map(|device_system| {
+                serde_json::Value::String(device_system.as_str().to_owned())
+            })
+            .collect::<Vec<_>>();
+        if !device_systems.is_empty() {
+            fields.insert("device_systems".to_owned(), device_systems);
+        }
         let v = data.inner;
         let games = minecraft_games(
             !data.loaders.is_empty()
@@ -1243,7 +1282,11 @@ impl From<VersionQueryResult> for Version {
             featured: v.featured,
             name: v.name,
             version_number: v.version_number,
-            project_types: data.project_types,
+            project_types: if app_device_systems.is_empty() {
+                data.project_types
+            } else {
+                vec!["app".to_owned()]
+            },
             games,
             changelog: Some(v.changelog),
             date_published: v.date_published,
@@ -1269,6 +1312,7 @@ impl From<VersionQueryResult> for Version {
                     primary: f.primary,
                     size: f.size,
                     file_type: f.file_type,
+                    source: f.source,
                 })
                 .collect(),
             dependencies: data
@@ -1384,6 +1428,47 @@ impl VersionStatus {
     }
 }
 
+/// Where a version file is hosted.
+#[derive(
+    Debug,
+    Serialize,
+    Deserialize,
+    Clone,
+    Copy,
+    PartialEq,
+    Eq,
+    Default,
+    utoipa::ToSchema,
+)]
+#[serde(rename_all = "lowercase")]
+pub enum FileSource {
+    #[default]
+    Local,
+    Modrinth,
+    Curseforge,
+    External,
+}
+
+impl FileSource {
+    pub fn as_str(&self) -> &'static str {
+        match self {
+            Self::Local => "local",
+            Self::Modrinth => "modrinth",
+            Self::Curseforge => "curseforge",
+            Self::External => "external",
+        }
+    }
+
+    pub fn from_string(value: &str) -> Self {
+        match value {
+            "modrinth" => Self::Modrinth,
+            "curseforge" => Self::Curseforge,
+            "external" => Self::External,
+            _ => Self::Local,
+        }
+    }
+}
+
 /// A single project file, with a url for the file and the file's hash
 #[derive(Debug, Serialize, Deserialize, Clone, utoipa::ToSchema)]
 pub struct VersionFile {
@@ -1405,6 +1490,9 @@ pub struct VersionFile {
     pub size: u32,
     /// The type of the file
     pub file_type: Option<FileType>,
+    /// Where the file is hosted.
+    #[serde(default)]
+    pub source: FileSource,
 }
 
 /// A dendency which describes what versions are required, break support, or are optional to the

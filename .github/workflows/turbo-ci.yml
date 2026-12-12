@@ -21,33 +21,32 @@ permissions: {}
 
 jobs:
   build:
-    name: Lint and Test
+    name: 代码检查与测试
     if: ${{ !github.event.pull_request.draft }}
     runs-on: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && 'namespace-profile-modrinth-turbo' || 'namespace-profile-untrusted-large-amd64' }}
     permissions:
       contents: read
 
     env:
-      # Color the output of Node tools run by Turborepo tasks in GitHub Actions logs
+      # 在 GitHub Actions 日志中为 Turborepo 任务运行的 Node 工具输出着色
       FORCE_COLOR: 3
-      # Make cargo nextest successfully ignore projects without tests
+      # 让 cargo nextest 在项目没有测试时也能成功忽略
       NEXTEST_NO_TESTS: pass
-      # Fail on warnings in CI
-      # (but don't do this in the root `Cargo.toml`,
-      # since we don't want warnings to become errors
-      # while developing)
+      # 在 CI 中把警告当作错误
+      # （但不要在根 `Cargo.toml` 中这样做，
+      # 因为开发时不希望警告变成错误）
       RUSTFLAGS: -Dwarnings
-      # Redis config for tests
+      # 测试用的 Redis 配置
       REDIS_TOPOLOGY: cluster
       REDIS_CONNECTION_TYPE: multiplexed
       REDIS_URL: redis://127.0.0.1:7000,redis://127.0.0.1:7001,redis://127.0.0.1:7002,redis://127.0.0.1:7003,redis://127.0.0.1:7004,redis://127.0.0.1:7005
-      # Avoid stack overflows in tests
+      # 避免测试中发生栈溢出
       RUST_MIN_STACK: 134217728
-      # Services the labrinth tests never use, skipped to save memory on small runners
+      # labrinth 测试从不使用的服务，跳过它们以在小型运行器上节省内存
       UNUSED_SERVICES: --scale gotenberg=0
 
     steps:
-      - name: Check out code
+      - name: 检出代码
         if: env.INTERNAL != 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -55,15 +54,15 @@ jobs:
           filter: blob:none
           persist-credentials: false
 
-      - name: Check out code (Namespace)
+      - name: 检出代码（Namespace）
         if: env.INTERNAL == 'true'
         uses: namespacelabs/nscloud-checkout-action@66f2dc6f6c42a8ac6c4e53473c4840006822831e # v9.0.1
         with:
           fetch-depth: 2
 
-      # Fork PRs start services later, only if the labrinth tests need them. The internal check
-      # lives in the command because `wait` steps cannot be skipped with `if`.
-      - name: Start services
+      # Fork PR 稍后才会启动服务，而且只在 labrinth 测试需要时才启动。内部仓库判断
+      # 放在命令里，因为 `wait` 步骤无法用 `if` 跳过。
+      - name: 启动服务
         id: services
         background: true
         run: |
@@ -72,16 +71,16 @@ jobs:
             docker compose run --rm minecraft-meta-s3-init
           fi
 
-      - name: Setup Node
+      - name: 安装 Node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
 
-      - name: Enable Corepack
+      - name: 启用 Corepack
         run: corepack enable
 
-      - name: Set up caches
+      - name: 设置缓存
         if: env.INTERNAL == 'true'
         uses: namespacelabs/nscloud-cache-action@1124a6f3ce44e5cf84cc22111530961f4d2a15f9 # v1.7.0
         with:
@@ -90,16 +89,16 @@ jobs:
             pnpm
             apt
 
-      - name: Set up Turborepo caching
+      - name: 设置 Turborepo 缓存
         if: env.INTERNAL == 'true'
         uses: namespace-actions/setup-turbocache@3b82149ffb545cab670093f13bc0bad156917e18 # v0.0.4
 
-      - name: Install apt dependencies
+      - name: 安装 apt 依赖
         run: |
           sudo apt-get update
           sudo apt-get install -y cmake protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
 
-      - name: Setup Rust toolchain
+      - name: 设置 Rust 工具链
         uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
         with:
           rustflags: ''
@@ -107,18 +106,18 @@ jobs:
           components: clippy, rustfmt
           cache: false
 
-      - name: Setup mold
+      - name: 设置 mold
         uses: rui314/setup-mold@339e96b4ff1f3bd865856ba4cbbe8818a7acb038 # v1 / Mold 3.0.0
 
-      - name: Setup binstall
+      - name: 设置 binstall
         uses: cargo-bins/cargo-binstall@851112458b5f28a29e5bc14a690c3f283d9dcc6f # v1.26.2
 
-      - name: Setup nextest
+      - name: 设置 nextest
         run: cargo binstall --no-confirm --secure --locked cargo-nextest@0.9.133
 
       # cargo-binstall does not have pre-built binaries for sqlx-cli, so we fall
       # back to a cached cargo install
-      - name: Setup cargo-sqlx
+      - name: 设置 cargo-sqlx
         uses: taiki-e/cache-cargo-install-action@9ee83daaa7b96a6fab930949ecf1122bba04a389 # v3.0.8
         with:
           tool: sqlx-cli@0.9.0
@@ -126,25 +125,25 @@ jobs:
           no-default-features: true
           features: rustls,postgres
 
-      - name: Install dependencies
+      - name: 安装依赖
         run: pnpm install
 
-      - name: Set app environment
+      - name: 设置应用环境
         working-directory: packages/app-lib
         run: cp .env.staging .env
 
-      # labrinth integration tests require a lot of disk space, so in the standard GitHub Actions
-      # runners we must remove useless development tools from the base image, which frees up ~20 GiB.
-      # The following command can be used to debug what is taking up space:
+      # labrinth 集成测试需要大量磁盘空间，所以在标准 GitHub Actions
+      # 运行器上必须从基础镜像中删除无用的开发工具，这样可以释放约 20 GiB。
+      # 可以用以下命令调试是什么占用了空间：
       # sudo du -xh --max-depth=4 / | sort -rh | curl -X POST --data-urlencode content@/dev/fd/0 https://api.mclo.gs/1/log
-      - name: Free disk space for labrinth tests
+      - name: 为 labrinth 测试释放磁盘空间
         if: env.INTERNAL != 'true'
         run: sudo rm -rf /usr/local/lib/android /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift
 
-      # Runners without the Namespace remote cache (fork PRs) restore the local Turborepo
-      # cache saved by the latest main build. Pull requests can read caches from the default
-      # branch, but whatever they save stays scoped to their own ref.
-      - name: Restore Turborepo cache from main
+      # 没有 Namespace 远程缓存的运行器（fork PR）会恢复最新 main 构建保存的
+      # 本地 Turborepo 缓存。拉取请求可以读取默认分支的缓存，但它们保存的内容
+      # 只作用于自己的 ref。
+      - name: 从 main 恢复 Turborepo 缓存
         if: env.INTERNAL != 'true'
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -152,13 +151,13 @@ jobs:
           key: turbo-ci-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
           restore-keys: turbo-ci-${{ runner.os }}-${{ runner.arch }}-
 
-      # Fork PRs only lint and test packages affected since the base branch, as the merge queue
-      # still runs everything. Turborepo does not attribute the root files below to any crate,
-      # so changing one of them falls back to a full run.
+      # Fork PR 只检查和测试自基础分支以来受影响的包，因为合并队列
+      # 仍会运行全部内容。Turborepo 不会把下面的根文件归属到任何 crate，
+      # 因此修改其中任何一个都会回退为完整运行。
       #
-      # Services are only started when the labrinth tests will actually run, which is
-      # neither when they are unaffected nor when they are a cache hit.
-      - name: Check if labrinth tests need to run
+      # 只有在 labrinth 测试确实会运行时才启动服务，也就是既不是
+      # 测试未受影响、也不是缓存命中的情况。
+      - name: 检查是否需要运行 labrinth 测试
         id: check-labrinth
         if: env.INTERNAL != 'true'
         env:
@@ -171,48 +170,48 @@ jobs:
           echo "CI_ARGS=$CI_ARGS" >> "$GITHUB_ENV"
 
           LABRINTH_TEST_STATUS=$(pnpm turbo run test --filter=labrinth $CI_ARGS --dry-run=json | jq -r '.tasks[] | select(.taskId == "labrinth#test") | .cache.status')
-          echo "Labrinth test cache status: ${LABRINTH_TEST_STATUS:-not affected}"
+          echo "Labrinth 测试缓存状态：${LABRINTH_TEST_STATUS:-未受影响}"
           if [ -n "$LABRINTH_TEST_STATUS" ] && [ "$LABRINTH_TEST_STATUS" != 'HIT' ]; then
             echo "needs_services=true" >> "$GITHUB_OUTPUT"
           else
             echo "needs_services=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Start services (fork)
+      - name: 启动服务（fork）
         if: steps.check-labrinth.outputs.needs_services == 'true'
         run: |
           docker compose --profile clustered-redis up --wait $UNUSED_SERVICES
           docker compose run --rm minecraft-meta-s3-init
 
-      - name: Wait for services
+      - name: 等待服务就绪
         wait: [services]
 
-      - name: Setup labrinth environment and database
+      - name: 设置 labrinth 环境和数据库
         if: env.INTERNAL == 'true' || steps.check-labrinth.outputs.needs_services == 'true'
         working-directory: apps/labrinth
         run: |
           cp .env.local .env
           sqlx database setup
 
-      # `pnpm run ci` excludes the `modrinth-rust` Cargo workspace package so Rust lint and
-      # tests run and cache per crate. Otherwise any Rust change would invalidate the single
-      # workspace-wide task and rerun the labrinth tests, which need the services above.
-      - name: Lint and test
+      # `pnpm run ci` 会排除 `modrinth-rust` Cargo 工作区包，使 Rust 检查和测试
+      # 按 crate 分别运行和缓存。否则任何 Rust 改动都会让整个工作区级的任务失效，
+      # 并重新运行需要上述服务的 labrinth 测试。
+      - name: 代码检查与测试
         env:
           TURBO_SCM_BASE: origin/${{ github.base_ref }}
         run: pnpm run ci $CI_ARGS
 
-      - name: Check Rust formatting
+      - name: 检查 Rust 代码格式
         run: cargo fmt --all --check
 
-      - name: Verify intl:extract has been run
+      - name: 验证已运行 intl:extract
         run: |
           pnpm turbo run intl:extract --force
           pnpm scripts i18n-icu-contract prune-local --check
           git diff --exit-code --color */*/src/locales/*/index.json
 
-      # Remote cache hits are also written to the local cache, so this holds every task from the run
-      - name: Save Turborepo cache for fork builds
+      # 远程缓存命中也会写入本地缓存，因此这里包含本次运行的所有任务
+      - name: 为 fork 构建保存 Turborepo 缓存
         if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:

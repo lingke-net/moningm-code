@@ -33,7 +33,7 @@
 				<label class="text-md font-semibold text-contrast">{{
 					formatMessage(messages.securityCheckLabel)
 				}}</label>
-				<Turnstile ref="captcha" v-model="token" />
+				<Geetest ref="captcha" v-model="token" />
 			</div>
 
 			<Button
@@ -104,7 +104,7 @@ import {
 } from '@modrinth/ui'
 
 import AuthCard from '@/components/ui/auth/AuthCard.vue'
-import Turnstile from '@/components/ui/auth/Turnstile.vue'
+import Geetest, { type GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 import { authQueryString, getAuthErrorMessage } from '@/composables/auth-form.ts'
 import { useAuthNavigation, useAuthPageTitle, useAuthRoute } from '@/composables/auth-modal.ts'
 
@@ -198,14 +198,14 @@ const captcha = ref<{ reset?: () => void } | null>(null)
 const { data: globals } = useGlobals()
 
 const email = ref('')
-const token = ref('')
+const token = ref<GeetestValidate | null>(null)
 
 async function recovery() {
 	startLoading()
 	try {
 		await client.labrinth.auth_v2.resetPasswordBegin({
 			username: email.value,
-			challenge: token.value,
+			captcha: token.value,
 		})
 
 		addNotification({

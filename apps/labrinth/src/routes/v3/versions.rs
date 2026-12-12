@@ -394,6 +394,9 @@ pub struct EditVersion {
     #[serde(default)]
     pub minecraft_mod: Option<crate::models::exp::minecraft::ModVersionEdit>,
 
+    #[serde(default)]
+    pub app: Option<crate::models::exp::app::AppVersionEdit>,
+
     // Flattened loader fields
     // All other fields are Minecraft compatibility fields
     // These are flattened during serialization
@@ -719,6 +722,58 @@ pub(crate) async fn version_edit_in_transaction(
                 .internal_context(
                     "inserting database records for `version_edit_helper`",
                 )?;
+            }
+
+            if version_item.inner.components.app.is_some() {
+                if new_version.minecraft_mod.is_some()
+                    || !new_version.fields.is_empty()
+                {
+                    return Err(ApiError::Request(anyhow!(
+                        "app versions cannot specify Minecraft fields"
+                    )));
+                }
+                if new_loader_ids
+                    .as_ref()
+                    .is_some_and(|loader_ids| !loader_ids.is_empty())
+                {
+                    return Err(ApiError::Request(anyhow!(
+                        "app versions cannot specify loaders"
+                    )));
+                }
+            }
+
+            if let Some(edit) = new_version.app {
+                use crate::models::exp::component::ComponentEdit;
+
+                let Some(mut component) =
+                    version_item.inner.components.app.clone()
+                else {
+                    return Err(ApiError::Request(anyhow!(
+                        "cannot add an `app` component to a non-app version"
+                    )));
+                };
+                edit.apply_to(&mut component)
+                    .await
+                    .request_context("applying app version edit")?;
+                if component.device_systems.is_empty() {
+                    return Err(ApiError::Request(anyhow!(
+                        "app versions must support at least one device system"
+                    )));
+                }
+                component.device_systems.sort();
+                component.device_systems.dedup();
+                sqlx::query!(
+                    r#"
+                    UPDATE versions
+                    SET components = jsonb_set(COALESCE(components, '{}'::jsonb), '{app}', $2::jsonb)
+                    WHERE id = $1
+                    "#,
+                    version_id as database::models::ids::DBVersionId,
+                    sqlx::types::Json(component) as _
+                )
+                .execute(&mut *transaction)
+                .await
+                .internal_context("updating app version component")?;
             }
 
             if new_version.minecraft_mod.is_some()

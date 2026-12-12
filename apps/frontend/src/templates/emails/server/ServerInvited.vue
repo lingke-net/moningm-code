@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="You've been invited to a server"
 		:manual-links="[
-			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
+			{ link: 'https://moningm.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
 	>
@@ -19,7 +19,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		<Text class="text-base">
 			Modrinth user
 			<b
-				><VLink href="https://modrinth.com/user/{inviter.name}" class="text-green underline">
+				><VLink href="https://moningm.com/user/{inviter.name}" class="text-green underline">
 					{inviter.name}
 				</VLink></b
 			>
@@ -35,16 +35,16 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		</Section>
 
 		<Button
-			href="https://modrinth.com/dashboard/notifications"
+			href="https://moningm.com/dashboard/notifications"
 			target="_blank"
 			class="text-accentContrast inline-block rounded-[12px] bg-brand pb-3 pl-4 pr-4 pt-3 text-[14px] font-bold"
 		>
 			Review invitation
 		</Button>
 
-		<VLink href="https://modrinth.com/dashboard/notifications">
+		<VLink href="https://moningm.com/dashboard/notifications">
 			<Text class="text-muted mt-2 break-words text-xs font-bold"
-				>https://modrinth.com/dashboard/notifications</Text
+				>https://moningm.com/dashboard/notifications</Text
 			>
 		</VLink>
 

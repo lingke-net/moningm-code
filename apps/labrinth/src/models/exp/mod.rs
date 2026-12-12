@@ -12,6 +12,7 @@
 //! server address), but typically, the version will store this data in *version
 //! components*.
 
+pub mod app;
 pub mod base;
 pub mod compat;
 pub mod component;

@@ -11,7 +11,7 @@
 		@keyup.enter="onSubmit"
 	/>
 
-	<Turnstile v-if="captchaEnabled && showCaptcha" :ref="onSetCaptchaRef" v-model="tokenModel" />
+	<Geetest v-if="captchaEnabled && showCaptcha" :ref="onSetCaptchaRef" v-model="tokenModel" />
 
 	<Button
 		type="colored"
@@ -28,7 +28,7 @@
 import { KeyIcon, RightArrowIcon } from '@modrinth/assets'
 import { Button, commonMessages, Input, useVIntl } from '@modrinth/ui'
 
-import Turnstile from '@/components/ui/auth/Turnstile.vue'
+import Geetest, { type GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 
 interface Props {
 	inputId: string
@@ -47,6 +47,6 @@ const {
 } = defineProps<Props>()
 
 const passwordModel = defineModel<string>('password', { default: '' })
-const tokenModel = defineModel<string>('token', { default: '' })
+const tokenModel = defineModel<GeetestValidate | null>('token', { default: null })
 const { formatMessage } = useVIntl()
 </script>

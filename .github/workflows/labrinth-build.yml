@@ -1,144 +1,122 @@
-name: Labrinth Build
+name: 发布后端 Docker 镜像（Labrinth）
 
 on:
-  push:
-    branches:
-      - 'main'
-      - 'prod'
-    paths:
-      - .github/workflows/labrinth-build.yml
-      - 'apps/labrinth/**'
-      - 'packages/**'
-      - '!packages/api-client/**'
-      - '!packages/app-lib/**'
-      - Cargo.toml
-      - Cargo.lock
-  pull_request:
-    types: [opened, synchronize]
-    paths:
-      - .github/workflows/labrinth-build.yml
-      - 'apps/labrinth/**'
-      - 'packages/**'
-      - '!packages/api-client/**'
-      - '!packages/app-lib/**'
-      - Cargo.toml
-      - Cargo.lock
-  merge_group:
-    types: [checks_requested]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '镜像标签，例如 latest、v1.0.0 或日期'
+        required: true
+        default: 'latest'
+        type: string
+      push_latest:
+        description: '是否同时更新 latest 标签'
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  packages: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/prod' }}
+  group: 发布后端镜像-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
-  INTERNAL: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
-
-permissions: {}
+  IMAGE: ghcr.io/${{ github.repository_owner }}/moningm-labrinth
+  GIT_HASH: ${{ github.sha }}
+  RUST_MIN_STACK: '268435456'
 
 jobs:
-  build:
-    name: Build Labrinth
-    runs-on: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && 'namespace-profile-modrinth-labrinth' || 'namespace-profile-untrusted-large-amd64' }}
-    permissions:
-      contents: read
+  build-and-push:
+    name: 构建并发布 Labrinth 镜像
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    services:
+      postgres:
+        image: postgres:15-alpine
+        env:
+          POSTGRES_USER: labrinth
+          POSTGRES_PASSWORD: labrinth
+          POSTGRES_DB: labrinth
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U labrinth"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
     env:
-      SQLX_OFFLINE: 'true'
-      GIT_HASH: ${{ github.sha }}
-      SCCACHE_CACHE_SIZE: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && '20G' || '' }}
-      RUSTC_WRAPPER: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && 'sccache' || '' }}
-      RUST_MIN_STACK: '268435456'
+      DATABASE_URL: postgresql://labrinth:labrinth@127.0.0.1:5432/labrinth
     steps:
-      - name: Check out code
-        if: env.INTERNAL != 'true'
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 检出代码
+        uses: actions/checkout@v4 # zizmor: ignore[unpinned-uses]
         with:
           persist-credentials: false
 
-      - name: Check out code (Namespace)
-        if: env.INTERNAL == 'true'
-        uses: namespacelabs/nscloud-checkout-action@66f2dc6f6c42a8ac6c4e53473c4840006822831e # v9.0.1
+      - name: 安装系统构建依赖
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential cmake pkg-config libssl-dev protobuf-compiler libprotobuf-dev
 
-      - name: Setup Rust toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
+      - name: 安装 Rust 工具链
+        uses: dtolnay/rust-toolchain@stable # zizmor: ignore[unpinned-uses]
+
+      - name: 缓存 Rust 构建产物
+        uses: Swatinem/rust-cache@v2 # zizmor: ignore[unpinned-uses]
         with:
-          rustflags: ''
-          build-warnings: ''
-          cache: false
+          workspaces: '. -> target'
+          shared-key: labrinth-docker
 
-      - name: Setup mold
-        uses: rui314/setup-mold@339e96b4ff1f3bd865856ba4cbbe8818a7acb038 # v1 / Mold 3.0.0
+      - name: 安装 sqlx 命令行工具
+        run: cargo install sqlx-cli --no-default-features --features postgres,rustls --locked
 
-      - name: Setup sccache
-        uses: mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba # v0.0.11
+      - name: 创建数据库并执行迁移
+        working-directory: apps/labrinth
+        run: |
+          sqlx database create || true
+          sqlx migrate run
 
-      - name: Set up caches
-        if: env.INTERNAL == 'true'
-        uses: namespacelabs/nscloud-cache-action@1124a6f3ce44e5cf84cc22111530961f4d2a15f9 # v1.7.0
-        with:
-          cache: |
-            rust
-            apt
+      - name: 生成 SQLx 离线查询缓存
+        working-directory: apps/labrinth
+        run: cargo sqlx prepare -- --tests
 
-      - name: Configure sccache
-        if: env.INTERNAL == 'true'
-        run: nsc cache sccache setup --cache_name default >> "$GITHUB_ENV"
-
-      - name: Install build dependencies
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends cmake protobuf-compiler libprotobuf-dev
-
-      - name: Build labrinth
+      - name: 编译 Labrinth 发布版本
+        env:
+          SQLX_OFFLINE: 'true'
         run: cargo build --profile release-labrinth --package labrinth
 
-      - name: Stage Docker context
+      - name: 准备 Docker 构建上下文
         run: |
           mkdir -p apps/labrinth/docker-stage
           cp target/release-labrinth/labrinth apps/labrinth/docker-stage/labrinth
+          cp apps/labrinth/Dockerfile apps/labrinth/docker-stage/Dockerfile
           cp -r apps/labrinth/migrations apps/labrinth/docker-stage/migrations
           cp -r apps/labrinth/assets apps/labrinth/docker-stage/assets
 
-      - name: Upload Docker context
-        if: env.INTERNAL == 'true'
-        uses: namespace-actions/upload-artifact@f6ccaacc655aec41b93af180d1d7eef21af862d2 # v1.0.3
+      - name: 登录 GitHub 容器镜像仓库
+        uses: docker/login-action@v3 # zizmor: ignore[unpinned-uses]
         with:
-          name: labrinth-docker-context
-          retention-days: 1
-          path: apps/labrinth/docker-stage
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
-  docker-build:
-    needs: [build]
-    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
-    uses: SparkUniverse/workflows/.github/workflows/docker-build.yaml@main
-    permissions:
-      contents: read
-      packages: write
-    with:
-      image-name: labrinth
-      dockerfile-path: apps/labrinth/Dockerfile
-      artifacts-name: labrinth-docker-context
+      - name: 生成镜像标签
+        id: meta
+        uses: docker/metadata-action@v5 # zizmor: ignore[unpinned-uses]
+        with:
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=raw,value=${{ inputs.tag }}
+            type=raw,value=latest,enable=${{ inputs.push_latest }}
 
-  deploy:
-    needs: [docker-build]
-    if: ${{ github.ref == 'refs/heads/prod' }}
-    uses: SparkUniverse/workflows/.github/workflows/argo-update.yaml@main
-    permissions:
-      contents: read
-    secrets:
-      ARGOCD_DEPLOY_KEY: ${{ secrets.ARGOCD_DEPLOY_KEY }}
-    with:
-      application-set: labrinth
-      branch: ${{ github.ref == 'refs/heads/prod' && 'main' || 'develop' }}
-      environment-name: ${{ github.ref == 'refs/heads/prod' && 'production' || 'staging' }}
-
-  deploy-pinned:
-    needs: [docker-build]
-    if: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
-    uses: SparkUniverse/workflows/.github/workflows/argo-update.yaml@main
-    permissions:
-      contents: read
-    secrets:
-      ARGOCD_DEPLOY_KEY: ${{ secrets.ARGOCD_DEPLOY_KEY }}
-    with:
-      application-set: labrinth
-      image-tag: gh${{ github.run_id }}
-      pin: ${{ github.head_ref }}
-      require-pin: true
+      - name: 构建并推送镜像
+        uses: docker/build-push-action@v6 # zizmor: ignore[unpinned-uses]
+        with:
+          context: apps/labrinth/docker-stage
+          file: apps/labrinth/docker-stage/Dockerfile
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}

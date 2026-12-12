@@ -248,6 +248,7 @@ pub async fn version_create(
                     uploaded_images: legacy_create.uploaded_images,
                     ordering: legacy_create.ordering,
                     minecraft_mod: Some(component),
+                    app: None,
                     fields: HashMap::new(),
                 })
             }

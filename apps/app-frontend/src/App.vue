@@ -1873,7 +1873,7 @@ async function installUpdate() {
 setAppUpdateActions({
 	download: downloadAvailableUpdate,
 	install: installUpdate,
-	changelog: () => openUrl('https://modrinth.com/news/changelog?filter=app'),
+	changelog: () => openUrl('https://moningm.com/news/changelog?filter=app'),
 })
 
 async function openModrinthProjectLinkInApp(parsed) {

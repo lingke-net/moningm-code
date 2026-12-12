@@ -5,9 +5,7 @@
 #
 # 使用方法：
 #   1. 把本文件放到你的 Fork 仓库的 .github/workflows/release-frontend.yml
-#   2. 发布方式二选一：
-#      a. 推一个版本 tag：git tag v0.1.0 && git push origin v0.1.0
-#      b. Actions 页面手动运行 "Release Knossos frontend"，填版本号（如 v0.1.0）
+#   2. 在 Actions 页面手动运行「发布 Knossos 前端编译产物」，填版本号（如 v0.1.0）
 #   3. 构建完成后，仓库 Releases 页面会出现对应版本，
 #      附件 knossos-frontend-<版本号>.tar.gz 即编译产物，
 #      解压后 `node .output/server/index.mjs` 运行
@@ -18,12 +16,9 @@
 # 状态数据（分类/加载器等标签），所以构建当时 Labrinth 必须公网可达；
 # API 地址会写进产物，换域名需要重新发布一版。
 
-name: Release Knossos frontend
+name: 发布 Knossos 前端编译产物
 
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
     inputs:
       version:
@@ -59,13 +54,13 @@ jobs:
           echo "版本：$VERSION"
           echo "API 地址：$BASE_URL"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4 # zizmor: ignore[unpinned-uses]
 
       - name: 安装 pnpm（版本读 package.json 的 packageManager）
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v4 # zizmor: ignore[unpinned-uses]
 
       - name: 安装 Node.js 24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v4 # zizmor: ignore[unpinned-uses]
         with:
           node-version: 24
           cache: pnpm
@@ -85,7 +80,7 @@ jobs:
           ls -lh "knossos-frontend-${VERSION}.tar.gz"
 
       - name: 发布到 GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v2 # zizmor: ignore[unpinned-uses]
         with:
           tag_name: ${{ env.VERSION }}
           name: Knossos frontend ${{ env.VERSION }}

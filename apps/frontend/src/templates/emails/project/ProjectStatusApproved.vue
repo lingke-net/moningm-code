@@ -9,7 +9,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		title="Your project, {project.name}, has been approved 🎉"
 		:manual-links="[
 			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
-			{ link: 'https://modrinth.com/legal/rules', label: 'Community Guidelines' },
+			{ link: 'https://moningm.com/legal/rules', label: 'Community Guidelines' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
 	>

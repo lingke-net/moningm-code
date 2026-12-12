@@ -3033,7 +3033,7 @@
     "defaultMessage": "Moderátor"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth tým"
+    "defaultMessage": "Moningm tým"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Čekající"
@@ -5295,10 +5295,10 @@
     "defaultMessage": "Podporovatel Pride sbírky"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Tento uživatel pracuje pro Modrinth."
+    "defaultMessage": "Tento uživatel pracuje pro Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth tým"
+    "defaultMessage": "Moningm tým"
   },
   "version.content.name": {
     "defaultMessage": "Název"

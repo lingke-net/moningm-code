@@ -21,10 +21,16 @@
 					/>
 				</template>
 				<div v-else-if="isError" class="flex flex-col gap-3 p-4">
-					<p class="m-0 text-red" role="alert">Could not load project data</p>
-					<Button class="w-fit" @click="() => refetch()">Retry</Button>
+					<p class="m-0 text-red" role="alert">
+						{{ t('project-review.message-thread.load-error', '无法加载项目数据') }}
+					</p>
+					<Button class="w-fit" @click="() => refetch()">
+						{{ t('project-review.message-thread.retry', '重试') }}
+					</Button>
 				</div>
-				<p v-else class="m-0 p-4 text-secondary" role="status">Loading...</p>
+				<p v-else class="m-0 p-4 text-secondary" role="status">
+					{{ t('project-review.message-thread.loading', '加载中……') }}
+				</p>
 			</div>
 		</div>
 		<MessageBox v-if="thread" ref="messageBox" class="[&_.markdown-body]:text-xs" />
@@ -48,12 +54,14 @@ import { useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, ref, watch } from 'vue'
 
 import ThreadTimeline from '~/components/ui/thread/ThreadTimeline.vue'
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { injectProjectReviewPageContext } from '~/providers/project-review'
 
 import ImageViewerActions from '../image-viewer-actions.vue'
 import { injectReviewShortcuts } from '../shortcuts'
 import MessageBox from './message-box.vue'
 
+const t = useModerationChinese()
 const {
 	threadQuery,
 	pixelated,
@@ -74,7 +82,7 @@ async function openImage(image: { src: string; alt: string; element: HTMLImageEl
 		{
 			id: image.src,
 			src: image.src,
-			alt: image.alt || `Image ${1}`,
+			alt: image.alt || t('project-review.message-thread.image-alt', '图片 {index}', { index: 1 }),
 		},
 	]
 	await nextTick()

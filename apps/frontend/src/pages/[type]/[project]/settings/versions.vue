@@ -103,7 +103,7 @@
 							label: formatMessage(messages.copyLinkOption),
 							action: () =>
 								copyToClipboard(
-									`https://modrinth.com/${project.project_type}/${
+									`https://moningm.com/${project.project_type}/${
 										project.slug ? project.slug : project.id
 									}/version/${encodeURI(version.displayUrlEnding ? version.displayUrlEnding : version.id)}`,
 								),

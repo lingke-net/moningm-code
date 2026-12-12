@@ -1,130 +1,102 @@
-name: Frontend Docker
+name: 发布前端 Docker 镜像（Knossos）
 
 on:
-  push:
-    branches:
-      - main
-      - prod
-    paths:
-      - 'apps/frontend/**/*'
-      - 'packages/ui/**/*'
-      - 'packages/utils/**/*'
-      - 'packages/assets/**/*'
-      - 'packages/moderation/**/*'
-      - 'packages/api-client/**/*'
-      - 'packages/blog/**/*'
-      - '**/pnpm-*.yaml'
-      - .github/workflows/frontend-docker.yml
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '镜像标签，例如 latest、v1.0.0 或日期'
+        required: true
+        default: 'latest'
+        type: string
+      api_base_url:
+        description: 'Labrinth API 地址（带 /v2/ 结尾），留空则使用仓库变量或默认值'
+        required: false
+        default: ''
+        type: string
+      push_latest:
+        description: '是否同时更新 latest 标签'
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  packages: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/prod' }}
+  group: 发布前端镜像-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
-  TURBO_TELEMETRY_DISABLED: 1
-  pnpm_config_color: always
-
-permissions: {}
+  IMAGE: ghcr.io/${{ github.repository_owner }}/moningm-frontend
 
 jobs:
-  build:
-    name: Build frontend
-    runs-on: namespace-profile-modrinth-frontend
-    permissions:
-      contents: read
+  build-and-push:
+    name: 构建并发布前端镜像
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      NITRO_PRESET: node-server
+      NODE_ENV: production
+      BASE_URL: ${{ inputs.api_base_url || vars.API_BASE_URL || 'https://api.moningm.com/v2/' }}
+      BROWSER_BASE_URL: ${{ inputs.api_base_url || vars.API_BASE_URL || 'https://api.moningm.com/v2/' }}
+      PYRO_BASE_URL: ${{ vars.PYRO_BASE_URL || 'https://archon.moningm.com/' }}
+      SHARED_INSTANCES_API_BASE_URL: ${{ vars.SHARED_INSTANCES_API_BASE_URL || 'https://shared-instances.moningm.com' }}
+      STRIPE_PUBLISHABLE_KEY: ${{ vars.STRIPE_PUBLISHABLE_KEY }}
     steps:
-      - name: Checkout code
-        uses: namespacelabs/nscloud-checkout-action@66f2dc6f6c42a8ac6c4e53473c4840006822831e # v9.0.1
+      - name: 检出代码
+        uses: actions/checkout@v4 # zizmor: ignore[unpinned-uses]
 
-      - name: Configure environment
-        id: meta
-        env:
-          REF: ${{ github.ref }}
-        run: |
-          if [ "$REF" = "refs/heads/main" ]; then
-            echo "env=staging" >> $GITHUB_OUTPUT
-          else
-            echo "env=production" >> $GITHUB_OUTPUT
-          fi
+      - name: 安装 pnpm
+        uses: pnpm/action-setup@v4 # zizmor: ignore[unpinned-uses]
 
-      - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4 # zizmor: ignore[unpinned-uses]
         with:
-          node-version-file: .nvmrc
-          package-manager-cache: false
+          node-version: 24
+          cache: pnpm
 
-      - name: Enable Corepack
-        run: corepack enable
+      - name: 安装依赖
+        run: pnpm install --frozen-lockfile
 
-      - name: Set up caches
-        uses: namespacelabs/nscloud-cache-action@1124a6f3ce44e5cf84cc22111530961f4d2a15f9 # v1.7.0
-        with:
-          cache: |
-            pnpm
+      - name: 生成国际化覆盖率文件
+        run: pnpm i18n:coverage
 
-      - name: Set up Turborepo caching
-        uses: namespace-actions/setup-turbocache@3b82149ffb545cab670093f13bc0bad156917e18 # v0.0.4
-
-      - name: Inject build variables
-        working-directory: ./apps/frontend
-        env:
-          DEPLOY_ENV: ${{ steps.meta.outputs.env }}
+      - name: 显示前端构建参数
         run: |
-          if [ "$DEPLOY_ENV" == "staging" ]; then
-            echo "Injecting staging variables from wrangler.jsonc..."
-            jq -r '.env.staging.vars | to_entries[] | "\(.key)=\(.value)"' wrangler.jsonc >> $GITHUB_ENV
-          else
-            echo "Injecting production variables from wrangler.jsonc..."
-            jq -r '.vars | to_entries[] | "\(.key)=\(.value)"' wrangler.jsonc >> $GITHUB_ENV
-          fi
+          echo "镜像标签：${{ inputs.tag }}"
+          echo "Labrinth API 地址：$BASE_URL"
 
-      - name: Install dependencies
-        working-directory: ./apps/frontend
-        run: pnpm install
+      - name: 构建前端生产产物
+        run: pnpm --filter @modrinth/frontend build
 
-      - name: Build frontend
-        run: pnpm web:build
-        env:
-          NITRO_PRESET: node_cluster
-          BUILD_ENV: ${{ steps.meta.outputs.env }}
-          CF_PAGES_BRANCH: ${{ github.ref_name }}
-          CF_PAGES_COMMIT_SHA: ${{ github.sha }}
-
-      - name: Stage Docker context
+      - name: 准备 Docker 构建上下文
         run: |
           mkdir -p apps/frontend/docker-stage
           cp -r apps/frontend/.output apps/frontend/docker-stage/.output
+          cp apps/frontend/Dockerfile apps/frontend/docker-stage/Dockerfile
 
-      - name: Upload Docker context
-        uses: namespace-actions/upload-artifact@f6ccaacc655aec41b93af180d1d7eef21af862d2 # v1.0.3
+      - name: 登录 GitHub 容器镜像仓库
+        uses: docker/login-action@v3 # zizmor: ignore[unpinned-uses]
         with:
-          name: frontend-docker-context
-          retention-days: 1
-          path: apps/frontend/docker-stage
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
-  docker-build:
-    needs: [build]
-    uses: SparkUniverse/workflows/.github/workflows/docker-build.yaml@main
-    permissions:
-      contents: read
-      packages: write
-    with:
-      image-name: frontend
-      dockerfile-path: apps/frontend/Dockerfile
-      artifacts-name: frontend-docker-context
-
-  deploy:
-    name: Roll out to Magic Containers
-    needs: [docker-build]
-    if: ${{ github.ref == 'refs/heads/prod' && github.event_name == 'push' }}
-    runs-on: namespace-profile-tiny-arm64
-    permissions:
-      contents: read
-    steps:
-      - name: Update container image
-        uses: BunnyWay/actions/container-update-image@931a74b9c45ea9f9f01435fbbf1649830e67d3b3 # main
+      - name: 生成镜像标签
+        id: meta
+        uses: docker/metadata-action@v5 # zizmor: ignore[unpinned-uses]
         with:
-          api_key: ${{ secrets.BUNNY_API_KEY }}
-          app_id: ${{ vars.BUNNY_FRONTEND_APP_ID }}
-          container: app
-          image_tag: gh${{ github.run_id }}
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=raw,value=${{ inputs.tag }}
+            type=raw,value=latest,enable=${{ inputs.push_latest }}
+
+      - name: 构建并推送镜像
+        uses: docker/build-push-action@v6 # zizmor: ignore[unpinned-uses]
+        with:
+          context: apps/frontend/docker-stage
+          file: apps/frontend/docker-stage/Dockerfile
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}

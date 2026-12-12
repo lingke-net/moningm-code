@@ -5,7 +5,7 @@ use futures::TryStreamExt;
 use heck::ToKebabCase;
 use itertools::Itertools;
 use regex::Regex;
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeSet, HashMap, HashSet};
 use std::sync::LazyLock;
 use tracing::{info, warn};
 
@@ -17,7 +17,7 @@ use crate::database::models::{
 use crate::models::disclosures::ProjectDisclosure;
 use crate::models::exp;
 use crate::models::ids::{ProjectId, VersionId};
-use crate::models::projects::DependencyType;
+use crate::models::projects::{DependencyType, VersionStatus};
 use crate::models::v2::projects::LegacyProject;
 use crate::routes::v2_reroute;
 use crate::search::{
@@ -204,7 +204,7 @@ async fn build_search_documents(
         .iter()
         .map(|project| (ProjectId::from(project.id), &project.components))
         .collect::<Vec<_>>();
-    let project_query_context =
+    let mut project_query_context =
         exp::project::fetch_query_context(&project_components, pool, redis)
             .await
             .context("failed to fetch query context")?;
@@ -339,6 +339,23 @@ async fn build_search_documents(
 
     info!("Indexing local versions!");
     let mut versions = load_project_versions(pool, project_ids.clone()).await?;
+    project_query_context.app_device_systems = versions
+        .iter()
+        .filter_map(|(project_id, versions)| {
+            let device_systems = versions
+                .iter()
+                .filter(|version| version.status.is_listed())
+                .filter_map(|version| version.components.app.as_ref())
+                .flat_map(|app| app.device_systems.iter().copied())
+                .collect::<BTreeSet<_>>();
+            (!device_systems.is_empty()).then(|| {
+                (
+                    ProjectId::from(*project_id),
+                    device_systems.into_iter().collect(),
+                )
+            })
+        })
+        .collect::<HashMap<ProjectId, Vec<exp::app::DeviceSystem>>>();
 
     info!("Indexing local org owners!");
 
@@ -560,6 +577,21 @@ async fn build_search_documents(
             .collect::<Vec<_>>();
 
         let versions = versions.remove(&project.id).unwrap_or_default();
+        let mut app_device_systems = versions
+            .iter()
+            .filter(|version| version.status.is_listed())
+            .filter_map(|version| version.components.app.as_ref())
+            .flat_map(|app| app.device_systems.iter().copied())
+            .collect::<Vec<_>>();
+        app_device_systems.sort();
+        app_device_systems.dedup();
+        project_categories.extend(
+            app_device_systems
+                .iter()
+                .map(|device_system| device_system.as_str().to_owned()),
+        );
+        project_categories.sort();
+        project_categories.dedup();
         let latest_version = versions.iter().max_by(|a, b| {
             a.date_published
                 .cmp(&b.date_published)
@@ -570,6 +602,16 @@ async fn build_search_documents(
             minecraft_search_fields(versions.iter().filter_map(|version| {
                 version.components.minecraft_mod.as_ref()
             }));
+        if !app_device_systems.is_empty() {
+            loader_fields.insert(
+                "device_systems".to_owned(),
+                search_strings(
+                    app_device_systems
+                        .iter()
+                        .map(|device_system| device_system.as_str()),
+                ),
+            );
+        }
         let project_environment = versions.iter().rev().find_map(|version| {
             version.components.minecraft_mod.as_ref()?.environment
         });
@@ -603,6 +645,17 @@ async fn build_search_documents(
 
             let minecraft = version.components.minecraft_mod.as_ref();
             let mut fields = minecraft_search_fields(minecraft.into_iter());
+            let app = version.components.app.as_ref();
+            if let Some(app) = app {
+                fields.insert(
+                    "device_systems".to_owned(),
+                    search_strings(
+                        app.device_systems
+                            .iter()
+                            .map(|device_system| device_system.as_str()),
+                    ),
+                );
+            }
             let mut version_project_types = version.project_types.clone();
             exp::compat::correct_project_types(
                 &project.components,
@@ -617,6 +670,13 @@ async fn build_search_documents(
             // The loaders are kept in the project document's aggregated loader fields as well, so that no information is lost on retrieval.
             let mut version_categories = project_categories.clone();
             version_categories.extend(version.loaders.iter().cloned());
+            if let Some(app) = app {
+                version_categories.extend(
+                    app.device_systems
+                        .iter()
+                        .map(|device_system| device_system.as_str().to_owned()),
+                );
+            }
             let mrpack_loaders = fields
                 .get("mrpack_loaders")
                 .into_iter()
@@ -656,6 +716,7 @@ async fn build_search_documents(
                     field.as_str(),
                     "environment"
                         | "game_versions"
+                        | "device_systems"
                         | "client_side"
                         | "server_side"
                 )
@@ -818,6 +879,7 @@ struct PartialVersion {
     project_types: Vec<String>,
     components: exp::version::VersionSerial,
     date_published: DateTime<Utc>,
+    status: VersionStatus,
 }
 
 async fn load_project_versions(
@@ -826,10 +888,15 @@ async fn load_project_versions(
 ) -> Result<HashMap<DBProjectId, Vec<PartialVersion>>> {
     let versions: HashMap<
         DBProjectId,
-        Vec<(DBVersionId, DateTime<Utc>, exp::version::VersionSerial)>,
+        Vec<(
+            DBVersionId,
+            DateTime<Utc>,
+            exp::version::VersionSerial,
+            String,
+        )>,
     > = sqlx::query!(
         r#"
-        SELECT v.id, v.mod_id, v.date_published,
+        SELECT v.id, v.mod_id, v.date_published, v.status,
 			v.components AS "components!: sqlx::types::Json<exp::version::VersionSerial>"
         FROM versions v
         WHERE mod_id = ANY($1)
@@ -841,13 +908,19 @@ async fn load_project_versions(
         HashMap::new(),
         |mut acc: HashMap<
             DBProjectId,
-            Vec<(DBVersionId, DateTime<Utc>, exp::version::VersionSerial)>,
+            Vec<(
+                DBVersionId,
+                DateTime<Utc>,
+                exp::version::VersionSerial,
+                String,
+            )>,
         >,
          m| {
             acc.entry(DBProjectId(m.mod_id)).or_default().push((
                 DBVersionId(m.id),
                 m.date_published,
                 m.components.0,
+                m.status,
             ));
             async move { Ok(acc) }
         },
@@ -865,7 +938,7 @@ async fn load_project_versions(
     let all_version_ids = versions
         .values()
         .flat_map(|version_ids| version_ids.iter())
-        .map(|(version_id, _, _)| version_id.0)
+        .map(|(version_id, _, _, _)| version_id.0)
         .collect::<Vec<i64>>();
 
     let loaders_ptypes: DashMap<DBVersionId, VersionLoaderData> = sqlx::query!(
@@ -901,7 +974,7 @@ async fn load_project_versions(
     let mut res_versions: HashMap<DBProjectId, Vec<PartialVersion>> =
         HashMap::new();
     for (project_id, version_ids) in &versions {
-        for (version_id, date_published, components) in version_ids {
+        for (version_id, date_published, components, status) in version_ids {
             // Extract version-specific data fetched
             // We use 'remove' as every version is only in the map once
             let version_loader_data = loaders_ptypes
@@ -918,6 +991,7 @@ async fn load_project_versions(
                     project_types: version_loader_data.project_types,
                     components: components.clone(),
                     date_published: *date_published,
+                    status: VersionStatus::from_string(status),
                 });
         }
     }

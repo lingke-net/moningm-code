@@ -1,11 +1,15 @@
 <template>
 	<div class="review-details -mt-1 min-w-0 pb-10 text-sm text-secondary">
-		<p v-if="isLoading" role="status" class="m-0">Loading...</p>
+		<p v-if="isLoading" role="status" class="m-0">
+			{{ t('project-review.project-info.loading', '加载中……') }}
+		</p>
 		<div v-else-if="error" role="alert">
-			<p class="m-0">Could not load project data</p>
-			<Button @click="refresh">Retry</Button>
+			<p class="m-0">{{ t('project-review.project-info.load-error', '无法加载项目数据') }}</p>
+			<Button @click="refresh">{{ t('project-review.project-info.retry', '重试') }}</Button>
 		</div>
-		<p v-else-if="!project" class="m-0">No project selected</p>
+		<p v-else-if="!project" class="m-0">
+			{{ t('project-review.project-info.no-project-selected', '未选择项目') }}
+		</p>
 		<template v-else>
 			<Title />
 			<Slug />
@@ -25,6 +29,7 @@
 <script setup lang="ts">
 import { Button } from '@modrinth/ui'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { injectProjectReviewPageContext } from '~/providers/project-review'
 
 import Members from './members/index.vue'
@@ -39,6 +44,7 @@ import Summary from './project/summary.vue'
 import Tags from './project/tags.vue'
 import Title from './project/title.vue'
 
+const t = useModerationChinese()
 const { project, isLoading, error, refresh } = injectProjectReviewPageContext()
 </script>
 

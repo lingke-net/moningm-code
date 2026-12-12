@@ -31,7 +31,7 @@ const shouldShowBanner = computed(
 )
 
 async function openPrideFundraiser() {
-	await openUrl('https://modrinth.com/pride?from=app')
+	await openUrl('https://moningm.com/pride?from=app')
 }
 
 function dismissBanner() {

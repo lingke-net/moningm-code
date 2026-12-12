@@ -3612,7 +3612,7 @@
     "defaultMessage": "Модератор"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "На розгляді"
@@ -8565,16 +8565,16 @@
     "defaultMessage": "Підтримувач збору місяця гордості"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Цей користувач працює на Modrinth."
+    "defaultMessage": "Цей користувач працює на Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "user.role.moderator": {
     "defaultMessage": "Модератор умісту"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Назва"

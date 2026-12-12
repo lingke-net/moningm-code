@@ -48,7 +48,7 @@
 						{{ formatMessage(messages.newServerButton) }}
 					</Button>
 					<AutoLink
-						to="https://modrinth.com/hosting"
+						to="https://moningm.com/hosting"
 						target="_blank"
 						class="flex items-center gap-1 hover:brightness-125 font-semibold"
 					>

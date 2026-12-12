@@ -16,10 +16,13 @@
 import { EditIcon } from '@modrinth/assets'
 import { computed, ref } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
+
 import { useReviewInteraction } from '../../shortcuts'
 
 const props = defineProps<{ section: string }>()
 const emit = defineEmits<{ click: [] }>()
+const t = useModerationChinese()
 const button = ref<HTMLButtonElement>()
 useReviewInteraction({
 	element: () => button.value?.closest<HTMLElement>('.editable-review-section'),
@@ -27,7 +30,9 @@ useReviewInteraction({
 	editable: () => !!button.value && !button.value.disabled,
 })
 
-const label = computed(() => `Edit ${props.section}`)
+const label = computed(() =>
+	t('project-review.edit-section', '编辑{section}', { section: props.section }),
+)
 </script>
 
 <style scoped>

@@ -404,7 +404,7 @@ function getTypeIcon(type: string) {
 
 function sourceProjectLink(project: ContentCardProject) {
 	const projectId = project.slug ?? project.id
-	const url = `https://modrinth.com/modpack/${encodeURIComponent(projectId)}`
+	const url = `https://moningm.com/modpack/${encodeURIComponent(projectId)}`
 	return pageContext ? () => pageContext.openExternalUrl(url) : url
 }
 

@@ -3,6 +3,10 @@ import { computed } from 'vue'
 
 import { injectModrinthClient } from '#ui/providers'
 
+interface CaptchaGlobals {
+	captcha_id?: string
+}
+
 export function useGlobals() {
 	const client = injectModrinthClient()
 
@@ -12,10 +16,15 @@ export function useGlobals() {
 		staleTime: 1000 * 60 * 5,
 	})
 
-	const data = computed(() => ({
-		...query.data.value,
-		captcha_enabled: query.data.value?.captcha_enabled ?? true,
-	}))
+	const data = computed(() => {
+		const globals = query.data.value as (typeof query.data.value & CaptchaGlobals) | undefined
+
+		return {
+			...globals,
+			captcha_enabled: globals?.captcha_enabled ?? true,
+			captcha_id: globals?.captcha_id,
+		}
+	})
 
 	return { ...query, data }
 }

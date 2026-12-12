@@ -313,7 +313,7 @@ function cancelAddAccount() {
 	addingAccount.value = false
 	email.value = ''
 	password.value = ''
-	token.value = ''
+	token.value = null
 }
 
 const twoFactorInput = ref<InstanceType<typeof TwoFactorAuthCodeInput>>()

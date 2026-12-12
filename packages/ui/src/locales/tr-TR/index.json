@@ -3081,7 +3081,7 @@
     "defaultMessage": "Moderatör"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth Ekibi"
+    "defaultMessage": "Moningm Ekibi"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Beklemede"
@@ -6783,16 +6783,16 @@
     "defaultMessage": "Onur Ayı Bağış Toplama Etkinliği Destekçisi"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Bu kullanıcı Modrinth'te çalışıyor."
+    "defaultMessage": "Bu kullanıcı Moningm'te çalışıyor."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth Ekibi"
+    "defaultMessage": "Moningm Ekibi"
   },
   "user.role.moderator": {
     "defaultMessage": "İçerik Moderatörü"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth Ekibi"
+    "defaultMessage": "Moningm Ekibi"
   },
   "version.content.name": {
     "defaultMessage": "İsim"

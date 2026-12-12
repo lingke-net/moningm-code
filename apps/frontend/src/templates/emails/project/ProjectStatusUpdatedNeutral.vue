@@ -8,7 +8,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="Your project, {project.name}, status has been updated"
 		:manual-links="[
-			{ link: 'https://modrinth.com/legal/rules', label: 'Community Guidelines' },
+			{ link: 'https://moningm.com/legal/rules', label: 'Community Guidelines' },
 			{
 				link: 'https://moningm.com/project/{project.id}/moderation',
 				label: 'Your project\'s moderation thread',

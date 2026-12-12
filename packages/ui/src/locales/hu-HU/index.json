@@ -3234,7 +3234,7 @@
     "defaultMessage": "Moderátor"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth Csapat"
+    "defaultMessage": "Moningm Csapat"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Függőben"
@@ -7527,16 +7527,16 @@
     "defaultMessage": "A Pride jótékonysági akció támogatója"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Ez a felhasználó a Modrinthnál dolgozik."
+    "defaultMessage": "Ez a felhasználó a Moningmnál dolgozik."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "A Modrinth-csapat"
+    "defaultMessage": "A Moningm-csapat"
   },
   "user.role.moderator": {
     "defaultMessage": "Tartalommoderátor"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth Csapattag"
+    "defaultMessage": "Moningm Csapattag"
   },
   "version.content.name": {
     "defaultMessage": "Név"

@@ -37,6 +37,7 @@ import {
 } from '@modrinth/ui'
 
 import CreateAccountView from '@/components/ui/auth/CreateAccount.vue'
+import type { GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 import LauncherOpening from '@/components/ui/auth/LauncherOpening.vue'
 import SignUpView from '@/components/ui/auth/SignUp.vue'
 import {
@@ -113,7 +114,7 @@ const email = ref('')
 const password = ref('')
 const dateOfBirth = ref('')
 const username = ref('')
-const token = ref('')
+const token = ref<GeetestValidate | null>(null)
 const subscribe = ref(false)
 const USERNAME_MAX_LENGTH = 39
 const MAX_USERNAME_SUFFIX_RETRIES = 10
@@ -126,7 +127,7 @@ async function continueWithEmail() {
 	try {
 		const generatedUsername = await findAvailableGeneratedUsername()
 
-		token.value = ''
+		token.value = null
 		username.value = generatedUsername
 		isCreateAccountStep.value = true
 	} catch (err) {
@@ -223,7 +224,7 @@ async function createAccount(accountConsent: boolean) {
 			username: username.value.trim() || generateUsernameFromEmail(email.value),
 			password: password.value,
 			email: email.value,
-			challenge: token.value,
+			captcha: token.value,
 			sign_up_newsletter: subscribe.value,
 			account_consent: accountConsent,
 			app_session: isProtocolV2,

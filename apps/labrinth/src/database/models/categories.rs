@@ -7,7 +7,7 @@ use xredis::RedisPool;
 use super::ids::*;
 use serde::{Deserialize, Serialize};
 
-const TAGS_NAMESPACE: &str = "tags:v4";
+const TAGS_NAMESPACE: &str = "tags:v5";
 
 pub struct ProjectType {
     pub id: ProjectTypeId,

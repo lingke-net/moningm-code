@@ -2,6 +2,7 @@
 
 use crate::models::exp::ProjectSerial;
 
+const APP: &str = "app";
 const MODPACK: &str = "modpack";
 const MINECRAFT_JAVA_SERVER: &str = "minecraft_java_server";
 
@@ -15,6 +16,10 @@ pub fn correct_project_types(
     components: &ProjectSerial,
     project_types: &mut Vec<String>,
 ) {
+    if components.app.is_some() {
+        project_types.clear();
+        project_types.push(APP.into());
+    }
     if components.minecraft_server.is_some() {
         // remove modpack type to reduce burden on frontend
         project_types.retain(|t| t != MODPACK);
@@ -24,8 +29,12 @@ pub fn correct_project_types(
 
 #[cfg(test)]
 mod tests {
-    use super::{MINECRAFT_JAVA_SERVER, MODPACK, correct_project_types};
-    use crate::models::exp::{ProjectSerial, minecraft::ServerProject};
+    use super::{
+        APP, MINECRAFT_JAVA_SERVER, MODPACK, correct_project_types,
+    };
+    use crate::models::exp::{
+        ProjectSerial, app::AppProject, minecraft::ServerProject,
+    };
 
     fn server_components() -> ProjectSerial {
         ProjectSerial {
@@ -67,5 +76,18 @@ mod tests {
         correct_project_types(&components, &mut project_types);
 
         assert_eq!(project_types, expected);
+    }
+
+    #[test]
+    fn app_component_replaces_other_project_types() {
+        let components = ProjectSerial {
+            app: Some(AppProject {}),
+            ..ProjectSerial::default()
+        };
+        let mut project_types = vec!["mod".to_string(), MODPACK.to_string()];
+
+        correct_project_types(&components, &mut project_types);
+
+        assert_eq!(project_types, vec![APP.to_string()]);
     }
 }

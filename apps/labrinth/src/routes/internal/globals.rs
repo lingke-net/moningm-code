@@ -29,6 +29,8 @@ pub struct Globals {
     /// In production, this will always be true. On local testing builds, this
     /// will always be false.
     pub captcha_enabled: bool,
+    /// Public GeeTest v4 captcha id used by the web client.
+    pub captcha_id: String,
     /// Maximum project icon upload size, in bytes.
     pub max_project_icon_size: usize,
     /// Maximum user avatar upload size, in bytes.
@@ -47,8 +49,9 @@ pub(crate) static GLOBALS: LazyLock<Globals> = LazyLock::new(|| Globals {
     tax_compliance_thresholds: [(2025, 600), (2026, 2000)]
         .into_iter()
         .collect(),
-    captcha_enabled: !ENV.TURNSTILE_SECRET.is_empty()
-        && ENV.TURNSTILE_SECRET != "none",
+    captcha_enabled: !ENV.GEETEST_CAPTCHA_KEY.is_empty()
+        && ENV.GEETEST_CAPTCHA_KEY != "none",
+    captcha_id: ENV.GEETEST_CAPTCHA_ID.clone(),
     max_project_icon_size: 2 * 1024 * 1024,
     max_user_icon_size: 2 * 1024 * 1024,
     max_organization_icon_size: 512 * 1024,

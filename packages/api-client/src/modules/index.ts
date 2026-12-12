@@ -28,6 +28,8 @@ import {
 	LabrinthVersionsV2Module,
 	LabrinthVersionsV3Module,
 } from './labrinth'
+import { LabrinthAdminProjectsInternalModule } from './labrinth/admin/projects/internal'
+import { LabrinthAdminUsersInternalModule } from './labrinth/admin/users/internal'
 import { LabrinthAnalyticsInternalModule } from './labrinth/analytics/internal'
 import { LabrinthAnalyticsV3Module } from './labrinth/analytics/v3'
 import { LabrinthAttributionInternalModule } from './labrinth/attribution/internal'
@@ -60,6 +62,8 @@ import { LabrinthReportsV3Module } from './labrinth/reports/v3'
 import { LabrinthServerPingInternalModule } from './labrinth/server-ping/internal'
 import { LabrinthSessionsV2Module } from './labrinth/sessions/v2'
 import { LabrinthStateModule } from './labrinth/state'
+import { LabrinthSyncInternalModule } from './labrinth/sync/internal'
+import { LabrinthSyncV3Module } from './labrinth/sync/v3'
 import { LabrinthTagsV2Module } from './labrinth/tags/v2'
 import { LabrinthTeamsV2Module } from './labrinth/teams/v2'
 import { LabrinthTeamsV3Module } from './labrinth/teams/v3'
@@ -116,6 +120,8 @@ export const MODULE_REGISTRY = {
 	kyros_flameanvil_v1: KyrosFlameAnvilV1Module,
 	kyros_logs_v1: KyrosLogsV1Module,
 	kyros_upload_sessions_v1: KyrosUploadSessionsV1Module,
+	labrinth_admin_projects_internal: LabrinthAdminProjectsInternalModule,
+	labrinth_admin_users_internal: LabrinthAdminUsersInternalModule,
 	labrinth_analytics_internal: LabrinthAnalyticsInternalModule,
 	labrinth_analytics_v3: LabrinthAnalyticsV3Module,
 	labrinth_auth_internal: LabrinthAuthInternalModule,
@@ -148,6 +154,8 @@ export const MODULE_REGISTRY = {
 	labrinth_server_ping_internal: LabrinthServerPingInternalModule,
 	labrinth_sessions_v2: LabrinthSessionsV2Module,
 	labrinth_state: LabrinthStateModule,
+	labrinth_sync_internal: LabrinthSyncInternalModule,
+	labrinth_sync_v3: LabrinthSyncV3Module,
 	labrinth_tags_v2: LabrinthTagsV2Module,
 	labrinth_teams_v2: LabrinthTeamsV2Module,
 	labrinth_teams_v3: LabrinthTeamsV3Module,

@@ -9,7 +9,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		title="Project ownership transferred"
 		:manual-links="[
 			{ link: 'https://moningm.com/project/{project.id}', label: 'Project page' },
-			{ link: 'https://modrinth.com/dashboard/notifications', label: 'Notification dashboard' },
+			{ link: 'https://moningm.com/dashboard/notifications', label: 'Notification dashboard' },
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
 		]"
 	>
@@ -36,7 +36,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 			has been successfully transferred to the Moningm {new_owner.type_capitalized}
 			<b
 				><VLink
-					href="https://modrinth.com/{new_owner.type}/{new_owner.name}"
+					href="https://moningm.com/{new_owner.type}/{new_owner.name}"
 					class="text-green underline"
 					>{new_owner.name}</VLink
 				></b

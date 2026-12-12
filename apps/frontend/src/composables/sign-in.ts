@@ -10,6 +10,7 @@ import { useQueryClient } from '@tanstack/vue-query'
 import type { ComputedRef, InjectionKey, Ref } from 'vue'
 import type { LocationQuery } from 'vue-router'
 
+import type { GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 import {
 	hydrateStoredAccounts,
 	isStoredAccountAuthMethod,
@@ -70,7 +71,7 @@ interface SignInContext {
 	globals: ReturnType<typeof useGlobals>['data']
 	email: Ref<string>
 	password: Ref<string>
-	token: Ref<string>
+	token: Ref<GeetestValidate | null>
 	beginPasswordSignIn: () => Promise<void>
 	begin2FASignIn: (code: string) => Promise<void>
 	beginPasskeySignin: () => Promise<void>
@@ -117,7 +118,7 @@ export function provideSignIn() {
 	const signInReady = ref(!isLauncherSignIn && !pendingLoginCode)
 	const email = ref('')
 	const password = ref('')
-	const token = ref('')
+	const token = ref<GeetestValidate | null>(null)
 
 	function isLauncherSignInMethod(value: unknown): value is StoredAccountAuthMethod {
 		return isStoredAccountAuthMethod(value) && value !== 'paypal'
@@ -347,7 +348,7 @@ export function provideSignIn() {
 			const res = await client.labrinth.auth_v2.login({
 				username: email.value,
 				password: password.value,
-				challenge: token.value,
+				captcha: token.value,
 				app_session: shouldRequestAppSession(),
 			})
 

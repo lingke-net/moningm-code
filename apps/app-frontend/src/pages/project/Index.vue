@@ -747,12 +747,12 @@ function handleAddServerToInstance() {
 function openProjectInBrowser() {
 	if (!data.value) return
 	const type = isServerProject.value ? 'project' : data.value.project_type
-	void openUrl(`https://modrinth.com/${type}/${data.value.slug}`)
+	void openUrl(`https://moningm.com/${type}/${data.value.slug}`)
 }
 
 function reportProject() {
 	if (!data.value) return
-	void openUrl(`https://modrinth.com/report?item=project&itemID=${data.value.id}`)
+	void openUrl(`https://moningm.com/report?item=project&itemID=${data.value.id}`)
 }
 
 async function fetchProjectData() {
@@ -1011,7 +1011,7 @@ const handleRightClick = (event) => {
 		},
 	])
 }
-const getProjectLink = (project) => `https://modrinth.com/${project.project_type}/${project.slug}`
+const getProjectLink = (project) => `https://moningm.com/${project.project_type}/${project.slug}`
 const openProjectLink = (project) => openUrl(getProjectLink(project))
 const copyProjectLink = (project) => navigator.clipboard.writeText(getProjectLink(project))
 </script>

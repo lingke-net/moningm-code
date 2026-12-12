@@ -60,7 +60,7 @@ const article = computed(() => ({
 const authorCount = computed(() => authors?.value?.length ?? 0)
 
 const articleTitle = computed(() => article.value.title)
-const articleUrl = computed(() => `https://modrinth.com/news/article/${route.params.slug}`)
+const articleUrl = computed(() => `https://moningm.com/news/article/${route.params.slug}`)
 
 const thumbnailPath = computed(() =>
 	article.value.thumbnail
@@ -161,7 +161,7 @@ onMounted(() => {
 						class="inline-flex items-center gap-1 font-semibold hover:underline hover:brightness-[--hover-brightness]"
 					>
 						<Avatar src="https://cdn.modrinth.com/modrinth-icon-96.webp" size="24px" />
-						Modrinth Team
+						Moningm Team
 					</nuxt-link>
 				</template>
 				<span class="hidden md:block">•</span>

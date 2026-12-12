@@ -5,20 +5,11 @@
 		</h2>
 
 		<Admonition type="warning" class="mb-4 mt-2">
-			{{ formatMessage(languageSelectorMessages.languageWarning, { platform }) }}
+			切换网站语言后，若一些内容译文暂缺，将以英文显示。本网站本地化工作尚在进行中，因此某些语言的部分内容可能仍显示为英文。
 		</Admonition>
 
 		<p class="m-0 mb-4 text-secondary">
-			<IntlFormatted
-				:message-id="languageSelectorMessages.languagesDescription"
-				:values="{ platform }"
-			>
-				<template #~crowdin-link="{ children }">
-					<AutoLink to="https://translate.modrinth.com" class="text-link">
-						<component :is="() => children" />
-					</AutoLink>
-				</template>
-			</IntlFormatted>
+			选择你偏好的网站语言。翻译工作由 Moningm 完成。
 		</p>
 
 		<LanguageSettingsSelector

@@ -486,6 +486,102 @@ services:
       # Delphi must send a message on a webhook to our backend,
       # so it must have access to our local network
       - 'host.docker.internal:host-gateway'
+  minio:
+    profiles:
+      - app
+    image: minio/minio:latest
+    container_name: labrinth-minio
+    command: server /data --console-address ":9001"
+    ports:
+      - '127.0.0.1:9002:9000'
+      - '127.0.0.1:9003:9001'
+    environment:
+      MINIO_ROOT_USER: minio
+      MINIO_ROOT_PASSWORD: minio12345
+    volumes:
+      - minio-data:/data
+  minio-init:
+    profiles:
+      - app
+    image: minio/mc:latest
+    container_name: labrinth-minio-init
+    depends_on:
+      minio:
+        condition: service_started
+    entrypoint: ['sh', '-ec']
+    command:
+      - |
+        until mc alias set local http://minio:9000 minio minio12345; do sleep 1; done
+        mc mb --ignore-existing local/labrinth-public
+        mc mb --ignore-existing local/labrinth-private
+        mc anonymous set download local/labrinth-public
+  labrinth:
+    profiles:
+      - app
+    image: ${LABRINTH_IMAGE:-ghcr.io/lingke-net/moningm-labrinth:latest}
+    container_name: labrinth-app
+    env_file:
+      - apps/labrinth/.env
+    environment:
+      BIND_ADDR: 0.0.0.0:8000
+      SELF_ADDR: http://labrinth:8000
+      SITE_URL: http://localhost:3000
+      DATABASE_URL: postgresql://labrinth:labrinth@postgres_db:5432/labrinth
+      MINECRAFT_META_DATABASE_URL: postgresql://launchermeta:launchermeta@postgres_minecraft_meta:5432/launchermeta
+      REDIS_URL: redis://redis:6379
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+      CLICKHOUSE_URL: http://clickhouse:8123
+      KAFKA_BOOTSTRAP_SERVERS: redpanda:9092
+      GOTENBERG_URL: http://gotenberg:3000
+      GOTENBERG_CALLBACK_BASE: http://labrinth:8000/_internal/gotenberg
+      CDN_URL: http://localhost:9002/labrinth-public
+      STORAGE_BACKEND: s3
+      S3_PUBLIC_BUCKET_NAME: labrinth-public
+      S3_PUBLIC_USES_PATH_STYLE_BUCKET: 'true'
+      S3_PUBLIC_REGION: us-east-1
+      S3_PUBLIC_URL: http://minio:9000
+      S3_PUBLIC_ACCESS_TOKEN: minio
+      S3_PUBLIC_SECRET: minio12345
+      S3_PRIVATE_BUCKET_NAME: labrinth-private
+      S3_PRIVATE_USES_PATH_STYLE_BUCKET: 'true'
+      S3_PRIVATE_REGION: us-east-1
+      S3_PRIVATE_URL: http://minio:9000
+      S3_PRIVATE_ACCESS_TOKEN: minio
+      S3_PRIVATE_SECRET: minio12345
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - labrinth-data:/tmp/modrinth
+    depends_on:
+      postgres_db:
+        condition: service_healthy
+      postgres_minecraft_meta:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+      redpanda:
+        condition: service_healthy
+      gotenberg:
+        condition: service_started
+      minio-init:
+        condition: service_completed_successfully
+  frontend:
+    profiles:
+      - app
+    image: ${FRONTEND_IMAGE:-ghcr.io/lingke-net/moningm-frontend:latest}
+    container_name: labrinth-frontend
+    environment:
+      HOST: 0.0.0.0
+      PORT: '3000'
+      NODE_ENV: production
+    ports:
+      - '127.0.0.1:3000:3000'
+    depends_on:
+      - labrinth
 networks:
   default:
     driver: bridge
@@ -500,3 +596,5 @@ volumes:
   redis-insight-data:
   redpanda-data:
   temporal-data:
+  minio-data:
+  labrinth-data:

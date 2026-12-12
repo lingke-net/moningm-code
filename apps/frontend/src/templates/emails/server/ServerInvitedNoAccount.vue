@@ -19,7 +19,7 @@ import StyledEmail from '../shared/StyledEmail.vue'
 		<Text class="text-base">
 			Modrinth user
 			<b
-				><VLink href="https://modrinth.com/user/{inviter.name}" class="text-green underline">
+				><VLink href="https://moningm.com/user/{inviter.name}" class="text-green underline">
 					{inviter.name}
 				</VLink></b
 			>

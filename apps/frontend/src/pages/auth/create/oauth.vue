@@ -36,6 +36,7 @@ import {
 import { useQueryClient } from '@tanstack/vue-query'
 
 import CreateAccountView from '@/components/ui/auth/CreateAccount.vue'
+import type { GeetestValidate } from '@/components/ui/auth/Geetest.vue'
 import LauncherOpening from '@/components/ui/auth/LauncherOpening.vue'
 import { rememberSessionCreated, rememberStoredAccount } from '@/composables/accounts.ts'
 import { promotePendingSignInOAuthProvider } from '@/composables/auth.ts'
@@ -96,7 +97,7 @@ const defaultUsername = computed(() => {
 
 const dateOfBirth = ref('')
 const username = ref(defaultUsername.value)
-const token = ref('')
+const token = ref<GeetestValidate | null>(null)
 const subscribe = ref(false)
 type LauncherCallback = Extract<LauncherHandoff, { type: 'callback' }>
 const launcherHandoff = ref<LauncherCallback | null>(null)
@@ -119,7 +120,7 @@ async function completeOAuthSignUp(accountConsent: boolean) {
 		const res = await client.labrinth.auth_v2.createOAuthAccount({
 			username: username.value.trim() || defaultUsername.value,
 			state: oauthFlowState.value,
-			challenge: token.value,
+			captcha: token.value,
 			sign_up_newsletter: subscribe.value,
 			account_consent: accountConsent,
 			app_session: isProtocolV2,

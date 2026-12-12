@@ -2952,7 +2952,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth tim"
+    "defaultMessage": "Moningm tim"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Na čekanju"
@@ -6087,10 +6087,10 @@
     "defaultMessage": "Pristalica prikupljanja sredstava ponosa"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Ovaj korstnik radi za Modrinth."
+    "defaultMessage": "Ovaj korstnik radi za Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth tim"
+    "defaultMessage": "Moningm tim"
   },
   "version.content.name": {
     "defaultMessage": "Ime"

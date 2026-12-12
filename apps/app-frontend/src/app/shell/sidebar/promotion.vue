@@ -69,7 +69,7 @@ function updateAdPosition() {
 		class="ad-parent relative flex w-full justify-center cursor-pointer bg-surface-1"
 	>
 		<a
-			href="https://modrinth.com/hosting?from=app-placeholder"
+			href="https://moningm.com/hosting?from=app-placeholder"
 			target="_blank"
 			class="flex max-h-[250px] min-h-[250px] min-w-[300px] max-w-[300px] flex-col gap-4 rounded-[inherit]"
 		>

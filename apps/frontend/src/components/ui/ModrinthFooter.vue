@@ -128,17 +128,6 @@ const footerLinks: {
 				href: 'https://status.modrinth.com',
 				label: defineMessage({ id: 'layout.footer.about.status', defaultMessage: 'Status' }),
 			},
-			{
-				href: 'https://careers.modrinth.com',
-				label: defineMessage({ id: 'layout.footer.about.careers', defaultMessage: 'Careers' }),
-			},
-			{
-				href: '/legal/cmp-info',
-				label: defineMessage({
-					id: 'layout.footer.about.rewards-program',
-					defaultMessage: 'Rewards Program',
-				}),
-			},
 		],
 	},
 	{
@@ -146,18 +135,11 @@ const footerLinks: {
 		links: [
 			{
 				href: '/plus',
-				label: defineMessage({ id: 'layout.footer.products.plus', defaultMessage: 'Modrinth+' }),
+				label: defineMessage({ id: 'layout.footer.products.plus', defaultMessage: 'Moningm+' }),
 			},
 			{
 				href: '/app',
-				label: defineMessage({ id: 'layout.footer.products.app', defaultMessage: 'Modrinth App' }),
-			},
-			{
-				href: '/hosting',
-				label: defineMessage({
-					id: 'layout.footer.products.servers',
-					defaultMessage: 'Modrinth Hosting',
-				}),
+				label: defineMessage({ id: 'layout.footer.products.app', defaultMessage: 'Moningm App' }),
 			},
 		],
 	},
@@ -165,17 +147,10 @@ const footerLinks: {
 		label: defineMessage({ id: 'layout.footer.resources', defaultMessage: 'Resources' }),
 		links: [
 			{
-				href: 'https://support.modrinth.com',
+				href: 'https://support.moningm.com',
 				label: defineMessage({
 					id: 'layout.footer.resources.help-center',
 					defaultMessage: 'Help Center',
-				}),
-			},
-			{
-				href: 'https://translate.modrinth.com',
-				label: defineMessage({
-					id: 'layout.footer.resources.translate',
-					defaultMessage: 'Translate',
 				}),
 			},
 			{
@@ -186,7 +161,7 @@ const footerLinks: {
 				}),
 			},
 			{
-				href: 'https://docs.modrinth.com/api/',
+				href: 'https://docs.moningm.com/api/',
 				label: defineMessage({
 					id: 'layout.footer.resources.api-docs',
 					defaultMessage: 'API documentation',

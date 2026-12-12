@@ -3345,7 +3345,7 @@
     "defaultMessage": "Toezichthouder"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth team"
+    "defaultMessage": "Moningm team"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "In behandeling"
@@ -7017,16 +7017,16 @@
     "defaultMessage": "Supporter van de Pride-inzamelingsactie"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Deze gebruiker werkt bij Modrinth."
+    "defaultMessage": "Deze gebruiker werkt bij Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth-team"
+    "defaultMessage": "Moningm-team"
   },
   "user.role.moderator": {
     "defaultMessage": "Inhoudsmoderator"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Modrinth-team"
+    "defaultMessage": "Moningm-team"
   },
   "version.content.name": {
     "defaultMessage": "Naam"

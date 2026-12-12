@@ -52,6 +52,13 @@
 								: null,
 							auth.user
 								? {
+										link: '/settings/connections',
+										label: '导入与链接',
+										icon: LinkIcon,
+									}
+								: null,
+							auth.user
+								? {
 										link: '/settings/authorizations',
 										label: formatMessage(commonSettingsMessages.authorizedApps),
 										icon: GridIcon,
@@ -62,13 +69,6 @@
 										link: '/settings/sessions',
 										label: formatMessage(commonSettingsMessages.sessions),
 										icon: MonitorSmartphoneIcon,
-									}
-								: null,
-							auth.user
-								? {
-										link: '/settings/billing',
-										label: formatMessage(commonSettingsMessages.billing),
-										icon: CardIcon,
 									}
 								: null,
 							auth.user ? { type: 'heading', label: formatMessage(messages.developer) } : null,
@@ -86,18 +86,18 @@
 										icon: ServerIcon,
 									}
 								: null,
-							isStaff(auth.user) ? { type: 'heading', label: 'Moderation' } : null,
+							isStaff(auth.user) ? { type: 'heading', label: '审核工具设置' } : null,
 							isStaff(auth.user)
 								? {
 										link: '/settings/moderation',
-										label: 'Settings',
+										label: '设置',
 										icon: SettingsIcon,
 									}
 								: null,
 							isStaff(auth.user)
 								? {
 										link: '/settings/moderation/keybinds',
-										label: 'Keybinds',
+										label: '快捷键',
 										icon: KeyboardIcon,
 									}
 								: null,
@@ -117,6 +117,7 @@ import {
 	KeyboardIcon,
 	KeyIcon,
 	LanguagesIcon,
+	LinkIcon,
 	MonitorSmartphoneIcon,
 	PaintbrushIcon,
 	ServerIcon,

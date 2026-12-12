@@ -39,7 +39,7 @@ watch(error, (error) => {
 				type="colored"
 				color="brand"
 				size="xl"
-				href="https://modrinth.com/news"
+				href="https://moningm.com/news"
 				target="_blank"
 				class="my-4"
 			>

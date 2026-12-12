@@ -8,6 +8,7 @@ use crate::{
     database::models::{DBProjectId, DBVersionId},
     models::{
         exp::{
+            app,
             component::{
                 self, Component, ComponentEdit, ComponentKind, ComponentQuery,
             },
@@ -163,11 +164,14 @@ define_project_components![
     (minecraft_server, MinecraftServer): minecraft::ServerProject,
     (minecraft_java_server, MinecraftJavaServer): minecraft::JavaServerProject,
     (minecraft_bedrock_server, MinecraftBedrockServer): minecraft::BedrockServerProject,
+    (app, App): app::AppProject,
 ];
 
 component::relations! {
     pub static PROJECT_COMPONENT_RELATIONS: ProjectComponentKind = {
-        minecraft::PROJECT_COMPONENT_RELATIONS.clone()
+        let mut relations = minecraft::PROJECT_COMPONENT_RELATIONS.clone();
+        relations.push([ProjectComponentKind::App].only());
+        relations
     }
 }
 
@@ -178,6 +182,7 @@ pub struct ProjectQueryRequirements {
     pub partial_versions: HashSet<VersionId>,
     pub minecraft_java_server_pings: HashSet<ProjectId>,
     pub minecraft_server_analytics: HashSet<ProjectId>,
+    pub app_device_systems: HashSet<ProjectId>,
 }
 
 pub struct ProjectQueryContext {
@@ -186,6 +191,7 @@ pub struct ProjectQueryContext {
         HashMap<ProjectId, minecraft::JavaServerPing>,
     pub minecraft_server_analytics:
         HashMap<ProjectId, MinecraftServerAnalytics>,
+    pub app_device_systems: HashMap<ProjectId, Vec<app::DeviceSystem>>,
 }
 
 #[derive(Clone, Debug)]
@@ -208,6 +214,7 @@ pub async fn fetch_query_context(
         partial_versions,
         minecraft_java_server_pings,
         minecraft_server_analytics,
+        app_device_systems: _,
     } = requirements;
 
     let partial_versions = if partial_versions.is_empty() {
@@ -298,5 +305,6 @@ pub async fn fetch_query_context(
         partial_versions,
         minecraft_java_server_pings,
         minecraft_server_analytics,
+        app_device_systems: HashMap::new(),
     })
 }

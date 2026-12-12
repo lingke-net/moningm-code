@@ -718,7 +718,7 @@ watch(
 	[collection, creator, creatorHasPublicProjects],
 	([col, cre, hasPublicProjects]) => {
 		if (col && cre) {
-			const canonicalUrl = col ? `https://modrinth.com/collection/${col.id}` : undefined
+			const canonicalUrl = col ? `https://moningm.com/collection/${col.id}` : undefined
 			useSeoMeta({
 				title: formatMessage(messages.collectionTitle, { name: col.name }),
 				description: formatMessage(messages.collectionDescription, {

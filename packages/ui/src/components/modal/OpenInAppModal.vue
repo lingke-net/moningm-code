@@ -96,7 +96,7 @@
 						type="colored"
 						color="brand"
 						class="flex-1"
-						href="https://modrinth.com/app"
+						href="https://moningm.com/app"
 						target="_blank"
 						rel="noopener noreferrer"
 					>

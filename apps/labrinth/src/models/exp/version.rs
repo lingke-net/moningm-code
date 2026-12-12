@@ -1,5 +1,5 @@
 use crate::models::exp::{
-    base,
+    app, base,
     component::{self, Component, ComponentKind},
     minecraft,
 };
@@ -144,6 +144,7 @@ type Query<T> = <T as Component>::Query;
 define_version_components![
     (minecraft_mod, MinecraftMod): minecraft::ModVersion,
     (minecraft_java_server, MinecraftJavaServer): minecraft::JavaServerVersion,
+    (app, App): app::AppVersion,
 ];
 
 #[derive(Default)]
@@ -170,6 +171,7 @@ component::relations! {
         [
             [MinecraftMod].only(),
             [MinecraftJavaServer].only(),
+            [App].only(),
         ]
     }
 }

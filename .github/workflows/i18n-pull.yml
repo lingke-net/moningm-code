@@ -1,8 +1,8 @@
-name: Crowdin (pull)
+name: Crowdin（拉取）
 
 on:
   schedule:
-    - cron: '0 7 * * MON' # every monday at 7 am
+    - cron: '0 7 * * MON' # 每周一早上 7 点
   workflow_dispatch:
 
 concurrency:
@@ -17,20 +17,20 @@ env:
 
 jobs:
   pull_translations:
-    name: 'Pull translations from Crowdin'
+    name: '从 Crowdin 拉取翻译'
     runs-on: namespace-profile-small-amd64
     if: github.ref == 'refs/heads/main'
     concurrency:
       group: i18n-pull:${{ github.ref }}
       cancel-in-progress: true
     steps:
-      - name: Preflight check
+      - name: 预检查
         run: |
           PREFLIGHT_CHECK_RESULT=true
 
           function flight_failure () {
             if [ "$PREFLIGHT_CHECK_RESULT" = true ]; then
-              echo "One or more pre-flight checks failed!"
+              echo "一个或多个预检查失败！"
               echo ""
               PREFLIGHT_CHECK_RESULT=false
             fi
@@ -38,15 +38,15 @@ jobs:
           }
 
           if [ "$CROWDIN_PROJECT_ID_DEFINED" != true ]; then
-            flight_failure "CROWDIN_PROJECT_ID variable is not defined (required to push)"
+            flight_failure "未定义 CROWDIN_PROJECT_ID 变量（推送所必需）"
           fi
 
           if [ "$CROWDIN_PERSONAL_TOKEN_DEFINED" != true ]; then
-            flight_failure "CROWDIN_PERSONAL_TOKEN secret is not defined (required to push)"
+            flight_failure "未定义 CROWDIN_PERSONAL_TOKEN 密钥（推送所必需）"
           fi
 
           if [ "$CROWDIN_GH_TOKEN_DEFINED" != true ]; then
-            flight_failure "CROWDIN_GH_TOKEN secret is not defined (required to make pull requests)"
+            flight_failure "未定义 CROWDIN_GH_TOKEN 密钥（创建拉取请求所必需）"
           fi
 
           if [ "$PREFLIGHT_CHECK_RESULT" = false ]; then
@@ -57,48 +57,48 @@ jobs:
           CROWDIN_PERSONAL_TOKEN_DEFINED: ${{ secrets.CROWDIN_PERSONAL_TOKEN != '' }}
           CROWDIN_GH_TOKEN_DEFINED: ${{ secrets.CROWDIN_GH_TOKEN != '' }}
 
-      - name: Checkout
+      - name: 检出代码
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.ref }}
           token: ${{ secrets.CROWDIN_GH_TOKEN }}
           persist-credentials: false
 
-      - name: Setup Node
+      - name: 安装 Node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
 
-      - name: Enable Corepack
+      - name: 启用 Corepack
         run: corepack enable
 
-      - name: Install script dependencies
+      - name: 安装脚本依赖
         run: pnpm install --frozen-lockfile --ignore-scripts
 
-      - name: Configure Git author
+      - name: 配置 Git 作者
         id: git-author
         uses: MarcoIeni/git-config@59144859caf016f8b817a2ac9b051578729173c4 # v0.1.2
         env:
           GITHUB_TOKEN: ${{ secrets.CROWDIN_GH_TOKEN }}
 
-      # # Because --all flag of Crowdin CLI is currently broken we need to create a fake source file
-      # # so that the CLI won't omit translations for it. See https://github.com/crowdin/crowdin-cli/issues/724
-      # - name: Write fake sources
+      # # 由于 Crowdin CLI 的 --all 参数目前有问题，我们需要创建一个假的源文件，
+      # # 以免 CLI 忽略它的翻译。参见 https://github.com/crowdin/crowdin-cli/issues/724
+      # - name: 写入假的源文件
       #   shell: bash
       #   run: echo "{}" > locales/en-US/index.json
 
-      - name: Query branch name
+      - name: 查询分支名
         id: branch-name
         shell: bash
         run: |
           BRANCH_NAME=$(git rev-parse --abbrev-ref HEAD)
           SAFE_BRANCH_NAME=$(echo "$BRANCH_NAME" | sed -e "s/[\\\\/\\:*?\"<>|]/_/g")
-          echo "Branch name is $BRANCH_NAME (escaped as $SAFE_BRANCH_NAME)"
+          echo "分支名为 $BRANCH_NAME（转义后为 $SAFE_BRANCH_NAME）"
           echo "branch_name=$BRANCH_NAME" >> "$GITHUB_OUTPUT"
           echo "safe_branch_name=$SAFE_BRANCH_NAME" >> "$GITHUB_OUTPUT"
 
-      - name: Download translations from Crowdin
+      - name: 从 Crowdin 下载翻译
         uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a # v3.6.0
         with:
           upload_sources: false
@@ -111,14 +111,14 @@ jobs:
           CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID }}
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
 
-      - name: Fix broken permissions
+      - name: 修复损坏的权限
         shell: bash
         run: sudo chown -R $USER:$USER .
 
-      - name: Prune stale ICU translations
+      - name: 清理过期的 ICU 翻译
         run: pnpm scripts i18n-icu-contract prune-local
 
-      - name: Create Pull Request
+      - name: 创建拉取请求
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
           title: 'New translations from Crowdin (${{ steps.branch-name.outputs.branch_name }})'

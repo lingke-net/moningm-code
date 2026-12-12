@@ -3579,7 +3579,7 @@
     "defaultMessage": "Модератор"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "В ожидании"
@@ -8523,16 +8523,16 @@
     "defaultMessage": "Поддержка сообщества ЛГБТК+"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "Этот пользователь работает в Modrinth."
+    "defaultMessage": "Этот пользователь работает в Moningm."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "user.role.moderator": {
     "defaultMessage": "Модератор контента"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда Moningm"
   },
   "version.content.name": {
     "defaultMessage": "Название"

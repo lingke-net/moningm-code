@@ -8,9 +8,9 @@ import StyledEmail from '../shared/StyledEmail.vue'
 	<StyledEmail
 		title="Report of {report.title} has been submitted"
 		:manual-links="[
-			{ link: 'https://modrinth.com/legal/rules', label: 'Community Guidelines' },
+			{ link: 'https://moningm.com/legal/rules', label: 'Community Guidelines' },
 			{
-				link: 'https://modrinth.com/dashboard/report/{newreport.id}',
+				link: 'https://moningm.com/dashboard/report/{newreport.id}',
 				label: 'View report in dashboard',
 			},
 			{ link: 'https://support.modrinth.com', label: 'Support Portal' },
@@ -28,17 +28,17 @@ import StyledEmail from '../shared/StyledEmail.vue'
 
 		<Text class="text-base">
 			Our team takes all reports seriously and will investigate according to our
-			<VLink href="https://modrinth.com/legal/rules" class="text-green underline"
+			<VLink href="https://moningm.com/legal/rules" class="text-green underline"
 				>Content Rules</VLink
-			>, <VLink href="https://modrinth.com/legal/terms">Terms of Service</VLink> and
-			<VLink href="https://modrinth.com/legal/copyright">Copyright Policy</VLink>. You'll receive an
+			>, <VLink href="https://moningm.com/legal/terms">Terms of Service</VLink> and
+			<VLink href="https://moningm.com/legal/copyright">Copyright Policy</VLink>. You'll receive an
 			email update once we've completed our review.
 		</Text>
 
 		<Text class="text-base">
 			If you have any additional information about this report, you can
 			<VLink
-				href="https://modrinth.com/dashboard/report/{newreport.id}"
+				href="https://moningm.com/dashboard/report/{newreport.id}"
 				class="text-green underline"
 				>view it here</VLink
 			>.

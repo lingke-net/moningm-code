@@ -517,6 +517,12 @@ pub struct EditProject {
     )]
     pub minecraft_bedrock_server:
         Option<Option<exp::minecraft::BedrockServerProjectEdit>>,
+    #[serde(
+        default,
+        skip_serializing_if = "Option::is_none",
+        with = "serde_with::rust::double_option"
+    )]
+    pub app: Option<Option<exp::app::AppProjectEdit>>,
 }
 
 impl EditProject {
@@ -1054,6 +1060,15 @@ pub async fn project_edit_internal(
         )?;
     }
 
+    if project_item.inner.components.app.is_some()
+        && (new_project.categories.is_some()
+            || new_project.additional_categories.is_some())
+    {
+        return Err(ApiError::Request(anyhow!(
+            "device system tags are derived from app versions and cannot be edited"
+        )));
+    }
+
     if perms.contains(ProjectPermissions::EDIT_DETAILS) {
         if new_project.categories.is_some() {
             sqlx::query!(
@@ -1504,6 +1519,14 @@ pub async fn project_edit_internal(
         Ok(true)
     }
 
+    if project_item.inner.components.app.is_some()
+        && new_project.app.as_ref().is_some_and(Option::is_none)
+    {
+        return Err(ApiError::Request(anyhow!(
+            "the `app` component cannot be removed"
+        )));
+    }
+
     let mut reindex_versions = new_project.categories.is_some()
         || new_project.additional_categories.is_some();
     reindex_versions |= update(
@@ -1533,6 +1556,15 @@ pub async fn project_edit_internal(
     )
     .await
     .api_context("updating Minecraft Bedrock server component")?;
+    reindex_versions |= update(
+        &mut transaction,
+        id,
+        new_project.app,
+        &mut project_item.inner.components.app,
+        perms,
+    )
+    .await
+    .api_context("updating app component")?;
 
     let components_serial = project_item.inner.components.clone();
 

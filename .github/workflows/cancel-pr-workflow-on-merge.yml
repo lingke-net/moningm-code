@@ -1,4 +1,4 @@
-name: Cancel PR Workflows on Merge
+name: 合并后取消 PR 工作流
 
 on:
   pull_request_target: # zizmor: ignore[dangerous-triggers]
@@ -13,7 +13,7 @@ jobs:
     if: github.event.pull_request.merged == true
     runs-on: namespace-profile-tiny-arm64
     steps:
-      - name: Cancel Previous Runs
+      - name: 取消之前的运行
         uses: styfle/cancel-workflow-action@d07a454dad7609a92316b57b23c9ccfd4f59af66 # 0.13.1
         with:
           workflow_id: all

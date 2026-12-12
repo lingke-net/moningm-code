@@ -1,13 +1,21 @@
 <template>
-	<Section heading="Title" :target="{ kind: 'title' }">
+	<Section
+		:heading="t('project-review.project-info.title.heading', '标题')"
+		:target="{ kind: 'title' }"
+	>
 		<template #right>
-			<EditButton v-if="!editing" section="Title" :disabled="saving" @click="startEditing" />
+			<EditButton
+				v-if="!editing"
+				:section="t('project-review.project-info.title.heading', '标题')"
+				:disabled="saving"
+				@click="startEditing"
+			/>
 		</template>
 		<div v-if="editing" class="flex flex-col gap-1.5">
 			<Input
 				ref="input"
 				v-model="draft"
-				aria-label="Title"
+				:aria-label="t('project-review.project-info.title.heading', '标题')"
 				:maxlength="64"
 				:disabled="saving"
 				wrapper-class="w-full"
@@ -16,7 +24,9 @@
 				{{ validationMessage }}
 			</p>
 			<div class="flex justify-end gap-1">
-				<Button type="quiet" size="xs" :disabled="saving" @click="resetEditing"> Cancel </Button>
+				<Button type="quiet" size="xs" :disabled="saving" @click="resetEditing">
+					{{ t('project-review.project-info.cancel', '取消') }}
+				</Button>
 				<Button
 					type="colored"
 					color="brand"
@@ -25,7 +35,7 @@
 					:disabled="saving || !valid"
 					@click="save"
 				>
-					Save
+					{{ t('project-review.project-info.save', '保存') }}
 				</Button>
 			</div>
 		</div>
@@ -89,12 +99,14 @@ import {
 } from '@modrinth/ui'
 import { computed, useTemplateRef } from 'vue'
 
+import { useModerationChinese } from '~/composables/moderation-chinese'
 import { injectProjectReviewPageContext } from '~/providers/project-review'
 
 import EditButton from '../edit/button.vue'
 import { useProjectTextEdit } from '../edit/use-project-text-edit'
 import Section from '../section.vue'
 
+const t = useModerationChinese()
 const { projectV2 } = injectProjectReviewPageContext()
 const input = useTemplateRef<InstanceType<typeof Input>>('input')
 const {

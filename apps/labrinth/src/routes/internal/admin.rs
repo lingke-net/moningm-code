@@ -11,8 +11,11 @@ use anyhow::anyhow;
 use serde::Deserialize;
 use xredis::RedisPool;
 
+pub mod projects;
+pub mod sync;
 pub mod user_credentials;
 pub mod user_lock;
+pub mod users;
 pub mod user_payout_restriction;
 pub mod user_sessions;
 
@@ -21,6 +24,9 @@ pub fn config(cfg: &mut actix_web::web::ServiceConfig) {
         web::scope("/admin")
             .service(force_reindex)
             .service(force_reindex_project)
+            .service(web::scope("/users").configure(users::config))
+            .service(web::scope("/projects").configure(projects::config))
+            .service(web::scope("/sync").configure(sync::config))
             .service(
                 web::scope("/user")
                     .configure(user_credentials::config)
