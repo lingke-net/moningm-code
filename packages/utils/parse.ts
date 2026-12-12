@@ -165,6 +165,9 @@ export const configuredXss = new FilterXSS({
 					'i.imgur.com',
 					'cdn.modrinth.com',
 					'staging-cdn.modrinth.com',
+					'cdn.moningm.com',
+					'cdn.lingke.ink',
+					'moningm-s3-1314108171.cos.ap-osaka.myqcloud.com',
 					'github.com',
 					'raw.githubusercontent.com',
 					'user-images.githubusercontent.com',
@@ -180,7 +183,7 @@ export const configuredXss = new FilterXSS({
 					'moddex.gg',
 				]
 
-				const allowedHostnameSuffixes = ['.github.io']
+				const allowedHostnameSuffixes = ['.github.io', '.myqcloud.com']
 
 				if (
 					!allowedHostnames.includes(url.hostname) &&
